@@ -1,0 +1,1655 @@
+{
+ "_note": "Wording and figures fingerprints per page (site/scripts/wording-ledger.mjs, #500). \"since\" = the day the page's words or figures last changed: its sitemap lastmod, JSON-LD dateModified and visible \"Last updated\" (decisions/2026-11-19-lastmod-only-on-real-change.md). Written by the weekly data refresh.",
+ "pages": {
+  "/": {
+   "h": "041bdff88022a33c",
+   "f": "d49eac6ae2b94509",
+   "since": "2026-12-01"
+  },
+  "/about/": {
+   "h": "5ca8be0d067cd780",
+   "f": "f08363af5862ccf9",
+   "since": "2026-11-25"
+  },
+  "/alerts/": {
+   "h": "98227e1704ea5866",
+   "f": "b3535ae7fa161849",
+   "since": "2026-11-25"
+  },
+  "/authors/alex/": {
+   "h": "068750f117efd7c3",
+   "f": "f132a8a5b599ffc4",
+   "since": "2026-12-01"
+  },
+  "/authors/sydney/": {
+   "h": "9367d599a7d45fc9",
+   "f": "a62c0f6e942f72c5",
+   "since": "2026-12-01"
+  },
+  "/brokers/": {
+   "h": "8be3c5ab60f01f2a",
+   "f": "13f2ec2566a1de29",
+   "since": "2026-12-01"
+  },
+  "/brokers/cfd-loss-rates/": {
+   "h": "78908759ea1d36e6",
+   "f": "4ab41218e10ba8ca",
+   "since": "2026-11-25"
+  },
+  "/brokers/cfd-loss-rates/axi/": {
+   "h": "6a25af5fd47b3156",
+   "f": "d27b4327956c1113",
+   "since": "2026-11-25"
+  },
+  "/brokers/cfd-loss-rates/darwinex/": {
+   "h": "34367e47fa19a14d",
+   "f": "fa86e9737b490231",
+   "since": "2026-11-25"
+  },
+  "/brokers/cfd-loss-rates/fxcm-uk/": {
+   "h": "7409b987493751eb",
+   "f": "309c2b3a8e543619",
+   "since": "2026-11-25"
+  },
+  "/brokers/cfd-loss-rates/ic-markets-eu/": {
+   "h": "23da320287a98ac9",
+   "f": "275e2710ccccb656",
+   "since": "2026-11-25"
+  },
+  "/brokers/cfd-loss-rates/ig/": {
+   "h": "b76c7fbc7074a6f1",
+   "f": "69a654b6a68bda09",
+   "since": "2026-11-25"
+  },
+  "/brokers/cfd-loss-rates/method/": {
+   "h": "5f6d6ede7c90dc02",
+   "f": "ca7767b091e95b42",
+   "since": "2026-11-25"
+  },
+  "/brokers/cfd-loss-rates/pepperstone/": {
+   "h": "a205eeda784341ca",
+   "f": "54ec7b946530df11",
+   "since": "2026-11-25"
+  },
+  "/brokers/cfd-loss-rates/spreadex/": {
+   "h": "8bed360b0597acb8",
+   "f": "4b42724180d456fc",
+   "since": "2026-11-25"
+  },
+  "/brokers/cfd-loss-rates/tickmill/": {
+   "h": "1728d684fe4faf3d",
+   "f": "35b952177ca4cc2c",
+   "since": "2026-11-25"
+  },
+  "/brokers/cfd-loss-rates/trade-nation/": {
+   "h": "bcba2b0fcc1b1884",
+   "f": "b232b88ac147e30c",
+   "since": "2026-11-25"
+  },
+  "/brokers/cfd-loss-rates/xtb/": {
+   "h": "d7d1341b42e6979e",
+   "f": "7cdf56320c4d2a31",
+   "since": "2026-11-25"
+  },
+  "/brokers/compare/groww-vs-upstox/": {
+   "h": "e240e5968ea05ac0",
+   "f": "b1d40725b71dd308",
+   "since": "2026-11-25"
+  },
+  "/brokers/forex/": {
+   "h": "f7127708f2c56804",
+   "f": "b99273f47f65b1c2",
+   "since": "2026-11-25"
+  },
+  "/brokers/forex/philippines/": {
+   "h": "fc52ed52e1e8e5b1",
+   "f": "814fbcdc4c07e123",
+   "since": "2026-11-25"
+  },
+  "/brokers/india/": {
+   "h": "a233054a6a83ca6f",
+   "f": "b76b73edd0c2765e",
+   "since": "2026-11-25"
+  },
+  "/brokers/india/is-forex-trading-legal/": {
+   "h": "8bc32d250a6159f1",
+   "f": "fd2c1e24c680c2c5",
+   "since": "2026-11-25"
+  },
+  "/brokers/stocks/": {
+   "h": "863f2d4de8354040",
+   "f": "5723614759ee5adb",
+   "since": "2026-11-25"
+  },
+  "/contact/": {
+   "h": "848d435ef7e35e58",
+   "f": "eea215ee64a2e44a",
+   "since": "2026-11-25"
+  },
+  "/corrections/": {
+   "h": "df7ad2101534d0fa",
+   "f": "c9d02d175faf4a20",
+   "since": "2026-11-25"
+  },
+  "/crypto-exchanges/": {
+   "h": "e1309bd92218a22c",
+   "f": "c54adbc19e7960d1",
+   "since": "2026-12-01"
+  },
+  "/crypto-exchanges/availability/": {
+   "h": "3a44a52ebf490a47",
+   "f": "bbe37e1950640f51",
+   "since": "2026-12-01"
+  },
+  "/crypto-exchanges/availability/binance-us/": {
+   "h": "a90c1da3789f5f48",
+   "f": "30acdcd1bb3c2b9b",
+   "since": "2026-12-01"
+  },
+  "/crypto-exchanges/availability/bybit/": {
+   "h": "2288708e23f26445",
+   "f": "6ba0a7e57261420f",
+   "since": "2026-11-25"
+  },
+  "/crypto-exchanges/availability/crypto-com/": {
+   "h": "42f2bfad311e6f56",
+   "f": "fd8bdb5d92aef240",
+   "since": "2026-12-01"
+  },
+  "/crypto-exchanges/availability/kraken/": {
+   "h": "43f79d846eaa1a28",
+   "f": "cd8f3b679c856652",
+   "since": "2026-12-01"
+  },
+  "/crypto-exchanges/fees/": {
+   "h": "db20089d44a946af",
+   "f": "d2a6b0134e5cb89d",
+   "since": "2026-11-25"
+  },
+  "/crypto-exchanges/perps/": {
+   "h": "afb671dc7e6a27a7",
+   "f": "c3721e895298b8d6",
+   "since": "2026-12-01"
+  },
+  "/crypto-exchanges/uk-licence-tracker/": {
+   "h": "9ca18e1b70f353c5",
+   "f": "febb75a6d427d39d",
+   "since": "2026-11-25"
+  },
+  "/data/": {
+   "h": "fc031fccd0cf88ac",
+   "f": "63272b43b438adb1",
+   "since": "2026-12-01"
+  },
+  "/data/changes/": {
+   "h": "b465644f89f11930",
+   "f": "007f250517ce893e",
+   "since": "2026-12-01"
+  },
+  "/data/crowd-fear-and-greed/": {
+   "h": "3c3bbe409a408497",
+   "f": "b3d5af4d321502d5",
+   "since": "2026-11-25"
+  },
+  "/data/crowd-fear-and-greed/2026/03/": {
+   "h": "093c3ce7131af157",
+   "f": "71e0e192d6cfd278",
+   "since": "2026-11-25"
+  },
+  "/data/crowd-fear-and-greed/2026/09/": {
+   "h": "46c5f0c70d3a3040",
+   "f": "13540cf843e69dbc",
+   "since": "2026-11-25"
+  },
+  "/data/crowd-fear-and-greed/2026/11/": {
+   "h": "52683566de5d1df0",
+   "f": "f34ac93c4abb893a",
+   "since": "2026-11-20"
+  },
+  "/data/crowd-fear-and-greed/archive/": {
+   "h": "110f3efa8dbd669b",
+   "f": "92611f6e926bc1e8",
+   "since": "2026-11-25"
+  },
+  "/data/crowd-gauge/": {
+   "h": "04ee7e12c20a7990",
+   "f": "f51d465185d912dd",
+   "since": "2026-11-25"
+  },
+  "/data/crowd-gauge/cot-report/": {
+   "h": "9da776d0e062126c",
+   "f": "22540643ad0acc9e",
+   "since": "2026-11-25"
+  },
+  "/data/crowd-gauge/gold/": {
+   "h": "015b9a884102dc89",
+   "f": "a50cdabfe07299e3",
+   "since": "2026-11-25"
+  },
+  "/data/crowd-gauge/method/": {
+   "h": "9d6f4d636ae3c5cf",
+   "f": "20254938550385c9",
+   "since": "2026-12-01"
+  },
+  "/data/crowd-gauge/sterling/": {
+   "h": "7eb26b0e4e66e48d",
+   "f": "bd09e0d5fbabcdf9",
+   "since": "2026-11-25"
+  },
+  "/data/crypto-correlation-matrix/": {
+   "h": "850237b28ace3bf9",
+   "f": "843a05856718788d",
+   "since": "2026-12-01"
+  },
+  "/data/fed-rate-history/": {
+   "h": "98862d9a5440d3ff",
+   "f": "f0a0728e77dac6c3",
+   "since": "2026-12-01"
+  },
+  "/data/inflation-real-rates/": {
+   "h": "7ff86dedec604a3a",
+   "f": "b12027e81f7b4fd7",
+   "since": "2026-12-01"
+  },
+  "/data/prop-firm-price-index/2026-11/": {
+   "h": "4fb53a63eea66a91",
+   "f": "3656c47c810ab617",
+   "since": "2026-11-25"
+  },
+  "/data/retail-trader-pulse/": {
+   "h": "ce1ad93f9274d051",
+   "f": "f8b7e38a055b21b7",
+   "since": "2026-11-25"
+  },
+  "/data/stablecoin-supply/": {
+   "h": "bcd545c092e82b37",
+   "f": "79dedc7b1e61faed",
+   "since": "2026-12-01"
+  },
+  "/data/state-of-prop-firms/": {
+   "h": "0613d14cc174c725",
+   "f": "a897bce6d4bab28d",
+   "since": "2026-12-01"
+  },
+  "/data/state-of-retail-cfd-losses/": {
+   "h": "582df666e7e541fa",
+   "f": "fc0147c6707ae8ac",
+   "since": "2026-12-01"
+  },
+  "/data/yield-curve/": {
+   "h": "b76de7a7e9dd40d2",
+   "f": "a778f631474db509",
+   "since": "2026-12-01"
+  },
+  "/discord-bot/": {
+   "h": "32d5304775b489d5",
+   "f": "7da6d8491dc3048e",
+   "since": "2026-11-11"
+  },
+  "/economic-calendar/": {
+   "h": "41914f1ee2302016",
+   "f": "a3cf6d8ba84d7072",
+   "since": "2026-12-01"
+  },
+  "/economic-calendar/bank-indonesia/": {
+   "h": "f3e07d3d7b1c4346",
+   "f": "31b5762f654d727a",
+   "since": "2026-12-01"
+  },
+  "/economic-calendar/banrep/": {
+   "h": "5fbad5779837a428",
+   "f": "3f61f522c3469acd",
+   "since": "2026-12-01"
+  },
+  "/economic-calendar/banxico/": {
+   "h": "a5d6de6c7ce2aac7",
+   "f": "5acf5044b4eb12d6",
+   "since": "2026-12-01"
+  },
+  "/economic-calendar/boe/": {
+   "h": "57fb044006827474",
+   "f": "e2b808c48f18a5d7",
+   "since": "2026-12-01"
+  },
+  "/economic-calendar/bot-tanzania/": {
+   "h": "58bae5b3cfbbeb61",
+   "f": "460d8e336f4dc889",
+   "since": "2026-12-01"
+  },
+  "/economic-calendar/bot/": {
+   "h": "a683901e74e848ee",
+   "f": "88478dac435e0144",
+   "since": "2026-12-01"
+  },
+  "/economic-calendar/cbk/": {
+   "h": "4e9d0de620a8f080",
+   "f": "afb6f9bf56a24651",
+   "since": "2026-12-01"
+  },
+  "/economic-calendar/ecb/": {
+   "h": "399833aba738d20c",
+   "f": "a68eb8b688ba4fb8",
+   "since": "2026-12-01"
+  },
+  "/economic-calendar/fomc/": {
+   "h": "e6edfcaa97967138",
+   "f": "7773849c2aeaad97",
+   "since": "2026-12-01"
+  },
+  "/economic-calendar/prop-firm-news-rules/": {
+   "h": "d6ea2d74a2eed7cb",
+   "f": "df0478c14534878f",
+   "since": "2026-12-01"
+  },
+  "/economic-calendar/sarb/": {
+   "h": "929abe2390c4818c",
+   "f": "af5d69f81a1d7745",
+   "since": "2026-12-01"
+  },
+  "/economic-calendar/snb/": {
+   "h": "dbe340057907d835",
+   "f": "01eee5258a36cb47",
+   "since": "2026-12-01"
+  },
+  "/economic-calendar/uk-cpi/": {
+   "h": "51ca0829311ab7f8",
+   "f": "54210dbcc19b0fb9",
+   "since": "2026-12-01"
+  },
+  "/economic-calendar/us-jolts/": {
+   "h": "bb6b7520fb6f175f",
+   "f": "0bf1259610f79d0f",
+   "since": "2026-12-01"
+  },
+  "/editorial-policy/": {
+   "h": "cb59cde56ce9f606",
+   "f": "7df6c34d52520b80",
+   "since": "2026-11-25"
+  },
+  "/halal-check/": {
+   "h": "00e6150ffdfc8f99",
+   "f": "f9a81860e64c70da",
+   "since": "2026-11-25"
+  },
+  "/halal-check/forex-halal-atau-haram-malaysia/": {
+   "h": "65d8a00b7859338d",
+   "f": "01f40ff1566d6122",
+   "since": "2026-11-25"
+  },
+  "/halal-check/forex-halal-atau-haram/": {
+   "h": "183c1d2eb40b19eb",
+   "f": "4119b7107c1abcdf",
+   "since": "2026-11-25"
+  },
+  "/halal-check/forex/": {
+   "h": "4140eaee807426d3",
+   "f": "5b6ac3365a554c8e",
+   "since": "2026-11-25"
+  },
+  "/halal-check/prop-firms/": {
+   "h": "7a56c583e0247b7d",
+   "f": "91f4fc5e2dfe1902",
+   "since": "2026-11-25"
+  },
+  "/how-we-make-money/": {
+   "h": "1abce3cd34f66e40",
+   "f": "5b518796115c3228",
+   "since": "2026-11-25"
+  },
+  "/how-we-rank/": {
+   "h": "0cff68576a945058",
+   "f": "00b4c6d444a37b7a",
+   "since": "2026-11-25"
+  },
+  "/market-hours/": {
+   "h": "92b3ff89e188cd33",
+   "f": "21d2fcf6a29a4b4b",
+   "since": "2026-12-01"
+  },
+  "/market-hours/adx/": {
+   "h": "e4a5dfd2d56623cb",
+   "f": "47a75bcb94f8a781",
+   "since": "2026-12-01"
+  },
+  "/market-hours/b3/": {
+   "h": "2c897d8ebfe9bfd4",
+   "f": "35d23cb8855f0275",
+   "since": "2026-12-01"
+  },
+  "/market-hours/forex/": {
+   "h": "d251b64f175e6ab2",
+   "f": "28488ec00a47bd77",
+   "since": "2026-12-01"
+  },
+  "/market-hours/forex/india/": {
+   "h": "e7d5df079b6ba76d",
+   "f": "832ca9d84279f67c",
+   "since": "2026-12-01"
+  },
+  "/market-hours/forex/nigeria/": {
+   "h": "b7b4e875270e5ab5",
+   "f": "d961d2b46b9b7811",
+   "since": "2026-12-01"
+  },
+  "/market-hours/forex/pakistan/": {
+   "h": "4b0f0a2fda3fa1d3",
+   "f": "3f0506c06fb21876",
+   "since": "2026-12-01"
+  },
+  "/market-hours/forex/south-africa/": {
+   "h": "58eed47a9292e2f5",
+   "f": "b5de3c198d1daaf9",
+   "since": "2026-12-01"
+  },
+  "/market-hours/gse/": {
+   "h": "1450335328efd464",
+   "f": "7dde89a94bc70f9a",
+   "since": "2026-12-01"
+  },
+  "/market-hours/holidays/": {
+   "h": "e5e1165f78850e6d",
+   "f": "94b5f39a58750be9",
+   "since": "2026-12-01"
+  },
+  "/market-hours/hose/": {
+   "h": "7f0475bd382f0c29",
+   "f": "73b59b6e85bca7f1",
+   "since": "2026-12-01"
+  },
+  "/market-hours/india/": {
+   "h": "4ca168a6dca7a8db",
+   "f": "6df3d59479bd7f63",
+   "since": "2026-11-25"
+  },
+  "/market-hours/india/is-share-market-open-tomorrow/": {
+   "h": "9a078b6c4f7a54f1",
+   "f": "1f7564a086815198",
+   "since": "2026-11-25"
+  },
+  "/market-hours/nse-kenya/": {
+   "h": "95df38729f9b9788",
+   "f": "431dc429390e4758",
+   "since": "2026-12-01"
+  },
+  "/market-hours/psx/": {
+   "h": "aede40057638c57f",
+   "f": "35ac5bfba49cddda",
+   "since": "2026-12-01"
+  },
+  "/market-hours/qse/": {
+   "h": "b8eeaa205a7a7dda",
+   "f": "d0411d831e800e4c",
+   "since": "2026-11-25"
+  },
+  "/market-hours/rse/": {
+   "h": "1dc70e3694e4964d",
+   "f": "e219f236c5e09426",
+   "since": "2026-12-01"
+  },
+  "/market-hours/sem/": {
+   "h": "a246f654ac857aa4",
+   "f": "2708efc7525dbbc1",
+   "since": "2026-12-01"
+  },
+  "/market-hours/tadawul/": {
+   "h": "5f06755c26935a3e",
+   "f": "a1b1361a332e9160",
+   "since": "2026-11-25"
+  },
+  "/market-hours/us-market-time/india/": {
+   "h": "767fb6277dae6f2e",
+   "f": "dac6b9a93dcff43e",
+   "since": "2026-12-01"
+  },
+  "/market-hours/us-market-time/nigeria/": {
+   "h": "9b6c2498d7b48d43",
+   "f": "8ba1eccbf956dce6",
+   "since": "2026-12-01"
+  },
+  "/market-hours/us-market-time/uk/": {
+   "h": "20534968c5d47cc2",
+   "f": "cd0931f79f7a1536",
+   "since": "2026-12-01"
+  },
+  "/markets/": {
+   "h": "61aae1f34f81b163",
+   "f": "0ba1c0ed9c808740",
+   "since": "2026-12-01"
+  },
+  "/method/": {
+   "h": "9bd3958c89aaed4b",
+   "f": "d269f87db1dbd9c1",
+   "since": "2026-12-01"
+  },
+  "/prediction-markets/": {
+   "h": "4a660372332481c2",
+   "f": "2a10af6be38d4b38",
+   "since": "2026-12-01"
+  },
+  "/prediction-markets/kalshi-vs-polymarket/": {
+   "h": "a5ac6ed83db69fd1",
+   "f": "5bf274e3efae95cd",
+   "since": "2026-12-01"
+  },
+  "/prediction-markets/kalshi/": {
+   "h": "9498d877da78b665",
+   "f": "94892e5b31cba14e",
+   "since": "2026-12-01"
+  },
+  "/prediction-markets/kalshi/legal-states/": {
+   "h": "116ac1823ca3acea",
+   "f": "ec9544f1ffbfb801",
+   "since": "2026-12-01"
+  },
+  "/prediction-markets/polymarket/": {
+   "h": "3d04187e565798e8",
+   "f": "fc7c106cfe56ed88",
+   "since": "2026-12-01"
+  },
+  "/press/": {
+   "h": "01ee31c72a63a389",
+   "f": "beab50c2d451aafe",
+   "since": "2026-11-25"
+  },
+  "/privacy/": {
+   "h": "09e7dc61bfc78e55",
+   "f": "0af3056c13841e62",
+   "since": "2026-11-25"
+  },
+  "/prop-firms/": {
+   "h": "72e71dcb93cc4b0b",
+   "f": "283b998b50114af9",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/alpha-futures/": {
+   "h": "bdf228451f843b69",
+   "f": "8087f124ee007779",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/alpha-futures/payout-rules/": {
+   "h": "51ae0911e0fb8865",
+   "f": "917a791ccaa2d048",
+   "since": "2026-11-25"
+  },
+  "/prop-firms/apex/": {
+   "h": "2d482b5bf1811440",
+   "f": "395f392436563772",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/apex/payout-rules/": {
+   "h": "bdad2204acda247b",
+   "f": "188409f058666d76",
+   "since": "2026-11-25"
+  },
+  "/prop-firms/aqua-futures/": {
+   "h": "d9a686593dfd6fcf",
+   "f": "39441cfc417c023b",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/black-friday/": {
+   "h": "09afda21b1344725",
+   "f": "f1a62a390cab310d",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/blue-guardian-futures/": {
+   "h": "bf03f8c8e3b744ff",
+   "f": "6cf37e33f429c9c6",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/blueberry-futures/": {
+   "h": "fa9c047a2f7c1234",
+   "f": "2bb3a1c92ba5f6fd",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/blusky/": {
+   "h": "2cb172ffbc9e338c",
+   "f": "1538ed842d863c59",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/bulenox/": {
+   "h": "b7c92f6713590499",
+   "f": "a5e04b75cfca4352",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/by-market/": {
+   "h": "2736238861deb98f",
+   "f": "9af39e53bfa86c0e",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/changes/": {
+   "h": "c3d2fcd91dbfcee6",
+   "f": "115625b47110a5f0",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/compare/": {
+   "h": "dc3fd289e40c3f07",
+   "f": "e74c85d3135aa6e3",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/compare/e8-markets-vs-ftmo/": {
+   "h": "dbb75ea43c6a6321",
+   "f": "af6da8b92d2229d7",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/compare/ftmo-vs-fundednext/": {
+   "h": "bfe78ad3e8066ef6",
+   "f": "b857d9894b56aa5f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/compare/ftmo-vs-the5ers/": {
+   "h": "bdfad1d02afed4df",
+   "f": "d553f76de493f2d0",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/compare/mffu-vs-topstep/": {
+   "h": "c41684d287c9b9f3",
+   "f": "638083957ca3b21f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/compare/tpt-vs-tradeify/": {
+   "h": "f697ccec5f6fec4a",
+   "f": "37e9606678f90e81",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/cost-per-payout/": {
+   "h": "86b45f1528f6d212",
+   "f": "58e6ad244e7dbc70",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/countries/": {
+   "h": "0d6ae7a5224fb156",
+   "f": "9fb3365eabe5948c",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/countries/india/": {
+   "h": "790279a2ed9fc609",
+   "f": "87db7e9d1b2186cf",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/countries/indonesia/": {
+   "h": "18840b0993402f3a",
+   "f": "bc0fd7a566f0de2f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/countries/kenya/": {
+   "h": "7e6f90f0413ada80",
+   "f": "3655c2c4a6040887",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/countries/nigeria/": {
+   "h": "12d3e24c711a95ba",
+   "f": "3f0e715f9bcc87af",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/countries/pakistan/": {
+   "h": "5490f8ba5bade51c",
+   "f": "af85dd4bdf2db068",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/countries/south-africa/": {
+   "h": "758a42132a9fe6e0",
+   "f": "d17a07819c0decbc",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/": {
+   "h": "9e4883f2ffe2b75a",
+   "f": "40803ab5486219b4",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/bitfunded/": {
+   "h": "c8e958f350fe0e06",
+   "f": "ba21e94015969a42",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/coinhub-funded/": {
+   "h": "47fc4d4be5dd7149",
+   "f": "f07c690437941a44",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/crypto-fund-trader/": {
+   "h": "6f1688f804c96cb1",
+   "f": "6b4e62926814e2c4",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/dojifunded/": {
+   "h": "54842d568bbdd10b",
+   "f": "7d004db9d7332fc3",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/dolvero/": {
+   "h": "e9405ffd354ef664",
+   "f": "24b5146560d39973",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/drift-fund/": {
+   "h": "1bee5c4f0c976013",
+   "f": "d987348d5609e655",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/fondeo/": {
+   "h": "06ef25cacecb3042",
+   "f": "fc3696fb860bafb8",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/fundedbit/": {
+   "h": "e29f283168cff02c",
+   "f": "403eb2bf54a0bda6",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/hash-hedge/": {
+   "h": "cccad60712846140",
+   "f": "924e5046695c6a48",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/humbprop/": {
+   "h": "88edc3d88f1a12d6",
+   "f": "1e6abd061089abd2",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/hypernova/": {
+   "h": "272a8a2b7c1ee0e5",
+   "f": "bc8db4dc6915b244",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/hyperpnl/": {
+   "h": "69034c46f38b8279",
+   "f": "4204e11ef55704ed",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/hyrotrader/": {
+   "h": "e2d2cbe5982d0c6c",
+   "f": "bc64802f3a7b5b3e",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/klein-funding/": {
+   "h": "41dfed633b5ed831",
+   "f": "3fd0371e0ebc5d79",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/myfundedperps/": {
+   "h": "06a6edb632fb05fa",
+   "f": "a466260735bd6232",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/propr/": {
+   "h": "e16e73f16e0da70a",
+   "f": "cdbec7d7e93f63a4",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/sizeprop/": {
+   "h": "611e6d74456fac68",
+   "f": "242ec09a196f6501",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/solana-funded/": {
+   "h": "9bc5742a69797ffe",
+   "f": "c0f995f684e8213f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/tradexprop/": {
+   "h": "caca09eeba2883b2",
+   "f": "1c31db37909e5d0b",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/upscale/": {
+   "h": "375cc534fb2386b7",
+   "f": "15559686d0152f2e",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/vanta-trading/": {
+   "h": "9ea403458fb1833e",
+   "f": "f4b147d79fcd9756",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/velotrade/": {
+   "h": "c7207168ae701d90",
+   "f": "8e6c1f0623e3c712",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/vest-markets/": {
+   "h": "9cb7082ca8db665a",
+   "f": "a5c6e5c05bb3efdd",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/crypto/wencrypto/": {
+   "h": "eadcd3965c2521d2",
+   "f": "b144ead1b803fd1c",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/daytraders/": {
+   "h": "2ff3f232910f86fc",
+   "f": "3aef52fef2cd99e5",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/e8-futures/": {
+   "h": "f5c3a5b7d61c5101",
+   "f": "a1f6c4f1dc602ff7",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/earn2trade/": {
+   "h": "20bd2ef6a8f37a03",
+   "f": "658f53ea2678c6de",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/elite/": {
+   "h": "5b8797196cd70349",
+   "f": "f795b55454357583",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/ffn/": {
+   "h": "c7ef7ca7fee8ac31",
+   "f": "c74c2708be3160d8",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/finder/": {
+   "h": "4acb6dcc23d838d1",
+   "f": "424ae94c41343266",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/fine-print-index/": {
+   "h": "c465190881c6be3c",
+   "f": "8add6eaafad47c18",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/": {
+   "h": "401319df5edabe11",
+   "f": "6ad24bf8b47cb459",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/alpha-capital-group/": {
+   "h": "a0df315e3555f946",
+   "f": "0cc7da1407665308",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/aquafunded/": {
+   "h": "59edd70b0fe24780",
+   "f": "a0ea39ae44497ed2",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/atlas-funded/": {
+   "h": "5b516376354e9acb",
+   "f": "79d21a8ecbf10df3",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/atmos-funded/": {
+   "h": "32d22cc578a1491b",
+   "f": "f0ce33f7b143d5f5",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/bem-funding/": {
+   "h": "be85909a2f183eb7",
+   "f": "2a851867c486966f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/blue-guardian/": {
+   "h": "1a7adb8df7d7ffec",
+   "f": "1c9a5ffe9268331e",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/blueberry-funded/": {
+   "h": "3f500a601bbb0b6f",
+   "f": "7f805f923cd3871f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/buoytrade/": {
+   "h": "a32dfcad621f50e2",
+   "f": "3ddb901fbdb5f75f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/city-traders-imperium/": {
+   "h": "786fdddaf5dae475",
+   "f": "79b775115bc11253",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/dpfunded/": {
+   "h": "aa507c368a87b73e",
+   "f": "eef553cf80841aa7",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/e8-markets/": {
+   "h": "00bd13712a6dc266",
+   "f": "3d10ddf4f6d0ade6",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/eightcap-challenges/": {
+   "h": "a5237eac22e9f72a",
+   "f": "c509892a0a605995",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/elites-funding/": {
+   "h": "0d4840c3e9e579fb",
+   "f": "fd93f731b18ba149",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/everfunded/": {
+   "h": "8bf4413874bd5fce",
+   "f": "0043d57fd3101812",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/falcon-funded/": {
+   "h": "b1bb68fa487a534a",
+   "f": "ef4fab781df7b1e3",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/finotive-funding/": {
+   "h": "3b324b643186527c",
+   "f": "30c2b63245806648",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/fintokei/": {
+   "h": "462b4fa7d4aeeb27",
+   "f": "e4ddfa1786aa289e",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/for-traders/": {
+   "h": "afec006bc870a2f1",
+   "f": "79ad595eefdfeccc",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/ftmo/": {
+   "h": "15bdf40560e3b29e",
+   "f": "0141985e65cd0909",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/ftuk/": {
+   "h": "5f70b4252f31f5b7",
+   "f": "4774b1ae5c5a34e1",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/funded-academy/": {
+   "h": "1aa0d3090eae179f",
+   "f": "b9b573fa82c17e38",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/funded-trader-markets/": {
+   "h": "acc1e26911e394e4",
+   "f": "5afedbdb227b6927",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/funded-trader-network/": {
+   "h": "32ec27ab815ffc6a",
+   "f": "aafdd6845f46fb02",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/funded-traders-global/": {
+   "h": "2e0753e11dbb1eef",
+   "f": "20ee7a54a6c13610",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/funded-trading-plus/": {
+   "h": "67d9770067063a2c",
+   "f": "c796325b67fc3996",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/funded7/": {
+   "h": "8b828a4868abe584",
+   "f": "ef1c490dd03757d8",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/fundedcobra/": {
+   "h": "218ac596b5fc2e4a",
+   "f": "d873c55467700d16",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/fundedelite/": {
+   "h": "eec24d1650d40141",
+   "f": "e44bbfdc4f24522d",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/fundedfirm/": {
+   "h": "172593262c1eeaca",
+   "f": "dbbc76c4f156f62f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/fundedhive/": {
+   "h": "a68d1335acedf0a5",
+   "f": "651b3f58e7680d6b",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/fundednext/": {
+   "h": "25004833ab7381ac",
+   "f": "a67c17a8e0aac30e",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/funderpro/": {
+   "h": "eb9fe21b200e5d79",
+   "f": "27df2e6a75436cb1",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/funding-traders/": {
+   "h": "8df8adab69759f5e",
+   "f": "79e616982e916a02",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/fundingpips/": {
+   "h": "15c0092b9390098a",
+   "f": "5454f2068f9d1969",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/fundingrock/": {
+   "h": "25e8dc84bc89d59e",
+   "f": "305b1589ca852c0f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/fundyourfx/": {
+   "h": "96b2ba408e62c4b0",
+   "f": "b68eb15d59c3e7ad",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/fx2-funding/": {
+   "h": "0f74e4cf3c8b9527",
+   "f": "0089208bc478dde8",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/fxify/": {
+   "h": "95cd45ca580f815b",
+   "f": "e33c86d890b0d396",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/goat-funded-trader/": {
+   "h": "28a02e10ba9ed75b",
+   "f": "e757af0e469af0a4",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/hola-prime/": {
+   "h": "756b6fd62a2d8810",
+   "f": "38c09941eaed9876",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/icfunded/": {
+   "h": "8acb682b1ee7c20c",
+   "f": "4d20ce8cf955e105",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/instant-funding/": {
+   "h": "be0a039e3a567a6a",
+   "f": "c9924d4c244360f0",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/lark-funding/": {
+   "h": "f88029a255dea650",
+   "f": "f25162685b239a54",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/legionfunding/": {
+   "h": "c0cb9f2d33881743",
+   "f": "14d450a10eb88e42",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/leveraged/": {
+   "h": "69832d144bc95e2e",
+   "f": "8b816d1178c178d9",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/lux-trading-firm/": {
+   "h": "3dd46f14f2984ad6",
+   "f": "dac2e931728c7150",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/maven-trading/": {
+   "h": "e3cbbbc45341c242",
+   "f": "7072cc18b324aa0e",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/neom-funded/": {
+   "h": "61ffdcbc6368cb90",
+   "f": "59daf1d0956675a3",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/nys-markets/": {
+   "h": "4fd51fc3424c3530",
+   "f": "42479658c5ea401a",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/onefunded/": {
+   "h": "b74221d8220a6efd",
+   "f": "55c7e379124f9d8c",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/orion-funded/": {
+   "h": "d867bad5f54ba9ec",
+   "f": "21ce361307a9e411",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/pipcy/": {
+   "h": "16d084cd451b00a6",
+   "f": "8ca42963c64fadc6",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/pipfarm/": {
+   "h": "55a60a35410e664a",
+   "f": "7cb10df25e1e6e9f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/pipstone-capital/": {
+   "h": "695c6cc093b1ac1f",
+   "f": "cdd947a4e79636de",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/propxp/": {
+   "h": "3e9b7ea8315ce92a",
+   "f": "23037757c0599365",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/sabiotrade/": {
+   "h": "78f0f46494792089",
+   "f": "e687c70f10c36154",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/superfunded/": {
+   "h": "362ed884776be179",
+   "f": "dbea11b1bb07c004",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/sure-leverage-funding/": {
+   "h": "d24521f16f902b98",
+   "f": "e2e06916b4d8b12c",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/sway-funded/": {
+   "h": "619987c0967bf886",
+   "f": "4d3287a348e0f84f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/takecap-ft/": {
+   "h": "f79be39522e1f6dc",
+   "f": "2830fc2bcf1d92ff",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/tentrade/": {
+   "h": "1aa70b5c11f76cf2",
+   "f": "5076c3745bd9f53b",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/texaris/": {
+   "h": "21c1b2fb58049155",
+   "f": "71bfdfe94724399f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/the-concept-trading/": {
+   "h": "08be303a839a7500",
+   "f": "02e4fd849707675b",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/the5ers/": {
+   "h": "b26d69de489ad8f3",
+   "f": "3d7f73a510e06393",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/think-capital/": {
+   "h": "f857636c52fe4538",
+   "f": "ed56c18851f8b59b",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/tigerfunded/": {
+   "h": "328c33b13a678d88",
+   "f": "5c8cf3800167df91",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/top-one-trader/": {
+   "h": "20062151c76d60a8",
+   "f": "b7d063cec05bcb82",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/tradeify-fx/": {
+   "h": "c86cef325e438f8e",
+   "f": "1ddc708ae8258677",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/tx3-funding/": {
+   "h": "73200748cc8a8c78",
+   "f": "3a27aa77b5b2cbab",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/wall-street-funded/": {
+   "h": "c3b2fad3ad7a9b9f",
+   "f": "b93790d323051fa5",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/wegetfunded/": {
+   "h": "3ba1e47c57a67cbf",
+   "f": "6782a0de65ca004d",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/forex/wemastertrade/": {
+   "h": "6884f6db9cedcc5f",
+   "f": "f546694019fd5a91",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/ftmo-futures/": {
+   "h": "7c1e562c5ff11949",
+   "f": "5eaa3f4ffe922e83",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/funded-futures-family/": {
+   "h": "eea87014296be94a",
+   "f": "eabc9973db0aa836",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/fundedhero-futures/": {
+   "h": "018790f079753915",
+   "f": "7a55fcd8ccdb8788",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/fundednext-futures/": {
+   "h": "6b35c99359eb55a4",
+   "f": "be7eca5261106e32",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/fundednext-futures/payout-rules/": {
+   "h": "c7842e6b31a7fbaf",
+   "f": "8fc790c0d716a7db",
+   "since": "2026-11-25"
+  },
+  "/prop-firms/funderpro-futures/": {
+   "h": "a8afc991b9c23221",
+   "f": "179b2ecbdec8fb13",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/futureify/": {
+   "h": "3216524753aa4537",
+   "f": "f0562fcff1f7b49e",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/futures-elite/": {
+   "h": "904e19cc519c545f",
+   "f": "ad448948d49b8b24",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/futures/": {
+   "h": "24967785f7d2df7f",
+   "f": "ac47eca17f427837",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/hola-prime-futures/": {
+   "h": "775d5b425108b006",
+   "f": "d5606d7338aa5067",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/leeloo/": {
+   "h": "413bacbd83a90add",
+   "f": "ec5e503c0376fee5",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/legacy-funded-futures/": {
+   "h": "7d7cf50eebfb224a",
+   "f": "0fea1a2bbff59315",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/legends-trading/": {
+   "h": "c3fa040ad93aebee",
+   "f": "1d5c156be627394f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/lists/": {
+   "h": "4a43c9d7cd515321",
+   "f": "f969a51038cea6a2",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/lists/cheapest-50k/": {
+   "h": "6dfaf7f16a83d92d",
+   "f": "1f7928488caf0c6f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/lists/cheapest-forex-100k/": {
+   "h": "edd3acbd70fccd75",
+   "f": "b0fe47524033ac12",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/lists/copy-trading/": {
+   "h": "8b62e48705273915",
+   "f": "ba1f228b1da5ffb1",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/lists/eas-allowed/": {
+   "h": "4e41b77a35505d7c",
+   "f": "c4d6d431430825cd",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/lists/eod-drawdown/": {
+   "h": "e690a474b1e9bd54",
+   "f": "1b9d9ef983da641f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/lists/forex-us-traders/": {
+   "h": "bfa15ed885a8c2ec",
+   "f": "279a441272c75302",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/lists/instant-funding/": {
+   "h": "18f802c20a4a03f2",
+   "f": "e62c97a2ff278a6a",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/lists/no-consistency-rule/": {
+   "h": "3856f05f4e9e786f",
+   "f": "ac8f2bfc8074a7fc",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/lists/no-time-limit/": {
+   "h": "6637661cfa6ec73b",
+   "f": "6fb79354d548832b",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/lists/rithmic/": {
+   "h": "3005975fd6071451",
+   "f": "18e7295182d5ba58",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/lists/static-drawdown/": {
+   "h": "ba8dc243a1433284",
+   "f": "75c320bc9ef90feb",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/lists/us-traders/": {
+   "h": "f035522f8c7eed88",
+   "f": "8841ff22cd5f8c1f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/lucid/": {
+   "h": "2a2fed363d7474b2",
+   "f": "8cadc5bcc5560c8c",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/lucid/payout-rules/": {
+   "h": "de23b231b567877b",
+   "f": "28ca96d137ee39b6",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/lvlup-futures/": {
+   "h": "eac29fad38997e2f",
+   "f": "cb5519d4a2ba25fd",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/mffu/": {
+   "h": "fba37ce3267f127c",
+   "f": "b9eec6f11118b8b4",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/mffu/payout-rules/": {
+   "h": "ba6e94f20f037e7f",
+   "f": "53939d746ea3276f",
+   "since": "2026-11-25"
+  },
+  "/prop-firms/oneup/": {
+   "h": "c8270653b1197377",
+   "f": "32760ad9f0ef7870",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/papaya-funding-futures/": {
+   "h": "5dc0b28a0d59d02c",
+   "f": "19fc4e6764149b2b",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/pass-and-payout-rates/": {
+   "h": "386885542215fa40",
+   "f": "be30c3d4da58f674",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/pass-probability-study/": {
+   "h": "85ed20d0bc0a0f72",
+   "f": "88ea101c243072bd",
+   "since": "2026-11-30"
+  },
+  "/prop-firms/payout-proof/": {
+   "h": "747ed92f3f4e824a",
+   "f": "13b965699cb897ab",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/payout-rules/": {
+   "h": "19b611e939157bde",
+   "f": "efa5b72c6eaffda6",
+   "since": "2026-11-25"
+  },
+  "/prop-firms/phidias/": {
+   "h": "a8454243486277c4",
+   "f": "234f77b9a91ff228",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/phoenix-trader-funding/": {
+   "h": "d4b9f9329056dabe",
+   "f": "8fd46191be6cc2c4",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/proped-capital/": {
+   "h": "ea88212fec38b44e",
+   "f": "886c1bd29bb90958",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/propshoptrader/": {
+   "h": "99cc5fe486c77761",
+   "f": "7edb79b1c676b82f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/propxp/promo-code/": {
+   "h": "9c026b80249fdc13",
+   "f": "72d4a4cef31fefc7",
+   "since": "2026-11-25"
+  },
+  "/prop-firms/rev-one-trading/": {
+   "h": "041f0f44b722b917",
+   "f": "1b9c79ac33afaf9f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/rule-changes/": {
+   "h": "26328f4d80bdba18",
+   "f": "3bcbf2d0f4ee4b76",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/savius/": {
+   "h": "1e04fb11ab01b692",
+   "f": "9ca9f09b66321563",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/shark-futures/": {
+   "h": "d37e8c7672cae72b",
+   "f": "ffba213ca52281cc",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/stocks/": {
+   "h": "15e968489be5b624",
+   "f": "04d9752d0e0bab59",
+   "since": "2026-11-25"
+  },
+  "/prop-firms/stocks/propshoptrader-equities/": {
+   "h": "59a80611bcea3402",
+   "f": "b4f80b9889dda815",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/stocks/trade-the-pool/": {
+   "h": "267842c1c6767dd9",
+   "f": "20caf6c23a660811",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/stocks/tradefundrr/": {
+   "h": "a19e141072fc3611",
+   "f": "e83439e6c5293bd4",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/stocks/trader2b/": {
+   "h": "90327cc418fff305",
+   "f": "2e5fff1595f1eb65",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/stocks/vanquish-trader/": {
+   "h": "2a2d185a5a7829f6",
+   "f": "5cb7d4e30d9eee0d",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/swiss-firmup/": {
+   "h": "bd841ce91a5f0558",
+   "f": "d95515fce2f19d7d",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/the5ers-futures/": {
+   "h": "e69ed2120a927344",
+   "f": "3182f648ef58f4d8",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/tools/": {
+   "h": "78dcf734dba3b1dd",
+   "f": "49679e9b2b3913d5",
+   "since": "2026-11-25"
+  },
+  "/prop-firms/tools/consistency-rule-calculator/": {
+   "h": "802348902c5191fd",
+   "f": "ffc99c34b5fbf6d3",
+   "since": "2026-11-25"
+  },
+  "/prop-firms/tools/drawdown-calculator/": {
+   "h": "d2187a6a5675cb74",
+   "f": "864e3dac91e04ddb",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/tools/futures-position-size-calculator/": {
+   "h": "8b52895e1c2d0968",
+   "f": "ca1d97da24b8a333",
+   "since": "2026-11-25"
+  },
+  "/prop-firms/tools/lot-size-calculator/": {
+   "h": "df6733cadda08ef1",
+   "f": "08c9a57ccdd6be18",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/tools/pass-probability-simulator/": {
+   "h": "6de1d22d51394459",
+   "f": "97e889b4e3133ad3",
+   "since": "2026-11-25"
+  },
+  "/prop-firms/tools/payout-calculator/": {
+   "h": "66347bff15455cf5",
+   "f": "4817c53d5f0730bf",
+   "since": "2026-11-25"
+  },
+  "/prop-firms/tools/pip-calculator/": {
+   "h": "4154f582000f371b",
+   "f": "493a0305e7807129",
+   "since": "2026-11-25"
+  },
+  "/prop-firms/tools/position-size-calculator/": {
+   "h": "66fd9c35ff3789d8",
+   "f": "85de39186cb55048",
+   "since": "2026-11-25"
+  },
+  "/prop-firms/tools/true-cost-calculator/": {
+   "h": "ca0ca1de5120cf24",
+   "f": "6948db26e072ee55",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/topone/": {
+   "h": "505ea7798f7ca24d",
+   "f": "a31bc4ee43016f4e",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/topstep/": {
+   "h": "73c21657dde4d624",
+   "f": "9765d671b93e8307",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/topstep/payout-rules/": {
+   "h": "f212d4e2369820b7",
+   "f": "3e70c97b4df231e1",
+   "since": "2026-11-25"
+  },
+  "/prop-firms/tpt/": {
+   "h": "0282addfb3b5889e",
+   "f": "b7a67832c73df43e",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/tpt/payout-rules/": {
+   "h": "77ad27901a20af5c",
+   "f": "ce798a1e2cfa4cdd",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/tradeday/": {
+   "h": "5108a88a45dbf7ec",
+   "f": "67d00d7f12a2bff5",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/tradeify/": {
+   "h": "a7689b30acafe28d",
+   "f": "85fe43a98c072079",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/traders-launch/": {
+   "h": "884f566db673be14",
+   "f": "bebf55cc69d1438d",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/tradingpit/": {
+   "h": "1a08ae614dfc3252",
+   "f": "656c764bcf29979f",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/uprofit/": {
+   "h": "4fa2bf6a7e97ce5d",
+   "f": "76ee0f1248296168",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/us-futures/": {
+   "h": "6e6cdb5acc454b4c",
+   "f": "43eb6490e2681779",
+   "since": "2026-12-01"
+  },
+  "/prop-firms/what-is-a-prop-firm/": {
+   "h": "dfbd9b0ba2a9344d",
+   "f": "28216311e8d62c19",
+   "since": "2026-11-25"
+  },
+  "/prop-firms/winbance/": {
+   "h": "2003393a26c30340",
+   "f": "63f4412225632f5f",
+   "since": "2026-12-01"
+  },
+  "/risk-warnings/": {
+   "h": "4fe71d455592c702",
+   "f": "fb89251a9a0eedc2",
+   "since": "2026-11-25"
+  },
+  "/trading-tools/": {
+   "h": "5ee866a734d2c2ef",
+   "f": "db0ff73dbee7fd08",
+   "since": "2026-12-01"
+  },
+  "/trading-tools/india-brokerage-calculator/": {
+   "h": "c052e9b49474c9fd",
+   "f": "fd50694b53b942f3",
+   "since": "2026-11-25"
+  },
+  "/trading-tools/india-brokerage-calculator/angelone/": {
+   "h": "b41e01aa89b6cf97",
+   "f": "877aaf912fce97ce",
+   "since": "2026-11-25"
+  },
+  "/trading-tools/india-brokerage-calculator/fyers/": {
+   "h": "7668b7157926a49c",
+   "f": "6043cc3d2c4b714f",
+   "since": "2026-11-25"
+  },
+  "/trading-tools/india-brokerage-calculator/kotak-neo/": {
+   "h": "b1023fe739910e79",
+   "f": "94b1538b822a9124",
+   "since": "2026-11-25"
+  },
+  "/trading-tools/india-brokerage-calculator/upstox/": {
+   "h": "872f21120accf743",
+   "f": "d8ab13d446c023c1",
+   "since": "2026-11-25"
+  },
+  "/trading-tools/india-brokerage-calculator/zerodha/": {
+   "h": "64f133fc15a97dd4",
+   "f": "f8b346ac32975ab9",
+   "since": "2026-11-25"
+  },
+  "/trading-tools/trading-journals/": {
+   "h": "b86e88dcff136598",
+   "f": "d09ba35b18dc4ae3",
+   "since": "2026-12-01"
+  },
+  "/trading-tools/tradingview-plans/": {
+   "h": "d5d0f87185998beb",
+   "f": "669a3b27374f8258",
+   "since": "2026-11-25"
+  }
+ }
+}

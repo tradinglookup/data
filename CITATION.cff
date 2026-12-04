@@ -1,35 +1,54 @@
-# Citation metadata for the CFD loss-rate series (Citation File Format 1.2.0).
-# Zenodo's GitHub integration reads this file when a release is tagged.
-# Data as of 2026-10-06 (7 figures updated 2026-10-13); release 2026-10-13 (provisional). Add the Zenodo DOI under
-# `identifiers` once it is minted (concept DOI, so it always points to the latest version).
+# Citation metadata for TradingLookup Open Financial Datasets (Citation File Format 1.2.0).
 cff-version: 1.2.0
-message: "If you use this dataset, please cite it as below. Credit TradingLookup and link to https://tradinglookup.com/brokers/cfd-loss-rates/"
+message: "If you use these datasets, please cite TradingLookup and link to https://tradinglookup.com/data/."
 type: dataset
-title: "CFD loss-rate series"
-version: "1.0.0"
-date-released: "2026-10-13"
+title: "TradingLookup Open Financial Datasets"
+version: "2026.12.0"
+date-released: "2026-12-04"
 authors:
+  - family-names: "Burnett"
+    given-names: "Alexander"
+    affiliation: "TradingLookup"
+  - family-names: "Stones"
+    given-names: "Sydney"
+    affiliation: "TradingLookup"
+contact:
   - name: "TradingLookup"
     website: "https://tradinglookup.com"
     email: "hello@tradinglookup.com"
 license: CC-BY-4.0
-url: "https://tradinglookup.com/brokers/cfd-loss-rates/"
+url: "https://tradinglookup.com/data/"
+repository-code: "https://github.com/tradinglookup/data"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.23735499"
+    description: "Zenodo DOI for the Retail CFD Loss-Rate Series"
+  - type: doi
+    value: "10.5281/zenodo.24400023"
+    description: "Zenodo Concept DOI for the US Futures Prop Firm Ledger"
+  - type: doi
+    value: "10.5281/zenodo.24400010"
+    description: "Zenodo Concept DOI for the Forex Prop Firm Ledger"
+  - type: doi
+    value: "10.5281/zenodo.24400003"
+    description: "Zenodo Concept DOI for the Crypto Prop Firm Ledger"
+  - type: doi
+    value: "10.7910/DVN/MN9PYC"
+    description: "Harvard Dataverse DOI for TradingLookup Open Financial Datasets"
 abstract: >-
-  The share of retail accounts that lose money, as each CFD provider states it in
-  its own regulator-mandated risk warning. 31 providers whose sites were read from
-  the UK on 2026-10-06 (7 figures updated on 2026-10-13 after a re-read in a UK
-  browser), plus 404 archived quarterly figures for 18 providers from 2018-Q3
-  (Wayback Machine). Data as of 2026-10-06; released 2026-10-13. Provisional: an
-  independent automated second read on 2026-10-13 matched 16 of 31 figures; no
-  figure has yet been re-read by a person. Each figure is the firm's own number;
-  it is not adjusted, averaged or used to rank firms.
-  Not investment advice.
+  CC BY 4.0 open financial datasets maintained by TradingLookup (independent read-only
+  financial data directory maintained by Alexander Burnett and Sydney Stones), comprising
+  122 published CSV and JSON files (134,750 CSV rows)
+  covering proprietary trading firm pricing and rules, Fine Print Index scores, retail CFD
+  loss-rate disclosures (live and archived quarterly series from 2018-Q3), CFTC COT Crowd
+  Gauge weekly positioning history and 44,400,000-path Monte Carlo pass probability study. Every figure is dated and linked to its
+  primary source. Data only, not financial advice. Verified by TradingLookup.
 keywords:
-  - CFD
-  - contracts for difference
+  - proprietary trading
+  - prop firms
+  - CFD loss rates
+  - CFTC COT
   - retail investors
-  - risk warning
-  - loss rate
-  - FCA
-  - ESMA
   - open data
+  - financial markets
+  - CC-BY-4.0

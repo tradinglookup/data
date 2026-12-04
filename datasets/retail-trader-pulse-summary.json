@@ -1,0 +1,166 @@
+{
+  "dataset": "US Retail Trader Pulse",
+  "version": "v1",
+  "snapshot_date": "2026-10-25",
+  "accessed": "2026-10-25",
+  "license": "CC BY 4.0 for our compilation, calculations and charts only; the CFTC figures are a US government work in the public domain",
+  "notice": "Source: U.S. Commodity Futures Trading Commission (CFTC), Financial Data for FCMs, August 2026; accessed 25 October 2026. The CFTC figures are a US government work in the public domain. Our compilation, calculations and charts are \u00a9 TradingLookup, licensed CC BY 4.0. TradingLookup isn't affiliated with or endorsed by the CFTC or any firm named here. Data only, not advice.",
+  "sources_included": [
+    "CFTC Financial Data for FCMs",
+    "CFTC Commitments of Traders"
+  ],
+  "fcm": {
+    "latest_as_of": "2026-08-31",
+    "total_usd": 469962846,
+    "firms_holding": 6,
+    "firms_reporting": 75,
+    "source_url": "https://www.cftc.gov/sites/default/files/2026-10/01%20-%20FCM%20Webpage%20Update%20-%20August%202026.xlsx",
+    "prev_as_of": "2026-07-31",
+    "prev_total_usd": 471577840,
+    "year_ago_as_of": "2025-08-31",
+    "year_ago_total_usd": 506576146,
+    "peak_as_of": "2020-01-31",
+    "peak_total_usd": 639785825,
+    "first_as_of": "2020-01-31",
+    "months": 80,
+    "firms": [
+      {
+        "firm": "GAIN CAPITAL GROUP LLC",
+        "registered_as": "FCMRFD",
+        "value_usd": 204159954
+      },
+      {
+        "firm": "OANDA CORPORATION",
+        "registered_as": "FCMRFD",
+        "value_usd": 131378010
+      },
+      {
+        "firm": "CHARLES SCHWAB FUTURES AND FOREX LLC",
+        "registered_as": "FCM",
+        "value_usd": 55896547
+      },
+      {
+        "firm": "TASTYFX LLC",
+        "registered_as": "RFED",
+        "value_usd": 49086613
+      },
+      {
+        "firm": "INTERACTIVE BROKERS LLC",
+        "registered_as": "FCM BD",
+        "value_usd": 26590905
+      },
+      {
+        "firm": "TRADING.COM MARKETS INC",
+        "registered_as": "FCMRFD",
+        "value_usd": 2850817
+      }
+    ]
+  },
+  "cot": {
+    "latest_report_date": "2026-10-20",
+    "contracts": [
+      {
+        "code": "13874U",
+        "name": "Micro E-mini S&P 500",
+        "report_date": "2026-10-20",
+        "small_long": 82613,
+        "small_short": 84194,
+        "small_net": -1581,
+        "small_long_share": 49.5,
+        "small_share_of_oi": 42.8,
+        "open_interest": 194990,
+        "long_share_4w_change": 2.4,
+        "weeks": 280,
+        "first_report_date": "2020-07-28"
+      },
+      {
+        "code": "209747",
+        "name": "Micro E-mini Nasdaq-100",
+        "report_date": "2026-10-20",
+        "small_long": 58729,
+        "small_short": 24099,
+        "small_net": 34630,
+        "small_long_share": 70.9,
+        "small_share_of_oi": 30.9,
+        "open_interest": 134202,
+        "long_share_4w_change": 18.8,
+        "weeks": 310,
+        "first_report_date": "2020-08-04"
+      },
+      {
+        "code": "239747",
+        "name": "Micro E-mini Russell 2000",
+        "report_date": "2026-10-20",
+        "small_long": 11619,
+        "small_short": 59539,
+        "small_net": -47920,
+        "small_long_share": 16.3,
+        "small_share_of_oi": 47.4,
+        "open_interest": 75058,
+        "long_share_4w_change": -12.4,
+        "weeks": 144,
+        "first_report_date": "2021-11-30"
+      },
+      {
+        "code": "124608",
+        "name": "Micro E-mini Dow",
+        "report_date": "2026-10-20",
+        "small_long": 17896,
+        "small_short": 7112,
+        "small_net": 10784,
+        "small_long_share": 71.6,
+        "small_share_of_oi": 29.4,
+        "open_interest": 42473,
+        "long_share_4w_change": null,
+        "weeks": 85,
+        "first_report_date": "2022-07-26"
+      },
+      {
+        "code": "088695",
+        "name": "Micro Gold",
+        "report_date": "2026-10-20",
+        "small_long": 43955,
+        "small_short": 26275,
+        "small_net": 17680,
+        "small_long_share": 62.6,
+        "small_share_of_oi": 30.2,
+        "open_interest": 116156,
+        "long_share_4w_change": 1.6,
+        "weeks": 168,
+        "first_report_date": "2020-12-01"
+      },
+      {
+        "code": "084694",
+        "name": "Micro Silver",
+        "report_date": "2026-10-20",
+        "small_long": 12656,
+        "small_short": 7362,
+        "small_net": 5294,
+        "small_long_share": 63.2,
+        "small_share_of_oi": 45.2,
+        "open_interest": 22125,
+        "long_share_4w_change": null,
+        "weeks": 7,
+        "first_report_date": "2026-01-13"
+      },
+      {
+        "code": "133742",
+        "name": "Micro Bitcoin",
+        "report_date": "2026-10-20",
+        "small_long": 6244,
+        "small_short": 1751,
+        "small_net": 4493,
+        "small_long_share": 78.1,
+        "small_share_of_oi": 10.6,
+        "open_interest": 37623,
+        "long_share_4w_change": 3.4,
+        "weeks": 286,
+        "first_report_date": "2021-05-04"
+      }
+    ],
+    "biggest_4w_move": {
+      "name": "Micro E-mini Nasdaq-100",
+      "long_share_4w_change": 18.8
+    }
+  }
+}

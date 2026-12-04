@@ -1,0 +1,570 @@
+{
+ "built": "2026-12-01T16:38Z",
+ "read": "2026-12-01",
+ "source": "FRED fredgraph.csv, public-domain series from the BLS, the Census Bureau and the BEA. Changes computed by TradingLookup. Figures are the agencies' current ones and may have been revised since first release.",
+ "releases": {
+  "us-nfp": {
+   "period": "October 2026",
+   "figure": "+165,000 jobs",
+   "sentence": "US non-farm payrolls rose by 165,000 in October 2026, and the unemployment rate was 4.1% (latest official figures, Bureau of Labor Statistics).",
+   "series": [
+    "PAYEMS",
+    "UNRATE"
+   ],
+   "owner": "Bureau of Labor Statistics",
+   "next_release": "2026-12-04",
+   "next_period": "November 2026"
+  },
+  "us-retail-sales": {
+   "period": "October 2026",
+   "figure": "+0.2% on the month",
+   "sentence": "US retail and food services sales rose 0.2% in October 2026 from the month before, seasonally adjusted (latest official figure, Census Bureau).",
+   "series": [
+    "RSAFS"
+   ],
+   "owner": "Census Bureau",
+   "next_release": "2026-12-16",
+   "next_period": "November 2026"
+  },
+  "us-ppi": {
+   "period": "October 2026",
+   "figure": "+0.3% on the month",
+   "sentence": "The US producer price index for final demand rose 0.3% in October 2026 from the month before, seasonally adjusted (latest official figure, Bureau of Labor Statistics).",
+   "series": [
+    "PPIFIS"
+   ],
+   "owner": "Bureau of Labor Statistics",
+   "next_release": "2026-12-15",
+   "next_period": "November 2026"
+  },
+  "us-jolts": {
+   "period": "September 2026",
+   "figure": "7.53 million openings",
+   "sentence": "US job openings stood at 7.53 million in September 2026 (latest official figure, Bureau of Labor Statistics).",
+   "series": [
+    "JTSJOL"
+   ],
+   "owner": "Bureau of Labor Statistics",
+   "next_release": "2026-12-01",
+   "next_period": "October 2026"
+  },
+  "us-gdp": {
+   "period": "Q3 2026",
+   "figure": "+4.3% annual rate",
+   "sentence": "US real GDP grew at an annual rate of 4.3% in Q3 2026 (latest official estimate, Bureau of Economic Analysis).",
+   "series": [
+    "A191RL1Q225SBEA"
+   ],
+   "owner": "Bureau of Economic Analysis",
+   "next_release": "2026-12-23",
+   "next_period": "Q3 2026 (third)"
+  },
+  "us-pce": {
+   "period": "October 2026",
+   "figure": "+3.84% on the year",
+   "sentence": "The US PCE price index rose 3.84% in the 12 months to October 2026 (latest official figures, Bureau of Economic Analysis; our arithmetic on its index).",
+   "series": [
+    "PCEPI"
+   ],
+   "owner": "Bureau of Economic Analysis",
+   "next_release": "2026-12-23",
+   "next_period": "November 2026"
+  }
+ },
+ "history": {
+  "us-nfp": {
+   "unit": "change in jobs, thousands (seasonally adjusted); unemployment rate %",
+   "rows": [
+    {
+     "period": "October 2026",
+     "month": "2026-10",
+     "value": 165,
+     "unemployment_pct": 4.1
+    },
+    {
+     "period": "September 2026",
+     "month": "2026-09",
+     "value": 60,
+     "unemployment_pct": 4.2
+    },
+    {
+     "period": "August 2026",
+     "month": "2026-08",
+     "value": 186,
+     "unemployment_pct": 4.1
+    },
+    {
+     "period": "July 2026",
+     "month": "2026-07",
+     "value": -10,
+     "unemployment_pct": 4.1
+    },
+    {
+     "period": "June 2026",
+     "month": "2026-06",
+     "value": 31,
+     "unemployment_pct": 4.2
+    },
+    {
+     "period": "May 2026",
+     "month": "2026-05",
+     "value": 63,
+     "unemployment_pct": 4.3
+    },
+    {
+     "period": "April 2026",
+     "month": "2026-04",
+     "value": 148,
+     "unemployment_pct": 4.3
+    },
+    {
+     "period": "March 2026",
+     "month": "2026-03",
+     "value": 214,
+     "unemployment_pct": 4.3
+    },
+    {
+     "period": "February 2026",
+     "month": "2026-02",
+     "value": -156,
+     "unemployment_pct": 4.4
+    },
+    {
+     "period": "January 2026",
+     "month": "2026-01",
+     "value": 160,
+     "unemployment_pct": 4.3
+    },
+    {
+     "period": "December 2025",
+     "month": "2025-12",
+     "value": -17,
+     "unemployment_pct": 4.4
+    },
+    {
+     "period": "November 2025",
+     "month": "2025-11",
+     "value": 41,
+     "unemployment_pct": 4.5
+    }
+   ],
+   "series": [
+    "PAYEMS",
+    "UNRATE"
+   ],
+   "owner": "Bureau of Labor Statistics"
+  },
+  "us-retail-sales": {
+   "unit": "% change on the month (seasonally adjusted)",
+   "rows": [
+    {
+     "period": "October 2026",
+     "month": "2026-10",
+     "value": 0.2
+    },
+    {
+     "period": "September 2026",
+     "month": "2026-09",
+     "value": 0.8
+    },
+    {
+     "period": "August 2026",
+     "month": "2026-08",
+     "value": 1.5
+    },
+    {
+     "period": "July 2026",
+     "month": "2026-07",
+     "value": -0.4
+    },
+    {
+     "period": "June 2026",
+     "month": "2026-06",
+     "value": 0.2
+    },
+    {
+     "period": "May 2026",
+     "month": "2026-05",
+     "value": 1.0
+    },
+    {
+     "period": "April 2026",
+     "month": "2026-04",
+     "value": 0.6
+    },
+    {
+     "period": "March 2026",
+     "month": "2026-03",
+     "value": 1.7
+    },
+    {
+     "period": "February 2026",
+     "month": "2026-02",
+     "value": 0.9
+    },
+    {
+     "period": "January 2026",
+     "month": "2026-01",
+     "value": -0.6
+    },
+    {
+     "period": "December 2025",
+     "month": "2025-12",
+     "value": 0.1
+    },
+    {
+     "period": "November 2025",
+     "month": "2025-11",
+     "value": 0.7
+    }
+   ],
+   "series": [
+    "RSAFS"
+   ],
+   "owner": "Census Bureau"
+  },
+  "us-ppi": {
+   "unit": "% change on the month (seasonally adjusted)",
+   "rows": [
+    {
+     "period": "October 2026",
+     "month": "2026-10",
+     "value": 0.3
+    },
+    {
+     "period": "September 2026",
+     "month": "2026-09",
+     "value": 1.4
+    },
+    {
+     "period": "August 2026",
+     "month": "2026-08",
+     "value": 0.4
+    },
+    {
+     "period": "July 2026",
+     "month": "2026-07",
+     "value": 0.1
+    },
+    {
+     "period": "June 2026",
+     "month": "2026-06",
+     "value": -0.1
+    },
+    {
+     "period": "May 2026",
+     "month": "2026-05",
+     "value": 0.5
+    },
+    {
+     "period": "April 2026",
+     "month": "2026-04",
+     "value": 1.1
+    },
+    {
+     "period": "March 2026",
+     "month": "2026-03",
+     "value": 0.8
+    },
+    {
+     "period": "February 2026",
+     "month": "2026-02",
+     "value": 0.5
+    },
+    {
+     "period": "January 2026",
+     "month": "2026-01",
+     "value": 0.6
+    },
+    {
+     "period": "December 2025",
+     "month": "2025-12",
+     "value": 0.4
+    },
+    {
+     "period": "November 2025",
+     "month": "2025-11",
+     "value": 0.4
+    }
+   ],
+   "series": [
+    "PPIFIS"
+   ],
+   "owner": "Bureau of Labor Statistics"
+  },
+  "us-jolts": {
+   "unit": "job openings, millions (seasonally adjusted)",
+   "rows": [
+    {
+     "period": "October 2026",
+     "month": "2026-10",
+     "value": 7.74
+    },
+    {
+     "period": "September 2026",
+     "month": "2026-09",
+     "value": 7.53
+    },
+    {
+     "period": "August 2026",
+     "month": "2026-08",
+     "value": 7.19
+    },
+    {
+     "period": "July 2026",
+     "month": "2026-07",
+     "value": 7.33
+    },
+    {
+     "period": "June 2026",
+     "month": "2026-06",
+     "value": 7.18
+    },
+    {
+     "period": "May 2026",
+     "month": "2026-05",
+     "value": 7.54
+    },
+    {
+     "period": "April 2026",
+     "month": "2026-04",
+     "value": 7.58
+    },
+    {
+     "period": "March 2026",
+     "month": "2026-03",
+     "value": 6.89
+    },
+    {
+     "period": "February 2026",
+     "month": "2026-02",
+     "value": 6.92
+    },
+    {
+     "period": "January 2026",
+     "month": "2026-01",
+     "value": 7.24
+    },
+    {
+     "period": "December 2025",
+     "month": "2025-12",
+     "value": 6.55
+    },
+    {
+     "period": "November 2025",
+     "month": "2025-11",
+     "value": 6.85
+    }
+   ],
+   "series": [
+    "JTSJOL"
+   ],
+   "owner": "Bureau of Labor Statistics"
+  },
+  "us-gdp": {
+   "unit": "real GDP, % change from the quarter before, annual rate",
+   "rows": [
+    {
+     "period": "Q3 2026",
+     "value": 4.3
+    },
+    {
+     "period": "Q2 2026",
+     "value": 2.2
+    },
+    {
+     "period": "Q1 2026",
+     "value": 2.5
+    },
+    {
+     "period": "Q4 2025",
+     "value": 0.2
+    },
+    {
+     "period": "Q3 2025",
+     "value": 3.9
+    },
+    {
+     "period": "Q2 2025",
+     "value": 4.0
+    },
+    {
+     "period": "Q1 2025",
+     "value": 0.1
+    },
+    {
+     "period": "Q4 2024",
+     "value": 2.4
+    }
+   ],
+   "series": [
+    "A191RL1Q225SBEA"
+   ],
+   "owner": "Bureau of Economic Analysis"
+  },
+  "us-cpi": {
+   "unit": "% change on the year; core excludes food and energy",
+   "rows": [
+    {
+     "period": "September 2026",
+     "month": "2026-09",
+     "value": 3.72,
+     "core": 2.57
+    },
+    {
+     "period": "August 2026",
+     "month": "2026-08",
+     "value": 3.35,
+     "core": 2.45
+    },
+    {
+     "period": "July 2026",
+     "month": "2026-07",
+     "value": 3.3,
+     "core": 2.47
+    },
+    {
+     "period": "June 2026",
+     "month": "2026-06",
+     "value": 3.46,
+     "core": 2.57
+    },
+    {
+     "period": "May 2026",
+     "month": "2026-05",
+     "value": 4.17,
+     "core": 2.82
+    },
+    {
+     "period": "April 2026",
+     "month": "2026-04",
+     "value": 3.78,
+     "core": 2.74
+    },
+    {
+     "period": "March 2026",
+     "month": "2026-03",
+     "value": 3.29,
+     "core": 2.6
+    },
+    {
+     "period": "February 2026",
+     "month": "2026-02",
+     "value": 2.43,
+     "core": 2.47
+    },
+    {
+     "period": "January 2026",
+     "month": "2026-01",
+     "value": 2.39,
+     "core": 2.51
+    },
+    {
+     "period": "December 2025",
+     "month": "2025-12",
+     "value": 2.65,
+     "core": 2.65
+    },
+    {
+     "period": "November 2025",
+     "month": "2025-11",
+     "value": 2.7,
+     "core": 2.6
+    },
+    {
+     "period": "October 2025",
+     "month": "2025-10",
+     "value": null,
+     "core": null
+    }
+   ],
+   "series": [
+    "CPIAUCSL",
+    "CPILFESL"
+   ],
+   "owner": "Bureau of Labor Statistics"
+  },
+  "us-pce": {
+   "unit": "% change on the year; core excludes food and energy",
+   "rows": [
+    {
+     "period": "October 2026",
+     "month": "2026-10",
+     "value": 3.84,
+     "core": 3.26
+    },
+    {
+     "period": "September 2026",
+     "month": "2026-09",
+     "value": 3.67,
+     "core": 3.14
+    },
+    {
+     "period": "August 2026",
+     "month": "2026-08",
+     "value": 3.46,
+     "core": 3.05
+    },
+    {
+     "period": "July 2026",
+     "month": "2026-07",
+     "value": 3.37,
+     "core": 3.0
+    },
+    {
+     "period": "June 2026",
+     "month": "2026-06",
+     "value": 3.45,
+     "core": 3.04
+    },
+    {
+     "period": "May 2026",
+     "month": "2026-05",
+     "value": 3.82,
+     "core": 3.16
+    },
+    {
+     "period": "April 2026",
+     "month": "2026-04",
+     "value": 3.57,
+     "core": 3.08
+    },
+    {
+     "period": "March 2026",
+     "month": "2026-03",
+     "value": 3.37,
+     "core": 3.11
+    },
+    {
+     "period": "February 2026",
+     "month": "2026-02",
+     "value": 2.8,
+     "core": 2.96
+    },
+    {
+     "period": "January 2026",
+     "month": "2026-01",
+     "value": 2.73,
+     "core": 2.94
+    },
+    {
+     "period": "December 2025",
+     "month": "2025-12",
+     "value": 2.78,
+     "core": 2.87
+    },
+    {
+     "period": "November 2025",
+     "month": "2025-11",
+     "value": 2.71,
+     "core": 2.72
+    }
+   ],
+   "series": [
+    "PCEPI",
+    "PCEPILFE"
+   ],
+   "owner": "Bureau of Economic Analysis"
+  }
+ }
+}

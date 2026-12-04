@@ -1,0 +1,175 @@
+{
+  "title": "Crypto Perps Ledger",
+  "version": "0.1.0",
+  "release_status": "provisional (v0, not yet human-checked)",
+  "as_of": "2026-12-01",
+  "firms_in_ledger": 53,
+  "firms_read": 53,
+  "firms_not_read": [],
+  "claims_checked": 523,
+  "claims_verified": 426,
+  "claims_read_by_hand": 0,
+  "sources_fetched": 320,
+  "sources_ok": 313,
+  "sources_blocked_or_failed": [
+    "bybit-fees",
+    "bybit-terms",
+    "dydx-fees2",
+    "gate-fees",
+    "gate-terms",
+    "toobit-k-fee-calc",
+    "tradexyz-about"
+  ],
+  "read_from": "United States network address, 2026-12-01",
+  "licence": "CC BY 4.0",
+  "headline": "As of 1 December 2026, the median entry-tier taker fee on perpetual futures, across the 35 venues whose own pages state one, is 0.05% of the trade's value. We read the pages of 53 of the 53 venues in the ledger; 0 blocked or did not answer our reader.",
+  "headline_basis": "measured fees (each venue's own fee page, saved and hashed on the check date); the median is judged arithmetic over the stated entry-tier taker fee",
+  "median_taker_fee_pct": 0.05,
+  "taker_fee_by_venue": [
+    {
+      "venue": "Bitfinex (derivatives)",
+      "taker_fee_pct": 0.0
+    },
+    {
+      "venue": "Lighter",
+      "taker_fee_pct": 0.0
+    },
+    {
+      "venue": "Paradex",
+      "taker_fee_pct": 0.0
+    },
+    {
+      "venue": "Variational (Omni)",
+      "taker_fee_pct": 0.0
+    },
+    {
+      "venue": "Derive",
+      "taker_fee_pct": 0.03
+    },
+    {
+      "venue": "Deribit",
+      "taker_fee_pct": 0.035
+    },
+    {
+      "venue": "Nado",
+      "taker_fee_pct": 0.035
+    },
+    {
+      "venue": "gTrade (Gains Network)",
+      "taker_fee_pct": 0.035
+    },
+    {
+      "venue": "Aster",
+      "taker_fee_pct": 0.04
+    },
+    {
+      "venue": "Ourbit",
+      "taker_fee_pct": 0.04
+    },
+    {
+      "venue": "Pacifica",
+      "taker_fee_pct": 0.04
+    },
+    {
+      "venue": "SoDEX",
+      "taker_fee_pct": 0.04
+    },
+    {
+      "venue": "Arcus",
+      "taker_fee_pct": 0.045
+    },
+    {
+      "venue": "Decibel",
+      "taker_fee_pct": 0.045
+    },
+    {
+      "venue": "EVEDEX",
+      "taker_fee_pct": 0.045
+    },
+    {
+      "venue": "Hyperliquid",
+      "taker_fee_pct": 0.045
+    },
+    {
+      "venue": "Veranta",
+      "taker_fee_pct": 0.045
+    },
+    {
+      "venue": "Antarctic (AX)",
+      "taker_fee_pct": 0.05
+    },
+    {
+      "venue": "Gate",
+      "taker_fee_pct": 0.05
+    },
+    {
+      "venue": "Kraken",
+      "taker_fee_pct": 0.05
+    },
+    {
+      "venue": "OKX",
+      "taker_fee_pct": 0.05
+    },
+    {
+      "venue": "Ondo Perps",
+      "taker_fee_pct": 0.05
+    },
+    {
+      "venue": "QFEX",
+      "taker_fee_pct": 0.05
+    },
+    {
+      "venue": "dYdX",
+      "taker_fee_pct": 0.05
+    },
+    {
+      "venue": "BTSE",
+      "taker_fee_pct": 0.055
+    },
+    {
+      "venue": "BitMart",
+      "taker_fee_pct": 0.06
+    },
+    {
+      "venue": "Bitget",
+      "taker_fee_pct": 0.06
+    },
+    {
+      "venue": "Bitrue",
+      "taker_fee_pct": 0.06
+    },
+    {
+      "venue": "Bitunix",
+      "taker_fee_pct": 0.06
+    },
+    {
+      "venue": "BloFin",
+      "taker_fee_pct": 0.06
+    },
+    {
+      "venue": "GMX",
+      "taker_fee_pct": 0.06
+    },
+    {
+      "venue": "Jupiter Perps",
+      "taker_fee_pct": 0.06
+    },
+    {
+      "venue": "KuCoin",
+      "taker_fee_pct": 0.06
+    },
+    {
+      "venue": "Phemex",
+      "taker_fee_pct": 0.06
+    },
+    {
+      "venue": "WEEX",
+      "taker_fee_pct": 0.08
+    }
+  ],
+  "notes": [
+    "Data only. 'Not stated' means the venue's pages we read do not say. It is not a finding either way.",
+    "Fees are the entry tier for a regular account; volume tiers and token discounts lower them.",
+    "Who can use a venue is shown only as the venue states it. Check the law where you live."
+  ]
+}

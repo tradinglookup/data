@@ -1,0 +1,1106 @@
+{
+  "title": "Black Friday 2026 prop firm price check: days and firms read",
+  "generated_at_utc": "2026-11-27T08:26:13+00:00",
+  "ref_date": "2026-11-01",
+  "first_read_date": "2026-11-01",
+  "last_read_date": "2026-11-27",
+  "days_read": [
+    "2026-11-01",
+    "2026-11-03",
+    "2026-11-06",
+    "2026-11-07",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27"
+  ],
+  "days_missed": [
+    "2026-11-02",
+    "2026-11-04",
+    "2026-11-05"
+  ],
+  "firms_listed": 50,
+  "firms_never_read": [
+    {
+      "firm_slug": "fundingpips",
+      "firm_name": "FundingPips",
+      "market": "forex"
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-11-01",
+      "firms_listed": 50,
+      "firms_read": 48,
+      "first_read_utc": "2026-11-01T08:12:32Z",
+      "last_read_utc": "2026-11-01T08:19:19Z",
+      "not_read": [
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "firms_listed": 50,
+      "firms_read": 48,
+      "first_read_utc": "2026-11-03T08:08:45Z",
+      "last_read_utc": "2026-11-03T08:23:50Z",
+      "not_read": [
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "firms_listed": 50,
+      "firms_read": 48,
+      "first_read_utc": "2026-11-06T08:13:45Z",
+      "last_read_utc": "2026-11-06T08:20:21Z",
+      "not_read": [
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-07",
+      "firms_listed": 50,
+      "firms_read": 48,
+      "first_read_utc": "2026-11-07T08:01:00Z",
+      "last_read_utc": "2026-11-07T08:07:41Z",
+      "not_read": [
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-08",
+      "firms_listed": 50,
+      "firms_read": 48,
+      "first_read_utc": "2026-11-08T08:04:48Z",
+      "last_read_utc": "2026-11-08T08:38:34Z",
+      "not_read": [
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "firms_listed": 50,
+      "firms_read": 48,
+      "first_read_utc": "2026-11-09T08:04:23Z",
+      "last_read_utc": "2026-11-09T08:20:50Z",
+      "not_read": [
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "firms_listed": 50,
+      "firms_read": 48,
+      "first_read_utc": "2026-11-10T08:04:01Z",
+      "last_read_utc": "2026-11-10T09:27:03Z",
+      "not_read": [
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "firms_listed": 50,
+      "firms_read": 49,
+      "first_read_utc": "2026-11-11T07:49:31Z",
+      "last_read_utc": "2026-11-11T08:18:07Z",
+      "not_read": [
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "firms_listed": 50,
+      "firms_read": 48,
+      "first_read_utc": "2026-11-12T07:56:49Z",
+      "last_read_utc": "2026-11-12T08:18:46Z",
+      "not_read": [
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "firms_listed": 50,
+      "firms_read": 48,
+      "first_read_utc": "2026-11-13T06:12:16Z",
+      "last_read_utc": "2026-11-13T06:18:39Z",
+      "not_read": [
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "firms_listed": 50,
+      "firms_read": 48,
+      "first_read_utc": "2026-11-14T08:19:23Z",
+      "last_read_utc": "2026-11-14T14:51:42Z",
+      "not_read": [
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-15",
+      "firms_listed": 50,
+      "firms_read": 47,
+      "first_read_utc": "2026-11-15T07:56:39Z",
+      "last_read_utc": "2026-11-15T08:28:27Z",
+      "not_read": [
+        {
+          "firm_slug": "funded-futures-family",
+          "firm_name": "Funded Futures Family",
+          "outcome": "http_error"
+        },
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "firms_listed": 50,
+      "firms_read": 46,
+      "first_read_utc": "2026-11-16T08:08:31Z",
+      "last_read_utc": "2026-11-16T08:31:16Z",
+      "not_read": [
+        {
+          "firm_slug": "funded-futures-family",
+          "firm_name": "Funded Futures Family",
+          "outcome": "http_error"
+        },
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "leeloo",
+          "firm_name": "Leeloo Trading",
+          "outcome": "http_error"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "firms_listed": 50,
+      "firms_read": 47,
+      "first_read_utc": "2026-11-17T08:06:11Z",
+      "last_read_utc": "2026-11-17T08:12:55Z",
+      "not_read": [
+        {
+          "firm_slug": "funded-futures-family",
+          "firm_name": "Funded Futures Family",
+          "outcome": "http_error"
+        },
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "firms_listed": 50,
+      "firms_read": 47,
+      "first_read_utc": "2026-11-18T07:36:26Z",
+      "last_read_utc": "2026-11-18T07:42:47Z",
+      "not_read": [
+        {
+          "firm_slug": "funded-futures-family",
+          "firm_name": "Funded Futures Family",
+          "outcome": "http_error"
+        },
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "firms_listed": 50,
+      "firms_read": 47,
+      "first_read_utc": "2026-11-19T07:33:39Z",
+      "last_read_utc": "2026-11-19T07:40:11Z",
+      "not_read": [
+        {
+          "firm_slug": "funded-futures-family",
+          "firm_name": "Funded Futures Family",
+          "outcome": "http_error"
+        },
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "firms_listed": 50,
+      "firms_read": 10,
+      "first_read_utc": "2026-11-20T07:33:49Z",
+      "last_read_utc": "2026-11-20T07:34:00Z",
+      "not_read": [
+        {
+          "firm_slug": "apex",
+          "firm_name": "Apex Trader Funding",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "aqua-futures",
+          "firm_name": "Aqua Futures",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "aquafunded",
+          "firm_name": "AquaFunded",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "blue-guardian",
+          "firm_name": "Blue Guardian",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "blusky",
+          "firm_name": "BluSky Trading",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "brightfunded",
+          "firm_name": "BrightFunded",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "bulenox",
+          "firm_name": "Bulenox",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "city-traders-imperium",
+          "firm_name": "City Traders Imperium",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "daytraders",
+          "firm_name": "DayTraders.com",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "e8-markets",
+          "firm_name": "E8 Markets",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "earn2trade",
+          "firm_name": "Earn2Trade",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "elite",
+          "firm_name": "Elite Trader Funding",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "ffn",
+          "firm_name": "Funded Futures Network",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "ftmo",
+          "firm_name": "FTMO",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "funded-futures-family",
+          "firm_name": "Funded Futures Family",
+          "outcome": "http_error"
+        },
+        {
+          "firm_slug": "fundednext",
+          "firm_name": "FundedNext",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "fundednext-futures",
+          "firm_name": "FundedNext Futures",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "funderpro",
+          "firm_name": "FunderPro",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "funding-traders",
+          "firm_name": "Funding Traders",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "fxify",
+          "firm_name": "FXIFY",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "goat-funded-trader",
+          "firm_name": "Goat Funded Trader",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "instant-funding",
+          "firm_name": "Instant Funding",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "leeloo",
+          "firm_name": "Leeloo Trading",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "lucid",
+          "firm_name": "Lucid Trading",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "maven-trading",
+          "firm_name": "Maven Trading",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "mffu",
+          "firm_name": "MyFundedFutures",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "oneup",
+          "firm_name": "OneUp Trader",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "phidias",
+          "firm_name": "Phidias",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "purdia",
+          "firm_name": "Purdia Capital",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "the5ers",
+          "firm_name": "The5ers",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "top-one-trader",
+          "firm_name": "Top One Trader",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "topone",
+          "firm_name": "Top One Futures",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "topstep",
+          "firm_name": "Topstep",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "tpt",
+          "firm_name": "Take Profit Trader",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "tradeday",
+          "firm_name": "TradeDay",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "tradeify",
+          "firm_name": "Tradeify",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "tradingpit",
+          "firm_name": "The Trading Pit (futures)",
+          "outcome": "error"
+        },
+        {
+          "firm_slug": "uprofit",
+          "firm_name": "UProfit",
+          "outcome": "error"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "firms_listed": 50,
+      "firms_read": 47,
+      "first_read_utc": "2026-11-21T07:38:57Z",
+      "last_read_utc": "2026-11-21T07:45:20Z",
+      "not_read": [
+        {
+          "firm_slug": "funded-futures-family",
+          "firm_name": "Funded Futures Family",
+          "outcome": "http_error"
+        },
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "firms_listed": 50,
+      "firms_read": 47,
+      "first_read_utc": "2026-11-22T07:35:23Z",
+      "last_read_utc": "2026-11-22T07:41:57Z",
+      "not_read": [
+        {
+          "firm_slug": "funded-futures-family",
+          "firm_name": "Funded Futures Family",
+          "outcome": "http_error"
+        },
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "firms_listed": 50,
+      "firms_read": 47,
+      "first_read_utc": "2026-11-23T07:37:24Z",
+      "last_read_utc": "2026-11-23T07:43:58Z",
+      "not_read": [
+        {
+          "firm_slug": "funded-futures-family",
+          "firm_name": "Funded Futures Family",
+          "outcome": "http_error"
+        },
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "firms_listed": 50,
+      "firms_read": 47,
+      "first_read_utc": "2026-11-24T07:34:03Z",
+      "last_read_utc": "2026-11-24T07:40:50Z",
+      "not_read": [
+        {
+          "firm_slug": "funded-futures-family",
+          "firm_name": "Funded Futures Family",
+          "outcome": "http_error"
+        },
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "firms_listed": 50,
+      "firms_read": 47,
+      "first_read_utc": "2026-11-25T07:36:12Z",
+      "last_read_utc": "2026-11-25T07:42:42Z",
+      "not_read": [
+        {
+          "firm_slug": "funded-futures-family",
+          "firm_name": "Funded Futures Family",
+          "outcome": "http_error"
+        },
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "firms_listed": 50,
+      "firms_read": 47,
+      "first_read_utc": "2026-11-26T07:32:52Z",
+      "last_read_utc": "2026-11-26T07:39:09Z",
+      "not_read": [
+        {
+          "firm_slug": "funded-futures-family",
+          "firm_name": "Funded Futures Family",
+          "outcome": "http_error"
+        },
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "firms_listed": 50,
+      "firms_read": 47,
+      "first_read_utc": "2026-11-27T07:37:27Z",
+      "last_read_utc": "2026-11-27T07:44:27Z",
+      "not_read": [
+        {
+          "firm_slug": "funded-futures-family",
+          "firm_name": "Funded Futures Family",
+          "outcome": "http_error"
+        },
+        {
+          "firm_slug": "fundingpips",
+          "firm_name": "FundingPips",
+          "outcome": "blocked"
+        },
+        {
+          "firm_slug": "hola-prime",
+          "firm_name": "Hola Prime",
+          "outcome": "blocked"
+        }
+      ]
+    }
+  ],
+  "firms": [
+    {
+      "firm_slug": "alpha-capital-group",
+      "firm_name": "Alpha Capital Group",
+      "market": "forex",
+      "days_read": 22,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "alpha-futures",
+      "firm_name": "Alpha Futures",
+      "market": "futures",
+      "days_read": 22,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "apex",
+      "firm_name": "Apex Trader Funding",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "aqua-futures",
+      "firm_name": "Aqua Futures",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "aquafunded",
+      "firm_name": "AquaFunded",
+      "market": "forex",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "blue-guardian",
+      "firm_name": "Blue Guardian",
+      "market": "forex",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "blueberry-funded",
+      "firm_name": "Blueberry Funded",
+      "market": "forex",
+      "days_read": 22,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "blusky",
+      "firm_name": "BluSky Trading",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "brightfunded",
+      "firm_name": "BrightFunded",
+      "market": "forex",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "bulenox",
+      "firm_name": "Bulenox",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "city-traders-imperium",
+      "firm_name": "City Traders Imperium",
+      "market": "forex",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "daytraders",
+      "firm_name": "DayTraders.com",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "e8-futures",
+      "firm_name": "E8 Futures",
+      "market": "futures",
+      "days_read": 22,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "e8-markets",
+      "firm_name": "E8 Markets",
+      "market": "forex",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "earn2trade",
+      "firm_name": "Earn2Trade",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "elite",
+      "firm_name": "Elite Trader Funding",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "ffn",
+      "firm_name": "Funded Futures Network",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "ftmo",
+      "firm_name": "FTMO",
+      "market": "forex",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "funded-futures-family",
+      "firm_name": "Funded Futures Family",
+      "market": "futures",
+      "days_read": 11,
+      "last_read_date": "2026-11-14"
+    },
+    {
+      "firm_slug": "funded-trading-plus",
+      "firm_name": "Funded Trading Plus",
+      "market": "forex",
+      "days_read": 22,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "fundednext",
+      "firm_name": "FundedNext",
+      "market": "forex",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "fundednext-futures",
+      "firm_name": "FundedNext Futures",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "funderpro",
+      "firm_name": "FunderPro",
+      "market": "forex",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "funding-traders",
+      "firm_name": "Funding Traders",
+      "market": "forex",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "fundingpips",
+      "firm_name": "FundingPips",
+      "market": "forex",
+      "days_read": 0,
+      "last_read_date": ""
+    },
+    {
+      "firm_slug": "futureify",
+      "firm_name": "Futureify (FXIFY Futures)",
+      "market": "futures",
+      "days_read": 22,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "fxify",
+      "firm_name": "FXIFY",
+      "market": "forex",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "goat-funded-futures",
+      "firm_name": "Goat Funded Futures",
+      "market": "futures",
+      "days_read": 22,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "goat-funded-trader",
+      "firm_name": "Goat Funded Trader",
+      "market": "forex",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "hola-prime",
+      "firm_name": "Hola Prime",
+      "market": "forex",
+      "days_read": 1,
+      "last_read_date": "2026-11-11"
+    },
+    {
+      "firm_slug": "instant-funding",
+      "firm_name": "Instant Funding",
+      "market": "forex",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "leeloo",
+      "firm_name": "Leeloo Trading",
+      "market": "futures",
+      "days_read": 20,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "legends-trading",
+      "firm_name": "Legends Trading",
+      "market": "futures",
+      "days_read": 22,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "lucid",
+      "firm_name": "Lucid Trading",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "maven-trading",
+      "firm_name": "Maven Trading",
+      "market": "forex",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "mffu",
+      "firm_name": "MyFundedFutures",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "oneup",
+      "firm_name": "OneUp Trader",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "papaya-funding-futures",
+      "firm_name": "Papaya Funding Futures",
+      "market": "futures",
+      "days_read": 22,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "phidias",
+      "firm_name": "Phidias",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "purdia",
+      "firm_name": "Purdia Capital",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "the5ers",
+      "firm_name": "The5ers",
+      "market": "forex",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "top-one-trader",
+      "firm_name": "Top One Trader",
+      "market": "forex",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "topone",
+      "firm_name": "Top One Futures",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "topstep",
+      "firm_name": "Topstep",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "tpt",
+      "firm_name": "Take Profit Trader",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "tradeday",
+      "firm_name": "TradeDay",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "tradeify",
+      "firm_name": "Tradeify",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "traders-launch",
+      "firm_name": "Traders Launch",
+      "market": "futures",
+      "days_read": 22,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "tradingpit",
+      "firm_name": "The Trading Pit (futures)",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    },
+    {
+      "firm_slug": "uprofit",
+      "firm_name": "UProfit",
+      "market": "futures",
+      "days_read": 21,
+      "last_read_date": "2026-11-25"
+    }
+  ]
+}

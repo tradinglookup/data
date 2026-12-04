@@ -1,0 +1,134 @@
+{
+  "title": "Broker country answers",
+  "as_of": "2026-10-23",
+  "release_status": "provisional",
+  "method": "Each broker's own pages, read by our reader (honest user-agent, robots.txt first). Each statement is quoted word for word and checked against the saved page. Blocked pages are recorded, never routed around.",
+  "brokers": 53,
+  "countries": 29,
+  "rows": 1537,
+  "statements": 71,
+  "status_counts": {
+    "blocked": 261,
+    "licence": 22,
+    "no_list_published": 843,
+    "not_on_partial_list": 214,
+    "not_read": 29,
+    "restricted": 149,
+    "served": 19
+  },
+  "pages_read": [
+    "activtrades-home",
+    "aj-bell-reg",
+    "axi-int",
+    "cmc-legal",
+    "commsec-home",
+    "degiro-home",
+    "eightcap-home",
+    "etoro-reg",
+    "fidelity-commissions",
+    "firstrade-intl",
+    "freetrade-home",
+    "hl-home",
+    "ibkr-entities",
+    "ic-reg",
+    "ig-compare",
+    "ii-home",
+    "libertex-home",
+    "lightyear-help",
+    "markets-com-reg",
+    "moomoo-ent",
+    "oanda-group",
+    "oanda-home",
+    "pepperstone-home",
+    "public-disclosures",
+    "questrade-home",
+    "robinhood-legal",
+    "saxo-uk-pricing",
+    "scalable-legal",
+    "sofi-ira",
+    "spreadex-home",
+    "stake-fsg",
+    "swissquote-legal",
+    "tastytrade-accounts",
+    "tickmill-lic",
+    "tiger-lic",
+    "trade-nation-legal",
+    "trade-republic-home",
+    "tradestation-ent",
+    "trading-212-help",
+    "vanguard-uk-home",
+    "wealthsimple-home",
+    "webull-home",
+    "webull-uk-home",
+    "xtb-help-first-read"
+  ],
+  "pages_not_read": [
+    {
+      "key": "avatrade-home",
+      "url": "https://www.avatrade.com/",
+      "outcome": "blocked",
+      "note": "HTTP 403 to our reader on 2026-10-23; not asked again, not routed around"
+    },
+    {
+      "key": "capital-com-help",
+      "url": "https://help.capital.com/hc/en-us/articles/27040372144274-Is-Capital-com-available-in-my-country",
+      "outcome": "blocked",
+      "note": "HTTP 403 to our reader on 2026-10-23; not asked again, not routed around"
+    },
+    {
+      "key": "city-index-home",
+      "url": "https://www.cityindex.com/",
+      "outcome": "blocked",
+      "note": "HTTP 403 to our reader on 2026-10-23; not asked again, not routed around"
+    },
+    {
+      "key": "darwinex-home",
+      "url": "https://www.darwinex.com/",
+      "outcome": "http_error",
+      "note": "HTTP 302; not retried"
+    },
+    {
+      "key": "forex-com-home",
+      "url": "https://www.forex.com/en/",
+      "outcome": "blocked",
+      "note": "HTTP 403 to our reader on 2026-10-23; not asked again, not routed around"
+    },
+    {
+      "key": "fxcm-home",
+      "url": "https://www.fxcm.com/markets/",
+      "outcome": "blocked",
+      "note": "HTTP 403 to our reader on 2026-10-23; not asked again, not routed around"
+    },
+    {
+      "key": "fxpro-home",
+      "url": "https://www.fxpro.com/",
+      "outcome": "blocked",
+      "note": "HTTP 403 to our reader on 2026-10-23; not asked again, not routed around"
+    },
+    {
+      "key": "plus500-offices",
+      "url": "https://www.plus500.com/en/help/offices",
+      "outcome": "blocked",
+      "note": "HTTP 403 to our reader on 2026-10-23; not asked again, not routed around"
+    },
+    {
+      "key": "skilling-home",
+      "url": "https://skilling.com/",
+      "outcome": "blocked",
+      "note": "HTTP 403 to our reader on 2026-10-23; not asked again, not routed around"
+    },
+    {
+      "key": "thinkmarkets-home",
+      "url": "https://www.thinkmarkets.com/en/",
+      "outcome": "blocked",
+      "note": "HTTP 403 to our reader on 2026-10-23; not asked again, not routed around"
+    },
+    {
+      "key": "xtb-help",
+      "url": "https://www.xtb.com/en/help-center/trading-account-2/which-countries-do-you-accept-clients-from",
+      "outcome": "blocked",
+      "note": "HTTP 403; not retried"
+    }
+  ],
+  "evidence_folder": "data/raw/evidence-archive/broker-countries/2026-10-23/"
+}

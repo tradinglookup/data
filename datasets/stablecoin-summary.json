@@ -1,0 +1,113 @@
+{
+ "method_version": "0.1",
+ "read_at": "2026-12-01T16:38Z",
+ "date": "2026-12-01",
+ "total_usd_tokens": 257824961792.15,
+ "pairs_read": 18,
+ "pairs_listed": 18,
+ "missing": [],
+ "tokens": [
+  {
+   "token": "USDT",
+   "issuer": "Tether",
+   "supply": 179174629520.54,
+   "chains": 4,
+   "share_pct": 69.49
+  },
+  {
+   "token": "USDC",
+   "issuer": "Circle",
+   "supply": 61279157975.52,
+   "chains": 6,
+   "share_pct": 23.77
+  },
+  {
+   "token": "USDe",
+   "issuer": "Ethena",
+   "supply": 4874833627.07,
+   "chains": 1,
+   "share_pct": 1.89
+  },
+  {
+   "token": "DAI",
+   "issuer": "Sky",
+   "supply": 4311738752.21,
+   "chains": 1,
+   "share_pct": 1.67
+  },
+  {
+   "token": "USDS",
+   "issuer": "Sky",
+   "supply": 3845774732.8,
+   "chains": 1,
+   "share_pct": 1.49
+  },
+  {
+   "token": "RLUSD",
+   "issuer": "Ripple",
+   "supply": 2093383475.71,
+   "chains": 1,
+   "share_pct": 0.81
+  },
+  {
+   "token": "PYUSD",
+   "issuer": "Paxos (for PayPal)",
+   "supply": 2019269663.32,
+   "chains": 2,
+   "share_pct": 0.78
+  },
+  {
+   "token": "FDUSD",
+   "issuer": "First Digital",
+   "supply": 226174044.98,
+   "chains": 2,
+   "share_pct": 0.09
+  }
+ ],
+ "chains": [
+  {
+   "chain": "Ethereum",
+   "supply": 142000363050.5,
+   "share_pct": 55.08
+  },
+  {
+   "chain": "Tron",
+   "supply": 94205844856.3,
+   "share_pct": 36.54
+  },
+  {
+   "chain": "Solana",
+   "supply": 12973985457.63,
+   "share_pct": 5.03
+  },
+  {
+   "chain": "Base",
+   "supply": 4249880046.11,
+   "share_pct": 1.65
+  },
+  {
+   "chain": "Arbitrum",
+   "supply": 2513583756.58,
+   "share_pct": 0.97
+  },
+  {
+   "chain": "Avalanche",
+   "supply": 1243050550.01,
+   "share_pct": 0.48
+  },
+  {
+   "chain": "Polygon",
+   "supply": 584320680.87,
+   "share_pct": 0.23
+  },
+  {
+   "chain": "BNB Chain",
+   "supply": 53933394.15,
+   "share_pct": 0.02
+  }
+ ],
+ "first_snapshot": "2026-10-26",
+ "snapshots": 6,
+ "raw_sha256": "113220b30390a803aeeac3f9be764d7b0ab96b5c4ab4d1c0436a68094c6b8b90",
+ "note": "On-chain total supply of natively issued tokens, read from each contract; includes tokens held in issuers' own treasury wallets. Bridged copies excluded."
+}

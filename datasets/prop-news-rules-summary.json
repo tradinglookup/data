@@ -1,0 +1,1419 @@
+{
+ "dataset": "prop-news-rules",
+ "title": "Prop firm news-trading rules",
+ "as_of": "2026-11-10",
+ "version": "0.1.0",
+ "entities": [
+  {
+   "entity_slug": "topstep",
+   "entity_name": "Topstep",
+   "market": "futures",
+   "homepage": "https://www.topstep.com/",
+   "sources": [
+    {
+     "key": "fp-topstep-prohibited",
+     "url": "https://help.topstep.com/en/articles/10305426-prohibited-trading-strategies-at-topstep",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/topstep-prohibited.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "422e94ed258c34b72948349b4d0925c936b286dc83aad185873bf453a59af4be"
+    },
+    {
+     "key": "fp-topstep-reset",
+     "url": "https://help.topstep.com/en/articles/8284128-what-is-a-reset",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/topstep-reset.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "25a296afbcdbde6a26ad859fed4b1159ade41277f4bec9d8e6f0a1af9f90de27"
+    },
+    {
+     "key": "fp-topstep-topstepx",
+     "url": "https://help.topstep.com/en/articles/14434175-topstepx",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/topstep-topstepx.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "3b2514cc79da553415e1cec24b040f182591f12c765d58794aa265ee69d29547"
+    }
+   ]
+  },
+  {
+   "entity_slug": "apex",
+   "entity_name": "Apex Trader Funding",
+   "market": "futures",
+   "homepage": "https://apextraderfunding.com/",
+   "sources": [
+    {
+     "key": "fp-apex-help-manual",
+     "url": "https://apextraderfunding.com/help-center/",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/apex-help-manual.txt.gz",
+     "checked_at": "2026-10-19",
+     "sha256": "965000a1fbfc5c1fda6cdb34b70eda39d3b93062883493efd9976987f9d3a853"
+    },
+    {
+     "key": "fp-apex-home",
+     "url": "https://apextraderfunding.com/",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/apex-home.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "8acff44cbb381221276efe79384aabced33c2b12abb6c6f0674f62f7372c19ac"
+    },
+    {
+     "key": "fp-apex-home-manual",
+     "url": "https://apextraderfunding.com/",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/apex-home-manual.txt.gz",
+     "checked_at": "2026-10-19",
+     "sha256": "58bddbfbaba3113fa8c6c0bd353b1b86422ac8f7f8107e9219ba21b12bc22ff7"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tradeify",
+   "entity_name": "Tradeify",
+   "market": "futures",
+   "homepage": "https://tradeify.co/",
+   "sources": []
+  },
+  {
+   "entity_slug": "lucid",
+   "entity_name": "Lucid Trading",
+   "market": "futures",
+   "homepage": "https://lucidtrading.com/",
+   "sources": [
+    {
+     "key": "fp-lucid-faq",
+     "url": "https://lucidtrading.com/general-faq/",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/lucid-faq.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "1071ef7ae4e67956534e69b3fad70b2b60a16a222e3b782c22310188785b828f"
+    },
+    {
+     "key": "fp-lucid-other-activities",
+     "url": "https://support.lucidtrading.com/en/articles/11404728-other-trading-activities",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/lucid-other-activities.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "182e06a4488d2edc5c0801eb1ea7685df16f3302a89a83b18688ee20efe7909f"
+    }
+   ]
+  },
+  {
+   "entity_slug": "mffu",
+   "entity_name": "MyFundedFutures",
+   "market": "futures",
+   "homepage": "https://myfundedfutures.com/",
+   "sources": [
+    {
+     "key": "fp-mffu-builder",
+     "url": "https://myfundedfutures.com/plans/builder",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/mffu-builder.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "c87fbed3ac10dccf558fa97dd1dc60f506e69d266644a9d26469232b4edd3c89"
+    },
+    {
+     "key": "fp-mffu-builder50",
+     "url": "https://help.myfundedfutures.com/en/articles/14290805-builder-plan-50k-a-comprehensive-guide",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/mffu-builder50.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "ee510ad5479768dfd87d7b711b9e91ad530329938df429ee0c7e2d81ef4f19ec"
+    },
+    {
+     "key": "fp-mffu-countries",
+     "url": "https://help.myfundedfutures.com/en/articles/8229993-restricted-countries-policy",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/mffu-countries.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "4d6a530260e4922b2929251933a27f7ac311299157dae5ca992213dbec45f606"
+    },
+    {
+     "key": "fp-mffu-fairplay",
+     "url": "https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/mffu-fairplay.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "a8cfbdcb2a55afc9f8f31d9232633b0787cd636ebf181459615d2016d90d4494"
+    },
+    {
+     "key": "fp-mffu-home",
+     "url": "https://myfundedfutures.com/",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/mffu-home.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "dca532ec7fde1384e4c41573c8ce42c24cc38e67efb51db63dec373688d6c516"
+    },
+    {
+     "key": "fp-mffu-news",
+     "url": "https://help.myfundedfutures.com/en/articles/8230009-news-trading-policy",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/mffu-news.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "bc68da025f76ed27474a4cce5be13aa38f64d0255f6c3f26d358714c7512d39c"
+    },
+    {
+     "key": "fp-mffu-pro",
+     "url": "https://myfundedfutures.com/plans/pro",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/mffu-pro.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "cd70f066cae47509af5301d5dc7d521ffc6a04f090d374b2982ffca7181e6dae"
+    },
+    {
+     "key": "fp-mffu-rapid",
+     "url": "https://myfundedfutures.com/plans/rapid",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/mffu-rapid.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "76d5b4c0ebdea03a3d96f7ab0f4d9e48d410d9ad95071c17036662bbce93a0df"
+    },
+    {
+     "key": "fp-mffu-rapid50",
+     "url": "https://help.myfundedfutures.com/en/articles/13134709-rapid-plan-50k-a-comprehensive-look",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/mffu-rapid50.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "f59eca755ce4ba0873d38ce7c359e3541f5007679648e7a23cddb9a6f720b8df"
+    },
+    {
+     "key": "rs-mff-prohibited",
+     "url": "https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices",
+     "purpose": "rules snapshot: prohibited",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from rules-snapshots/2026-10-06 (snapshot_rules.py)",
+     "checked_at": "2026-10-06",
+     "sha256": "75a835ce50fa631de2368b9cdcd519efa4e0ee9ca1c0fe8ff36a5a4b70881344"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tpt",
+   "entity_name": "Take Profit Trader",
+   "market": "futures",
+   "homepage": "https://takeprofittrader.com/",
+   "sources": [
+    {
+     "key": "fp-tpt-home",
+     "url": "https://takeprofittrader.com/",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/tpt-home.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "21467801a05f3f6fc34e06006f0592aa87aeb329b80aba430741e7bf96e9c900"
+    },
+    {
+     "key": "fp-tpt-terms",
+     "url": "https://takeprofittrader.com/terms",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/tpt-terms.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "1db0081aa653c6d5f4e90c98961f25bb52e5fd80a19cf22890d03df9139cf35c"
+    },
+    {
+     "key": "rs-tpt-faq",
+     "url": "https://try.takeprofittrader.com/TPT-FAQs-nf40-4-0725",
+     "purpose": "rules snapshot: faq",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from rules-snapshots/2026-10-06 (snapshot_rules.py)",
+     "checked_at": "2026-10-06",
+     "sha256": "2521e0cc1e717e76d0e02c9a868cd329f3d0e8b735ab04f731735984c3b4a03e"
+    }
+   ]
+  },
+  {
+   "entity_slug": "bulenox",
+   "entity_name": "Bulenox",
+   "market": "futures",
+   "homepage": "https://bulenox.com/",
+   "sources": [
+    {
+     "key": "fp-bulenox-faq",
+     "url": "https://bulenox.com/faq",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/bulenox-faq.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "771dd6a84b2245bdb39be092e04b1165f8f8dd38bb38ce8287546de502289865"
+    },
+    {
+     "key": "fp-bulenox-faq-bots",
+     "url": "https://bulenox.com/faq",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/bulenox-faq-bots.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "4b262116fdb9b900c8f2ef6a2373c1a4fdd3df8affcac4cced35f5fdef73ef1c"
+    },
+    {
+     "key": "fp-bulenox-faq-countries",
+     "url": "https://bulenox.com/faq",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/bulenox-faq-countries.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "9f4d8371289f85e3ea3d476cd1a8b8ee18bb29d198af843de39cf32d1c286e2d"
+    },
+    {
+     "key": "fp-bulenox-home",
+     "url": "https://bulenox.com/",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/bulenox-home.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "7a3dd36aaad7d2ff7b59002cc0bc10d70ce7860061672358a1509de9663e5155"
+    },
+    {
+     "key": "fp-bulenox-pricing",
+     "url": "https://bulenox.com/accounts-pricing",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/bulenox-pricing.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "eb97fb7acd48ed1364fe6c3160ba17f1bab5037255a5650e360e7259eb4ad4e1"
+    }
+   ]
+  },
+  {
+   "entity_slug": "earn2trade",
+   "entity_name": "Earn2Trade",
+   "market": "futures",
+   "homepage": "https://www.earn2trade.com/",
+   "sources": [
+    {
+     "key": "fp-earn2trade-gauntlet",
+     "url": "https://www.earn2trade.com/non-us/gauntlet-mini",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/earn2trade-gauntlet.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "be67b3e997d54f8ce78a0b7c4d25e70db0075dd2dcc53a5c7eab16d15ef56496"
+    },
+    {
+     "key": "fp-earn2trade-home",
+     "url": "https://www.earn2trade.com/non-us",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/earn2trade-home.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "ec1757a30db1d5c94eb28d5c5f946a0d0a5cbeb550ed07ecfa0e58996e0c8f9b"
+    }
+   ]
+  },
+  {
+   "entity_slug": "fundednext-futures",
+   "entity_name": "FundedNext Futures",
+   "market": "futures",
+   "homepage": "https://fundednext.com/futures",
+   "sources": [
+    {
+     "key": "fp-fundednext-faq-top",
+     "url": "https://helpfutures.fundednext.com/en/articles/17225788-fundednext-futures-most-frequently-asked-questions",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/fundednext-faq-top.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "ebdd5987cb82a2b6d7a33a60c5831bd727d9e19c61f4036a09c39a72ac6b514c"
+    },
+    {
+     "key": "fp-fundednext-flex",
+     "url": "https://fundednext.com/futures/flex",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/fundednext-flex.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "e061bded2152f048b952dee689c3387d2bcdecdca3d6dbb2ebf0d11105cbecac"
+    },
+    {
+     "key": "fp-fundednext-futures",
+     "url": "https://fundednext.com/futures",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/fundednext-futures.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "96278dc9dcf7e91adbf206b947466d442d2c62da869061127275469feb521bdf"
+    },
+    {
+     "key": "fp-fundednext-futures-terms",
+     "url": "https://fundednext.com/futures-challenge-terms",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/fundednext-futures-terms.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "0d7bec567726cff59da67d879d087ba7bc01ab1008f3df9e625879c223984085"
+    },
+    {
+     "key": "fp-fundednext-platforms",
+     "url": "https://fundednext.com/general-rules/futures/trading-platforms",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/fundednext-platforms.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "278a07b1115f3aa625551005c7b6772ac6544c725438455628cb1f4220872277"
+    },
+    {
+     "key": "fp-fundednext-rapid",
+     "url": "https://fundednext.com/futures/rapid",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/fundednext-rapid.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "0de611aac7f8a67413212ed9792fea1a15b130b9d600269090b8b31c3da11c9b"
+    },
+    {
+     "key": "fp-fundednext-usa-terms",
+     "url": "https://fundednext.com/usa/terms-of-service",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/fundednext-usa-terms.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "7dc08d176fe3c52a6f095abd3788222f8a3c22a5fcf1e30440bbbb0aeac98408"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tradingpit",
+   "entity_name": "The Trading Pit (futures)",
+   "market": "futures",
+   "homepage": "https://www.thetradingpit.com/futures",
+   "sources": [
+    {
+     "key": "fp-tradingpit-about",
+     "url": "https://www.thetradingpit.com/about-us",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/tradingpit-about.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "996bfe65249180baefebb793036e27dbe72107571b1a6ed5f9fa6079bf50870d"
+    },
+    {
+     "key": "fp-tradingpit-futures",
+     "url": "https://www.thetradingpit.com/futures",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/tradingpit-futures.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "aaac86b8a6aa02e7cf83f009445fb4d851e8dd11c97ff0c38d55f5f40caa5ef3"
+    },
+    {
+     "key": "fp-tradingpit-martingale",
+     "url": "https://support.thetradingpit.com/en/articles/836071-futures-prime-rules",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/tradingpit-martingale.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "9cf1470f93d05daa342192bba32c454da6c0e89c01a7db90f2a7c441e83146b7"
+    },
+    {
+     "key": "fp-tradingpit-terms",
+     "url": "https://www.thetradingpit.com/general-terms-and-conditions",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/tradingpit-terms.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "750df42ec7c6fca0e84a4cff5305d371d990416709799101e20835f0b44f04c4"
+    }
+   ]
+  },
+  {
+   "entity_slug": "alpha-futures",
+   "entity_name": "Alpha Futures",
+   "market": "futures",
+   "homepage": "https://alpha-futures.com/",
+   "sources": [
+    {
+     "key": "fp-alpha-advanced",
+     "url": "https://alpha-futures.com/product/advanced",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/alpha-advanced.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "5124a52709b710538485b30314f164ce301ff10520068ec50d49becad4a52d52"
+    },
+    {
+     "key": "fp-alpha-home",
+     "url": "https://alpha-futures.com/",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/alpha-home.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "0686c561188373f422c3114c87810f784a6ae84b7086f117256f4d54d92c8979"
+    },
+    {
+     "key": "fp-alpha-payout",
+     "url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/alpha-payout.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "a4e0318d9d98361127688c5cdc63bf3e9fc06702426884d21437356c4b67048e"
+    },
+    {
+     "key": "fp-alpha-standard",
+     "url": "https://alpha-futures.com/product/standard",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/alpha-standard.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "8375fbbbbce143c392a4f793f5f92580af1d0daf9c768e6676614cd4bd7b6415"
+    },
+    {
+     "key": "fp-alpha-terms",
+     "url": "https://alpha-futures.com/terms-and-conditions",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/alpha-terms.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "950131ae057a5f501e854ad81ca724062e23fb382d10ef3a1fc13d489ce72ac6"
+    },
+    {
+     "key": "fp-alpha-zero",
+     "url": "https://alpha-futures.com/product/zero",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/alpha-zero.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "bdd7f9c57fe4a830db89bd8f315f9e6967166f579a23a8829de924ce8d714168"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tradeday",
+   "entity_name": "TradeDay",
+   "market": "futures",
+   "homepage": "https://www.tradeday.com/",
+   "sources": [
+    {
+     "key": "fp-tradeday-help",
+     "url": "https://tradeday.freshdesk.com/en/support/solutions",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/tradeday-help.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "eaa6adb1819acd8cc539d807e28d3e91a59457e97dbdc34d08a3910d711f9d5f"
+    },
+    {
+     "key": "fp-tradeday-home",
+     "url": "https://www.tradeday.com/",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/tradeday-home.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "140b5b8878fe324822794513ee4c78faf6139aed4d326a1e6a45bd0c67b1e5a8"
+    },
+    {
+     "key": "fp-tradeday-terms",
+     "url": "https://www.tradeday.com/terms-and-conditions",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/tradeday-terms.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "308fb4cd131fb48fa98ea63c38ccf4cfe30d4363e73551bcbe80de66ad379ade"
+    }
+   ]
+  },
+  {
+   "entity_slug": "elite",
+   "entity_name": "Elite Trader Funding",
+   "market": "futures",
+   "homepage": "https://elitetraderfunding.com/",
+   "sources": [
+    {
+     "key": "fp-elite-econ",
+     "url": "https://elitetraderfunding.app/help/trading-major-economic-releases",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/elite-econ.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "ebc59b9d3a84a408c60c411dccf583995a2cc05897695de0d8de8840dfef289b"
+    },
+    {
+     "key": "fp-elite-eod",
+     "url": "https://elitetraderfunding.app/help/how-the-end-of-day-plan-works",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/elite-eod.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "dbdb8c2c7f9baae143c3e8f1a29869bfd927a262ad2f7d421c579fd9eb92057c"
+    },
+    {
+     "key": "fp-elite-terms",
+     "url": "https://elitetraderfunding.app/terms-of-service",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/elite-terms.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "f49725d6e566f82a7c9a3fa41f913cbe0623677ba3d2cd84a2b7dd7dff808b03"
+    }
+   ]
+  },
+  {
+   "entity_slug": "ffn",
+   "entity_name": "Funded Futures Network",
+   "market": "futures",
+   "homepage": "https://fundedfuturesnetwork.com/",
+   "sources": [
+    {
+     "key": "fp-ffn-faq-1109",
+     "url": "https://fundedfuturesnetwork.com/faq",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/ffn-faq-1109.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "e592e2e8ce0915ac0cff08f36b035323be7166ba9afdcd515981a4f4736af743"
+    },
+    {
+     "key": "fp-ffn-r-cheatsheet-1109",
+     "url": "https://app.fundedfuturesnetwork.com/nexus/rules/article-11-1-rules-cheat-sheet-all-account-types",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/ffn-r-cheatsheet-1109.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "e485924e81a42f1216e76fd2bb3062e8f1b69c499b5f8612e1eda4f58e233339"
+    },
+    {
+     "key": "fp-ffn-r-faq-1109",
+     "url": "https://app.fundedfuturesnetwork.com/nexus/rules/ffn-frequently-asked-questions",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/ffn-r-faq-1109.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "bc842a7f7f3cf3f745203a448cffa759afae0eb9e47c3b06dbf332aacfc0d2e2"
+    },
+    {
+     "key": "fp-ffn-r-hft-1109",
+     "url": "https://app.fundedfuturesnetwork.com/nexus/rules/3-8-high-frequency-trading-hft-policy",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/ffn-r-hft-1109.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "17c1b4d1c49f52c1e2871a10d24d444c79b23919785324cdedbab9acba98a76e"
+    },
+    {
+     "key": "fp-ffn-r-hours-1109",
+     "url": "https://app.fundedfuturesnetwork.com/nexus/rules/article-3-4-permitted-trading-hours-and-position-closing-rules",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/ffn-r-hours-1109.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "fee7e870c07a71d2c0841a411d2c6e658e1753810e5afad5a1a13d6c04555373"
+    },
+    {
+     "key": "fp-ffn-r-independent-1109",
+     "url": "https://app.fundedfuturesnetwork.com/nexus/rules/3-7-independent-trading-rules",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/ffn-r-independent-1109.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "2e520a6ca2a8bd436aca71a5988e7a002d638fee28c83187d8c3e24e804e8ffb"
+    },
+    {
+     "key": "fp-ffn-r-violations-1109",
+     "url": "https://app.fundedfuturesnetwork.com/nexus/rules/article-6-3-common-rule-violations-and-consequences",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/ffn-r-violations-1109.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "5212f9f433f17c60ca2af60762100fdebbda754830bd641cc2928e092f69566e"
+    },
+    {
+     "key": "fp-ffn-rules-1109",
+     "url": "https://app.fundedfuturesnetwork.com/nexus/rules",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/ffn-rules-1109.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "5c404aabab06d284aa730a3d3d7cea345c7499935b3783e0ff3c273f6c798e73"
+    }
+   ]
+  },
+  {
+   "entity_slug": "phidias",
+   "entity_name": "Phidias",
+   "market": "futures",
+   "homepage": "https://phidiaspropfirm.com/",
+   "sources": [
+    {
+     "key": "fp-phidias-about",
+     "url": "https://phidiaspropfirm.com/about-us",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/phidias-about.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "8b0096364b7a2d4f22fb7a8b0b7c5b9c36fe24870ca751eb1229da62a55f5959"
+    },
+    {
+     "key": "fp-phidias-accounts",
+     "url": "https://phidiaspropfirm.com/accounts",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/phidias-accounts.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "a7a4dbba8fede49937f0b4e8251c0f067fd2dde574126c7243e450e7f729b940"
+    },
+    {
+     "key": "fp-phidias-faq-en",
+     "url": "https://helpcenter.phidiaspropfirm.com/faq?locale=en",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/phidias-faq-en.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "f2d2a22ca2a24221e576133c258a253e85d79b5b3db22128a8d9c9ed32236997"
+    },
+    {
+     "key": "fp-phidias-home",
+     "url": "https://phidiaspropfirm.com/",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/phidias-home.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "771a8aff0a089292d1d47dfc8d56f338daef68c1e20d12ae2950e145b63326e8"
+    },
+    {
+     "key": "fp-phidias-legal-us",
+     "url": "https://phidiaspropfirm.com/education/are-prop-firms-legal-in-us",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/phidias-legal-us.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "82c336d133eef3c6530c48b8a3a3f844e86013717b32dba7f809640a9fa19386"
+    },
+    {
+     "key": "fp-phidias-rules",
+     "url": "https://phidiaspropfirm.com/rules",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/phidias-rules.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "6f0b611a0112d6f1394a8c442c708b6e61a823460e5e2b4bea3188c062260cb2"
+    },
+    {
+     "key": "fp-phidias-rules-en",
+     "url": "https://helpcenter.phidiaspropfirm.com/help/regles?locale=en",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/phidias-rules-en.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "927bfacda94d030761f39114b2e415c2631199ac64d97454e712946855587f3b"
+    }
+   ]
+  },
+  {
+   "entity_slug": "leeloo",
+   "entity_name": "Leeloo Trading",
+   "market": "futures",
+   "homepage": "https://leelootrading.com/",
+   "sources": [
+    {
+     "key": "fp-leeloo-account",
+     "url": "https://leelootrading.com/login",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/leeloo-account.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "90023b0fe2e4edda8d98cdf9e4b6d901ca06beadd613f2c102dd353e60d26cd3"
+    },
+    {
+     "key": "fp-leeloo-home",
+     "url": "https://leelootrading.com/",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/leeloo-home.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "d9428bc1ec8cad6e2deae65db7e84cb3190ad3015c9962113e2326947ba5b88a"
+    },
+    {
+     "key": "fp-leeloo-kb",
+     "url": "https://support.leelootrading.com/kb/root.aspx",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/leeloo-kb.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "df58fd86bc5b16bc6d56f7940b9f5b0ed5562ea8560cc3d9bdee345c1628fc10"
+    },
+    {
+     "key": "fp-leeloo-le-products",
+     "url": "https://leelootrading.com/le-trading-products",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/leeloo-le-products.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "5f25f12c5c7557363b22404dd1bfa47e9ca0e1b14c2f0cdd1e4064e0e3bce008"
+    },
+    {
+     "key": "fp-leeloo-terms",
+     "url": "https://leelootrading.com/terms-of-service",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/leeloo-terms.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "fec453fee96d636a33763cf659d4f158f3841dc62a18ecde66b82b583a436fd4"
+    }
+   ]
+  },
+  {
+   "entity_slug": "topone",
+   "entity_name": "Top One Futures",
+   "market": "futures",
+   "homepage": "https://www.toponefutures.com/",
+   "sources": [
+    {
+     "key": "fp-topone-activation",
+     "url": "https://help.toponefutures.com/en/articles/16150794-elite-access-activation-fees-explained",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/topone-activation.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "e10c40b5e3f0ab1b9cccd87336e1c11618698b1f171650af27ec23ee6d1185b6"
+    },
+    {
+     "key": "fp-topone-consistency",
+     "url": "https://help.toponefutures.com/en/articles/14595151-elite-access-funded-consistency-rule-40",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/topone-consistency.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "a1af632c85660bd6db78f6115abcce34b45e1fb8c7624434e5ac75aaefd751dc"
+    },
+    {
+     "key": "fp-topone-home",
+     "url": "https://www.toponefutures.com/",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/topone-home.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "f11b3a09c81635653b3de3b305ac0b0cb4e0fbd1402054ab9896ee35102a5af0"
+    },
+    {
+     "key": "fp-topone-overnight",
+     "url": "https://help.toponefutures.com/en/articles/10907901-can-i-hold-trades-overnight",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/topone-overnight.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "3b929b36f21921e1fef39f873aaf8ed211fce0fab9278bbb6538a2af2469355f"
+    },
+    {
+     "key": "fp-topone-payout-req",
+     "url": "https://help.toponefutures.com/en/articles/14595161-elite-access-payout-requirements",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/topone-payout-req.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "d2b29d5a2d1734f549aeaccf5243d05a2fa76f3c592539a83854c44d7987054d"
+    },
+    {
+     "key": "fp-topone-reset",
+     "url": "https://help.toponefutures.com/en/articles/14623577-elite-access-reset-fees",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/topone-reset.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "3ee440bdb6f9a8522f9974d098c522ea756c1d13a54a98057050b9dc5bd0a43a"
+    },
+    {
+     "key": "fp-topone-subscriptions",
+     "url": "https://help.toponefutures.com/en/articles/11021027-how-do-subscriptions-work-on-top-one-futures",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/topone-subscriptions.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "f255455d2c6dd038cbd7aaf18447800567e948e54215575b12c131ae6422baf6"
+    },
+    {
+     "key": "fp-topone-terms",
+     "url": "https://www.toponefutures.com/terms-and-conditions",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/topone-terms.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "4aa7153b84d4375897301d7db0cf9e3cd9bc0573f364aa42a309bc97f9625da7"
+    }
+   ]
+  },
+  {
+   "entity_slug": "aqua-futures",
+   "entity_name": "Aqua Futures",
+   "market": "futures",
+   "homepage": "https://www.aquafunded.com/futures",
+   "sources": [
+    {
+     "key": "fp-aqua-fut-prohibited",
+     "url": "https://intercom.help/aquafutures-help-center/en/articles/15863742-prohibited-trading-strategies",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/aqua-fut-prohibited.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "a754150bc0d80e6b9d5e6e142b9ca4fafa6af3ad709a41add93bde52a1c02f08"
+    },
+    {
+     "key": "fp-aqua-futures",
+     "url": "https://www.aquafunded.com/futures",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/aqua-futures.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "caef711ff3322ce84f4871ea7cacbaa9c555ca0d72aea543834db406d83dc8ec"
+    },
+    {
+     "key": "fp-aqua-terms",
+     "url": "https://www.aquafunded.com/legal/terms-and-conditions",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/aqua-terms.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "08263e974cbb6a00eb09954352cef42b5ed6634d661411f73b052c6de8e0dc35"
+    }
+   ]
+  },
+  {
+   "entity_slug": "daytraders",
+   "entity_name": "DayTraders.com",
+   "market": "futures",
+   "homepage": "https://daytraders.com/",
+   "sources": [
+    {
+     "key": "fp-daytraders-about",
+     "url": "https://daytraders.com/about",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/daytraders-about.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "1233269ba74b6a7f55cc11ef99fbd2f9f0603d41694bad03626cf48080463c1a"
+    },
+    {
+     "key": "fp-daytraders-home",
+     "url": "https://daytraders.com/",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/daytraders-home.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "25f75ef24da848347631d854d3d1c68ffebc99577634228b13b977fc7b11eef4"
+    },
+    {
+     "key": "fp-daytraders-terms",
+     "url": "https://daytraders.com/privacy",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/daytraders-terms.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "9946b0c95e3062473dd82c50400399b136278ff7ded8158a6bfc879c24574ed7"
+    },
+    {
+     "key": "fp-daytraders-trading-hours",
+     "url": "https://daytraders.com/help/articles/17704089-trading-hours-holidays-and-overnight-positions",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/daytraders-trading-hours.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "a14eadcdf75707a1cf5ac40742f850321b8fce949bf8e5fc6ebd591474a6c0f1"
+    }
+   ]
+  },
+  {
+   "entity_slug": "oneup",
+   "entity_name": "OneUp Trader",
+   "market": "futures",
+   "homepage": "https://www.oneuptrader.com/",
+   "sources": [
+    {
+     "key": "fp-oneup-home",
+     "url": "https://www.oneuptrader.com/",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/oneup-home.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "31c0752b069f7288ff28ba8b5ab25ef0397d88a15bf89b580a7547174f63c926"
+    },
+    {
+     "key": "fp-oneup-rules-defs",
+     "url": "https://help.oneuptrader.com/article/389-rules-definitions",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/oneup-rules-defs.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "97bc7da6cc1c205051f9045b9f68000be904c98b57ca50e616fe024f6ea2929d"
+    }
+   ]
+  },
+  {
+   "entity_slug": "purdia",
+   "entity_name": "Purdia Capital",
+   "market": "futures",
+   "homepage": "https://purdia.com/",
+   "sources": [
+    {
+     "key": "fp-purdia-home",
+     "url": "https://purdia.com/",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/purdia-home.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "9979718265991b45abf4a0fb9247a4cd1b2557c91de4ea2d0256a8e063c19c39"
+    },
+    {
+     "key": "fp-purdia-kb-countries",
+     "url": "https://purdia.com/knowledgebase/general/policies-and-compliance/prohibited-countries",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/purdia-kb-countries.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "9301ebcf660b87dbbdf8d90d2ab6df17aa2e78db529a9fbb095e6fb617516003"
+    },
+    {
+     "key": "fp-purdia-kb-eod",
+     "url": "https://purdia.com/knowledgebase/general/account-types/eod-evaluations",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/purdia-kb-eod.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "7f0472672a469c7b2ee61526e2e4dff88848dbd61fb6b54a24782dfeb8264d68"
+    },
+    {
+     "key": "fp-purdia-kb-payout-methods",
+     "url": "https://purdia.com/knowledgebase/general/payouts-global/payout-processing-and-methods",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/purdia-kb-payout-methods.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "59767f94917f68a379095f1aaa565819517b4b3e36ba78a2c17cd63063d74618"
+    },
+    {
+     "key": "fp-purdia-kb-what-when",
+     "url": "https://purdia.com/knowledgebase/general/rules-and-risk-management/what-and-when-can-i-trade",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/purdia-kb-what-when.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "f68d3d2f0ffb923cd035b60653f97b6e40e59ae5dd30bd5a127d74cd627bb330"
+    },
+    {
+     "key": "fp-purdia-payouts",
+     "url": "https://purdia.com/payouts",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/purdia-payouts.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "40df5de349ed2df9fd7aa508c2b7b27a6abc3a5876c62bc3686104ba557e83af"
+    },
+    {
+     "key": "fp-purdia-programs",
+     "url": "https://purdia.com/programs",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/purdia-programs.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "c63e55443f5cb56a9c848807f71410fa87015ffb58065c04b1771e8c6e92264c"
+    },
+    {
+     "key": "fp-purdia-rules",
+     "url": "https://purdia.com/rules",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/purdia-rules.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "93383cc09c46dc3c6ceefee48d58a63e81c607bc930cc3d9adbf6065533e94fa"
+    },
+    {
+     "key": "fp-purdia-terms",
+     "url": "https://purdia.com/terms",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/purdia-terms.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "125eed9a7b11b659d6cd11ae759097f5ab5b842b8ca60c30937a38de45c49e51"
+    },
+    {
+     "key": "fp-purdia-trading-policy",
+     "url": "https://purdia.com/trading-policy",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/purdia-trading-policy.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "9460b8a34ca78ecaa49d782b89d40c928d8a5b132a79cf3fa8ce039c9edb949c"
+    }
+   ]
+  },
+  {
+   "entity_slug": "uprofit",
+   "entity_name": "UProfit",
+   "market": "futures",
+   "homepage": "https://uprofit.com/",
+   "sources": [
+    {
+     "key": "fp-uprofit-soft-100k",
+     "url": "https://uprofit.com/help/uprofit-soft-100k-52063415195668",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/uprofit-soft-100k.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "52b43537f2be6cbb36e9b5dc3792dfff4e430305d53aa4318ff132f3139851fd"
+    }
+   ]
+  },
+  {
+   "entity_slug": "blusky",
+   "entity_name": "BluSky Trading",
+   "market": "futures",
+   "homepage": "https://blusky.pro/",
+   "sources": [
+    {
+     "key": "fp-blusky-billing",
+     "url": "https://help.blusky.pro/en/articles/12434108-billing",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/blusky-billing.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "51bddc7dedd062c0cd298e3b811824cec2cf4e2657a763d084e50188f8ddef63"
+    },
+    {
+     "key": "fp-blusky-eval-rules",
+     "url": "https://help.blusky.pro/en/articles/12434059-evaluation-rules",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/blusky-eval-rules.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "e247c24bdc21c05a0287c0981000f088c8b0238f4f55517822d0b26d10d2753e"
+    },
+    {
+     "key": "fp-blusky-launch",
+     "url": "https://help.blusky.pro/en/articles/16300846-launch-plans-phases-rules-and-costs",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/blusky-launch.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "5dbbb57e5a9e5ca43a34e46e4d8545952626e0344524cebea6cb2af2070e7fb4"
+    },
+    {
+     "key": "fp-blusky-risk-disclosure",
+     "url": "https://help.blusky.pro/en/articles/12907060-blusky-risk-disclosure",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/blusky-risk-disclosure.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "0aed9d75cc2b644c5786fed1a2becf08e53446274b82bcce556b43f0886a87e1"
+    },
+    {
+     "key": "fp-blusky-what-to-expect",
+     "url": "https://help.blusky.pro/en/articles/12433870-what-to-expect",
+     "purpose": "futures ledger page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from evidence-archive/futures-prop/2026-11-10/blusky-what-to-expect.txt.gz",
+     "checked_at": "2026-11-10",
+     "sha256": "3c201035a7ba31fc7904c6bb432400b13f5700fbdf60f6fc00d01d1213edb949"
+    }
+   ]
+  },
+  {
+   "entity_slug": "ftmo",
+   "entity_name": "FTMO",
+   "market": "forex/CFD",
+   "homepage": "https://ftmo.com/",
+   "sources": []
+  },
+  {
+   "entity_slug": "fundednext",
+   "entity_name": "FundedNext",
+   "market": "forex/CFD",
+   "homepage": "https://fundednext.com/",
+   "sources": [
+    {
+     "key": "rs-fundednext-terms",
+     "url": "https://fundednext.com/usa/terms-of-service",
+     "purpose": "rules snapshot: terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from rules-snapshots/2026-10-06 (snapshot_rules.py)",
+     "checked_at": "2026-10-06",
+     "sha256": "b36e16c4a79d0aa260dbd6c9f27902a6d8222008cdcfb59632940501e59cf74d"
+    },
+    {
+     "key": "rs-fundednext-prohibited",
+     "url": "https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies",
+     "purpose": "rules snapshot: prohibited",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from rules-snapshots/2026-10-06 (snapshot_rules.py)",
+     "checked_at": "2026-10-06",
+     "sha256": "869eb64e23ed05a5f30dccf9f1a6953eb35dac810474b78590b2d315f7c0dbe6"
+    }
+   ]
+  },
+  {
+   "entity_slug": "the5ers",
+   "entity_name": "The5ers",
+   "market": "forex/CFD",
+   "homepage": "https://the5ers.com/",
+   "sources": [
+    {
+     "key": "rs-the5ers-terms",
+     "url": "https://the5ers.com/terms-and-conditions/",
+     "purpose": "rules snapshot: terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from rules-snapshots/2026-10-06 (snapshot_rules.py)",
+     "checked_at": "2026-10-06",
+     "sha256": "d0c56cc5a3987e714631188bc78bc324c2d16af04b060bf2707263283d8078c8"
+    },
+    {
+     "key": "rs-the5ers-prohibited",
+     "url": "https://www.the5ers.com/faqs/prohibited-trading-practices/",
+     "purpose": "rules snapshot: prohibited",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from rules-snapshots/2026-10-06 (snapshot_rules.py)",
+     "checked_at": "2026-10-06",
+     "sha256": "e88da6d9deb0ad79ec6f40ede487fa7a44390a3d29782f5eed41a17127d05c20"
+    }
+   ]
+  },
+  {
+   "entity_slug": "fundingpips",
+   "entity_name": "FundingPips",
+   "market": "forex/CFD",
+   "homepage": "https://fundingpips.com/",
+   "sources": [
+    {
+     "key": "rs-fundingpips-terms",
+     "url": "https://fundingpips.com/terms-and-conditions",
+     "purpose": "rules snapshot: terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from rules-snapshots/2026-10-06 (snapshot_rules.py)",
+     "checked_at": "2026-10-06",
+     "sha256": "99e7ff7869462665732b7818a98dc87938f9a1f2b499d273842d45007d5d7343"
+    },
+    {
+     "key": "rs-fundingpips-rules",
+     "url": "https://fundingpips.com/trading-objectives",
+     "purpose": "rules snapshot: rules",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from rules-snapshots/2026-10-06 (snapshot_rules.py)",
+     "checked_at": "2026-10-06",
+     "sha256": "aec693e1d18b3936db03b6193ccc6b53d674583b81ca3fa73b679f884d8dd969"
+    }
+   ]
+  },
+  {
+   "entity_slug": "e8markets",
+   "entity_name": "E8 Markets",
+   "market": "forex/CFD",
+   "homepage": "https://e8markets.com/",
+   "sources": [
+    {
+     "key": "rs-e8markets-terms",
+     "url": "https://e8markets.com/e8-markets-terms-and-conditions",
+     "purpose": "rules snapshot: terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from rules-snapshots/2026-10-06 (snapshot_rules.py)",
+     "checked_at": "2026-10-06",
+     "sha256": "eec9bcef4b91f5e2d2cc1749f6e3c0dc630479575bdc44e51d3c192ed7446a22"
+    }
+   ]
+  },
+  {
+   "entity_slug": "maven",
+   "entity_name": "Maven Trading",
+   "market": "forex/CFD",
+   "homepage": "https://maventrading.com/",
+   "sources": [
+    {
+     "key": "rs-maven-terms",
+     "url": "https://maventrading.com/terms-and-conditions",
+     "purpose": "rules snapshot: terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from rules-snapshots/2026-10-06 (snapshot_rules.py)",
+     "checked_at": "2026-10-06",
+     "sha256": "827dccf5e9c77e6ea3627f299ffb5aa42f6b50cc1f936695ecdea5cc498cf3c3"
+    },
+    {
+     "key": "rs-maven-day-trading-rules",
+     "url": "https://maventrading.com/day-trading-rules",
+     "purpose": "rules snapshot: day_trading_rules",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from rules-snapshots/2026-10-06 (snapshot_rules.py)",
+     "checked_at": "2026-10-06",
+     "sha256": "38c36e9147c529bf916403486a4caa0efbe0cdba0877cd1e5043cbfc3adf9490"
+    },
+    {
+     "key": "rs-maven-faq",
+     "url": "https://maventrading.com/faqs",
+     "purpose": "rules snapshot: faq",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "copied from rules-snapshots/2026-10-06 (snapshot_rules.py)",
+     "checked_at": "2026-10-06",
+     "sha256": "2a8cd2e9db384183e85e69a6ed6f1913d319980e5fe3d6fdbed8160dfd4823d9"
+    }
+   ]
+  },
+  {
+   "entity_slug": "ftp",
+   "entity_name": "Funded Trading Plus",
+   "market": "forex/CFD",
+   "homepage": "https://www.fundedtradingplus.com/",
+   "sources": []
+  },
+  {
+   "entity_slug": "goat",
+   "entity_name": "Goat Funded Trader",
+   "market": "forex/CFD",
+   "homepage": "https://www.goatfundedtrader.com/",
+   "sources": []
+  },
+  {
+   "entity_slug": "alpha-capital",
+   "entity_name": "Alpha Capital Group",
+   "market": "forex/CFD",
+   "homepage": "https://alphacapitalgroup.com/",
+   "sources": []
+  }
+ ],
+ "fetcher": {
+  "user_agent": "TradingLookupBot/0.1 (honest UA, robots.txt respected, no bot-wall bypass)",
+  "network_note": "Pages already saved by snapshot_rules.py and the futures ledger, copied by news_day.py import-rules"
+ },
+ "counts": {
+  "claims": 28,
+  "measured": 28,
+  "unverified": 0,
+  "pages_ok": 362,
+  "pages_total": 362
+ },
+ "firms": 32,
+ "firms_with_rule": 13,
+ "rule_values": {
+  "allowed": "Allowed",
+  "window": "Restricted around news",
+  "funded_window": "Restricted on funded accounts",
+  "banned": "Not allowed",
+  "profit_rule": "Allowed, but news profits may not count"
+ }
+}

@@ -1,0 +1,1639 @@
+{
+ "dataset": "legality",
+ "title": "Licence & Legality Checker: regulators' own words, by country",
+ "as_of": "2026-12-01",
+ "version": "0.1.0",
+ "entities": [
+  {
+   "entity_slug": "in",
+   "entity_name": "India",
+   "country_code": "IN",
+   "slug": "india",
+   "region": "South Asia",
+   "short": "",
+   "sources": [
+    {
+     "key": "in-rbi-forex-caution",
+     "url": "https://rbi.org.in/commonman/English/Scripts/PressReleases.aspx?Id=3369",
+     "purpose": "RBI press release 3 Feb 2022 cautioning against unauthorised forex trading platforms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "32f879386acea9d49a84917ca68460f5683ba0099320495a61634569aaf9568f"
+    },
+    {
+     "key": "in-rbi-lrs-direction",
+     "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10192",
+     "purpose": "RBI Master Direction on the Liberalised Remittance Scheme (margin remittances barred)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "558f1e3baf6241304ba012976ade21716d0d60cee10f12caf04732ec43d692e9"
+    },
+    {
+     "key": "in-rbi-alert-list",
+     "url": "https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235",
+     "purpose": "RBI Alert List of unauthorised forex trading platforms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "7de9e18bc953f5450257239f9d119c646eba3901606e2d7373a185c7e06ea88b"
+    },
+    {
+     "key": "in-rbi-authorised-etps",
+     "url": "https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=4080",
+     "purpose": "RBI list of authorised electronic trading platforms (ETPs)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "343574a0b11b72b226a34582bd02731cdf5407c19d18f628808ff6a411f83f73"
+    },
+    {
+     "key": "in-fiu-bybit-order",
+     "url": "https://fiuindia.gov.in/pdfs/judgements/Bybit_Order_15_2024.pdf",
+     "purpose": "FIU-IND penalty order against Bybit (31 Jan 2025) treating crypto platforms as PMLA reporting entities",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 5146d1d7ef03af69…",
+     "checked_at": "2026-12-01",
+     "sha256": "74a35024d2f7b8eb7816307641cc45f987102141503b7f3f2f53de2bad3dab2d"
+    }
+   ]
+  },
+  {
+   "entity_slug": "pk",
+   "entity_name": "Pakistan",
+   "country_code": "PK",
+   "slug": "pakistan",
+   "region": "South Asia",
+   "short": "",
+   "sources": [
+    {
+     "key": "pk-sbp-epd-cl8-2022",
+     "url": "https://www.sbp.org.pk/circulars/epd-circular-letter-no-08-of-2022",
+     "purpose": "SBP EPD Circular Letter No. 08 of 2022 on offshore forex, margin and CFD platforms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "eafaa801d5c41a89bbd940fcde3ffc59ab88b87f60b7c95da410b820bef6208a"
+    },
+    {
+     "key": "pk-pvara-licensing",
+     "url": "https://pvara.gov.pk/licensing",
+     "purpose": "PVARA VASP licensing page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1bc19fec5623cea54152f81fcafc954c0bbe336a78be85e2bcd178b4bfaa3734"
+    }
+   ]
+  },
+  {
+   "entity_slug": "bd",
+   "entity_name": "Bangladesh",
+   "country_code": "BD",
+   "slug": "bangladesh",
+   "region": "South Asia",
+   "short": "",
+   "sources": [
+    {
+     "key": "bd-bb-fe-circ24-2022",
+     "url": "https://www.bb.org.bd/mediaroom/circulars/fepd/sep152022fepd24e.pdf",
+     "purpose": "Bangladesh Bank FE Circular No. 24 (15 Sep 2022) prohibiting virtual asset dealings",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 f88145cd6358c849…",
+     "checked_at": "2026-12-01",
+     "sha256": "adf369bf7af5963518fe9b0a869fa3b9459f78363187763c612575f0b1d1c0c8"
+    },
+    {
+     "key": "bd-bb-fe-cl30-2019",
+     "url": "https://www.bb.org.bd/mediaroom/circulars/fepd/nov242019fepdl30e.pdf",
+     "purpose": "Bangladesh Bank FE Circular Letter No. 30 (24 Nov 2019) on card payments abroad, incl. forex trading",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 69a25a18b34a1a31…",
+     "checked_at": "2026-12-01",
+     "sha256": "da04ed324001c2947cdaa424f24a99e04e6b31a677e9e98984fa95ab83fe58ca"
+    },
+    {
+     "key": "bd-bsec-brokers",
+     "url": "https://www.sec.gov.bd/trec-holders-stock-brokers-stock-dealers-1",
+     "purpose": "BSEC list of TREC holders / stock brokers and stock dealers",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "3ed402ea223ba75cda739d61fe39999c20d4da20563288f2c7e7629d37006ba7"
+    }
+   ]
+  },
+  {
+   "entity_slug": "ng",
+   "entity_name": "Nigeria",
+   "country_code": "NG",
+   "slug": "nigeria",
+   "region": "Africa",
+   "short": "",
+   "sources": [
+    {
+     "key": "ng-sec-isa-2025",
+     "url": "https://sec.gov.ng/documents/1319/Investments_and_Securities_Act_2025_x9rSXtI.pdf",
+     "purpose": "Investments and Securities Act 2025 (full text on SEC Nigeria site)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 74c6a3ba75a3a283…",
+     "checked_at": "2026-12-01",
+     "sha256": "f5afd79e763de10d5cd24d50b6ee7f43dd85c24959d87018e5506cee4b4c2ea3"
+    },
+    {
+     "key": "ng-sec-forex-notice",
+     "url": "https://sec.gov.ng/for-investors/keep-track-of-circulars/public-notice-online-retail-foreign-exchange-forex-trading/",
+     "purpose": "SEC Nigeria public notice on online retail forex trading (19 Oct 2018)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "c6ad66c60a75b3207a2f34b086893b149a64c0a0b14edd529d33a83fb1b43a1c"
+    },
+    {
+     "key": "ng-sec-cmtrading",
+     "url": "https://sec.gov.ng/for-investors/keep-track-of-circulars/illegal-operator-cmtrading/",
+     "purpose": "SEC Nigeria notice on CMTrading (20 Jun 2025)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "3813903f863b6531238a16253ae2ac7e684628d9a35ea42676e1490c0b8daa09"
+    },
+    {
+     "key": "ng-sec-find-operator",
+     "url": "https://sec.gov.ng/for-investors/find-a-registered-operator/",
+     "purpose": "SEC Nigeria register search for capital market operators",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "70736108f105f2950152e39eeef88916a1f0b953e4617c478fb8ec95da961067"
+    },
+    {
+     "key": "ng-sec-known-scams",
+     "url": "https://sec.gov.ng/for-investors/known-investment-scams/",
+     "purpose": "SEC Nigeria list of operators it has warned about",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "cb766375a5bb49ee897374df414097b2532ac2269ff4a0730cba2cd59a6a6f7c"
+    }
+   ]
+  },
+  {
+   "entity_slug": "ke",
+   "entity_name": "Kenya",
+   "country_code": "KE",
+   "slug": "kenya",
+   "region": "Africa",
+   "short": "",
+   "sources": [
+    {
+     "key": "ke-cbk-vasp-notice",
+     "url": "https://www.centralbank.go.ke/uploads/press_releases/665231223_Public%20Notice%20on%20the%20Virtual%20Assets%20Service%20Providers%20Act%202025.pdf",
+     "purpose": "CBK and CMA joint public notice on commencement of the VASP Act 2025 (18 Nov 2025)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 41a31c2a23545c24…",
+     "checked_at": "2026-12-01",
+     "sha256": "61fff6f9413d57dd959ee6f6536b66af73c99c6dda2300fdb2e69323b464abc9"
+    },
+    {
+     "key": "ke-cbk-cma-joint-notice-2020",
+     "url": "https://www.centralbank.go.ke/uploads/press_releases/1843446732_Joint%20Press%20Release%20-%20Public%20Notice%20on%20Fraudulent%20and%20Unlicensed%20Financial%20Schemes.pdf",
+     "purpose": "Joint regulators' public notice on unlicensed financial schemes incl. online forex (25 Aug 2020)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 41aeab2cf4e11734…",
+     "checked_at": "2026-12-01",
+     "sha256": "e32245c6211c566136cd6fa987b010710ad04a08ebfa8179070890b42724c998"
+    },
+    {
+     "key": "ke-cma-forex-regs-2017",
+     "url": "https://www.cma.or.ke/download/34/regulations/4311/capital-markets-online-foreign-exchange-trading-regulations-2017.pdf",
+     "purpose": "Capital Markets (Online Foreign Exchange Trading) Regulations 2017, hosted by CMA",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 07ff701fc264bb31…",
+     "checked_at": "2026-12-01",
+     "sha256": "44164dfc6e23222f62aec84f98c48787671074919e249ef05bf4f61b97a61547"
+    },
+    {
+     "key": "ke-cma-licensees",
+     "url": "https://licensees.cma.or.ke/",
+     "purpose": "CMA licensees / market players search (incl. dealing and non-dealing online forex brokers)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "61e40cb308b6dc7d804e46c766fba0a7462dd5795841d6f299bceaf7dd35641f"
+    },
+    {
+     "key": "ke-cma-caution-2026",
+     "url": "https://www.cma.or.ke/public-caution-against-investment-scams/",
+     "purpose": "CMA public caution naming unlicensed entities (11 Sep 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "3379b414641aef82a0cb0b450797ccca8f8d24eb12f7d94aa08cce8cb848b582"
+    }
+   ]
+  },
+  {
+   "entity_slug": "za",
+   "entity_name": "South Africa",
+   "country_code": "ZA",
+   "slug": "south-africa",
+   "region": "Africa",
+   "short": "",
+   "sources": [
+    {
+     "key": "za-fsca-latest-news",
+     "url": "https://www.fsca.co.za/Latest-News/",
+     "purpose": "FSCA news page: media releases and Warnings and Alerts list",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "96a0d5655887ea3d7fd5035a395a39a0cbc939e8017dfa7d29dfae6c3aa23ec5"
+    },
+    {
+     "key": "za-fsca-regulated-entities",
+     "url": "https://www.fsca.co.za/Regulated-Entities/",
+     "purpose": "FSCA Regulated Entities page: who the FSCA regulates",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "96d9644d8abe47fae80cfb0140afcbf3030d4c7d641a2b6adc1be4a94e5e37c0"
+    },
+    {
+     "key": "za-fsca-fsp-search",
+     "url": "https://www.fsca.co.za/Entity-Persons-Search/?iframe_target=financial-services-providers",
+     "purpose": "FSCA entity and persons search (FSP register)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "6b67b2e56ab2cabb20cabd90e5ac48a3139f9f6b2552bdd18fefa9e8eb94a3d8"
+    },
+    {
+     "key": "za-fma-regs-2018",
+     "url": "https://archive.treasury.gov.za/OTC/41433_9-2_NationalRegulation_DS.pdf",
+     "purpose": "Financial Markets Act Regulations 2018 (Gazette 41433, 9 Feb 2018), hosted by National Treasury: ODP authorisation",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 35f01727944b4808…",
+     "checked_at": "2026-12-01",
+     "sha256": "734b2fd94aa5b5c9fc53730fc2489653ab8a65e1a7779317bdb8ff85064d3cb5"
+    },
+    {
+     "key": "za-gn1350-crypto",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/202210/47334gen1350.pdf",
+     "purpose": "FSCA General Notice 1350 of 2022: crypto asset declared a financial product under FAIS (19 Oct 2022)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 da2af571b6950fa5…",
+     "checked_at": "2026-12-01",
+     "sha256": "9d4f984ee40bc9161b4d7b0265b383d79b170cd478a7481723c9735aa6120e5c"
+    }
+   ]
+  },
+  {
+   "entity_slug": "gb",
+   "entity_name": "United Kingdom",
+   "country_code": "GB",
+   "slug": "uk",
+   "region": "Europe",
+   "short": "the UK",
+   "sources": [
+    {
+     "key": "gb-fca-register",
+     "url": "https://register.fca.org.uk/s/",
+     "purpose": "FCA Financial Services Register home page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "707f301b9abd894155ab8c5bbc563b8b247049c3a2278dc1570c9e84e37c7db6"
+    },
+    {
+     "key": "gb-fca-ps19-18",
+     "url": "https://www.fca.org.uk/publication/policy/ps19-18.pdf",
+     "purpose": "FCA PS19/18 Restricting CFD products sold to retail clients (Jul 2019)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 5bad5547584a50af…",
+     "checked_at": "2026-12-01",
+     "sha256": "34884467b2878753c96411aa7cf939dfd4d9ba57226f7ebcc45c186d848aa2d5"
+    },
+    {
+     "key": "gb-fca-warning-htx",
+     "url": "https://www.fca.org.uk/news/warnings/htx-htxcom",
+     "purpose": "FCA Warning List entry page (HTX): standard text on unauthorised firms and link to the Warning List",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "0d1b67fa78c80febf1c6f1e7c048007d25d32294363b1189ad936635c028686c"
+    },
+    {
+     "key": "gb-fca-gateway-2026",
+     "url": "https://www.fca.org.uk/news/press-releases/fca-opens-gateway-regulated-crypto",
+     "purpose": "FCA press release 30 Sep 2026: crypto authorisation gateway opens; regime starts 25 Oct 2027",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "fe76c9637e0802f37437aaf9028e2a0634844b6e361d06aebd9a33673c80af64"
+    }
+   ]
+  },
+  {
+   "entity_slug": "us",
+   "entity_name": "United States",
+   "country_code": "US",
+   "slug": "us",
+   "region": "Americas",
+   "short": "the US",
+   "sources": [
+    {
+     "key": "us-cftc-forex-rule-2010",
+     "url": "https://www.cftc.gov/PressRoom/PressReleases/5883-10",
+     "purpose": "CFTC press release 5883-10: final retail forex rules (registration as FCM or RFED; NFA sets security deposits)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "b9dd1a09fe8583feb1339234af6524630bbca453941737877ce99b02ca736a18"
+    },
+    {
+     "key": "us-cftc-spot-crypto-2025",
+     "url": "https://www.cftc.gov/PressRoom/PressReleases/9145-25",
+     "purpose": "CFTC press release 9145-25: first listed spot crypto trading on CFTC-registered futures exchanges (Dec 2025)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "4f2abf39ce0233ebe18357a6236f3ce7d7d8dbea4da296cacbb7b1d4cf9f890d"
+    },
+    {
+     "key": "us-cftc-red-list",
+     "url": "https://www.cftc.gov/LearnAndProtect/Resources/Check/redlist.htm",
+     "purpose": "CFTC Registration Deficient (RED) List of unregistered foreign entities",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "e00805292ccafdfad63d018109dc9c2cc93b60cc3764dbeb6a4154238ce7b819"
+    },
+    {
+     "key": "us-nfa-basic",
+     "url": "https://www.nfa.futures.org/BasicNet/",
+     "purpose": "NFA BASIC registration and background search",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "54f9d7c3641edff7dd8c9810eb7572d38ea568ce11b7c9d64c88334d03b63523"
+    }
+   ]
+  },
+  {
+   "entity_slug": "ae",
+   "entity_name": "United Arab Emirates",
+   "country_code": "AE",
+   "slug": "uae",
+   "region": "Middle East",
+   "short": "the UAE",
+   "sources": [
+    {
+     "key": "ae-cma-new-law",
+     "url": "https://www.uaecma.gov.ae/en/new-cma-law",
+     "purpose": "CMA page on Federal Decree-Laws 32 and 33 of 2025 renaming SCA as the Capital Market Authority",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "9e929e1cd421af03e71c5f26e7e0f6d5cd9aa90cde643eeeeefc36f179adc773"
+    },
+    {
+     "key": "ae-cma-licensed",
+     "url": "https://www.uaecma.gov.ae/en/open-data/licensed-companies",
+     "purpose": "CMA (ex-SCA) licensed companies register, incl. Spot FX and derivatives brokerage licence notice",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "2e2548dd347efcbfcc049f9eb922b42ab2e6843593a8ff1c622038d187c497f6"
+    },
+    {
+     "key": "ae-cma-warnings",
+     "url": "https://www.uaecma.gov.ae/en/open-data/warnings",
+     "purpose": "CMA (ex-SCA) warnings against unlicensed entities",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "43c1c3236ada3472caef1c4fd733f9c5c252d9f83b599392cfb1c0646641fe52"
+    },
+    {
+     "key": "ae-dfsa-register",
+     "url": "https://www.dfsa.ae/public-register/firms",
+     "purpose": "DFSA (DIFC) public register of authorised firms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "cd14fb6ea775bd34511a2b008ba72a4b435e0005aba1ef408f845b4904093332"
+    },
+    {
+     "key": "ae-dfsa-alerts",
+     "url": "https://www.dfsa.ae/alerts",
+     "purpose": "DFSA alerts on false claims and impersonation",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "ab60ed716bca1d2bb562555896de070a4ae63c13dc7e7eab1a6df927d2935455"
+    },
+    {
+     "key": "ae-fsra-about",
+     "url": "https://www.adgm.com/financial-services-regulatory-authority",
+     "purpose": "ADGM Financial Services Regulatory Authority overview",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "affb3ae5f55b9898ffd4064079bbf53d9bf316131a6067781bc989691e3d4fe8"
+    },
+    {
+     "key": "ae-vara-home",
+     "url": "https://www.vara.ae/en/",
+     "purpose": "VARA home page stating its remit over virtual assets in Dubai",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "5418733990758a040e7d147b5ef031e1d9da66b8b23c7f48bf43dd9d357758ee"
+    },
+    {
+     "key": "ae-vara-register",
+     "url": "https://www.vara.ae/en/licenses-and-register/public-register/",
+     "purpose": "VARA public register of licensed VASPs",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "9d9c4d07c269ccfaaecb7748648c58f7b531e49316afaecd7b48898935a585ac"
+    }
+   ]
+  },
+  {
+   "entity_slug": "id",
+   "entity_name": "Indonesia",
+   "country_code": "ID",
+   "slug": "indonesia",
+   "region": "South-East Asia",
+   "short": "",
+   "sources": [
+    {
+     "key": "id-ojk-bi-transfer",
+     "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Documents/Pages/Bappebti-Kemendag-Alihkan-Tugas-Aset-Keuangan-Digital-termasuk-Aset-Kripto-serta-Derivatif-Keuangan-kepada-OJK-dan-BI/SPB%20Bappebti%20Kemendag%20Alihkan%20Tugas%20Pengaturan%20dan%20Pengawasan%20Aset%20Keuangan%20Digital%20termasuk%20Aset%20Kripto%20serta%20Derivatif%20Keuangan%20kepada%20OJK%20dan%20BI.pdf",
+     "purpose": "Joint Bappebti/OJK/BI press release, 10 Jan 2025, on transfer of crypto and financial derivatives supervision",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 df4972fbb2da3386…",
+     "checked_at": "2026-12-01",
+     "sha256": "063082984992409660eab2765eccad503f26645d1d9031f2eaef683dc367f195"
+    },
+    {
+     "key": "id-bi-padg-26-2025",
+     "url": "https://www.bi.go.id/id/publikasi/peraturan/Documents/PADG-262025.pdf",
+     "purpose": "Bank Indonesia PADG 26/2025 on forex and money-market derivatives (PUVA)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 c4346f962223f4e4…",
+     "checked_at": "2026-12-01",
+     "sha256": "19a007b957f2ed61152d5e425d26677d52185d4f743bcdf8828de313e3cc2db5"
+    },
+    {
+     "key": "id-bappebti-blocking-2022",
+     "url": "https://bappebti.go.id/resources/docs/siaran_pers_2022_02_02_bb65bs1p_id.pdf",
+     "purpose": "Bappebti press release, 2 Feb 2022, on blocking 1,222 unlicensed futures trading sites incl. offshore broker IBs",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 24f1fc3c509a40e6…",
+     "checked_at": "2026-12-01",
+     "sha256": "cbaf12f5a5ce028076329890184c267e8eb08bcfb4b145a3d2106c7a8d29e2cf"
+    },
+    {
+     "key": "id-bappebti-ceklegalitas",
+     "url": "https://ceklegalitas.bappebti.go.id/",
+     "purpose": "Bappebti licence check for futures brokers and related businesses",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "790379f3478a78e819225efd611494a1be871633d9002c2b25ed868146e20630"
+    },
+    {
+     "key": "id-ojk-pasti-crypto-2026",
+     "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Satgas-PASTI-Hentikan-27-Gadai-Swasta-Ilegal-dan-228-Pedagang-Aset-Keuangan-Digital-Ilegal.aspx",
+     "purpose": "OJK Satgas PASTI release, 22 Jun 2026, on crypto trading only via OJK-licensed parties",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "2a6681e14cb05f7f7e45f3764f9844ff4ae3909cb75cac52d651dd6c7260d760"
+    },
+    {
+     "key": "id-ojk-akd-register",
+     "url": "https://ojk.go.id/id/fungsi-utama/itsk/perizinan-itsk-aset-keuangan-digital-aset-kripto/default.aspx",
+     "purpose": "OJK register page for licensed digital financial asset (crypto) traders",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "3eee132aaf8927c86bcf5cac17f4b74f1d3f81980d02716f629da07671d6332d"
+    }
+   ]
+  },
+  {
+   "entity_slug": "my",
+   "entity_name": "Malaysia",
+   "country_code": "MY",
+   "slug": "malaysia",
+   "region": "South-East Asia",
+   "short": "",
+   "sources": [
+    {
+     "key": "my-bnm-forex-fraud",
+     "url": "https://www.bnm.gov.my/web/financial-fraud-alert/illegal-foreign-exchange-trading-scheme",
+     "purpose": "BNM alert page on unauthorised foreign exchange trading",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-11",
+     "checked_at": "2026-11-11",
+     "sha256": "c585799492d5e1ecdb00311aee26200d0236c30a9224911b116c55cfb2ca7ab7"
+    },
+    {
+     "key": "my-bnm-fca-list",
+     "url": "https://www.bnm.gov.my/financial-consumer-alert-list",
+     "purpose": "BNM Financial Consumer Alert List",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-25",
+     "checked_at": "2026-11-25",
+     "sha256": "fe32ba858fd71ac0bf80d0540d2be3a33bddeabb77bbb5138d383713e9365a2c"
+    },
+    {
+     "key": "my-sc-digital-assets",
+     "url": "https://www.sc.com.my/digital-assets",
+     "purpose": "SC page on regulation of digital assets",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "5eb997641d39b2fcd78a60136fd07a11769d8df7bf0a4db3e8b5100e15782b48"
+    },
+    {
+     "key": "my-sc-dax-list",
+     "url": "https://www.sc.com.my/regulation/guidelines/recognizedmarkets/list-of-registered-digital-asset-exchanges",
+     "purpose": "SC list of registered digital asset exchanges",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "66ec2ce8a81e4aebab29963cd6b6b18fc42f6cc819b5d687d0a9f03624aff5e6"
+    },
+    {
+     "key": "my-sc-investment-checker",
+     "url": "https://www.sc.com.my/investment-checker",
+     "purpose": "SC Investment Checker licence search",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "a410930b50f5098f8cb0aa96e8bd48ab8792619792d54b2520eff50a8462f9ce"
+    },
+    {
+     "key": "my-sc-investor-alert",
+     "url": "https://www.sc.com.my/investor-alert-list",
+     "purpose": "SC Investor Alert List",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "dd421af4196a5a311f3f736c341f75214d01dcd271a31d518daa45019a8a2470"
+    },
+    {
+     "key": "my-sc-cfd-guidelines",
+     "url": "https://www.sc.com.my/api/documentms/download.ashx?id=df2998ba-ba87-4864-a449-b23ae25cb108",
+     "purpose": "SC Guidelines on Contracts for Difference SC-GL/3-2018 (R3-2024, revised 14 Jun 2024)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 ed32b86b0c86f3c4…",
+     "checked_at": "2026-12-01",
+     "sha256": "fa885581c492ff22117ee8901db8571b30fca3970fb02de44f4e6219cd9f92bf"
+    }
+   ]
+  },
+  {
+   "entity_slug": "ph",
+   "entity_name": "Philippines",
+   "country_code": "PH",
+   "slug": "philippines",
+   "region": "South-East Asia",
+   "short": "the Philippines",
+   "sources": [
+    {
+     "key": "ph-sec-forex-advisory-2018",
+     "url": "https://www.sec.gov.ph/wp-content/uploads/2019/11/2018Advisory_forex.pdf",
+     "purpose": "Official SEC PDF (archived copy, Wayback Machine, captured 24 November 2022): SEC advisory of 30 October 2018 on foreign exchange trading",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "Wayback Machine capture taken 2022-11-24 (https://web.archive.org/web/20221124073433/https://www.sec.gov.ph/wp-content/uploads/2019/11/2018Advisory_forex.pdf), not a hand save; the live page blocks our reader (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2022-11-24",
+     "sha256": "f4f64e724d5d1272ce642469622ff437cefd4eda017b5a7cb0b10d51cda1b07d"
+    },
+    {
+     "key": "ph-sec-non-registered-foreign-2021",
+     "url": "https://www.sec.gov.ph/wp-content/uploads/2021/09/2021Advisory_Non-Registered-Foreign-Corporations-and-Entities-12-September-2021.pdf",
+     "purpose": "Official SEC PDF (archived copy, Wayback Machine, captured 5 April 2024): SEC advisory posted 12 September 2021 against dealing with non-registered foreign entities",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "Wayback Machine capture taken 2024-04-05 (https://web.archive.org/web/20240405074758id_/https://www.sec.gov.ph/wp-content/uploads/2021/09/2021Advisory_Non-Registered-Foreign-Corporations-and-Entities-12-September-2021.pdf), not a hand save; the live page blocks our reader (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2024-04-05",
+     "sha256": "38f32610342633f4349b26feeb52b3eb78c4fdfeb28a151cbf79be4271666be7"
+    },
+    {
+     "key": "ph-sec-binance-advisory-2023",
+     "url": "https://www.sec.gov.ph/wp-content/uploads/2023/11/2023Advisory-against-Binance.pdf",
+     "purpose": "Official SEC PDF (archived copy, Wayback Machine, captured 3 October 2024): SEC advisory of 28 November 2023 against Binance",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "Wayback Machine capture taken 2024-10-03 (https://web.archive.org/web/20241003084814id_/https://www.sec.gov.ph/wp-content/uploads/2023/11/2023Advisory-against-Binance.pdf), not a hand save; the live page blocks our reader (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2024-10-03",
+     "sha256": "4e4c5cf09a8d68604dd52e9ea5094148b3504d073eae4af0cce91b1d17fce2be"
+    },
+    {
+     "key": "ph-bsp-vasp-list",
+     "url": "https://www.bsp.gov.ph/Lists/Directories/Attachments/19/VASP.pdf",
+     "purpose": "List of Virtual Asset Service Providers (VASP) as of 15 July 2026, published on bsp.gov.ph",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "saved by hand in a browser by Syd on 2026-11-17; our reader is blocked (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2026-11-17",
+     "sha256": "cfdfd2f9af6b2cdc25b4d9a01837ad0a72a5acb10c93380dae93ffa4a0e2063e"
+    }
+   ]
+  },
+  {
+   "entity_slug": "au",
+   "entity_name": "Australia",
+   "country_code": "AU",
+   "slug": "australia",
+   "region": "Oceania",
+   "short": "",
+   "sources": [
+    {
+     "key": "au-asic-info225",
+     "url": "https://www.asic.gov.au/regulatory-resources/digital-transformation/digital-assets-financial-products-and-services",
+     "purpose": "ASIC INFO 225 Digital assets: financial products and services (AFS licence rules)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "27a8c5f894a8d07a0fc119b15e03562eba0d728a138a1b77e098c9d883818215"
+    },
+    {
+     "key": "au-asic-cfd-pio",
+     "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2020-releases/20-254mr-asic-product-intervention-order-strengthens-cfd-protections",
+     "purpose": "ASIC media release 20-254MR: CFD product intervention order for retail clients (in force 29 Mar 2021)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "08f0388ffdd57987d567ccbf100d92b3f84951de5b475955a7e3d196b3f14c0e"
+    },
+    {
+     "key": "au-asic-cfd-pio-2026",
+     "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-239mr-asic-moves-to-extend-and-strengthen-cfd-consumer-protections",
+     "purpose": "ASIC media release 26-239MR: proposal to extend the CFD order (feedback by 16 Nov 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "63a6c9b5086379765abf56a3e5644f16f828227730677e45ed9c4302a31904a9"
+    },
+    {
+     "key": "au-moneysmart-alert-list",
+     "url": "https://moneysmart.gov.au/check-and-report-scams/investor-alert-list",
+     "purpose": "ASIC Moneysmart Investor Alert List of unlicensed entities (updated 27 Oct 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "5a387123c03715aaeb458f4e843ea938cab9c3548839e6ac41dcc90df7228def"
+    },
+    {
+     "key": "au-asic-pro-registers",
+     "url": "https://www.asic.gov.au/online-services/search-asic-registers/professional-registers-search",
+     "purpose": "ASIC professional registers search (incl. AFS licensees)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "d620851e46e8ed649c2780df489a27f289408584790e501bf7b1f337bd41dea3"
+    }
+   ]
+  },
+  {
+   "entity_slug": "sg",
+   "entity_name": "Singapore",
+   "country_code": "SG",
+   "slug": "singapore",
+   "region": "South-East Asia",
+   "short": "",
+   "sources": [
+    {
+     "key": "sg-mas-block-2025",
+     "url": "https://www.mas.gov.sg/news/media-releases/2025/blocking-of-unregulated-overseas-online-trading-platforms",
+     "purpose": "SPF and MAS media release 6 Jun 2025: blocking of Octa and XM for unlicensed leveraged FX",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "b903aa24bf2553ff115b2318b04fe57ce87546c7febd0febde5e3e79dbc7e713"
+    },
+    {
+     "key": "sg-mas-dpt-explainer",
+     "url": "https://www.mas.gov.sg/-/media/MAS-Media-Library/who-we-are/mas-gallery/MAS-Gallery/Digital-Payment-Tokens.pdf",
+     "purpose": "MAS explainer: how digital payment token services are regulated",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 35aab395f9b2ce71…",
+     "checked_at": "2026-12-01",
+     "sha256": "4ecf7dd0af20a82ef9a78415890bed643ba647f7f6e5c8ff5b5c1f919b3a8c36"
+    },
+    {
+     "key": "sg-mas-fid",
+     "url": "https://eservices.mas.gov.sg/fid",
+     "purpose": "MAS Financial Institutions Directory",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "7a5eb71f2aca1458b59f257cd494af2dd1986b70a9621c1aaaa24e77336cd059"
+    },
+    {
+     "key": "sg-mas-ial",
+     "url": "https://www.mas.gov.sg/investor-alert-list",
+     "purpose": "MAS Investor Alert List",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "2480daa465b7de69062f972d0c0da8fde2f4868113565e48153206328e031689"
+    }
+   ]
+  },
+  {
+   "entity_slug": "vn",
+   "entity_name": "Vietnam",
+   "country_code": "VN",
+   "slug": "vietnam",
+   "region": "South-East Asia",
+   "short": "",
+   "sources": [
+    {
+     "key": "vn-ssc-crypto-dept",
+     "url": "https://ssc.gov.vn/webcenter/portal/ssc/pages_r/m/introduction/organizationstructure/cryptoassetmarketsupervisiondepartment",
+     "purpose": "SSC Crypto Asset Market Supervision Department: functions (Decision 979/QD-UBCK, 9 Dec 2025)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "4ee74dcc4b4c01bfa081a389be9209d747ce53240211f063d6318413354bffae"
+    },
+    {
+     "key": "vn-ssc-res05-2025",
+     "url": "https://ssc.gov.vn/webcenter/portal/ssc/pages_r/l/chitit?dDocName=APPSSCGOVVN1620158806",
+     "purpose": "SSC notice: Government Resolution 05/2025/NQ-CP piloting the crypto asset market (9 Sep 2025)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "e1aa2e1ef11477bc559277eb74d913150db5cc40620f2b6cbbf7e9fc1baebb52"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tr",
+   "entity_name": "Turkey",
+   "country_code": "TR",
+   "slug": "turkey",
+   "region": "Europe",
+   "short": "",
+   "sources": [
+    {
+     "key": "tr-spk-forex-2023",
+     "url": "https://spk.gov.tr/duyurular/basin-duyurulari/2023/izinsiz-kaldiracli-islemlere-iliskin-basin-duyurusu",
+     "purpose": "SPK 2023 press notice on unauthorised leveraged (forex) trading",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "b9d78dbe2c890cac3d136d30eb498310334d19896db83f446dfb6c4727645289"
+    },
+    {
+     "key": "tr-spk-crypto-2024",
+     "url": "https://spk.gov.tr/duyurular/basin-duyurulari/2024/kripto-varlik-hizmet-saglayicilara-iliskin-duyuru_02072024",
+     "purpose": "SPK notice 2 Jul 2024 on crypto asset service providers under Law 7518",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "85e70d393c0071a710cc3bbfbb04d25202a9fca64ae29329aad84dd4a3d5440d"
+    }
+   ]
+  },
+  {
+   "entity_slug": "br",
+   "entity_name": "Brazil",
+   "country_code": "BR",
+   "slug": "brazil",
+   "region": "Americas",
+   "short": "",
+   "sources": [
+    {
+     "key": "br-cvm-cfd-forex-alert",
+     "url": "https://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/alertas/alerta_cvm_forex_2024.pdf/@@display-file/file",
+     "purpose": "CVM investor alert on CFD and Forex (2024)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 b57c750bef3a6661…",
+     "checked_at": "2026-12-01",
+     "sha256": "5013a8697e4ef292e181366c2940518d17dba093da53de6089a239d3de1469b5"
+    },
+    {
+     "key": "br-bcb-vasp-2025",
+     "url": "https://www.bcb.gov.br/en/pressdetail/2639/nota",
+     "purpose": "BCB press release 17 Nov 2025 on VASP rules (Resolutions BCB 519, 520, 521)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "7c5410bbccfdce630bd44129485e6f03e9c0319257de79520504027a4361ad4c"
+    },
+    {
+     "key": "br-cvm-irregular-offers",
+     "url": "https://www.gov.br/cvm/pt-br/assuntos/protecao/alertas/ofertas-atuacoes-irregulares",
+     "purpose": "CVM page of alerts and stop orders on irregular offers",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "037a5c32d69838023c1a5f2c53f18a3e88ec79288fb12adcb16d9471ba21be15"
+    }
+   ]
+  },
+  {
+   "entity_slug": "eg",
+   "entity_name": "Egypt",
+   "country_code": "EG",
+   "slug": "egypt",
+   "region": "Africa",
+   "short": "",
+   "sources": [
+    {
+     "key": "eg-fra-unlicensed-2026",
+     "url": "https://fra.gov.eg/en/fra_news/%D8%A7%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D9%86%D8%B5%D8%A8-%D8%A8%D8%AF%D8%B9%D9%88%D9%89-%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%AE%D9%8A%D8%A7%D9%84%D9%8A%D8%A9/",
+     "purpose": "FRA news 8 May 2026 warning against unlicensed platforms; points to its Negative List",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1ee7180bfe7da3f28ff29aec5e92565ab46927e932cbd6d538440b66a6cce40c"
+    }
+   ]
+  },
+  {
+   "entity_slug": "gh",
+   "entity_name": "Ghana",
+   "country_code": "GH",
+   "slug": "ghana",
+   "region": "Africa",
+   "short": "",
+   "sources": [
+    {
+     "key": "gh-bog-fx-literacy-2022",
+     "url": "https://www.bog.gov.gh/wp-content/uploads/2022/06/BOG-Notice-BG-GOV-SEC-2022-07-Foreign-Exchange-Bureau-Daily-Graphic-Publication-reviewed-clean-1.pdf",
+     "purpose": "Bank of Ghana Notice BG/GOV/SEC/2022/07: financial literacy on forex bureaux, incl. online forex",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 b065e319d90217ec…",
+     "checked_at": "2026-12-01",
+     "sha256": "dbf1486e0acfb8fd073f96dd6e74a5ad8fd8424d10170a230e4eb369ffca1c9f"
+    },
+    {
+     "key": "gh-sec-platforms-2026",
+     "url": "https://sec.gov.gh/directive-to-market-operators-fintech-service-providers-and-persons-owning-and-or-operating-online-investment-and-trading-platforms/",
+     "purpose": "SEC Ghana Directive Dir/001/06/2026 (23 Jun 2026) on online investment and trading platforms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "b8a4ea8d4008a32ca2f192f764d1e780fdcfda439e56e3de655fe916f4dc919e"
+    },
+    {
+     "key": "gh-bog-vasp-faq-2026",
+     "url": "https://www.bog.gov.gh/wp-content/uploads/2026/03/VASP-Act-FAQs.pdf",
+     "purpose": "Bank of Ghana FAQ on the Virtual Asset Service Providers Act (Feb 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 eee4252e756ce672…",
+     "checked_at": "2026-12-01",
+     "sha256": "3e27f4256e769717dad11cd97908785d4f65ff961f81eba43376055483e5407e"
+    },
+    {
+     "key": "gh-sec-broker-dealers",
+     "url": "https://licensees.sec.gov.gh/licensees/BrokerDealer.php",
+     "purpose": "SEC Ghana list of licensed broker-dealers",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "ee8920cf9718361b6fe89f4385e8ef9ed1797e8ff40a0c194c1a91a66d62818c"
+    }
+   ]
+  },
+  {
+   "entity_slug": "th",
+   "entity_name": "Thailand",
+   "country_code": "TH",
+   "slug": "thailand",
+   "region": "South-East Asia",
+   "short": "",
+   "sources": [
+    {
+     "key": "th-sec-investor-alert",
+     "url": "https://market.sec.or.th/public/idisc/en/InvestorAlert",
+     "purpose": "SEC Thailand Investor Alert list of unlicensed businesses",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-11",
+     "checked_at": "2026-11-11",
+     "sha256": "19e70391bb969ee6f484d8f1ba50747abcb563ec69c8a51a19da33916ecfce80"
+    }
+   ]
+  },
+  {
+   "entity_slug": "ca",
+   "entity_name": "Canada",
+   "country_code": "CA",
+   "slug": "canada",
+   "region": "Americas",
+   "short": "",
+   "sources": [
+    {
+     "key": "ca-csa-nrs",
+     "url": "https://www.securities-administrators.ca/investor-tools/are-they-registered/",
+     "purpose": "CSA Are They Registered? page and National Registration Search",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-09",
+     "checked_at": "2026-11-09",
+     "sha256": "f46b966ffb48356499ae7fe784896c5ab2da48afa40ca6b3f2ea139ae429f0ab"
+    },
+    {
+     "key": "ca-osc-plus500-2025",
+     "url": "https://www.osc.ca/en/securities-law/orders-rulings-decisions/plus500ca-ltd",
+     "purpose": "OSC decision 19 Jun 2025 on a CIRO-member dealer offering CFDs and OTC forex",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1c3b5df3f333158956c00a5465e2523fe99d9f15eb0c82d6a3a8ae83ab275270"
+    },
+    {
+     "key": "ca-csa-forex-watch",
+     "url": "https://www.securities-administrators.ca/news/csa-issues-investor-watch-regarding-foreign-currency-exchange-forex-fx-trading/",
+     "purpose": "CSA investor watch on forex trading (29 Mar 2012)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-09",
+     "checked_at": "2026-11-09",
+     "sha256": "af9a94afd1d6caee9404dfc914cdbe07986e0552c23917ad9b7ae4cc6c9932eb"
+    },
+    {
+     "key": "ca-csa-crypto-2023",
+     "url": "https://www.securities-administrators.ca/news/canadian-securities-regulators-strengthen-oversight-enhance-expectations-of-crypto-asset-trading-platforms-operating-in-canada/",
+     "purpose": "CSA release 22 Feb 2023 on crypto trading platform pre-registration undertakings",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-09",
+     "checked_at": "2026-11-09",
+     "sha256": "e72c2aa1ed4998426607ac59bf19ca61d993efd151899ac745ae7765a3a0c764"
+    },
+    {
+     "key": "ca-csa-investor-alerts",
+     "url": "https://www.securities-administrators.ca/investor-alerts/",
+     "purpose": "CSA investor alerts list",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-09",
+     "checked_at": "2026-11-09",
+     "sha256": "b1c6c09edd642e86ad5bba364f546e66c012a1f442a949eb5b66277300bef682"
+    }
+   ]
+  },
+  {
+   "entity_slug": "jp",
+   "entity_name": "Japan",
+   "country_code": "JP",
+   "slug": "japan",
+   "region": "East Asia",
+   "short": "",
+   "sources": [
+    {
+     "key": "jp-fsa-fx",
+     "url": "https://www.fsa.go.jp/ordinary/iwagai/",
+     "purpose": "FSA page on retail FX margin trading (updated 21 Feb 2020)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "7b4d4fcfcaa6bc90c11614239b2a191e11bf571ef1ce2c64ba5082edb298043d"
+    },
+    {
+     "key": "jp-fsa-crypto-unregistered",
+     "url": "https://www.fsa.go.jp/ordinary/chuui/angoushisan_mutouroku.html",
+     "purpose": "FSA list of unregistered crypto exchange operators warned",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "a9ab7eeb0bbd9e8e26f3e50a6a93442e53a305c1d65f8277af40e991341d563b"
+    },
+    {
+     "key": "jp-fsa-licensed-list",
+     "url": "https://www.fsa.go.jp/menkyo/menkyo.html",
+     "purpose": "FSA lists of licensed and registered firms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "4d8a4ba9de5354db77a992776fccf9f147b71de4a06bb8fd904147d5f2ba9b02"
+    },
+    {
+     "key": "jp-fsa-unregistered",
+     "url": "https://www.fsa.go.jp/ordinary/chuui/mutouroku.html",
+     "purpose": "FSA list of unregistered financial instruments firms warned",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "72398a7b825635765a5029d1316224db3f2c58dc55c93cd6ff79d8ac106b46e6"
+    }
+   ]
+  },
+  {
+   "entity_slug": "de",
+   "entity_name": "Germany",
+   "country_code": "DE",
+   "slug": "germany",
+   "region": "Europe",
+   "short": "",
+   "sources": [
+    {
+     "key": "de-esma-mica-register",
+     "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
+     "purpose": "ESMA MiCA page with the interim MiCA register of authorised crypto-asset service providers (CASPs)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "6003af0436a1a0f4e7b7a8a8e0db92ed78a64ce7b3fb003bc1c4a7b0de827b82"
+    },
+    {
+     "key": "de-esma-cfd-2018",
+     "url": "https://www.esma.europa.eu/press-news/esma-news/esma-agrees-prohibit-binary-options-and-restrict-cfds-protect-retail-investors",
+     "purpose": "ESMA press release 27 Mar 2018 on the EU CFD restriction and leverage limits (30:1 for major currency pairs)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "2dad25f6b39ada28d7177200a8cdbcf38ff5111d69f06377640338175a164f50"
+    },
+    {
+     "key": "de-esma-casps-csv",
+     "url": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
+     "purpose": "ESMA interim MiCA register file: authorised crypto-asset service providers (CSV, updated weekly)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "eebc0260cf32955703db62840610683107763b67ba2bd24acd63d53d88c09bab"
+    },
+    {
+     "key": "de-bafin-unauthorised",
+     "url": "https://www.bafin.de/EN/die-bafin/ueber-die-bafin/aufgaben/bekaempfung-unerlaubte-geschaefte/bekaempfung-unerlaubte-geschaefte_node_en.html",
+     "purpose": "BaFin page on fighting unauthorised business (when a firm needs authorisation)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "6dec8aec9fc0e946e023f859a255cd66fe6db393b59f6f81ec4b6f34f9886278"
+    },
+    {
+     "key": "de-bafin-futures-pi",
+     "url": "https://bafin.de/SharedDocs/Veroeffentlichungen/EN/Aufsichtsrecht/Verfuegung/vf_20220930_Allgemeinverfuegung_Produktintervention_bezueglich_Futures_en.html",
+     "purpose": "BaFin General Administrative Act on futures (30 Sep 2022), which restates the 23 Jul 2019 CFD restriction",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "c023ad277ba07099110fa07fc5a9b3fc8621f389646e6f0d617de76bfb583e7d"
+    },
+    {
+     "key": "de-esma-opinion-cfd",
+     "url": "https://www.esma.europa.eu/sites/default/files/library/esma-35-43-1986-esma_opinion_under_article_432_mifir_de_cfd.pdf",
+     "purpose": "ESMA opinion of 30 Jul 2019 on BaFin's permanent CFD measures",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 af060059af358b66…",
+     "checked_at": "2026-12-01",
+     "sha256": "04f9f8126a937151f72e271f58957bc1aa6a4358ce3003581601e54ac52eaaf6"
+    },
+    {
+     "key": "de-bafin-register",
+     "url": "https://www.bafin.de/EN/die-bafin/publikationen-daten/datenbanken-uebersichten/unternehmenssuche/unternehmenssuche_node_en.html",
+     "purpose": "BaFin database of companies (authorised firms, EEA passport notifications)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "cf1060206b12c2ec43804d9fff17018163d6375fcb8b6e8f1c3f8c19ad04eb8c"
+    },
+    {
+     "key": "de-bafin-warnings",
+     "url": "https://www.bafin.de/EN/verbraucherinnen-verbraucher/news-warnungen/warnmeldungen/warnmeldungen_node_en.html",
+     "purpose": "BaFin warnings page (firms and websites without authorisation)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "4860d25d64399f44efce004e90a73de8d2de08d5555f4f1d97f1efd64594c894"
+    }
+   ]
+  },
+  {
+   "entity_slug": "fr",
+   "entity_name": "France",
+   "country_code": "FR",
+   "slug": "france",
+   "region": "Europe",
+   "short": "",
+   "sources": [
+    {
+     "key": "fr-esma-mica-register",
+     "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
+     "purpose": "ESMA MiCA page with the interim MiCA register of authorised crypto-asset service providers (CASPs)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "6003af0436a1a0f4e7b7a8a8e0db92ed78a64ce7b3fb003bc1c4a7b0de827b82"
+    },
+    {
+     "key": "fr-esma-firm-regulated",
+     "url": "https://www.esma.europa.eu/investor-corner/is-the-firm-regulated",
+     "purpose": "ESMA Investor Corner: Is the firm regulated? (EU authorisation rule and links to national registers)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "73236ea084d298d9365bc36c6ae90a0dd28405a1e9b04aaa7091e8911e50d78b"
+    },
+    {
+     "key": "fr-amf-cfd-decision",
+     "url": "https://www.amf-france.org/sites/institutionnel/files/contenu_simple/regles_professionnelles_approuvees/AMF%27s%20decision%20of%201%20August%202019%20restricting%20the%20marketing%2C%20distribution%20or%20sale%2C%20in%20France%20or%20from%20France%2C%20of%20contracts%20for%20differences%20to%20retail%20investors.pdf",
+     "purpose": "AMF decision of 1 Aug 2019 restricting CFDs to retail investors in or from France (English version)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 d6760119f27c1e7e…",
+     "checked_at": "2026-12-01",
+     "sha256": "7590bbad4307b3f904e450651f2f71e8655061d902edb1a8211554ecafb91b15"
+    },
+    {
+     "key": "fr-amf-mica",
+     "url": "https://www.amf-france.org/en/news-publications/depth/mica",
+     "purpose": "AMF in-depth page on MiCA (CASP authorisation, transition to 1 Jul 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "0006df6c6a506d44862e5f3cb05f0331f4491d4ebb558cd7014c9545d912dca5"
+    },
+    {
+     "key": "fr-amf-white-lists",
+     "url": "https://www.amf-france.org/en/warnings/white-lists",
+     "purpose": "AMF white lists (CASPs authorised in France)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "62c6919e0b2cdbfa1d3fab0ae36e1b595156a06f820a884684d34078226a7fad"
+    },
+    {
+     "key": "fr-amf-blacklists",
+     "url": "https://www.amf-france.org/en/warnings/blacklists",
+     "purpose": "AMF blacklists of unauthorised companies and websites (Forex, binary options, crypto-asset derivatives)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "57760277b8bf2fefb3028d179fab7622ee95048977dd11b919f6c2fa6a0b7859"
+    }
+   ]
+  },
+  {
+   "entity_slug": "it",
+   "entity_name": "Italy",
+   "country_code": "IT",
+   "slug": "italy",
+   "region": "Europe",
+   "short": "",
+   "sources": [
+    {
+     "key": "it-esma-mica-register",
+     "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
+     "purpose": "ESMA MiCA page with the interim MiCA register of authorised crypto-asset service providers (CASPs)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "6003af0436a1a0f4e7b7a8a8e0db92ed78a64ce7b3fb003bc1c4a7b0de827b82"
+    },
+    {
+     "key": "it-esma-firm-regulated",
+     "url": "https://www.esma.europa.eu/investor-corner/is-the-firm-regulated",
+     "purpose": "ESMA Investor Corner: Is the firm regulated? (EU authorisation rule and links to national registers)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "73236ea084d298d9365bc36c6ae90a0dd28405a1e9b04aaa7091e8911e50d78b"
+    },
+    {
+     "key": "it-esma-cfd-2018",
+     "url": "https://www.esma.europa.eu/press-news/esma-news/esma-agrees-prohibit-binary-options-and-restrict-cfds-protect-retail-investors",
+     "purpose": "ESMA press release 27 Mar 2018 on the EU CFD restriction and leverage limits (30:1 for major currency pairs)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "2dad25f6b39ada28d7177200a8cdbcf38ff5111d69f06377640338175a164f50"
+    },
+    {
+     "key": "it-esma-casps-csv",
+     "url": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
+     "purpose": "ESMA interim MiCA register file: authorised crypto-asset service providers (CSV, updated weekly)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "eebc0260cf32955703db62840610683107763b67ba2bd24acd63d53d88c09bab"
+    },
+    {
+     "key": "it-esma-opinion-cfd",
+     "url": "https://www.esma.europa.eu/sites/default/files/library/esma-35-43-1971-esma_opinion_under_article_423_mifir_it_cfd.pdf",
+     "purpose": "ESMA opinion of 13 Jun 2019 on CONSOB's permanent CFD measures",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 ef778984759b6958…",
+     "checked_at": "2026-12-01",
+     "sha256": "1898a9ac47aca2378a9c25744c0bcaf2cb2d2062e873525a84ee5a048dadafb7"
+    },
+    {
+     "key": "it-consob-blackouts",
+     "url": "https://www.consob.it/web/area-pubblica/oscuramenti",
+     "purpose": "CONSOB page on orders to black out unauthorised financial and crypto websites",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "f747bdd34674f3f379880d87b655a1ccf856fc31a6e716420a759e73067df588"
+    }
+   ]
+  },
+  {
+   "entity_slug": "es",
+   "entity_name": "Spain",
+   "country_code": "ES",
+   "slug": "spain",
+   "region": "Europe",
+   "short": "",
+   "sources": [
+    {
+     "key": "es-esma-mica-register",
+     "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
+     "purpose": "ESMA MiCA page with the interim MiCA register of authorised crypto-asset service providers (CASPs)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "6003af0436a1a0f4e7b7a8a8e0db92ed78a64ce7b3fb003bc1c4a7b0de827b82"
+    },
+    {
+     "key": "es-esma-firm-regulated",
+     "url": "https://www.esma.europa.eu/investor-corner/is-the-firm-regulated",
+     "purpose": "ESMA Investor Corner: Is the firm regulated? (EU authorisation rule and links to national registers)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "73236ea084d298d9365bc36c6ae90a0dd28405a1e9b04aaa7091e8911e50d78b"
+    },
+    {
+     "key": "es-cnmv-cfd-2023",
+     "url": "https://www.cnmv.es/docportal/aldia/Resolucion_CFD_en.pdf",
+     "purpose": "CNMV Resolution of 11 Jul 2023 on product intervention for CFDs and other leveraged products (English)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 1942b4b387ff75c5…",
+     "checked_at": "2026-12-01",
+     "sha256": "ac4f850aebb05ee9d75fd9340136ebac4a7b81642d9b71b6dc9f667f1d5bb354"
+    },
+    {
+     "key": "es-cnmv-mica",
+     "url": "https://www.cnmv.es/portal/MiCA/Regulacion-Criptoactivos?lang=en",
+     "purpose": "CNMV page on the MiCA regulation (CASP authorisation from 1 Jul 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "b3058bd537dc6ff6c520edd2882ed4095b5d7f4c2c6e1a8d6d9c514291075c06"
+    },
+    {
+     "key": "es-cnmv-casp-list",
+     "url": "https://www.cnmv.es/portal/Consultas/Proveedores-Servicios-Criptoactivos?lang=en",
+     "purpose": "CNMV list of crypto-asset service providers",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "4ddfeca3fab67427a20685d4c47a9fcb6eb502f376ac9383f4e602e0a98835fe"
+    },
+    {
+     "key": "es-cnmv-firms",
+     "url": "https://www.cnmv.es/portal/Menu/Registros-Oficiales-ESI?lang=en",
+     "purpose": "CNMV official registers of investment firms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "b839c378e185d7064315694fc4a62c256c18e3284574837c778484383e9cd986"
+    },
+    {
+     "key": "es-cnmv-warnings",
+     "url": "https://www.cnmv.es/portal/Advertencias",
+     "purpose": "CNMV warnings on unauthorised firms (boiler rooms) and foreign supervisors' warnings",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "7a5176186eb4a6e76d3f6f894b1db14ae4610b41723be1dbdf22fbb9ca80f350"
+    }
+   ]
+  },
+  {
+   "entity_slug": "nl",
+   "entity_name": "Netherlands",
+   "country_code": "NL",
+   "slug": "netherlands",
+   "region": "Europe",
+   "short": "the Netherlands",
+   "sources": [
+    {
+     "key": "nl-esma-mica-register",
+     "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
+     "purpose": "ESMA MiCA page with the interim MiCA register of authorised crypto-asset service providers (CASPs)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "6003af0436a1a0f4e7b7a8a8e0db92ed78a64ce7b3fb003bc1c4a7b0de827b82"
+    },
+    {
+     "key": "nl-esma-firm-regulated",
+     "url": "https://www.esma.europa.eu/investor-corner/is-the-firm-regulated",
+     "purpose": "ESMA Investor Corner: Is the firm regulated? (EU authorisation rule and links to national registers)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "73236ea084d298d9365bc36c6ae90a0dd28405a1e9b04aaa7091e8911e50d78b"
+    },
+    {
+     "key": "nl-afm-cfd-decree",
+     "url": "https://www.afm.nl/~/profmedia/files/onderwerpen/productinterventie/productinterventie-cfd_eng.pdf",
+     "purpose": "AFM decision of 18 Apr 2019 restricting CFDs to retail clients (English translation)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 12b59661a0388c93…",
+     "checked_at": "2026-12-01",
+     "sha256": "885047fde92439f87ff1a8c103f1d62552722680d3f9f80aa5ad665301f3cdd6"
+    },
+    {
+     "key": "nl-afm-crypto",
+     "url": "https://www.afm.nl/en/sector/cryptopartijen",
+     "purpose": "AFM page on supervision of crypto-asset service providers under MiCAR",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "679211af4f7d693d1cf22abb3789e5daa8a9835cfa556251d63c5ee99d837565"
+    },
+    {
+     "key": "nl-afm-licence-registers",
+     "url": "https://www.afm.nl/en/sector/registers/vergunningenregisters",
+     "purpose": "AFM licence registers",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "a434c0817f1f891973800b0e9bf79471fa6f34854c4aea059bb7a38bcf3eec01"
+    },
+    {
+     "key": "nl-afm-warnings",
+     "url": "https://www.afm.nl/nl-nl/consumenten/waarschuwingen",
+     "purpose": "AFM consumer warnings page and search (Dutch)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1c48de6f5f152aac5115c9e06a99b60f1992c4d12e3afe0124ac7ca5d3ff9b1d"
+    }
+   ]
+  },
+  {
+   "entity_slug": "pl",
+   "entity_name": "Poland",
+   "country_code": "PL",
+   "slug": "poland",
+   "region": "Europe",
+   "short": "",
+   "sources": [
+    {
+     "key": "pl-esma-mica-register",
+     "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
+     "purpose": "ESMA MiCA page with the interim MiCA register of authorised crypto-asset service providers (CASPs)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "6003af0436a1a0f4e7b7a8a8e0db92ed78a64ce7b3fb003bc1c4a7b0de827b82"
+    },
+    {
+     "key": "pl-knf-cfd-2019",
+     "url": "https://bip.knf.gov.pl/knf/en/komponenty/img/Communication_KNF_CFDs.pdf",
+     "purpose": "KNF Board communication of 1 Aug 2019 on additional requirements for offering CFDs to retail clients",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 fa58923275f149aa…",
+     "checked_at": "2026-12-01",
+     "sha256": "9abd3b45075fc1a693e98ffab33b40452dcac1bb3101071da098824c36729f61"
+    },
+    {
+     "key": "pl-knf-brokerage",
+     "url": "https://www.knf.gov.pl/en/MARKET/Licensing_and_registration/Capital_sector/Brokerage_service_providers",
+     "purpose": "KNF page on who may provide brokerage services in Poland",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "bd46b8774d7e446a2cd95da0d0d52a7f51ffe4bd18ba9843d0155e80f866294b"
+    },
+    {
+     "key": "pl-knf-register",
+     "url": "https://www.knf.gov.pl/en/MARKET/Licensing_and_registration/Capital_sector/Register",
+     "purpose": "KNF page on its public register of investment firms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "2a1c35398af9c940d9cbc4180745cba6f08b402eaaba1becee8bf534a9078000"
+    },
+    {
+     "key": "pl-knf-mica-statement",
+     "url": "https://nuk.knf.gov.pl/knf/en/komponenty/img/Statement_of_the_Polish_Financial_Supervision_Authority_97112.pdf",
+     "purpose": "UKNF statement on the lack of a designated MiCA competent authority in Poland",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 c888c206082475be…",
+     "checked_at": "2026-12-01",
+     "sha256": "c6536e484d7d252eaf1f9ac6d0991ce7aeb05ad160218b66e6d59d18f308f728"
+    },
+    {
+     "key": "pl-knf-warnings",
+     "url": "https://www.knf.gov.pl/en/CONSUMERS/Information_for_the_financial_market_consumers/Public_warnings",
+     "purpose": "KNF List of Public Warnings",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "73cdedef719903b02c0b540bc8c6bffb958c80ccf80e01c20204a9c801ed5255"
+    }
+   ]
+  },
+  {
+   "entity_slug": "cy",
+   "entity_name": "Cyprus",
+   "country_code": "CY",
+   "slug": "cyprus",
+   "region": "Europe",
+   "short": "",
+   "sources": [
+    {
+     "key": "cy-esma-mica-register",
+     "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
+     "purpose": "ESMA MiCA page with the interim MiCA register of authorised crypto-asset service providers (CASPs)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "6003af0436a1a0f4e7b7a8a8e0db92ed78a64ce7b3fb003bc1c4a7b0de827b82"
+    },
+    {
+     "key": "cy-esma-firm-regulated",
+     "url": "https://www.esma.europa.eu/investor-corner/is-the-firm-regulated",
+     "purpose": "ESMA Investor Corner: Is the firm regulated? (EU authorisation rule and links to national registers)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "73236ea084d298d9365bc36c6ae90a0dd28405a1e9b04aaa7091e8911e50d78b"
+    },
+    {
+     "key": "cy-esma-cfd-2018",
+     "url": "https://www.esma.europa.eu/press-news/esma-news/esma-agrees-prohibit-binary-options-and-restrict-cfds-protect-retail-investors",
+     "purpose": "ESMA press release 27 Mar 2018 on the EU CFD restriction and leverage limits (30:1 for major currency pairs)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "2dad25f6b39ada28d7177200a8cdbcf38ff5111d69f06377640338175a164f50"
+    },
+    {
+     "key": "cy-esma-casps-csv",
+     "url": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
+     "purpose": "ESMA interim MiCA register file: authorised crypto-asset service providers (CSV, updated weekly)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "eebc0260cf32955703db62840610683107763b67ba2bd24acd63d53d88c09bab"
+    },
+    {
+     "key": "cy-esma-opinion-cfd",
+     "url": "https://www.esma.europa.eu/sites/default/files/library/esma-35-43-1982-_esma_opinion_under_article_432_mifir_cy_cfd.pdf",
+     "purpose": "ESMA opinion of 27 Sep 2019 on CySEC's permanent CFD measures",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 76a8f9e9abfdcb88…",
+     "checked_at": "2026-12-01",
+     "sha256": "6398dbd69e9c4731afdc7779487bc611290844ee98f18334d3f957f0a306bdb9"
+    }
+   ]
+  }
+ ],
+ "fetcher": {
+  "user_agent": "TradingLookupBot/0.1 (honest UA, robots.txt respected, no bot-wall bypass)",
+  "network_note": "Fetched from the refresh runner; regulators', central banks' and governments' own pages only"
+ },
+ "counts": {
+  "claims": 188,
+  "measured": 187,
+  "unverified": 1,
+  "pages_ok": 133,
+  "pages_total": 133
+ }
+}

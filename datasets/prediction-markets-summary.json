@@ -1,0 +1,1327 @@
+{
+ "dataset": "prediction-markets",
+ "title": "US prediction markets: state access, fees, payments and markets",
+ "as_of": "2026-12-01",
+ "version": "0.1.0",
+ "entities": [
+  {
+   "entity_slug": "kalshi",
+   "entity_name": "Kalshi",
+   "homepage": "https://kalshi.com/",
+   "kind": "exchange",
+   "sources": [
+    {
+     "key": "kalshi-site",
+     "url": "https://kalshi.com/",
+     "purpose": "home page (market types)",
+     "outcome": "blocked",
+     "http_status": "429",
+     "note": "HTTP 429; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "kalshi-cftc",
+     "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizations/42993",
+     "purpose": "CFTC designated contract market record",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "bda044513660fbb811b9f3416026401cf7e867844b14cba67fd1c1496d911a37"
+    },
+    {
+     "key": "kalshi-cftc-dco",
+     "url": "https://www.cftc.gov/PressRoom/PressReleases/8957-24",
+     "purpose": "CFTC clearing house registration",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "c1015b947ec17fe76c3d121eea5d3cf8ce0e3ca97e595c9688ab2fc6958b2c3a"
+    },
+    {
+     "key": "kalshi-news-legal",
+     "url": "https://news.kalshi.com/p/game-on-kalshi-sports-trading-is-now-100-legal-in-all-50-states-2",
+     "purpose": "company post on legality (Jan 2025)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "bc3456c75cec76b8cff20e570579fdf0baeac5fcb188e98564af3928579b37c7"
+    },
+    {
+     "key": "kalshi-signup",
+     "url": "https://help.kalshi.com/en/articles/13823778-signing-up-as-an-individual",
+     "purpose": "eligibility and age",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "3b6d9ae4a69dae8285b433fe835a30b4ef6a4e5d8f7771abc9b3b4177f0471db"
+    },
+    {
+     "key": "kalshi-outside-us",
+     "url": "https://help.kalshi.com/en/articles/14026044-can-i-trade-on-kalshi-from-outside-the-united-states",
+     "purpose": "access from outside the US",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "3c24422134bbd7d7eb1119d36a480482ea05f5e85b3199abb28deb656c7c6330"
+    },
+    {
+     "key": "kalshi-what",
+     "url": "https://help.kalshi.com/en/articles/13823766-what-are-prediction-markets",
+     "purpose": "how it works",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "00986a3ca5381dc637e68d17fe996af5f1938e1e79b68b714b168f52b9387317"
+    },
+    {
+     "key": "kalshi-fees",
+     "url": "https://help.kalshi.com/en/articles/13823805-fees",
+     "purpose": "trading fees",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "a7059c15f9501280990df6f487adee81760e0eb49658145d39c784a6b742cf3c"
+    },
+    {
+     "key": "kalshi-transfers",
+     "url": "https://help.kalshi.com/en/articles/13823791-transfers-faq",
+     "purpose": "deposit and withdrawal methods and minimums",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "8a76c85a0c351a35b616ebabe4bd6d9833bdabf533e30b7d90691363ba70f9e1"
+    },
+    {
+     "key": "kalshi-card-dep",
+     "url": "https://help.kalshi.com/en/articles/13823795-card-deposits",
+     "purpose": "card deposit fee",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "421a230b47a43fb94d2f6716317ecee3f54dd3b4e0c5852dbb7e0589955ef3df"
+    },
+    {
+     "key": "kalshi-bank-dep",
+     "url": "https://help.kalshi.com/en/articles/13823798-bank-deposits",
+     "purpose": "bank deposit fee",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "46e0c07087d5bacd266cc00798873e76a1cce5df869d4c64572959390a0155f4"
+    },
+    {
+     "key": "kalshi-wire-dep",
+     "url": "https://help.kalshi.com/en/articles/13823800-how-to-deposit-funds-via-wire-transfer",
+     "purpose": "wire deposit fee",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "33c3aa61dd68ff37f1f7e65a506a4eec6aef2e3aaa101a002e0d81480d389192"
+    },
+    {
+     "key": "kalshi-bank-wd",
+     "url": "https://help.kalshi.com/en/articles/13823803-bank-withdrawals",
+     "purpose": "bank withdrawal fee",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "a4b3f2d8e0317cd5c77f2de500926b163f406f3bed37bf72c21fa54919f3f5f0"
+    },
+    {
+     "key": "kalshi-debit-wd",
+     "url": "https://help.kalshi.com/en/articles/13823802-debit-card-withdrawals",
+     "purpose": "debit card withdrawal fee",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "cc3ee66901cad3ed16f56fa85d2e64db64a22f99b315ee28ef2c1560a18b6299"
+    },
+    {
+     "key": "kalshi-crypto-wd",
+     "url": "https://help.kalshi.com/en/articles/13823804-crypto-withdrawals",
+     "purpose": "crypto withdrawal fee",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "37838a6619a4f1fb1123a3afa959388a3919554c95acd25c9b7e06ade4cc26a3"
+    },
+    {
+     "key": "kalshi-markets",
+     "url": "https://help.kalshi.com/en/collections/18616613-markets",
+     "purpose": "market types",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "b929b7420f26e775649820e30bc0912a9685a128684a603385ff7b1b8aba9f97"
+    },
+    {
+     "key": "kalshi-fee-schedule",
+     "url": "https://kalshi.com/docs/kalshi-fee-schedule.pdf",
+     "purpose": "full trading fee schedule (PDF; kalshi.com returned 429 to our checker on 15 Oct)",
+     "outcome": "blocked",
+     "http_status": "429",
+     "note": "HTTP 429; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "kalshi-where",
+     "url": "https://where.kalshi.com/",
+     "purpose": "where Kalshi is available (its own page, #551)",
+     "outcome": "robots",
+     "http_status": "0",
+     "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "kalshi-member-agreement",
+     "url": "https://kalshi.com/docs/kalshi-member-agreement.pdf",
+     "purpose": "Member Agreement (PDF): eligibility and restricted jurisdictions (#551)",
+     "outcome": "blocked",
+     "http_status": "429",
+     "note": "HTTP 429; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "polymarket-us",
+   "entity_name": "Polymarket US",
+   "homepage": "https://polymarket.us/",
+   "kind": "exchange",
+   "sources": [
+    {
+     "key": "pmus-cftc",
+     "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizations/49571",
+     "purpose": "CFTC designated contract market record",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "0d7a8f250067d6d4cb3e86bad11fe8bc2d41df3f9d01f886b368805d0353efdc"
+    },
+    {
+     "key": "pmus-site",
+     "url": "https://polymarket.us/",
+     "purpose": "home page (market types)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "c885691e96886aebeb2427a169282bcf07afc088d3bd654826065d209791e37e"
+    },
+    {
+     "key": "pmus-fees",
+     "url": "https://docs.polymarket.us/fees",
+     "purpose": "trading fees",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "622a3a9d514b18947337083e99aee11c740c14aeef9e8920489ea6e47640df2a"
+    },
+    {
+     "key": "pmus-faq",
+     "url": "https://docs.polymarket.us/faqs/general-faqs",
+     "purpose": "deposit methods and eligibility",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "133acdb209174df8a467d92dac4af6b8c37d3d03bc0d2ac1cb68dfb23bbe5817"
+    },
+    {
+     "key": "pmus-fund",
+     "url": "https://docs.polymarket.us/learn/get-started/fund-account",
+     "purpose": "funding methods and minimums",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "95d374ab8ed2843939efe3d674a828d5007b47d68fb2c85b3b73ba0a45a2e073"
+    },
+    {
+     "key": "pmus-withdraw",
+     "url": "https://docs.polymarket.us/learn/deposits/withdraw-funds/rules",
+     "purpose": "withdrawal rules",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "ab8341e2d9976a4843399eb91bebf2de0bc4fb285d73669efc7dda8ecfee747f"
+    },
+    {
+     "key": "pmus-limits",
+     "url": "https://docs.polymarket.us/learn/trading/access-and-limits/trading-limits",
+     "purpose": "position limits",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "ff065405938dddba25d3881f14d56f63db4b9a6ffe1e44027579fc455238d1e1"
+    },
+    {
+     "key": "pmus-restrictions",
+     "url": "https://docs.polymarket.us/learn/trading/access-and-limits/trading-restrictions",
+     "purpose": "who can trade",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1dcd81f92b00093cdcbb8343478deffb0758852a19385b2980a53203709bea3e"
+    },
+    {
+     "key": "pmus-rulebook",
+     "url": "https://www.cftc.gov/filings/orgrules/rules03202641475.pdf",
+     "purpose": "Polymarket US rulebook filed with the CFTC, 20 Mar 2026 (PDF): eligibility and age",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 88e6bebcddb061f3…",
+     "checked_at": "2026-12-01",
+     "sha256": "88b7dbec49505da33aa4ff812ae2470fde35118ee0748f961b351ba3de059107"
+    },
+    {
+     "key": "pmus-what",
+     "url": "https://docs.polymarket.us/getting-started/what-is-polymarket-us",
+     "purpose": "what Polymarket US is and who it serves (#551)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "f9b82a9fe47a4137784784a363f481393f69f0191ea2362fce0c1c523d78145e"
+    },
+    {
+     "key": "pmus-signup",
+     "url": "https://docs.polymarket.us/learn/get-started/signup",
+     "purpose": "account sign-up: eligibility (#551)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "5658c117d4de0ccb55635cfe5d0b226071a4581155715d9a1923f5910b6635db"
+    },
+    {
+     "key": "pmus-transparency",
+     "url": "https://polymarket.com/transparency",
+     "purpose": "Polymarket's transparency page: Polymarket US status for US users (#551)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "28c57426d966883349f2ab2d8eac21c73b95b6b83d14a0ec3f5353968faa71bb"
+    }
+   ]
+  },
+  {
+   "entity_slug": "robinhood",
+   "entity_name": "Robinhood prediction markets",
+   "homepage": "https://robinhood.com/us/en/prediction-markets/",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "rh-overview",
+     "url": "https://robinhood.com/us/en/support/articles/event-contracts-overview/",
+     "purpose": "eligibility and fees",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "fcb02fa3ac9bb6de32a778cd8cf724f7b827a8cb3e79c7394a38eff6ec9aaac0"
+    },
+    {
+     "key": "rh-restrictions",
+     "url": "https://robinhood.com/us/en/support/articles/event-contracts-restrictions/",
+     "purpose": "state restrictions",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "fc18185a0b109bf7855e499486eb51dc9cf56d6f92d4a59ac78dbc079a5ef0e5"
+    },
+    {
+     "key": "rh-funding",
+     "url": "https://robinhood.com/us/en/support/articles/event-contracts-buying-power/",
+     "purpose": "buying power and funding for event contracts",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "65843cd75d028c1f3378a18d2523a6777efcdb85d13b1e86508dcbbd95a71d99"
+    },
+    {
+     "key": "rh-settlement",
+     "url": "https://robinhood.com/us/en/support/articles/event-contracts-settlement/",
+     "purpose": "event contract settlement and withdrawal timing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "eda7d5115527aa71c316f0b4c66c9cf0a84fd16cc7d254e2fc30acfbe0a8c58c"
+    }
+   ]
+  },
+  {
+   "entity_slug": "crypto-com",
+   "entity_name": "Crypto.com prediction trading",
+   "homepage": "https://crypto.com/",
+   "kind": "exchange",
+   "sources": [
+    {
+     "key": "cdc-cftc",
+     "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizations/34536",
+     "purpose": "CFTC designated contract market record",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "7d655ea4443b79dc29a7d1272f3920f9a003e9a1cb28b8094db73ba6aa058c04"
+    },
+    {
+     "key": "cdc-prediction",
+     "url": "https://help.crypto.com/en/articles/11373970-prediction-trading",
+     "purpose": "fees and availability",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "5c8592e5661f69aecc5547fcf3812d6ba3f7ae9cc5bb2bc4563107972bf37b6a"
+    },
+    {
+     "key": "cdc-geo",
+     "url": "https://help.crypto.com/en/articles/5792178-crypto-com-app-geo-restrictions",
+     "purpose": "US state restrictions",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "864d59033a172fb8fd1795f9bcd40ba8e7a8bcd89e09c2cf185c321dd479f80f"
+    },
+    {
+     "key": "cdc-us-terms",
+     "url": "https://crypto.com/document/entity_us.pdf",
+     "purpose": "Crypto.com App US terms (PDF): age",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 f45c22665f8c5422…",
+     "checked_at": "2026-12-01",
+     "sha256": "6828aa91944786fd0c1fc452a36cabc1133aab8075573abc139cf2a132f46b68"
+    },
+    {
+     "key": "cdc-ach-wd",
+     "url": "https://help.crypto.com/en/articles/3857197-usd-withdrawals-via-ach",
+     "purpose": "USD withdrawals via ACH",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "d67815fa397de737644f7f88c831db0b5facb2ea1c60f0065e307a9a06d06263"
+    }
+   ]
+  },
+  {
+   "entity_slug": "novig",
+   "entity_name": "Novig",
+   "homepage": "https://novig.com/",
+   "kind": "exchange",
+   "sources": [
+    {
+     "key": "novig-cftc",
+     "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizations/59390",
+     "purpose": "CFTC designated contract market record",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "fcb978a4bf0b2148678867bc0570755b11bf6f24686cd9b4ab35046d2c40898d"
+    },
+    {
+     "key": "novig-rules",
+     "url": "https://support.novig.com/en/articles/9612523-market-rules",
+     "purpose": "company statement on status",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "d05238516c432bb68957168751b46e9f63185adfc41ffc8b2e7c67f3cba44477"
+    },
+    {
+     "key": "novig-eligibility",
+     "url": "https://support.novig.com/en/articles/16194031-eligibility-legality",
+     "purpose": "eligibility, age, excluded states, markets",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "55b803d72f27805f375f69569e4e78b0fde60ac9e3ec60077cb5fc1200f85aaf"
+    },
+    {
+     "key": "novig-fees",
+     "url": "https://docs.novig.com/fees",
+     "purpose": "trading fees (API docs)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "dc98dfa50352e49254883910325b78d2979787be9a5bd20eb195d3d5cf3d33a2"
+    },
+    {
+     "key": "novig-pricing",
+     "url": "https://support.novig.com/en/articles/15062817-standard-and-discount-pricing",
+     "purpose": "deposit methods and deposit fees",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "ed65caab4ca4f92d95c5fb2d9f43b9a1d4fa3144b4b4c602878b7dcc7dbe8b5a"
+    },
+    {
+     "key": "novig-withdraw",
+     "url": "https://support.novig.com/en/articles/16194062-withdrawing-funds",
+     "purpose": "withdrawal methods and minimum",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "4e7526f7282235af227daac5fdd133b9f2da484fa1450b7dac67cd422ebf5134"
+    }
+   ]
+  },
+  {
+   "entity_slug": "prophetx",
+   "entity_name": "ProphetX",
+   "homepage": "https://www.prophetx.co/",
+   "kind": "exchange",
+   "sources": [
+    {
+     "key": "prophetx-cftc",
+     "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizations/58754",
+     "purpose": "CFTC designated contract market record",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "621b26eb84eff1ca0109283d13655ad5f85f31d041a1f5fe39b3a18f83bcf25d"
+    },
+    {
+     "key": "prophetx-terms",
+     "url": "https://www.prophetx.co/t-c/terms",
+     "purpose": "eligibility and age",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "e4deb55feb568038a233a4a9b3af962562b34dad32d8cd7dba0b512aa02d4fc2"
+    },
+    {
+     "key": "prophetx-fees",
+     "url": "https://www.prophetx.co/lobby/t-c/trading-fees",
+     "purpose": "trading fees",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "f8ea6f4f14c8055fd7bb4ffdace31c99a5fc54b9445db46524b6f382ddeda2db"
+    },
+    {
+     "key": "prophetx-faq",
+     "url": "https://www.prophetx.co/lobby/old/faq",
+     "purpose": "FAQ (older page still on its site): states served (#551)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "db7a1145aaf5565363ebb7ce9b681c2a09159c7883a0a9f3f9e7fce40c5ba846"
+    },
+    {
+     "key": "prophetx-docs",
+     "url": "https://docs.prophetx.co/",
+     "purpose": "developer hub: regulatory status (#551)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "8be2801dbb1aadb255ed03792cb5bea3f84c25b2ce52e0e9bd921b12d8fc1719"
+    }
+   ]
+  },
+  {
+   "entity_slug": "fanduel-predicts",
+   "entity_name": "FanDuel Predicts",
+   "homepage": "https://www.fanduel.com/predicts",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "fanduel-risk",
+     "url": "https://www.fanduel.com/predicts-riskdisclosures",
+     "purpose": "regulatory status",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "85d6d99a92953e546390aa6365574b8ac1bdeee890772f9491b29be39147956c"
+    },
+    {
+     "key": "fanduel-faq",
+     "url": "https://www.fanduel.com/predicts/frequently-asked-questions",
+     "purpose": "eligibility and age",
+     "outcome": "http_error",
+     "http_status": "404",
+     "note": "HTTP 404; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "fanduel-payouts",
+     "url": "https://www.fanduel.com/predicts/how-do-payouts-work",
+     "purpose": "trading fee and payout timing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "fd93b9d900b6a2e8d0c97ecbac4d7b7ad2f5a2dd5070b0178145ba1f5a4e2f8e"
+    },
+    {
+     "key": "fanduel-launch",
+     "url": "https://www.fanduel.com/about/news/fanduel-and-cme-group-launch-fanduel-predicts-to-give-customers-the-power-to-trade-on-tomorrow-s-headlines",
+     "purpose": "launch announcement (market types)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "58525d37fc2b73391928221ea0d400c113ea27c0d8e5561045e8979dc26445fc"
+    },
+    {
+     "key": "fanduel-where",
+     "url": "https://support.fanduel.com/s/article/Where-can-I-use-FanDuel-Predicts",
+     "purpose": "support article: where FanDuel Predicts is available (JS-rendered, #551)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "915bc7720a427286e0f41109976ecd40e5b0a4ff4a9d3ac3a41d6c25f7bbd4d9"
+    },
+    {
+     "key": "fanduel-predicts",
+     "url": "https://www.fanduel.com/predicts",
+     "purpose": "FanDuel Predicts landing page: availability (#551)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "e2397d0996492c8af2d394e4802adcc9c720d9e7c3cb980f482e1e7be40b92cd"
+    },
+    {
+     "key": "fanduel-map",
+     "url": "https://www.fanduel.com/legal-sports-betting-us-map",
+     "purpose": "FanDuel state map: Predicts vs Sportsbook by state (#551)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "98c9c0c3893bba0a4ef4f4896cfd4d671c38d3c095f6b137ecaa5f2e569c0232"
+    }
+   ]
+  },
+  {
+   "entity_slug": "polymarket-intl",
+   "entity_name": "Polymarket (international)",
+   "homepage": "https://polymarket.com/",
+   "kind": "offshore",
+   "sources": [
+    {
+     "key": "pmi-tos",
+     "url": "https://polymarket.com/tos",
+     "purpose": "terms (US access)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "ddbf784be2183ba4bc969cd78366c4900eec56f59a0afeca3761c66c9d07819a"
+    },
+    {
+     "key": "pmi-geoblock",
+     "url": "https://docs.polymarket.com/api-reference/geoblock",
+     "purpose": "blocked countries",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "b7ef99a183e985d3e749f743c1731ab13ab0dc2069234a86a5eb0032ee3fdeaa"
+    },
+    {
+     "key": "pmi-fees",
+     "url": "https://help.polymarket.com/en/articles/13364478-trading-fees",
+     "purpose": "trading fees",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "4e22fe03c52ea163a1e27227512060f8eed133a0c3f033690819e03999f3ef9c"
+    }
+   ]
+  },
+  {
+   "entity_slug": "predictit",
+   "entity_name": "PredictIt",
+   "homepage": "https://www.predictit.org/",
+   "kind": "exchange",
+   "sources": [
+    {
+     "key": "predictit-help",
+     "url": "https://www.predictit.org/support/faq",
+     "purpose": "eligibility and fees (JS-only page)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "eb6c5dcdbf2236ac39d8cba21ad58b755d901759d0142d1ff935e5bd05ead317"
+    },
+    {
+     "key": "predictit-cftc-2520",
+     "url": "https://www.cftc.gov/csl/25-20/download",
+     "purpose": "CFTC staff letter 25-20 (no-action relief moved to PMRC)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 ade8cd911fa59b87…",
+     "checked_at": "2026-12-01",
+     "sha256": "7162ce7f4a74bc7423d76fa03fecec15c19d507608ee3114f341af9afd1b898b"
+    },
+    {
+     "key": "predictit-fees",
+     "url": "https://www.predictit.org/stories/detail/102/Product-Update--Deposits-and-Withdrawals-are-Free",
+     "purpose": "fees and payment methods (JS-rendered site)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "66de8f4c62ed53d8077d3cc88035aece0ab29771588b0633e112dd6098fe82f0"
+    },
+    {
+     "key": "predictit-signup",
+     "url": "https://www.predictit.org/index2?utm_code=electionbetting",
+     "purpose": "sign-up page: age (JS-rendered site; URL as indexed)",
+     "outcome": "blocked",
+     "http_status": "200",
+     "note": "bot wall / HTTP block; stopped, not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "predictit-learn",
+     "url": "https://www.predictit.org/learn",
+     "purpose": "learn page: who can trade (JS-rendered, #551)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "8abdffaecb33c020703dacd1548ac7df52911ac7985ec21019976c4e66e1bb95"
+    }
+   ]
+  },
+  {
+   "entity_slug": "draftkings-predictions",
+   "entity_name": "DraftKings Predictions",
+   "homepage": "https://predictions.draftkings.com/",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "dk-availability",
+     "url": "https://predictions.draftkings.com/en/how-to-trade-predictions-availability",
+     "purpose": "state availability",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "dk-terms",
+     "url": "https://www.draftkings.com/predictions-terms",
+     "purpose": "eligibility and fees",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "dk-lp",
+     "url": "https://lp.draftkings.com/",
+     "purpose": "landing page FAQ: age, markets, wallet",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "dk-nationwide",
+     "url": "https://dknetwork.draftkings.com/2026/06/17/draftkings-is-now-available-nationwide-in-the-usa-read-more-inside/",
+     "purpose": "DraftKings Network post: Predictions availability by state (#551)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "c1ecbbcd6ab09ff00b28a0d7b367d1ca03b91bd15786ef1f4d95ecd212874da4"
+    },
+    {
+     "key": "dk-railbird",
+     "url": "https://www.draftkings.com/draftkings-acquires-railbird-to-advance-future-growth-in-prediction-markets",
+     "purpose": "DraftKings: acquisition of Railbird Exchange (#551)",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "underdog",
+   "entity_name": "Underdog prediction markets",
+   "homepage": "https://underdogsports.com/",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "underdog-states",
+     "url": "https://help.underdogsports.com/en/articles/14127517-eligible-states-for-prediction-picks",
+     "purpose": "eligible states for prediction picks",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "e1216edebfcbd7163cf3b9d56285da84afe87d04422541e9ce22da4a6e225a66"
+    },
+    {
+     "key": "underdog-overview",
+     "url": "https://help.underdogsports.com/en/articles/14127552-prediction-picks-overview",
+     "purpose": "deposit methods and sports for prediction picks",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "ef6e7d909a4e775f945b970bb4362a5183a07328780180778aa0f2ee18680f01"
+    },
+    {
+     "key": "underdog-what",
+     "url": "https://help.underdogsports.com/en/articles/14127507-what-are-prediction-picks",
+     "purpose": "how prediction picks work and fees",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "50ae6f1e588d92d386eb5540061ee2daa30c25acfe15721d99924b7719a5bbdf"
+    },
+    {
+     "key": "underdog-rules",
+     "url": "https://help.underdogsports.com/en/articles/14127516-prediction-picks-rules",
+     "purpose": "exchanges used",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "f1797d9ffcbc998fd03a11c2e639a289704062f8c591a8f07485e0edbfb9bb7c"
+    }
+   ]
+  },
+  {
+   "entity_slug": "forecastex",
+   "entity_name": "ForecastEx",
+   "homepage": "https://forecastex.com/",
+   "kind": "exchange",
+   "sources": [
+    {
+     "key": "fx-cftc",
+     "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizations/48213",
+     "purpose": "CFTC designated contract market record",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "847fb68e7581fa05e2112e4da946286a083ba04bb924b4b421e0e610d82decbb"
+    },
+    {
+     "key": "fx-site",
+     "url": "https://forecastex.com/",
+     "purpose": "home page (how contracts work)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "84109f1fe495c8c04bf016995c88fa6487be632a5ae0d2d7ba73efb49fa9cffe"
+    },
+    {
+     "key": "fx-ibkr",
+     "url": "https://www.interactivebrokers.com/predictionmarkets/en/home.php",
+     "purpose": "Interactive Brokers ForecastTrader page (who can trade)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "c4d6096249fbe247860088d297231180858731960b1fd47a088746c215938f6f"
+    }
+   ]
+  },
+  {
+   "entity_slug": "webull",
+   "entity_name": "Webull prediction markets",
+   "homepage": "https://www.webull.com/prediction-markets",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "wb-pm",
+     "url": "https://www.webull.com/prediction-markets",
+     "purpose": "prediction markets page (broker and contracts)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "4f131c8ccaa14cef502002ae2a62eee58fb07d04038b8b941a9206c279e815ff"
+    }
+   ]
+  },
+  {
+   "entity_slug": "fanatics-markets",
+   "entity_name": "Fanatics Markets",
+   "homepage": "https://fanaticsmarkets.com/",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "fan-site",
+     "url": "https://fanaticsmarkets.com/",
+     "purpose": "home page (broker and exchange)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "0f83273fc362899176e05f75b39155c3e080fd3366a15858ac0c658405885193"
+    },
+    {
+     "key": "fan-availability",
+     "url": "https://fanaticsmarkets.com/legal/availability",
+     "purpose": "availability page (states)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "60328e61f79763f55f28569dc761e9ee5795f6b3176dce7476d65c6a88381d65"
+    },
+    {
+     "key": "fan-fees",
+     "url": "https://fanaticsmarkets.com/legal/fcm-fee-disclosure",
+     "purpose": "FCM fee disclosure",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "d084123c7d670bd4d7802add8682b1a9da756d2d73e6f793636ff87320be9882"
+    }
+   ]
+  },
+  {
+   "entity_slug": "stx",
+   "entity_name": "STX",
+   "homepage": "https://stxapp.io/",
+   "kind": "upcoming",
+   "sources": [
+    {
+     "key": "stx-cftc",
+     "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizations/58807",
+     "purpose": "CFTC designated contract market record",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "20bcc1ae2d26de294e0eddc5c6007719e8fab72dc438156110f98fa6089d026f"
+    },
+    {
+     "key": "stx-site",
+     "url": "https://stxapp.io/",
+     "purpose": "home page (US launch status)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "c4a1351e21e469ec23915f597ce3c06bf5e26d003c88a1933230bbb689df8d0d"
+    },
+    {
+     "key": "stx-pr",
+     "url": "https://www.prnewswire.com/news-releases/cftc-approves-stx-as-a-regulated-exchange-and-clearinghouse-for-prediction-market-builders-302929923.html",
+     "purpose": "company press release on CFTC approval (5 Nov 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1a2cd99c056239fea7a75f046563e5c092bac2b6004c853a861c40c76d61f863"
+    }
+   ]
+  }
+ ],
+ "fetcher": {
+  "user_agent": "TradingLookupBot/0.1 (honest UA, robots.txt respected, no bot-wall bypass)",
+  "network_note": "Fetched from a UK home network; platforms' own pages, US regulators' and courts' pages only"
+ },
+ "counts": {
+  "claims": 209,
+  "measured": 184,
+  "unverified": 25,
+  "pages_ok": 117,
+  "pages_total": 131
+ },
+ "platforms": [
+  {
+   "slug": "kalshi",
+   "name": "Kalshi",
+   "basis": "all_states_statement",
+   "counts_50_dc": {
+    "available": 51,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "polymarket-us",
+   "name": "Polymarket US",
+   "basis": "all_states_statement",
+   "counts_50_dc": {
+    "available": 51,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "robinhood",
+   "name": "Robinhood prediction markets",
+   "basis": "no_statement",
+   "counts_50_dc": {
+    "available": 0,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 51
+   }
+  },
+  {
+   "slug": "crypto-com",
+   "name": "Crypto.com prediction trading",
+   "basis": "exclusion_list",
+   "counts_50_dc": {
+    "available": 50,
+    "not_available": 1,
+    "limited": 0,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "novig",
+   "name": "Novig",
+   "basis": "no_statement",
+   "counts_50_dc": {
+    "available": 0,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 51
+   }
+  },
+  {
+   "slug": "prophetx",
+   "name": "ProphetX",
+   "basis": "no_statement",
+   "counts_50_dc": {
+    "available": 0,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 51
+   }
+  },
+  {
+   "slug": "fanduel-predicts",
+   "name": "FanDuel Predicts",
+   "basis": "all_states_statement",
+   "counts_50_dc": {
+    "available": 26,
+    "not_available": 0,
+    "limited": 25,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "predictit",
+   "name": "PredictIt",
+   "basis": "no_statement",
+   "counts_50_dc": {
+    "available": 0,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 51
+   }
+  },
+  {
+   "slug": "draftkings-predictions",
+   "name": "DraftKings Predictions",
+   "basis": "inclusion_list",
+   "counts_50_dc": {
+    "available": 49,
+    "not_available": 2,
+    "limited": 0,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "underdog",
+   "name": "Underdog prediction markets",
+   "basis": "no_statement",
+   "counts_50_dc": {
+    "available": 0,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 51
+   }
+  },
+  {
+   "slug": "forecastex",
+   "name": "ForecastEx",
+   "basis": "no_statement",
+   "counts_50_dc": {
+    "available": 0,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 51
+   }
+  },
+  {
+   "slug": "webull",
+   "name": "Webull prediction markets",
+   "basis": "no_statement",
+   "counts_50_dc": {
+    "available": 0,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 51
+   }
+  },
+  {
+   "slug": "fanatics-markets",
+   "name": "Fanatics Markets",
+   "basis": "no_statement",
+   "counts_50_dc": {
+    "available": 0,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 51
+   }
+  }
+ ],
+ "states": {
+  "AL": "Alabama",
+  "AK": "Alaska",
+  "AZ": "Arizona",
+  "AR": "Arkansas",
+  "CA": "California",
+  "CO": "Colorado",
+  "CT": "Connecticut",
+  "DE": "Delaware",
+  "DC": "District of Columbia",
+  "FL": "Florida",
+  "GA": "Georgia",
+  "HI": "Hawaii",
+  "ID": "Idaho",
+  "IL": "Illinois",
+  "IN": "Indiana",
+  "IA": "Iowa",
+  "KS": "Kansas",
+  "KY": "Kentucky",
+  "LA": "Louisiana",
+  "ME": "Maine",
+  "MD": "Maryland",
+  "MA": "Massachusetts",
+  "MI": "Michigan",
+  "MN": "Minnesota",
+  "MS": "Mississippi",
+  "MO": "Missouri",
+  "MT": "Montana",
+  "NE": "Nebraska",
+  "NV": "Nevada",
+  "NH": "New Hampshire",
+  "NJ": "New Jersey",
+  "NM": "New Mexico",
+  "NY": "New York",
+  "NC": "North Carolina",
+  "ND": "North Dakota",
+  "OH": "Ohio",
+  "OK": "Oklahoma",
+  "OR": "Oregon",
+  "PA": "Pennsylvania",
+  "RI": "Rhode Island",
+  "SC": "South Carolina",
+  "SD": "South Dakota",
+  "TN": "Tennessee",
+  "TX": "Texas",
+  "UT": "Utah",
+  "VT": "Vermont",
+  "VA": "Virginia",
+  "WA": "Washington",
+  "WV": "West Virginia",
+  "WI": "Wisconsin",
+  "WY": "Wyoming",
+  "PR": "Puerto Rico",
+  "VI": "U.S. Virgin Islands",
+  "GU": "Guam",
+  "AS": "American Samoa",
+  "MP": "Northern Mariana Islands"
+ },
+ "states_50_dc": [
+  "AL",
+  "AK",
+  "AZ",
+  "AR",
+  "CA",
+  "CO",
+  "CT",
+  "DE",
+  "DC",
+  "FL",
+  "GA",
+  "HI",
+  "ID",
+  "IL",
+  "IN",
+  "IA",
+  "KS",
+  "KY",
+  "LA",
+  "ME",
+  "MD",
+  "MA",
+  "MI",
+  "MN",
+  "MS",
+  "MO",
+  "MT",
+  "NE",
+  "NV",
+  "NH",
+  "NJ",
+  "NM",
+  "NY",
+  "NC",
+  "ND",
+  "OH",
+  "OK",
+  "OR",
+  "PA",
+  "RI",
+  "SC",
+  "SD",
+  "TN",
+  "TX",
+  "UT",
+  "VT",
+  "VA",
+  "WA",
+  "WV",
+  "WI",
+  "WY"
+ ],
+ "state_actions": {
+  "AZ": [
+   "c134"
+  ],
+  "CT": [
+   "c058",
+   "c059"
+  ],
+  "IL": [
+   "c060"
+  ],
+  "KY": [
+   "c158"
+  ],
+  "MD": [
+   "c079"
+  ],
+  "MA": [
+   "c074"
+  ],
+  "MI": [
+   "c081"
+  ],
+  "MN": [
+   "c160"
+  ],
+  "MO": [
+   "c062"
+  ],
+  "NV": [
+   "c051",
+   "c052",
+   "c053",
+   "c054"
+  ],
+  "NJ": [
+   "c072"
+  ],
+  "NY": [
+   "c056",
+   "c057"
+  ],
+  "OH": [
+   "c061",
+   "c080"
+  ],
+  "RI": [
+   "c073"
+  ],
+  "TN": [
+   "c061"
+  ],
+  "UT": [
+   "c162"
+  ],
+  "WA": [
+   "c055"
+  ],
+  "WI": [
+   "c078"
+  ]
+ },
+ "ladder": {
+  "cells_50_dc": 663,
+  "by_rung": {
+   "own": 251,
+   "regulator": 157,
+   "judged": 102,
+   "none": 153
+  },
+  "by_verdict": {
+   "Yes": 467,
+   "Limited": 30,
+   "No": 13,
+   "Not known": 153
+  },
+  "by_evidence": {
+   "measured": 256,
+   "judged": 254,
+   "none": 153
+  }
+ }
+}

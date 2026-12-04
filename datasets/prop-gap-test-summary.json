@@ -1,0 +1,572 @@
+{
+ "dataset": "prop-gap-test",
+ "title": "Prop firm gap test: largest single stock position a one-day jump can take",
+ "as_of": "2026-11-11",
+ "account_size_usd": 100000,
+ "moves_pct": [
+  10,
+  20,
+  30
+ ],
+ "plans": 30,
+ "firms": 18,
+ "median_budget_pct": 3,
+ "median_largest_position_usd": {
+  "10": 30000,
+  "20": 15000,
+  "30": 10000
+ },
+ "budget_pct_range": [
+  0.5,
+  5
+ ],
+ "holds_overnight": {
+  "yes": 11,
+  "with limits": 5,
+  "no": 4,
+  "not stated": 10
+ },
+ "hook": {
+  "what": "Nvidia (NVDA) shares rose more than 30% in one session after Jensen Huang was reinstated as CEO",
+  "date": "2026-11-23",
+  "source_url": "https://www.cnn.com/2026/11/23/business/live-news/jensen-huang-reinstated-as-ceo-of-nvidia"
+ },
+ "method": "largest position = loss budget / move; budget = daily loss limit on a fresh $100K account (lower of daily and max loss), or max loss when the plan has no daily limit; leverage, spreads and slippage ignored",
+ "left_out": [
+  {
+   "firm_slug": "fundednext",
+   "plan": "Stellar 2-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "fundingpips",
+   "plan": "2-Step Flex 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "fundingpips",
+   "plan": "2-Step Standard 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "alpha-capital-group",
+   "plan": "Alpha One 10% 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "alpha-capital-group",
+   "plan": "Alpha Pro 6% 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "e8-markets",
+   "plan": "$100K Challenge 100K",
+   "why": "no stated daily or max loss"
+  },
+  {
+   "firm_slug": "maven-trading",
+   "plan": "Standard 2-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "funderpro",
+   "plan": "Classic 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "funding-traders",
+   "plan": "1-Step Pro 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "funding-traders",
+   "plan": "2-Step Pro10 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "blue-guardian",
+   "plan": "2 Step Standard 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "blue-guardian",
+   "plan": "Buy Now Pay Later 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "blue-guardian",
+   "plan": "Instant Standard 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "brightfunded",
+   "plan": "2-Step Bright 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "brightfunded",
+   "plan": "2-Step Classic 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "goat-funded-trader",
+   "plan": "1-Step 100K",
+   "why": "daily loss not stated"
+  },
+  {
+   "firm_slug": "goat-funded-trader",
+   "plan": "Pay Later 100K",
+   "why": "daily loss not stated"
+  },
+  {
+   "firm_slug": "aquafunded",
+   "plan": "2-Step Standard 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "aquafunded",
+   "plan": "Pay After Pass 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "audacity-capital",
+   "plan": "Ability Challenge (2 steps) 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "blueberry-funded",
+   "plan": "Classic 1-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "city-traders-imperium",
+   "plan": "1-Step Challenge 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "city-traders-imperium",
+   "plan": "2-Step Challenge 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "fintokei",
+   "plan": "ProTrader 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "ftuk",
+   "plan": "Flex Challenge 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "funded-trading-plus",
+   "plan": "1-Step Express 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "funded-trading-plus",
+   "plan": "Activation Account 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "hola-prime",
+   "plan": "1-Step Prime 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "hola-prime",
+   "plan": "2-Step Pro 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "instant-funding",
+   "plan": "One-Phase Pro 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "lux-trading-firm",
+   "plan": "1-Step Evaluation 100K",
+   "why": "daily loss not stated"
+  },
+  {
+   "firm_slug": "pipfarm",
+   "plan": "Classic 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "pipfarm",
+   "plan": "Consistency 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "pipfarm",
+   "plan": "Endurance 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "papaya-funding",
+   "plan": "Papaya Signature 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "for-traders",
+   "plan": "Classic 2-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "for-traders",
+   "plan": "Fast 1-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "finotive-funding",
+   "plan": "2-Step Challenge 100K",
+   "why": "stocks not on this plan"
+  },
+  {
+   "firm_slug": "finotive-funding",
+   "plan": "2-Step Solo 100K",
+   "why": "stocks not on this plan"
+  },
+  {
+   "firm_slug": "fundedhive",
+   "plan": "Pay After You Pass 1-Step Bee 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "atlas-funded",
+   "plan": "1-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "atlas-funded",
+   "plan": "2-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "atlas-funded",
+   "plan": "Instant 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "legionfunding",
+   "plan": "1-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "legionfunding",
+   "plan": "2-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "bem-funding",
+   "plan": "BEM Classic 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "bem-funding",
+   "plan": "BEM One 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "falcon-funded",
+   "plan": "Knockout 1-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "falcon-funded",
+   "plan": "Regular 2-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "fundingrock",
+   "plan": "1-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "fundingrock",
+   "plan": "2-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "fundingrock",
+   "plan": "Instant 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "leveraged",
+   "plan": "ONE 1-Step 100K",
+   "why": "no stated daily or max loss"
+  },
+  {
+   "firm_slug": "atmos-funded",
+   "plan": "2-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "elites-funding",
+   "plan": "Standard 2-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "fx2-funding",
+   "plan": "2-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "icfunded",
+   "plan": "2-Step Professional 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "funded7",
+   "plan": "Two Phase 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "everfunded",
+   "plan": "2-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "funded-trader-network",
+   "plan": "One Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "funded-trader-network",
+   "plan": "Two Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "wall-street-funded",
+   "plan": "Classic 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "tx3-funding",
+   "plan": "Instant Standard 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "tx3-funding",
+   "plan": "Pro Challenge 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "top-one-trader",
+   "plan": "2-Step Pro V2 100K",
+   "why": "stocks not on this plan"
+  },
+  {
+   "firm_slug": "the-trading-pit",
+   "plan": "Prime 1-Phase 100K",
+   "why": "no stated daily or max loss"
+  },
+  {
+   "firm_slug": "sway-funded",
+   "plan": "Rapid Challenge 100K",
+   "why": "no stated daily or max loss"
+  },
+  {
+   "firm_slug": "neom-funded",
+   "plan": "NEO DUO 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "neom-funded",
+   "plan": "NEO NOVA 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "pipstone-capital",
+   "plan": "2-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "onefunded",
+   "plan": "2-Step 100K (help-centre example)",
+   "why": "daily loss not stated"
+  },
+  {
+   "firm_slug": "sabiotrade",
+   "plan": "Advanced 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "the-concept-trading",
+   "plan": "XTREME GOAT 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "wegetfunded",
+   "plan": "1 Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "tentrade",
+   "plan": "TenEdge Legend 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "nys-markets",
+   "plan": "2 Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "nys-markets",
+   "plan": "One Rule 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "next-level-funded",
+   "plan": "1 Step",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "next-level-funded",
+   "plan": "2 Step",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "next-level-funded",
+   "plan": "Instant Flex",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "sure-leverage-funding",
+   "plan": "Instant Funding Zero 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "eightcap-challenges",
+   "plan": "One Phase",
+   "why": "stocks not on this plan"
+  },
+  {
+   "firm_slug": "eightcap-challenges",
+   "plan": "Two Phase",
+   "why": "stocks not on this plan"
+  },
+  {
+   "firm_slug": "tradeify-fx",
+   "plan": "Classic (2-Step)",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "tradeify-fx",
+   "plan": "Daily (1-Step)",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "tradeify-fx",
+   "plan": "Direct (Instant Funding)",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "pipcy",
+   "plan": "Pipcy Classic",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "pipcy",
+   "plan": "Pips Mastery X2",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "fundyourfx",
+   "plan": "1-Step Classic",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "fundyourfx",
+   "plan": "2-Step Classic",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "fundyourfx",
+   "plan": "Instant Funding Classic",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "fundyourfx",
+   "plan": "Pay After Pass",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "fundedfirm",
+   "plan": "1-Step",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "fundedfirm",
+   "plan": "2-Step",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "fundedfirm",
+   "plan": "Instant",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "funded-academy",
+   "plan": "2 Step Standard",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "tigerfunded",
+   "plan": "Instant Elite 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "funded-trader-markets",
+   "plan": "1-Step Nitro 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "funded-trader-markets",
+   "plan": "2-Step Plus 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "funded-trader-markets",
+   "plan": "Instant Plus 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "funded-trader-markets",
+   "plan": "Instant Pro 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "funded-trader-markets",
+   "plan": "Instant Standard 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "dpfunded",
+   "plan": "1-Stage Master 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "vanquish-trader",
+   "plan": "Advanced Options 100K",
+   "why": "options only"
+  },
+  {
+   "firm_slug": "vanquish-trader",
+   "plan": "Basic Options 100K",
+   "why": "options only"
+  },
+  {
+   "firm_slug": "vanquish-trader",
+   "plan": "Rapid Elite 100K",
+   "why": "options only"
+  },
+  {
+   "firm_slug": "vanquish-trader",
+   "plan": "Rapid Express 100K",
+   "why": "options only"
+  }
+ ]
+}

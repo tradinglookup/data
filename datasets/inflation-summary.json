@@ -1,0 +1,78 @@
+{
+ "method_version": "0.1",
+ "built": "2026-12-01T16:38Z",
+ "cpi": {
+  "month": "2026-09",
+  "yoy_pct": 3.72,
+  "year_ago_pct": 3.02,
+  "peak_since_2000": {
+   "month": "2022-06",
+   "yoy_pct": 8.98
+  },
+  "months_in_a_row_above_2pct": 66,
+  "months_without_figure_in_run": [
+   "2025-10"
+  ],
+  "coverage_start": "1948-01",
+  "index_month": "2026-10",
+  "gaps": [
+   {
+    "month": "2025-10",
+    "missing": "index and 12-month change",
+    "reason": "No CPI figure for October 2025: BLS couldn't collect October 2025 CPI survey data during the federal government shutdown (the lapse in appropriations from 1 October to 12 November 2025), so it published no October 2025 index.",
+    "source": "https://www.bls.gov/cpi/additional-resources/2025-federal-government-shutdown-impact-cpi-faq.htm",
+    "checked": "2026-11-02"
+   },
+   {
+    "month": "2026-10",
+    "missing": "12-month change",
+    "reason": "No 12-month CPI figure for October 2026: it needs the October 2025 index, which doesn't exist. BLS says it won't publish 12-month changes for October 2026 where the October 2025 index isn't available. The October 2026 index itself is still published.",
+    "source": "https://www.bls.gov/cpi/additional-resources/2025-federal-government-shutdown-impact-cpi-faq.htm",
+    "checked": "2026-11-02"
+   }
+  ]
+ },
+ "core_cpi": {
+  "month": "2026-09",
+  "yoy_pct": 2.57
+ },
+ "pce": {
+  "month": "2026-10",
+  "yoy_pct": 3.84
+ },
+ "core_pce": {
+  "month": "2026-10",
+  "yoy_pct": 3.26
+ },
+ "real_10y": {
+  "date": "2026-11-27",
+  "value": 2.79,
+  "coverage_start": "2003-01-02",
+  "last_negative": "2022-04-28",
+  "min": {
+   "date": "2021-08-03",
+   "value": -1.19
+  },
+  "max": {
+   "date": "2008-11-21",
+   "value": 3.15
+  }
+ },
+ "nominal_10y": {
+  "date": "2026-11-27",
+  "value": 4.94
+ },
+ "breakeven_10y": {
+  "date": "2026-11-27",
+  "value": 2.15
+ },
+ "sources": {
+  "CPIAUCSL": "U.S. Bureau of Labor Statistics, CPI for All Urban Consumers: All Items [CPIAUCSL], seasonally adjusted, via FRED (public domain)",
+  "CPILFESL": "U.S. Bureau of Labor Statistics, CPI less food and energy [CPILFESL], via FRED (public domain)",
+  "PCEPI": "U.S. Bureau of Economic Analysis, PCE price index [PCEPI], via FRED (public domain)",
+  "PCEPILFE": "U.S. Bureau of Economic Analysis, PCE excluding food and energy [PCEPILFE], via FRED (public domain)",
+  "DFII10": "Board of Governors of the Federal Reserve System, 10-year TIPS constant-maturity yield [DFII10], via FRED (public domain)",
+  "DGS10": "Board of Governors of the Federal Reserve System, 10-year Treasury constant-maturity yield [DGS10], via FRED (public domain)"
+ },
+ "derived": "Year-on-year changes and the breakeven (DGS10 minus DFII10) computed by TradingLookup."
+}

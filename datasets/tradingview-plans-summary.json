@@ -1,0 +1,38 @@
+{
+ "dataset": "tradingview-plans",
+ "title": "TradingView plans: prices and limits from TradingView's own pricing page",
+ "as_of": "2026-10-25",
+ "version": "0.1.0",
+ "entities": [
+  {
+   "entity_slug": "tradingview",
+   "entity_name": "TradingView",
+   "homepage": "https://www.tradingview.com/",
+   "affiliate_programme": "No affiliate link on this page (plain links to TradingView)",
+   "affiliate_source": "TradingLookup (25 Oct 2026)",
+   "sources": [
+    {
+     "key": "tradingview-pricing",
+     "url": "https://www.tradingview.com/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-25",
+     "sha256": "b43e787cf7147393f69fcfe911b0745964b4a3861f17c153e3c9d3e8b2b48d2f"
+    }
+   ]
+  }
+ ],
+ "fetcher": {
+  "user_agent": "TradingLookupBot/0.1 (honest UA, robots.txt respected, no bot-wall bypass)",
+  "network_note": "Fetched from a UK home network; TradingView showed GBP prices to it"
+ },
+ "counts": {
+  "claims": 48,
+  "measured": 48,
+  "unverified": 0,
+  "pages_ok": 1,
+  "pages_total": 1
+ }
+}

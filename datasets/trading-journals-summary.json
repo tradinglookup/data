@@ -1,0 +1,369 @@
+{
+ "dataset": "trading-journals",
+ "title": "Trading journal software",
+ "as_of": "2026-12-01",
+ "version": "0.1.0",
+ "entities": [
+  {
+   "entity_slug": "deltalytix",
+   "entity_name": "Deltalytix",
+   "homepage": "https://www.deltalytix.app/en",
+   "affiliate_programme": "No programme found",
+   "affiliate_source": "vendor site (13 Oct 2026)",
+   "sources": [
+    {
+     "key": "deltalytix-pricing",
+     "url": "https://www.deltalytix.app/en/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "6fa9dc06a7a695268e5a28d3972910bc831be4ed12253a641edb69609ee768d1"
+    },
+    {
+     "key": "deltalytix-home",
+     "url": "https://www.deltalytix.app/en",
+     "purpose": "integrations",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "3bc734a5d10c58f5a555961f700e771b211a9e5431ee0b32a400a2b07494b883"
+    }
+   ]
+  },
+  {
+   "entity_slug": "edgewonk",
+   "entity_name": "Edgewonk",
+   "homepage": "https://edgewonk.com/",
+   "affiliate_programme": "Affiliate programme found (cash); we have not joined",
+   "affiliate_source": "edgewonk.com/affiliate (13 Oct 2026)",
+   "sources": [
+    {
+     "key": "edgewonk-pricing",
+     "url": "https://edgewonk.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "735f74affe1e73002b0a7647a01762485273a7c1ced64cd776216687bc03c180"
+    },
+    {
+     "key": "edgewonk-integrations",
+     "url": "https://edgewonk.com/import",
+     "purpose": "integrations",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "ee7abce14000c33d78d7e23583f1b86c7cd3c5fa73e14b782b22ffc0a34cc6da"
+    },
+    {
+     "key": "edgewonk-affiliate",
+     "url": "https://edgewonk.com/affiliate",
+     "purpose": "affiliate",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "7a57077732c2ab7864d1d0e9b331de87b587817ac5bd73cc6482f9832d361e15"
+    }
+   ]
+  },
+  {
+   "entity_slug": "kinfo",
+   "entity_name": "Kinfo",
+   "homepage": "https://kinfo.com/",
+   "affiliate_programme": "No programme found",
+   "affiliate_source": "vendor site (13 Oct 2026)",
+   "sources": [
+    {
+     "key": "kinfo-pricing",
+     "url": "https://kinfo.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "0aa492ffe8917d1e7b8e174bef599a6903eacae6154e61c29ae220f7728aae79"
+    },
+    {
+     "key": "kinfo-integrations",
+     "url": "https://kinfo.com/brokers",
+     "purpose": "integrations",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "4ad6528b637695963dab0021e6b1ead5ab9ec8f250fca44e6e8bdcf93a9d8de8"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tanto",
+   "entity_name": "Tanto",
+   "homepage": "https://tradetanto.com/",
+   "affiliate_programme": "Affiliate portal found (terms behind a login); we have not joined",
+   "affiliate_source": "tanto.affonso.io (13 Oct 2026)",
+   "sources": [
+    {
+     "key": "tanto-pricing",
+     "url": "https://tradetanto.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "575524cb3778c88c8e496ebfe6a0ab53996a7915afcd2c7c7b7a51c2388fcb68"
+    },
+    {
+     "key": "tanto-integrations",
+     "url": "https://tradetanto.com/integrations",
+     "purpose": "integrations",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "f69f838eb05070fb8ddff1cbe2066f617aa107622c3e24ebaded2b4a8da848e4"
+    }
+   ]
+  },
+  {
+   "entity_slug": "trademetria",
+   "entity_name": "Trademetria",
+   "homepage": "https://trademetria.com/",
+   "affiliate_programme": "Affiliate programme found (cash); we have not joined",
+   "affiliate_source": "trademetria.com/affiliates (13 Oct 2026)",
+   "sources": [
+    {
+     "key": "trademetria-pricing",
+     "url": "https://trademetria.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "3ca955a54df0f0dd497e0344e7dafa34a91f96647032faf9bf804d650174a3d3"
+    },
+    {
+     "key": "trademetria-integrations",
+     "url": "https://trademetria.com/integrations/",
+     "purpose": "integrations",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "245491b0dc374da17868580bc3d703aa5b6d4749a9a1fe027577deb7ee0fb0d4"
+    },
+    {
+     "key": "trademetria-affiliate",
+     "url": "https://trademetria.com/affiliates",
+     "purpose": "affiliate",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "acab0a980c9437709a79b0ccfb320952e89df1e9958b32501ec61b6566ba38e9"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tradenote",
+   "entity_name": "TradeNote",
+   "homepage": "https://tradenote.co/",
+   "affiliate_programme": "No programme found (open source)",
+   "affiliate_source": "vendor site (13 Oct 2026)",
+   "sources": [
+    {
+     "key": "tradenote-home",
+     "url": "https://tradenote.co/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "9f98251520dd6bf3da21926efa94338b0b0825f622ba5c185ecde3b9216fe6ac"
+    },
+    {
+     "key": "tradenote-integrations",
+     "url": "https://tradenote.co/brokers.html",
+     "purpose": "integrations",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "08d59bab4f87f2517d9a90832734112b29df89ba7e9124b3cf791ef85b2b13d2"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tradersync",
+   "entity_name": "TraderSync",
+   "homepage": "https://tradersync.com/",
+   "affiliate_programme": "Affiliate programme found (cash); we have not joined",
+   "affiliate_source": "tradersync.com/affiliate-program (13 Oct 2026; page blocks our bot)",
+   "sources": [
+    {
+     "key": "tradersync-pricing",
+     "url": "https://tradersync.com/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "5126d5d499df6e7baee151486ed7ee3ac723a607b02e69ea360fd609f72a37d2"
+    },
+    {
+     "key": "tradersync-integrations",
+     "url": "https://tradersync.com/supported-broker/",
+     "purpose": "integrations",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1654f79ceef021a3fb0e2ac357eb4451c7b132bab9283accaa91031def8cc992"
+    },
+    {
+     "key": "tradersync-affiliate",
+     "url": "https://tradersync.com/affiliate-program/",
+     "purpose": "affiliate",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "0167d5050233875a5fe87e6dcedb3d974fca67306228e5c58d03a3f9cd50b915"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tradervue",
+   "entity_name": "Tradervue",
+   "homepage": "https://www.tradervue.com/",
+   "affiliate_programme": "Affiliate programme found (cash); we have not joined",
+   "affiliate_source": "tradervue.com/site/affiliate-program (13 Oct 2026)",
+   "sources": [
+    {
+     "key": "tradervue-pricing",
+     "url": "https://www.tradervue.com/site/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "d297a23a0ab0305b999a2068498ae92d3c626c5034aa9a8ebfff310cc388bdc6"
+    },
+    {
+     "key": "tradervue-integrations",
+     "url": "https://www.tradervue.com/help/brokers",
+     "purpose": "integrations",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "227e1cf8de50ee698840f41552350efd1c03a3619c857228092bc654abd59a65"
+    },
+    {
+     "key": "tradervue-affiliate",
+     "url": "https://www.tradervue.com/site/affiliate-program/",
+     "purpose": "affiliate",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "063942828fab64d43934efb944fcb717e5717f420f5b19a1d2c331f4dfa534de"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tradesviz",
+   "entity_name": "TradesViz",
+   "homepage": "https://www.tradesviz.com/",
+   "affiliate_programme": "Referral credit only (no cash programme found)",
+   "affiliate_source": "tradesviz.com/blog/referrals (13 Oct 2026)",
+   "sources": [
+    {
+     "key": "tradesviz-pricing",
+     "url": "https://www.tradesviz.com/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "9b26f3d88a49aa6758d292c0d06966c2f8331be0985f92e3708e486f7c8a726d"
+    },
+    {
+     "key": "tradesviz-integrations",
+     "url": "https://www.tradesviz.com/brokers-list/",
+     "purpose": "integrations",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "576d66e2d82a1f580d1ab74105d4d8fde89821384d352860d8fb979254adfda5"
+    },
+    {
+     "key": "tradesviz-affiliate",
+     "url": "https://www.tradesviz.com/blog/referrals/",
+     "purpose": "affiliate",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "3216da578cdf2db546456b10c5551cc3247302b398161e54ce1c6d128ec98932"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tradezella",
+   "entity_name": "TradeZella",
+   "homepage": "https://www.tradezella.com/",
+   "affiliate_programme": "Affiliate programme found (cash); we have not joined",
+   "affiliate_source": "tradezella.com/partners (13 Oct 2026)",
+   "sources": [
+    {
+     "key": "tradezella-pricing",
+     "url": "https://www.tradezella.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "3d32d673db65fe87a81a07675c8efc988125c2c90e9bcf0fbb6d35680bef5b01"
+    },
+    {
+     "key": "tradezella-integrations",
+     "url": "https://www.tradezella.com/brokersupport",
+     "purpose": "integrations",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "ebc79896a8a8c8229e8651ea13038034757c85364f3d0e41d2d19b2e8d7758be"
+    },
+    {
+     "key": "tradezella-affiliate",
+     "url": "https://www.tradezella.com/partners",
+     "purpose": "affiliate",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "cb1450ff7c511d790505354ad709e4d41c55dbd06e06f51a66c0f07fb0bef599"
+    }
+   ]
+  }
+ ],
+ "fetcher": {
+  "user_agent": "TradingLookupBot/0.1 (honest UA, robots.txt respected, no bot-wall bypass)",
+  "network_note": "Fetched from a cloud network outside the UK; vendors showed USD prices to it"
+ },
+ "counts": {
+  "claims": 97,
+  "measured": 77,
+  "unverified": 20,
+  "pages_ok": 26,
+  "pages_total": 26
+ }
+}

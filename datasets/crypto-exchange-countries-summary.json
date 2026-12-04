@@ -1,0 +1,104 @@
+{
+  "title": "Crypto exchange country lists",
+  "as_of": "2026-10-22",
+  "release_status": "provisional",
+  "method": "Each exchange's own country page, cut verbatim between fixed start and end markers (scripts/exchange_countries_lists.csv). Nothing typed in by hand. Blocked pages are recorded, never routed around.",
+  "exchanges": 61,
+  "countries": 243,
+  "rows": 14823,
+  "status_counts": {
+    "blocked": 243,
+    "no_list_published": 2671,
+    "not_excluded": 250,
+    "not_on_list": 3668,
+    "not_on_partial_list": 2998,
+    "not_read": 486,
+    "restricted": 3695,
+    "restricted_part": 70,
+    "served": 742
+  },
+  "list_kinds": {
+    "allow": [
+      "Bitpanda",
+      "CoinJar",
+      "Gemini",
+      "Luno",
+      "Revolut",
+      "Skrill (crypto)",
+      "Strike"
+    ],
+    "allow_partial": [
+      "Banxa",
+      "Blockchain.com",
+      "Coinbase",
+      "Transak"
+    ],
+    "blocked": [
+      "AscendEX"
+    ],
+    "deny": [
+      "BitMart",
+      "CEX.IO",
+      "Coinmama",
+      "Crypto.com",
+      "HTX (formerly Huobi)",
+      "Hotcoin",
+      "Kraken",
+      "LBank",
+      "MoonPay",
+      "Phemex",
+      "Pionex",
+      "Poloniex",
+      "PrimeXBT",
+      "Ramp",
+      "Toobit",
+      "Uphold",
+      "WhiteBIT",
+      "Wirex",
+      "eToro"
+    ],
+    "failed": [
+      "Solidi"
+    ],
+    "none": [
+      "Archax",
+      "Binance",
+      "Coinpass (OANDA)",
+      "ICONOMI",
+      "IG (crypto)",
+      "Nexo",
+      "PayPal (crypto)",
+      "Robinhood",
+      "Ziglu"
+    ],
+    "not_found": [
+      "Bitstamp"
+    ],
+    "notice": [
+      "Bitfinex",
+      "XT.COM"
+    ],
+    "only": [
+      "Cash App (bitcoin)",
+      "Coinme",
+      "Fidelity Crypto",
+      "Interactive Brokers UK (crypto)",
+      "River",
+      "Webull (crypto via Webull Pay)"
+    ],
+    "partial": [
+      "BTCC",
+      "BTSE",
+      "BingX",
+      "Bitget",
+      "Bitunix",
+      "Bybit",
+      "Gate",
+      "KuCoin",
+      "MEXC",
+      "OKX",
+      "Ourbit"
+    ]
+  },
+  "evidence_folder": "data/raw/evidence-archive/exchange-countries/2026-10-22/"
+}

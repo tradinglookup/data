@@ -1,0 +1,385 @@
+{
+  "dataset": "Prop Firm Rule Stress Test",
+  "as_of": "2026-11-11",
+  "runs_per_plan": 10000,
+  "account_size_usd": 100000,
+  "seed": 20261013,
+  "trader": {
+    "winRate": 40,
+    "avgWinR": 1.5,
+    "risk": 500,
+    "tradesPerDay": 3
+  },
+  "plans": 66,
+  "firms": 45,
+  "median_pass_pct": 31.9,
+  "pass_pct_range": [
+    12.2,
+    45.9
+  ],
+  "groups": {
+    "static": {
+      "plans": 55,
+      "median_pass_pct": 33.6
+    },
+    "trailing": {
+      "plans": 11,
+      "median_pass_pct": 23.4
+    },
+    "one_phase": {
+      "plans": 24,
+      "median_pass_pct": 35.1
+    },
+    "two_phase": {
+      "plans": 41,
+      "median_pass_pct": 31.9
+    },
+    "three_phase": {
+      "plans": 1,
+      "median_pass_pct": 12.2
+    }
+  },
+  "risks": [
+    500,
+    1000,
+    2000
+  ],
+  "median_pass_pct_by_risk": {
+    "500": 31.9,
+    "1000": 31.8,
+    "2000": 17.6
+  },
+  "median_failed_on_daily_loss_pct_by_risk": {
+    "500": 0,
+    "1000": 0,
+    "2000": 80.3
+  },
+  "grid": {
+    "targets_pct": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "max_losses_pct": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "note": "One phase, no daily limit. Rule of thumb for a static drawdown with no edge: max loss / (max loss + target)."
+  },
+  "left_out": [
+    {
+      "firm_slug": "fundednext",
+      "plan": "Stellar 2-Step 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "the5ers",
+      "plan": "1-Step 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "the5ers",
+      "plan": "2-Step Classic 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "the5ers",
+      "plan": "2-Step New 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "e8-markets",
+      "plan": "$100K Challenge 100K",
+      "why": "no stated target"
+    },
+    {
+      "firm_slug": "e8-markets",
+      "plan": "E8 One 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "maven-trading",
+      "plan": "Standard 2-Step 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "funding-traders",
+      "plan": "1-Step Pro 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "blue-guardian",
+      "plan": "Buy Now Pay Later 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "blue-guardian",
+      "plan": "Instant Standard 100K",
+      "why": "no stated target"
+    },
+    {
+      "firm_slug": "goat-funded-trader",
+      "plan": "Pay Later 100K",
+      "why": "no stated target"
+    },
+    {
+      "firm_slug": "aquafunded",
+      "plan": "2-Step Standard 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "aquafunded",
+      "plan": "Pay After Pass 100K",
+      "why": "no stated max loss"
+    },
+    {
+      "firm_slug": "fintokei",
+      "plan": "ProTrader 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "ftuk",
+      "plan": "Flex Challenge 100K",
+      "why": "no stated target"
+    },
+    {
+      "firm_slug": "funded-trading-plus",
+      "plan": "Activation Account 100K",
+      "why": "no stated max loss"
+    },
+    {
+      "firm_slug": "hola-prime",
+      "plan": "2-Step Pro 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "instant-funding",
+      "plan": "One-Phase Pro 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "lux-trading-firm",
+      "plan": "1-Step Evaluation 100K",
+      "why": "no stated target"
+    },
+    {
+      "firm_slug": "pipfarm",
+      "plan": "Classic 100K",
+      "why": "targets do not match the stated steps"
+    },
+    {
+      "firm_slug": "pipfarm",
+      "plan": "Consistency 100K",
+      "why": "targets do not match the stated steps"
+    },
+    {
+      "firm_slug": "pipfarm",
+      "plan": "Endurance 100K",
+      "why": "targets do not match the stated steps"
+    },
+    {
+      "firm_slug": "papaya-funding",
+      "plan": "Papaya Signature 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "finotive-funding",
+      "plan": "2-Step Challenge 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "finotive-funding",
+      "plan": "2-Step Solo 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "fundedhive",
+      "plan": "Pay After You Pass 1-Step Bee 100K",
+      "why": "no stated target"
+    },
+    {
+      "firm_slug": "atlas-funded",
+      "plan": "Instant 100K",
+      "why": "instant funding: no challenge"
+    },
+    {
+      "firm_slug": "fundingrock",
+      "plan": "1-Step 100K",
+      "why": "no stated max loss"
+    },
+    {
+      "firm_slug": "fundingrock",
+      "plan": "Instant 100K",
+      "why": "no stated target"
+    },
+    {
+      "firm_slug": "leveraged",
+      "plan": "ONE 1-Step 100K",
+      "why": "no stated target"
+    },
+    {
+      "firm_slug": "funded-trader-network",
+      "plan": "One Step 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "tx3-funding",
+      "plan": "Instant Standard 100K",
+      "why": "instant funding: no challenge"
+    },
+    {
+      "firm_slug": "tx3-funding",
+      "plan": "Pro Challenge 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "the-trading-pit",
+      "plan": "Prime 1-Phase 100K",
+      "why": "no stated target"
+    },
+    {
+      "firm_slug": "sway-funded",
+      "plan": "Rapid Challenge 100K",
+      "why": "no stated max loss"
+    },
+    {
+      "firm_slug": "neom-funded",
+      "plan": "NEO DUO 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "neom-funded",
+      "plan": "NEO NOVA 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "pipstone-capital",
+      "plan": "2-Step 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "onefunded",
+      "plan": "2-Step 100K (help-centre example)",
+      "why": "no stated target"
+    },
+    {
+      "firm_slug": "wemastertrade",
+      "plan": "51010 100K",
+      "why": "instant funding: no challenge"
+    },
+    {
+      "firm_slug": "sabiotrade",
+      "plan": "Advanced 100K",
+      "why": "no stated target"
+    },
+    {
+      "firm_slug": "propxp",
+      "plan": "2-Step 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "nys-markets",
+      "plan": "2 Step 100K",
+      "why": "no stated target"
+    },
+    {
+      "firm_slug": "nys-markets",
+      "plan": "One Rule 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "next-level-funded",
+      "plan": "Instant Flex",
+      "why": "instant funding: no challenge"
+    },
+    {
+      "firm_slug": "sure-leverage-funding",
+      "plan": "Instant Funding Zero 100K",
+      "why": "instant funding: no challenge"
+    },
+    {
+      "firm_slug": "tradeify-fx",
+      "plan": "Daily (1-Step)",
+      "why": "no stated max loss"
+    },
+    {
+      "firm_slug": "tradeify-fx",
+      "plan": "Direct (Instant Funding)",
+      "why": "instant funding: no challenge"
+    },
+    {
+      "firm_slug": "pipcy",
+      "plan": "Pipcy Classic",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "pipcy",
+      "plan": "Pips Mastery X2",
+      "why": "no stated target"
+    },
+    {
+      "firm_slug": "fundyourfx",
+      "plan": "Instant Funding Classic",
+      "why": "instant funding: no challenge"
+    },
+    {
+      "firm_slug": "sharkfunded",
+      "plan": "Lite 2-Step",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "texaris",
+      "plan": "Instant Funding",
+      "why": "instant funding: no challenge"
+    },
+    {
+      "firm_slug": "fundedfirm",
+      "plan": "Instant",
+      "why": "instant funding: no challenge"
+    },
+    {
+      "firm_slug": "tigerfunded",
+      "plan": "Instant Elite 100K",
+      "why": "instant funding: no challenge"
+    },
+    {
+      "firm_slug": "funded-trader-markets",
+      "plan": "2-Step Plus 100K",
+      "why": "no stated drawdown type"
+    },
+    {
+      "firm_slug": "funded-trader-markets",
+      "plan": "Instant Plus 100K",
+      "why": "instant funding: no challenge"
+    },
+    {
+      "firm_slug": "funded-trader-markets",
+      "plan": "Instant Pro 100K",
+      "why": "instant funding: no challenge"
+    },
+    {
+      "firm_slug": "funded-trader-markets",
+      "plan": "Instant Standard 100K",
+      "why": "instant funding: no challenge"
+    },
+    {
+      "firm_slug": "dpfunded",
+      "plan": "1-Stage Master 100K",
+      "why": "no stated drawdown type"
+    }
+  ],
+  "method": "Same simulated trader, same random draws, every plan; each phase a fresh account; a daily-loss breach fails the challenge; trailing drawdowns modelled end of day; no time limit (250-day cap). Rules measured, results judged."
+}

@@ -1,0 +1,60 @@
+{
+  "dataset": "Prop Firm Terms Tracker",
+  "as_of": "2026-11-22",
+  "firms": 131,
+  "pages_read": 207,
+  "clauses": [
+    {
+      "clause": "payout_denial",
+      "label": "Payouts can be denied or profits voided",
+      "firms_found": 55
+    },
+    {
+      "clause": "refunds",
+      "label": "Refunds",
+      "firms_found": 115
+    },
+    {
+      "clause": "inactivity",
+      "label": "Inactivity",
+      "firms_found": 39
+    },
+    {
+      "clause": "kyc",
+      "label": "Identity checks (KYC)",
+      "firms_found": 77
+    },
+    {
+      "clause": "vpn_ip",
+      "label": "VPN, VPS and IP address",
+      "firms_found": 39
+    },
+    {
+      "clause": "account_termination",
+      "label": "Account closure or termination",
+      "firms_found": 103
+    },
+    {
+      "clause": "prohibited_strategies",
+      "label": "Prohibited trading practices",
+      "firms_found": 82
+    },
+    {
+      "clause": "rule_changes",
+      "label": "The firm can change its terms",
+      "firms_found": 72
+    },
+    {
+      "clause": "governing_law",
+      "label": "Governing law",
+      "firms_found": 76
+    },
+    {
+      "clause": "arbitration",
+      "label": "Disputes go to arbitration",
+      "firms_found": 61
+    }
+  ],
+  "changed_since_previous_read": 39,
+  "method": "Newest saved copy of each firm's own terms pages; first sentence matching each clause pattern, quoted verbatim. not_found = the pages we read did not match, never 'the firm has no such rule'."
+}

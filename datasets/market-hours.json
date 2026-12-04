@@ -1,0 +1,2510 @@
+{
+ "as_of": "2026-12-01",
+ "exchanges": [
+  {
+   "slug": "nyse",
+   "name": "New York Stock Exchange",
+   "short": "NYSE",
+   "country": "US",
+   "tz": "America/New_York",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [
+    {
+     "name": "Core trading session",
+     "open": "09:30",
+     "claims": [
+      "c001",
+      "c002"
+     ],
+     "close": "16:00"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-01-01",
+     "name": "New Year's Day",
+     "claim": "c138"
+    },
+    {
+     "date": "2026-01-19",
+     "name": "Martin Luther King, Jr. Day",
+     "claim": "c139"
+    },
+    {
+     "date": "2026-02-16",
+     "name": "Washington's Birthday",
+     "claim": "c140"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "claim": "c141"
+    },
+    {
+     "date": "2026-05-25",
+     "name": "Memorial Day",
+     "claim": "c142"
+    },
+    {
+     "date": "2026-06-19",
+     "name": "Juneteenth National Independence Day",
+     "claim": "c143"
+    },
+    {
+     "date": "2026-07-03",
+     "name": "Independence Day (observed)",
+     "claim": "c144"
+    },
+    {
+     "date": "2026-09-07",
+     "name": "Labor Day",
+     "claim": "c145"
+    },
+    {
+     "date": "2026-11-26",
+     "name": "Thanksgiving Day",
+     "claim": "c003"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "claim": "c004"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "claim": "c005"
+    },
+    {
+     "date": "2027-01-18",
+     "name": "Martin Luther King, Jr. Day",
+     "claim": "c006"
+    },
+    {
+     "date": "2027-02-15",
+     "name": "Washington's Birthday",
+     "claim": "c007"
+    },
+    {
+     "date": "2027-03-26",
+     "name": "Good Friday",
+     "claim": "c008"
+    },
+    {
+     "date": "2027-05-31",
+     "name": "Memorial Day",
+     "claim": "c009"
+    },
+    {
+     "date": "2027-06-18",
+     "name": "Juneteenth National Independence Day (observed)",
+     "claim": "c010"
+    },
+    {
+     "date": "2027-07-05",
+     "name": "Independence Day (observed)",
+     "claim": "c011"
+    },
+    {
+     "date": "2027-09-06",
+     "name": "Labor Day",
+     "claim": "c012"
+    },
+    {
+     "date": "2027-11-25",
+     "name": "Thanksgiving Day",
+     "claim": "c013"
+    },
+    {
+     "date": "2027-12-24",
+     "name": "Christmas Day (observed)",
+     "claim": "c014"
+    },
+    {
+     "date": "2028-01-17",
+     "name": "Martin Luther King, Jr. Day",
+     "claim": "c148"
+    },
+    {
+     "date": "2028-02-21",
+     "name": "Washington's Birthday",
+     "claim": "c149"
+    },
+    {
+     "date": "2028-04-14",
+     "name": "Good Friday",
+     "claim": "c150"
+    },
+    {
+     "date": "2028-05-29",
+     "name": "Memorial Day",
+     "claim": "c151"
+    },
+    {
+     "date": "2028-06-19",
+     "name": "Juneteenth National Independence Day",
+     "claim": "c152"
+    },
+    {
+     "date": "2028-07-04",
+     "name": "Independence Day",
+     "claim": "c153"
+    },
+    {
+     "date": "2028-09-04",
+     "name": "Labor Day",
+     "claim": "c154"
+    },
+    {
+     "date": "2028-11-23",
+     "name": "Thanksgiving Day",
+     "claim": "c155"
+    },
+    {
+     "date": "2028-12-25",
+     "name": "Christmas Day",
+     "claim": "c156"
+    }
+   ],
+   "early_closes": [
+    {
+     "date": "2026-11-27",
+     "close": "13:00",
+     "name": "Day after Thanksgiving",
+     "claim": "c015"
+    },
+    {
+     "date": "2026-12-24",
+     "close": "13:00",
+     "name": "Christmas Eve",
+     "claim": "c017"
+    },
+    {
+     "date": "2027-11-26",
+     "close": "13:00",
+     "name": "Day after Thanksgiving",
+     "claim": "c016"
+    },
+    {
+     "date": "2028-07-03",
+     "close": "13:00",
+     "name": "Day before Independence Day",
+     "claim": "c158"
+    },
+    {
+     "date": "2028-11-24",
+     "close": "13:00",
+     "name": "Day after Thanksgiving",
+     "claim": "c157"
+    }
+   ],
+   "special_sessions": []
+  },
+  {
+   "slug": "nasdaq",
+   "name": "Nasdaq",
+   "short": "Nasdaq",
+   "country": "US",
+   "tz": "America/New_York",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [
+    {
+     "name": "Market hours",
+     "open": "09:30",
+     "claims": [
+      "c037",
+      "c038"
+     ],
+     "close": "16:00"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-11-26",
+     "name": "Thanksgiving Day",
+     "claim": "c018"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Holiday",
+     "claim": "c019"
+    }
+   ],
+   "early_closes": [
+    {
+     "date": "2026-11-27",
+     "close": "13:00",
+     "name": "Early close (day after Thanksgiving)",
+     "claim": "c020"
+    },
+    {
+     "date": "2026-12-24",
+     "close": "13:00",
+     "name": "Early close (Christmas Eve)",
+     "claim": "c021"
+    }
+   ],
+   "special_sessions": []
+  },
+  {
+   "slug": "lse",
+   "name": "London Stock Exchange",
+   "short": "LSE",
+   "country": "GB",
+   "tz": "Europe/London",
+   "hours_note": "",
+   "weekdays": "Mon-Fri",
+   "sessions": [],
+   "holidays": [
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "claim": "c023"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "Boxing Day (substitute)",
+     "claim": "c024"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "claim": "c025"
+    },
+    {
+     "date": "2027-03-26",
+     "name": "Good Friday",
+     "claim": "c026"
+    },
+    {
+     "date": "2027-03-29",
+     "name": "Easter Monday",
+     "claim": "c027"
+    },
+    {
+     "date": "2027-05-03",
+     "name": "Early May Bank Holiday",
+     "claim": "c028"
+    },
+    {
+     "date": "2027-05-31",
+     "name": "Spring Bank Holiday",
+     "claim": "c029"
+    },
+    {
+     "date": "2027-08-30",
+     "name": "Summer Bank Holiday",
+     "claim": "c030"
+    },
+    {
+     "date": "2027-12-27",
+     "name": "Christmas Day (substitute)",
+     "claim": "c031"
+    },
+    {
+     "date": "2027-12-28",
+     "name": "Boxing Day (substitute)",
+     "claim": "c032"
+    }
+   ],
+   "early_closes": [
+    {
+     "date": "2026-12-24",
+     "close": "12:30",
+     "name": "Christmas Holiday half day",
+     "claim": "c033"
+    },
+    {
+     "date": "2026-12-31",
+     "close": "12:30",
+     "name": "New Year's Holiday half day",
+     "claim": "c034"
+    },
+    {
+     "date": "2027-12-24",
+     "close": "12:30",
+     "name": "Christmas Holiday half day",
+     "claim": "c035"
+    },
+    {
+     "date": "2027-12-31",
+     "close": "12:30",
+     "name": "New Year's Holiday half day",
+     "claim": "c036"
+    }
+   ],
+   "special_sessions": []
+  },
+  {
+   "slug": "nse",
+   "name": "National Stock Exchange of India",
+   "short": "NSE",
+   "country": "IN",
+   "tz": "Asia/Kolkata",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [
+    {
+     "name": "Normal market (equities)",
+     "open": "09:15",
+     "claims": [
+      "c075",
+      "c076"
+     ],
+     "close": "15:30"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-01-15",
+     "name": "Municipal Corporation Election - Maharashtra",
+     "claim": "c077"
+    },
+    {
+     "date": "2026-01-26",
+     "name": "Republic Day",
+     "claim": "c078"
+    },
+    {
+     "date": "2026-03-03",
+     "name": "Holi",
+     "claim": "c079"
+    },
+    {
+     "date": "2026-03-26",
+     "name": "Shri Ram Navami",
+     "claim": "c080"
+    },
+    {
+     "date": "2026-03-31",
+     "name": "Shri Mahavir Jayanti",
+     "claim": "c081"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "claim": "c082"
+    },
+    {
+     "date": "2026-04-14",
+     "name": "Dr. Baba Saheb Ambedkar Jayanti",
+     "claim": "c083"
+    },
+    {
+     "date": "2026-05-01",
+     "name": "Maharashtra Day",
+     "claim": "c084"
+    },
+    {
+     "date": "2026-05-28",
+     "name": "Bakri Id",
+     "claim": "c085"
+    },
+    {
+     "date": "2026-06-26",
+     "name": "Muharram",
+     "claim": "c086"
+    },
+    {
+     "date": "2026-09-14",
+     "name": "Ganesh Chaturthi",
+     "claim": "c087"
+    },
+    {
+     "date": "2026-10-02",
+     "name": "Mahatma Gandhi Jayanti",
+     "claim": "c088"
+    },
+    {
+     "date": "2026-10-20",
+     "name": "Dussehra",
+     "claim": "c089"
+    },
+    {
+     "date": "2026-11-10",
+     "name": "Diwali-Balipratipada",
+     "claim": "c090"
+    },
+    {
+     "date": "2026-11-24",
+     "name": "Prakash Gurpurb Sri Guru Nanak Dev",
+     "claim": "c091"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas",
+     "claim": "c092"
+    }
+   ],
+   "early_closes": [],
+   "special_sessions": [
+    {
+     "date": "2026-11-08",
+     "time": "14:20-15:30",
+     "name": "Muhurat Trading (Diwali Laxmi Pujan)",
+     "claim": "c137"
+    }
+   ],
+   "clearing_holidays": [
+    {
+     "date": "2026-01-15",
+     "name": "Municipal Corporation Election in Maharashtra",
+     "claim": "c159"
+    },
+    {
+     "date": "2026-01-26",
+     "name": "Republic Day",
+     "claim": "c160"
+    },
+    {
+     "date": "2026-02-19",
+     "name": "Chhatrapati Shivaji Maharaj Jayanti",
+     "claim": "c161"
+    },
+    {
+     "date": "2026-03-03",
+     "name": "Holi (Second Day)",
+     "claim": "c162"
+    },
+    {
+     "date": "2026-03-19",
+     "name": "Gudhi Padwa",
+     "claim": "c163"
+    },
+    {
+     "date": "2026-03-26",
+     "name": "Ram Navami",
+     "claim": "c164"
+    },
+    {
+     "date": "2026-03-31",
+     "name": "Mahavir Jayanti",
+     "claim": "c165"
+    },
+    {
+     "date": "2026-04-01",
+     "name": "Annual Bank Closing",
+     "claim": "c166"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "claim": "c167"
+    },
+    {
+     "date": "2026-04-14",
+     "name": "Dr. Babasaheb Ambedkar Jayanti",
+     "claim": "c168"
+    },
+    {
+     "date": "2026-05-01",
+     "name": "Maharashtra Din / Buddha Pournima",
+     "claim": "c169"
+    },
+    {
+     "date": "2026-05-28",
+     "name": "Bakri ID (Id-Uz-Zuha)",
+     "claim": "c170"
+    },
+    {
+     "date": "2026-06-26",
+     "name": "Muharram",
+     "claim": "c171"
+    },
+    {
+     "date": "2026-08-26",
+     "name": "Id-E-Milad",
+     "claim": "c172"
+    },
+    {
+     "date": "2026-09-14",
+     "name": "Ganesh Chaturthi",
+     "claim": "c173"
+    },
+    {
+     "date": "2026-10-02",
+     "name": "Mahatma Gandhi Jayanti",
+     "claim": "c174"
+    },
+    {
+     "date": "2026-10-20",
+     "name": "Dussehra",
+     "claim": "c175"
+    },
+    {
+     "date": "2026-11-10",
+     "name": "Diwali (Bali Pratipada)",
+     "claim": "c176"
+    },
+    {
+     "date": "2026-11-24",
+     "name": "Guru Nanak Jayanti",
+     "claim": "c177"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas",
+     "claim": "c178"
+    }
+   ]
+  },
+  {
+   "slug": "bse",
+   "name": "BSE (Bombay Stock Exchange)",
+   "short": "BSE",
+   "country": "IN",
+   "tz": "Asia/Kolkata",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [],
+   "holidays": [
+    {
+     "date": "2026-01-15",
+     "name": "MCGM Election day",
+     "claim": "c120"
+    },
+    {
+     "date": "2026-01-26",
+     "name": "Republic Day",
+     "claim": "c121"
+    },
+    {
+     "date": "2026-03-03",
+     "name": "Holi",
+     "claim": "c122"
+    },
+    {
+     "date": "2026-03-26",
+     "name": "Shri Ram Navami",
+     "claim": "c123"
+    },
+    {
+     "date": "2026-03-31",
+     "name": "Shri Mahavir Jayanti",
+     "claim": "c124"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "claim": "c125"
+    },
+    {
+     "date": "2026-04-14",
+     "name": "Dr. Baba Saheb Ambedkar Jayanti",
+     "claim": "c126"
+    },
+    {
+     "date": "2026-05-01",
+     "name": "Maharashtra Day",
+     "claim": "c127"
+    },
+    {
+     "date": "2026-05-28",
+     "name": "Bakri Id",
+     "claim": "c128"
+    },
+    {
+     "date": "2026-06-26",
+     "name": "Muharram",
+     "claim": "c129"
+    },
+    {
+     "date": "2026-09-14",
+     "name": "Ganesh Chaturthi",
+     "claim": "c130"
+    },
+    {
+     "date": "2026-10-02",
+     "name": "Mahatma Gandhi Jayanti",
+     "claim": "c131"
+    },
+    {
+     "date": "2026-10-20",
+     "name": "Dussehra",
+     "claim": "c132"
+    },
+    {
+     "date": "2026-11-10",
+     "name": "Diwali Balipratipada",
+     "claim": "c133"
+    },
+    {
+     "date": "2026-11-24",
+     "name": "Prakash Gurpurb Sri Guru Nanak Dev",
+     "claim": "c134"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas",
+     "claim": "c135"
+    }
+   ],
+   "early_closes": [],
+   "special_sessions": [
+    {
+     "date": "2026-11-08",
+     "time": "",
+     "name": "Muhurat Trading (Diwali)",
+     "claim": "c136"
+    }
+   ],
+   "segment_days": [
+    {
+     "date": "2026-01-01",
+     "segment": "commodity-evening",
+     "state": "closed",
+     "name": "New Year Day",
+     "claim": "c200"
+    },
+    {
+     "date": "2026-01-01",
+     "segment": "commodity-morning",
+     "state": "open",
+     "name": "New Year Day",
+     "claim": "c199"
+    },
+    {
+     "date": "2026-01-15",
+     "segment": "commodity-evening",
+     "state": "open",
+     "name": "MCGM Election day",
+     "claim": "c202"
+    },
+    {
+     "date": "2026-01-15",
+     "segment": "commodity-morning",
+     "state": "closed",
+     "name": "MCGM Election day",
+     "claim": "c201"
+    },
+    {
+     "date": "2026-01-15",
+     "segment": "currency",
+     "state": "closed",
+     "name": "MCGM Election day",
+     "claim": "c179"
+    },
+    {
+     "date": "2026-01-26",
+     "segment": "commodity-evening",
+     "state": "closed",
+     "name": "Republic Day",
+     "claim": "c204"
+    },
+    {
+     "date": "2026-01-26",
+     "segment": "commodity-morning",
+     "state": "closed",
+     "name": "Republic Day",
+     "claim": "c203"
+    },
+    {
+     "date": "2026-01-26",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Republic Day",
+     "claim": "c180"
+    },
+    {
+     "date": "2026-02-19",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Chatrapati Shivaji Maharaj Jayanti",
+     "claim": "c181"
+    },
+    {
+     "date": "2026-03-03",
+     "segment": "commodity-evening",
+     "state": "open",
+     "name": "Holi",
+     "claim": "c206"
+    },
+    {
+     "date": "2026-03-03",
+     "segment": "commodity-morning",
+     "state": "closed",
+     "name": "Holi",
+     "claim": "c205"
+    },
+    {
+     "date": "2026-03-03",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Holi",
+     "claim": "c182"
+    },
+    {
+     "date": "2026-03-19",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Gudhipadwa",
+     "claim": "c183"
+    },
+    {
+     "date": "2026-03-26",
+     "segment": "commodity-evening",
+     "state": "open",
+     "name": "Shri Ram Navami",
+     "claim": "c208"
+    },
+    {
+     "date": "2026-03-26",
+     "segment": "commodity-morning",
+     "state": "closed",
+     "name": "Shri Ram Navami",
+     "claim": "c207"
+    },
+    {
+     "date": "2026-03-26",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Shri Ram Navami",
+     "claim": "c184"
+    },
+    {
+     "date": "2026-03-31",
+     "segment": "commodity-evening",
+     "state": "open",
+     "name": "Shri Mahavir Jayanti",
+     "claim": "c210"
+    },
+    {
+     "date": "2026-03-31",
+     "segment": "commodity-morning",
+     "state": "closed",
+     "name": "Shri Mahavir Jayanti",
+     "claim": "c209"
+    },
+    {
+     "date": "2026-03-31",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Shri Mahavir Jayanti",
+     "claim": "c185"
+    },
+    {
+     "date": "2026-04-01",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Annual Bank Closing",
+     "claim": "c186"
+    },
+    {
+     "date": "2026-04-03",
+     "segment": "commodity-evening",
+     "state": "closed",
+     "name": "Good Friday",
+     "claim": "c212"
+    },
+    {
+     "date": "2026-04-03",
+     "segment": "commodity-morning",
+     "state": "closed",
+     "name": "Good Friday",
+     "claim": "c211"
+    },
+    {
+     "date": "2026-04-03",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Good Friday",
+     "claim": "c187"
+    },
+    {
+     "date": "2026-04-14",
+     "segment": "commodity-evening",
+     "state": "open",
+     "name": "Dr. Baba Saheb Ambedkar Jayanti",
+     "claim": "c214"
+    },
+    {
+     "date": "2026-04-14",
+     "segment": "commodity-morning",
+     "state": "closed",
+     "name": "Dr. Baba Saheb Ambedkar Jayanti",
+     "claim": "c213"
+    },
+    {
+     "date": "2026-04-14",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Dr. Baba Saheb Ambedkar Jayanti",
+     "claim": "c188"
+    },
+    {
+     "date": "2026-05-01",
+     "segment": "commodity-evening",
+     "state": "open",
+     "name": "Maharashtra Day",
+     "claim": "c216"
+    },
+    {
+     "date": "2026-05-01",
+     "segment": "commodity-morning",
+     "state": "closed",
+     "name": "Maharashtra Day",
+     "claim": "c215"
+    },
+    {
+     "date": "2026-05-01",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Maharashtra Day / Buddha Pournima",
+     "claim": "c189"
+    },
+    {
+     "date": "2026-05-28",
+     "segment": "commodity-evening",
+     "state": "open",
+     "name": "Bakri Id",
+     "claim": "c218"
+    },
+    {
+     "date": "2026-05-28",
+     "segment": "commodity-morning",
+     "state": "closed",
+     "name": "Bakri Id",
+     "claim": "c217"
+    },
+    {
+     "date": "2026-05-28",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Bakri Id",
+     "claim": "c190"
+    },
+    {
+     "date": "2026-06-26",
+     "segment": "commodity-evening",
+     "state": "open",
+     "name": "Muharram",
+     "claim": "c220"
+    },
+    {
+     "date": "2026-06-26",
+     "segment": "commodity-morning",
+     "state": "closed",
+     "name": "Muharram",
+     "claim": "c219"
+    },
+    {
+     "date": "2026-06-26",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Muharram",
+     "claim": "c191"
+    },
+    {
+     "date": "2026-08-26",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Id-E-Milad",
+     "claim": "c192"
+    },
+    {
+     "date": "2026-09-14",
+     "segment": "commodity-evening",
+     "state": "open",
+     "name": "Ganesh Chaturthi",
+     "claim": "c222"
+    },
+    {
+     "date": "2026-09-14",
+     "segment": "commodity-morning",
+     "state": "closed",
+     "name": "Ganesh Chaturthi",
+     "claim": "c221"
+    },
+    {
+     "date": "2026-09-14",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Ganesh Chaturthi",
+     "claim": "c193"
+    },
+    {
+     "date": "2026-10-02",
+     "segment": "commodity-evening",
+     "state": "closed",
+     "name": "Mahatma Gandhi Jayanti",
+     "claim": "c224"
+    },
+    {
+     "date": "2026-10-02",
+     "segment": "commodity-morning",
+     "state": "closed",
+     "name": "Mahatma Gandhi Jayanti",
+     "claim": "c223"
+    },
+    {
+     "date": "2026-10-02",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Mahatma Gandhi Jayanti",
+     "claim": "c194"
+    },
+    {
+     "date": "2026-10-20",
+     "segment": "commodity-evening",
+     "state": "open",
+     "name": "Dussehra",
+     "claim": "c226"
+    },
+    {
+     "date": "2026-10-20",
+     "segment": "commodity-morning",
+     "state": "closed",
+     "name": "Dussehra",
+     "claim": "c225"
+    },
+    {
+     "date": "2026-10-20",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Dussehra",
+     "claim": "c195"
+    },
+    {
+     "date": "2026-11-10",
+     "segment": "commodity-evening",
+     "state": "open",
+     "name": "Diwali Balipratipada",
+     "claim": "c228"
+    },
+    {
+     "date": "2026-11-10",
+     "segment": "commodity-morning",
+     "state": "closed",
+     "name": "Diwali Balipratipada",
+     "claim": "c227"
+    },
+    {
+     "date": "2026-11-10",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Diwali Balipratipada",
+     "claim": "c196"
+    },
+    {
+     "date": "2026-11-24",
+     "segment": "commodity-evening",
+     "state": "open",
+     "name": "Prakash Gurpurb Sri Guru Nanak Dev",
+     "claim": "c230"
+    },
+    {
+     "date": "2026-11-24",
+     "segment": "commodity-morning",
+     "state": "closed",
+     "name": "Prakash Gurpurb Sri Guru Nanak Dev",
+     "claim": "c229"
+    },
+    {
+     "date": "2026-11-24",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Prakash Gurpurb Sri Guru Nanak Dev",
+     "claim": "c197"
+    },
+    {
+     "date": "2026-12-25",
+     "segment": "commodity-evening",
+     "state": "closed",
+     "name": "Christmas",
+     "claim": "c232"
+    },
+    {
+     "date": "2026-12-25",
+     "segment": "commodity-morning",
+     "state": "closed",
+     "name": "Christmas",
+     "claim": "c231"
+    },
+    {
+     "date": "2026-12-25",
+     "segment": "currency",
+     "state": "closed",
+     "name": "Christmas",
+     "claim": "c198"
+    }
+   ]
+  },
+  {
+   "slug": "psx",
+   "name": "Pakistan Stock Exchange",
+   "short": "PSX",
+   "country": "PK",
+   "tz": "Asia/Karachi",
+   "hours_note": "PSX's own trading-hours page shows this timetable under an old heading for Ramadan 1441 AH (2020). PSX's 2026 Ramadan notice gave different hours (09:17–13:30) and said standard timing returns after Ramadan, so we read this table as PSX's standard timetable. That reading is ours, not PSX's words: check PSX notices before trading.",
+   "weekdays": "Mon-Fri",
+   "sessions": [
+    {
+     "name": "Regular market",
+     "open": "09:32",
+     "days": "Mon-Thu",
+     "claims": [
+      "c056",
+      "c057"
+     ],
+     "close": "15:30"
+    },
+    {
+     "name": "Friday 1st session",
+     "open": "09:17",
+     "days": "Fri",
+     "claims": [
+      "c058",
+      "c059"
+     ],
+     "close": "12:00"
+    },
+    {
+     "name": "Friday 2nd session",
+     "open": "14:32",
+     "days": "Fri",
+     "claims": [
+      "c060",
+      "c061"
+     ],
+     "close": "16:30"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-02-05",
+     "name": "Kashmir Day",
+     "claim": "c041"
+    },
+    {
+     "date": "2026-03-20",
+     "name": "Juma-Tul-Wida",
+     "claim": "c042"
+    },
+    {
+     "date": "2026-03-23",
+     "name": "Eid-ul-Fitr",
+     "claim": "c043"
+    },
+    {
+     "date": "2026-03-23",
+     "name": "Pakistan Day",
+     "claim": "c044"
+    },
+    {
+     "date": "2026-05-01",
+     "name": "Labour Day",
+     "claim": "c045"
+    },
+    {
+     "date": "2026-05-26",
+     "name": "Eid-ul-Azha",
+     "claim": "c046"
+    },
+    {
+     "date": "2026-05-27",
+     "name": "Eid-ul-Azha",
+     "claim": "c047"
+    },
+    {
+     "date": "2026-05-28",
+     "name": "Eid-ul-Azha",
+     "claim": "c048"
+    },
+    {
+     "date": "2026-05-28",
+     "name": "Youm-e-Takbeer",
+     "claim": "c049"
+    },
+    {
+     "date": "2026-06-25",
+     "name": "Ashura",
+     "claim": "c050"
+    },
+    {
+     "date": "2026-06-26",
+     "name": "Ashura",
+     "claim": "c051"
+    },
+    {
+     "date": "2026-08-14",
+     "name": "Independence Day",
+     "claim": "c052"
+    },
+    {
+     "date": "2026-08-25",
+     "name": "Eid Milad-un-Nabi",
+     "claim": "c053"
+    },
+    {
+     "date": "2026-11-09",
+     "name": "Allama Iqbal Day",
+     "claim": "c054"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Quaid-e-Azam Day/Christmas",
+     "claim": "c055"
+    }
+   ],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "ngx",
+   "name": "Nigerian Exchange",
+   "short": "NGX",
+   "country": "NG",
+   "tz": "Africa/Lagos",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [
+    {
+     "name": "Trading session",
+     "open": "09:30",
+     "claims": [
+      "c039",
+      "c040"
+     ],
+     "close": "16:00"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-01-01",
+     "name": "New Year's Day",
+     "claim": "c063"
+    },
+    {
+     "date": "2026-03-20",
+     "name": "Eid-ul-Fitr",
+     "claim": "c064"
+    },
+    {
+     "date": "2026-03-23",
+     "name": "Eid-ul-Fitr",
+     "claim": "c065"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "claim": "c066"
+    },
+    {
+     "date": "2026-04-06",
+     "name": "Easter Monday",
+     "claim": "c067"
+    },
+    {
+     "date": "2026-05-01",
+     "name": "Workers' Day",
+     "claim": "c068"
+    },
+    {
+     "date": "2026-05-27",
+     "name": "Eid el-Kabir",
+     "claim": "c070"
+    },
+    {
+     "date": "2026-05-28",
+     "name": "Eid el-Kabir",
+     "claim": "c071"
+    },
+    {
+     "date": "2026-06-12",
+     "name": "Democracy Day",
+     "claim": "c069"
+    },
+    {
+     "date": "2026-10-01",
+     "name": "Independence Day",
+     "claim": "c072"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "claim": "c073"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "Boxing Day",
+     "claim": "c074"
+    }
+   ],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "jse",
+   "name": "Johannesburg Stock Exchange",
+   "short": "JSE",
+   "country": "ZA",
+   "tz": "Africa/Johannesburg",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "tadawul",
+   "name": "Saudi Exchange (Tadawul)",
+   "short": "Tadawul",
+   "country": "SA",
+   "tz": "Asia/Riyadh",
+   "hours_note": "Around the continuous session, the Saudi Exchange's trading times page (saved by hand 15 October 2026) also lists an opening auction from 9:30 to 10:00 AM, a closing auction from 3:00 to 3:10 PM and a trade-at-last session from 3:10 to 3:20 PM (the last two not for sukuk, bonds and ETFs). It says the market opens and closes at a variable time within 30 seconds after 10:00 AM and after 3:10 PM. Eid holiday dates follow the Umm al-Qura calendar, as the exchange's holiday calendar notes.",
+   "weekdays": "Sun-Thu",
+   "sessions": [
+    {
+     "name": "Continuous trading",
+     "open": "10:00",
+     "claims": [
+      "c094",
+      "c095"
+     ],
+     "close": "15:00"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-02-22",
+     "name": "Founding Day",
+     "claim": "c096"
+    },
+    {
+     "date": "2026-03-17",
+     "name": "Eid Al Fitr",
+     "claim": "c097"
+    },
+    {
+     "date": "2026-03-18",
+     "name": "Eid Al Fitr",
+     "claim": "c098"
+    },
+    {
+     "date": "2026-03-19",
+     "name": "Eid Al Fitr",
+     "claim": "c099"
+    },
+    {
+     "date": "2026-03-22",
+     "name": "Eid Al Fitr",
+     "claim": "c100"
+    },
+    {
+     "date": "2026-03-23",
+     "name": "Eid Al Fitr",
+     "claim": "c101"
+    },
+    {
+     "date": "2026-05-24",
+     "name": "Eid Al Adha",
+     "claim": "c102"
+    },
+    {
+     "date": "2026-05-25",
+     "name": "Eid Al Adha",
+     "claim": "c103"
+    },
+    {
+     "date": "2026-05-26",
+     "name": "Eid Al Adha",
+     "claim": "c104"
+    },
+    {
+     "date": "2026-05-27",
+     "name": "Eid Al Adha",
+     "claim": "c105"
+    },
+    {
+     "date": "2026-05-28",
+     "name": "Eid Al Adha",
+     "claim": "c106"
+    },
+    {
+     "date": "2026-09-23",
+     "name": "National Day",
+     "claim": "c107"
+    },
+    {
+     "date": "2027-02-22",
+     "name": "Founding Day",
+     "claim": "c108"
+    },
+    {
+     "date": "2027-03-07",
+     "name": "Eid Al Fitr",
+     "claim": "c109"
+    },
+    {
+     "date": "2027-03-08",
+     "name": "Eid Al Fitr",
+     "claim": "c110"
+    },
+    {
+     "date": "2027-03-09",
+     "name": "Eid Al Fitr",
+     "claim": "c111"
+    },
+    {
+     "date": "2027-03-10",
+     "name": "Eid Al Fitr",
+     "claim": "c112"
+    },
+    {
+     "date": "2027-03-11",
+     "name": "Eid Al Fitr",
+     "claim": "c113"
+    },
+    {
+     "date": "2027-05-16",
+     "name": "Eid Al Adha",
+     "claim": "c114"
+    },
+    {
+     "date": "2027-05-17",
+     "name": "Eid Al Adha",
+     "claim": "c115"
+    },
+    {
+     "date": "2027-05-18",
+     "name": "Eid Al Adha",
+     "claim": "c116"
+    },
+    {
+     "date": "2027-05-19",
+     "name": "Eid Al Adha",
+     "claim": "c117"
+    },
+    {
+     "date": "2027-05-20",
+     "name": "Eid Al Adha",
+     "claim": "c118"
+    },
+    {
+     "date": "2027-09-23",
+     "name": "National Day",
+     "claim": "c119"
+    }
+   ],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "cme-fx",
+   "name": "CME Globex FX futures",
+   "short": "CME FX",
+   "country": "US",
+   "tz": "America/Chicago",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "dfm",
+   "name": "Dubai Financial Market",
+   "short": "DFM",
+   "country": "AE",
+   "tz": "Asia/Dubai",
+   "hours_note": "DFM's How to Trade page gives the times but not the trading days, so Monday to Friday is our reading, not DFM's words. The same page lists a pre-opening session from 09:30 to 10:00, a pre-closing session from 14:45 to 14:55 and trading at last from 14:55 to 15:00 (UAE time).",
+   "weekdays": "",
+   "sessions": [
+    {
+     "name": "Trading session",
+     "open": "10:00",
+     "claims": [
+      "c146",
+      "c147"
+     ],
+     "close": "14:45"
+    }
+   ],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "nse-kenya",
+   "name": "Nairobi Securities Exchange",
+   "short": "Nairobi Securities Exchange",
+   "country": "KE",
+   "tz": "Africa/Nairobi",
+   "hours_note": "The session time is from the NSE's FAQ page. Its equity trading rules split the day into the steps shown below.",
+   "weekdays": "Mon-Fri",
+   "sessions": [
+    {
+     "name": "Trading session",
+     "open": "09:00",
+     "claims": [
+      "c233",
+      "c234"
+     ],
+     "close": "15:00"
+    }
+   ],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": [],
+   "phases": [
+    {
+     "name": "Pre-trading",
+     "from": "08:45",
+     "to": "08:59",
+     "scope": "",
+     "claim": "c324"
+    },
+    {
+     "name": "Open auction call",
+     "from": "09:00",
+     "to": "09:30",
+     "scope": "",
+     "claim": "c325"
+    },
+    {
+     "name": "Regular trading",
+     "from": "09:31",
+     "to": "15:00",
+     "scope": "",
+     "claim": "c326"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Daily price limit",
+     "value": "A share may move no more than 10% from the previous session's average price.",
+     "claim": "c327"
+    },
+    {
+     "label": "Price steps",
+     "value": "0.01 for prices under 5.00, then 0.02 up to 10.00, 0.05 up to 50.00, 0.25 up to 500.00, 1.00 up to 1,000.00 and 5.00 above that.",
+     "claim": "c328"
+    },
+    {
+     "label": "Day orders",
+     "value": "Canceled automatically at the end of the trading session.",
+     "claim": "c329"
+    },
+    {
+     "label": "Public gallery",
+     "value": "Open Monday to Friday, 8:00 AM to 5:00 PM.",
+     "claim": "c330"
+    },
+    {
+     "label": "Holidays",
+     "value": "Closed on public holidays.",
+     "claim": "c331"
+    }
+   ]
+  },
+  {
+   "slug": "pse",
+   "name": "Philippine Stock Exchange",
+   "short": "PSE",
+   "country": "PH",
+   "tz": "Asia/Manila",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "idx",
+   "name": "Indonesia Stock Exchange",
+   "short": "IDX",
+   "country": "ID",
+   "tz": "Asia/Jakarta",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "b3",
+   "name": "B3 stock exchange",
+   "short": "B3",
+   "country": "BR",
+   "tz": "America/Sao_Paulo",
+   "hours_note": "Times are from B3's equities table for the cash market. Holidays are from B3's 2026 circular letter, which says there is no trading session on 24 and 31 December.",
+   "weekdays": "",
+   "sessions": [
+    {
+     "name": "Trading session",
+     "open": "10:00",
+     "claims": [
+      "c236",
+      "c237"
+     ],
+     "close": "17:55"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-01-01",
+     "name": "New Year's Day",
+     "claim": "c238"
+    },
+    {
+     "date": "2026-02-16",
+     "name": "Carnival",
+     "claim": "c239"
+    },
+    {
+     "date": "2026-02-17",
+     "name": "Carnival",
+     "claim": "c240"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "claim": "c241"
+    },
+    {
+     "date": "2026-04-21",
+     "name": "Tiradentes",
+     "claim": "c242"
+    },
+    {
+     "date": "2026-05-01",
+     "name": "Labor Day",
+     "claim": "c243"
+    },
+    {
+     "date": "2026-06-04",
+     "name": "Corpus Christi",
+     "claim": "c244"
+    },
+    {
+     "date": "2026-09-07",
+     "name": "Independence Day",
+     "claim": "c245"
+    },
+    {
+     "date": "2026-10-12",
+     "name": "Our Lady of Aparecida",
+     "claim": "c246"
+    },
+    {
+     "date": "2026-11-02",
+     "name": "All Souls",
+     "claim": "c247"
+    },
+    {
+     "date": "2026-11-20",
+     "name": "Black Awareness Day",
+     "claim": "c248"
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Christmas Eve",
+     "claim": "c249"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "claim": "c250"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "New Year's Eve",
+     "claim": "c251"
+    }
+   ],
+   "early_closes": [],
+   "special_sessions": [],
+   "phases": [
+    {
+     "name": "Order cancellation",
+     "from": "09:30",
+     "to": "09:45",
+     "scope": "",
+     "claim": "c365"
+    },
+    {
+     "name": "Pre-opening",
+     "from": "09:45",
+     "to": "10:00",
+     "scope": "",
+     "claim": "c366"
+    },
+    {
+     "name": "Closing call",
+     "from": "17:55",
+     "to": "18:00",
+     "scope": "",
+     "claim": "c367"
+    },
+    {
+     "name": "After-market trading",
+     "from": "18:25",
+     "to": "18:45",
+     "scope": "",
+     "claim": "c368"
+    }
+   ]
+  },
+  {
+   "slug": "bursa-malaysia",
+   "name": "Bursa Malaysia",
+   "short": "Bursa Malaysia",
+   "country": "MY",
+   "tz": "Asia/Kuala_Lumpur",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "egx",
+   "name": "Egyptian Exchange",
+   "short": "EGX",
+   "country": "EG",
+   "tz": "Africa/Cairo",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "dse",
+   "name": "Dhaka Stock Exchange",
+   "short": "DSE",
+   "country": "BD",
+   "tz": "Asia/Dhaka",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "hose",
+   "name": "Ho Chi Minh Stock Exchange",
+   "short": "HOSE",
+   "country": "VN",
+   "tz": "Asia/Ho_Chi_Minh",
+   "hours_note": "",
+   "weekdays": "Mon-Fri",
+   "sessions": [
+    {
+     "name": "Morning session",
+     "open": "09:00",
+     "claims": [
+      "c252",
+      "c253"
+     ],
+     "close": "11:30"
+    },
+    {
+     "name": "Afternoon session",
+     "open": "13:00",
+     "claims": [
+      "c254",
+      "c255"
+     ],
+     "close": "14:45"
+    }
+   ],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": [],
+   "phases": [
+    {
+     "name": "Opening call auction",
+     "from": "09:00",
+     "to": "09:15",
+     "scope": "",
+     "claim": "c282"
+    },
+    {
+     "name": "Continuous matching I",
+     "from": "09:15",
+     "to": "11:30",
+     "scope": "",
+     "claim": "c283"
+    },
+    {
+     "name": "Lunch break",
+     "from": "11:30",
+     "to": "13:00",
+     "scope": "",
+     "claim": "c284"
+    },
+    {
+     "name": "Continuous matching II",
+     "from": "13:00",
+     "to": "14:30",
+     "scope": "",
+     "claim": "c285"
+    },
+    {
+     "name": "Closing call auction",
+     "from": "14:30",
+     "to": "14:45",
+     "scope": "",
+     "claim": "c286"
+    },
+    {
+     "name": "Put-through",
+     "from": "09:00",
+     "to": "11:30",
+     "scope": "morning",
+     "claim": "c287"
+    },
+    {
+     "name": "Put-through",
+     "from": "13:00",
+     "to": "15:00",
+     "scope": "afternoon",
+     "claim": "c288"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Order types",
+     "value": "Limit (LO), at-the-open (ATO), market-to-limit (MTL) and at-the-close (ATC) orders.",
+     "claim": "c289"
+    },
+    {
+     "label": "During the auctions",
+     "value": "Orders cannot be changed or canceled in the opening or the closing auction.",
+     "claim": "c290"
+    },
+    {
+     "label": "During lunch",
+     "value": "Continuous-matching orders cannot be changed or canceled.",
+     "claim": "c291"
+    },
+    {
+     "label": "Restricted securities",
+     "value": "Trade only by call auction: the opening auction, then 15 periodic auctions of 15 minutes each, then the closing auction.",
+     "claim": "c292"
+    },
+    {
+     "label": "Odd lots",
+     "value": "Same hours and trading methods as board lots.",
+     "claim": "c293"
+    },
+    {
+     "label": "Holidays",
+     "value": "Closed on the holidays set by Vietnam's Labor Code.",
+     "claim": "c294"
+    }
+   ]
+  },
+  {
+   "slug": "set",
+   "name": "Stock Exchange of Thailand",
+   "short": "SET",
+   "country": "TH",
+   "tz": "Asia/Bangkok",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "gse",
+   "name": "Ghana Stock Exchange",
+   "short": "GSE",
+   "country": "GH",
+   "tz": "Africa/Accra",
+   "hours_note": "The GSE's rules give no weekdays, so Monday to Friday is our reading of \"all business days\". The GSE's 2026 list gives Republic Day and Boxing Day two possible dates and says Eid dates depend on the moon, so those are left out here.",
+   "weekdays": "",
+   "sessions": [
+    {
+     "name": "Continuous trading",
+     "open": "10:00",
+     "claims": [
+      "c257",
+      "c258"
+     ],
+     "close": "15:00"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-01-01",
+     "name": "New Year's Day",
+     "claim": "c259"
+    },
+    {
+     "date": "2026-01-07",
+     "name": "Constitution Day",
+     "claim": "c260"
+    },
+    {
+     "date": "2026-03-06",
+     "name": "Independence Day",
+     "claim": "c261"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "claim": "c262"
+    },
+    {
+     "date": "2026-04-06",
+     "name": "Easter Monday",
+     "claim": "c263"
+    },
+    {
+     "date": "2026-05-01",
+     "name": "Labour Day",
+     "claim": "c264"
+    },
+    {
+     "date": "2026-09-21",
+     "name": "Founder's Day",
+     "claim": "c265"
+    },
+    {
+     "date": "2026-12-04",
+     "name": "Farmer's Day",
+     "claim": "c266"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "claim": "c267"
+    }
+   ],
+   "early_closes": [],
+   "special_sessions": [],
+   "phases": [
+    {
+     "name": "Pre-open period",
+     "from": "09:30",
+     "to": "10:00",
+     "scope": "",
+     "claim": "c341"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Trading days",
+     "value": "All business days except national public holidays.",
+     "claim": "c342"
+    },
+    {
+     "label": "Daily price limit",
+     "value": "10% up or down from the previous day's closing price, for shares priced GH¢0.10 or above.",
+     "claim": "c343"
+    },
+    {
+     "label": "Change of hours",
+     "value": "Needs 20 business days' notice to the market, except after a technical fault.",
+     "claim": "c344"
+    },
+    {
+     "label": "Rule book",
+     "value": "GSE Trading Rules, May 2020.",
+     "claim": "c345"
+    }
+   ]
+  },
+  {
+   "slug": "adx",
+   "name": "Abu Dhabi Securities Exchange",
+   "short": "ADX",
+   "country": "AE",
+   "tz": "Asia/Dubai",
+   "hours_note": "ADX's Operational Rules Booklet (2022) gives the times but not the trading days, so Monday to Friday is our reading, not ADX's words.",
+   "weekdays": "",
+   "sessions": [
+    {
+     "name": "Trading session",
+     "open": "10:00",
+     "claims": [
+      "c274",
+      "c275"
+     ],
+     "close": "14:45"
+    }
+   ],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": [],
+   "phases": [
+    {
+     "name": "Pre-opening (price ticks)",
+     "from": "09:30",
+     "to": "10:00",
+     "scope": "",
+     "claim": "c332"
+    },
+    {
+     "name": "Pre-closing",
+     "from": "14:45",
+     "to": "14:55",
+     "scope": "",
+     "claim": "c333"
+    },
+    {
+     "name": "Trade-at-last",
+     "from": "14:55",
+     "to": "15:00",
+     "scope": "",
+     "claim": "c334"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Pre-opening and pre-closing",
+     "value": "Orders can be entered, changed or canceled, but not at market price.",
+     "claim": "c335"
+    },
+    {
+     "label": "Trade-at-last",
+     "value": "Only new orders, at the closing price or very close to it.",
+     "claim": "c336"
+    },
+    {
+     "label": "Debt and fund units",
+     "value": "Trade in the continuous period only.",
+     "claim": "c337"
+    },
+    {
+     "label": "Price limits",
+     "value": "Set by ADX's board as a percentage up or down from the previous closing price.",
+     "claim": "c338"
+    },
+    {
+     "label": "Settlement",
+     "value": "T+2.",
+     "claim": "c339"
+    },
+    {
+     "label": "Rule book",
+     "value": "Operational Rules Booklet, issued 3 March 2022.",
+     "claim": "c340"
+    }
+   ]
+  },
+  {
+   "slug": "qse",
+   "name": "Qatar Stock Exchange",
+   "short": "QSE",
+   "country": "QA",
+   "tz": "Asia/Qatar",
+   "hours_note": "",
+   "weekdays": "Sun-Thu",
+   "sessions": [
+    {
+     "name": "Continuous trading",
+     "open": "09:30",
+     "claims": [
+      "c268",
+      "c269"
+     ],
+     "close": "13:00"
+    }
+   ],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": [],
+   "phases": [
+    {
+     "name": "Pre-opening period",
+     "from": "09:00",
+     "to": "09:30",
+     "scope": "",
+     "claim": "c314"
+    },
+    {
+     "name": "Pre-closing period",
+     "from": "13:00",
+     "to": "13:10",
+     "scope": "",
+     "claim": "c315"
+    },
+    {
+     "name": "Trading at last period",
+     "from": "13:10",
+     "to": "13:15",
+     "scope": "",
+     "claim": "c316"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Opening and closing auctions",
+     "value": "The last minute of the pre-opening (09:29 to 09:30) and of the pre-closing (13:09 to 13:10).",
+     "claim": "c317"
+    },
+    {
+     "label": "Trading at last",
+     "value": "Trades only at the closing price set by the closing auction.",
+     "claim": "c318"
+    },
+    {
+     "label": "Daily price limits",
+     "value": "10% above or below the previous day's closing price.",
+     "claim": "c319"
+    },
+    {
+     "label": "Settlement",
+     "value": "T+2.",
+     "claim": "c320"
+    },
+    {
+     "label": "Tick size",
+     "value": "Shares: QAR 0.01 at QAR 10 and above, QAR 0.001 below QAR 10. ETFs: QAR 0.001.",
+     "claim": "c321"
+    },
+    {
+     "label": "Order types",
+     "value": "Limit, market, market-to-limit and stop-loss orders.",
+     "claim": "c322"
+    },
+    {
+     "label": "Trading currency",
+     "value": "Qatari riyal (QAR).",
+     "claim": "c323"
+    },
+    {
+     "label": "Regulator",
+     "value": "The Qatar Financial Markets Authority (QFMA).",
+     "claim": "c375"
+    },
+    {
+     "label": "Depository",
+     "value": "Qatar Central Securities Depository (QCSD), the sole depository in Qatar, handles safekeeping, clearing and settlement.",
+     "claim": "c376"
+    },
+    {
+     "label": "Started",
+     "value": "In 1995, as the Doha Securities Market (DSM).",
+     "claim": "c377"
+    }
+   ]
+  },
+  {
+   "slug": "boursa-kuwait",
+   "name": "Boursa Kuwait",
+   "short": "Boursa Kuwait",
+   "country": "KW",
+   "tz": "Asia/Kuwait",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "bmv",
+   "name": "Bolsa Mexicana de Valores",
+   "short": "BMV",
+   "country": "MX",
+   "tz": "America/Mexico_City",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "santiago",
+   "name": "Bolsa de Santiago",
+   "short": "Bolsa de Santiago",
+   "country": "CL",
+   "tz": "America/Santiago",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "bvl",
+   "name": "Bolsa de Valores de Lima",
+   "short": "BVL",
+   "country": "PE",
+   "tz": "America/Lima",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "byma",
+   "name": "Bolsas y Mercados Argentinos",
+   "short": "BYMA",
+   "country": "AR",
+   "tz": "America/Argentina/Buenos_Aires",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "casablanca",
+   "name": "Casablanca Stock Exchange",
+   "short": "Casablanca SE",
+   "country": "MA",
+   "tz": "Africa/Casablanca",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "use",
+   "name": "Uganda Securities Exchange",
+   "short": "USE",
+   "country": "UG",
+   "tz": "Africa/Kampala",
+   "hours_note": "",
+   "weekdays": "Mon-Fri",
+   "sessions": [
+    {
+     "name": "Trading session",
+     "open": "09:00",
+     "claims": [
+      "c271",
+      "c272"
+     ],
+     "close": "13:00"
+    }
+   ],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": [],
+   "facts": [
+    {
+     "label": "How orders are placed",
+     "value": "Your stockbroker posts the order on the USE's Automated Trading System (ATS) during trading hours.",
+     "claim": "c369"
+    },
+    {
+     "label": "Paying for shares",
+     "value": "For local orders, the investor pays upfront into the stockbroker's trust account.",
+     "claim": "c370"
+    },
+    {
+     "label": "Order types",
+     "value": "Limit orders and market orders. A market order has priority over a limit order at the same price.",
+     "claim": "c371"
+    },
+    {
+     "label": "Account needed",
+     "value": "A Securities Central Depository (SCD) account, opened through a licensed stockbroker with a valid ID and 3 passport photos.",
+     "claim": "c372"
+    },
+    {
+     "label": "Account cost",
+     "value": "Opening an account is free, with no monthly or annual charges.",
+     "claim": "c373"
+    },
+    {
+     "label": "After a sale",
+     "value": "Your stockbroker wires the money to your bank account.",
+     "claim": "c374"
+    }
+   ]
+  },
+  {
+   "slug": "dse-tanzania",
+   "name": "Dar es Salaam Stock Exchange",
+   "short": "DSE Tanzania",
+   "country": "TZ",
+   "tz": "Africa/Dar_es_Salaam",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": []
+  },
+  {
+   "slug": "sem",
+   "name": "Stock Exchange of Mauritius",
+   "short": "SEM",
+   "country": "MU",
+   "tz": "Indian/Mauritius",
+   "hours_note": "",
+   "weekdays": "Mon-Fri",
+   "sessions": [
+    {
+     "name": "Continuous trading",
+     "open": "09:30",
+     "claims": [
+      "c276",
+      "c277"
+     ],
+     "close": "15:00"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-01-01",
+     "name": "New Year",
+     "claim": "c302"
+    },
+    {
+     "date": "2026-01-02",
+     "name": "New Year",
+     "claim": "c303"
+    },
+    {
+     "date": "2026-02-17",
+     "name": "Chinese Spring Festival",
+     "claim": "c304"
+    },
+    {
+     "date": "2026-03-12",
+     "name": "Independence and Republic Day",
+     "claim": "c305"
+    },
+    {
+     "date": "2026-03-19",
+     "name": "Ugaadi",
+     "claim": "c306"
+    },
+    {
+     "date": "2026-05-01",
+     "name": "Labour Day",
+     "claim": "c307"
+    },
+    {
+     "date": "2026-09-15",
+     "name": "Ganesh Chaturthi",
+     "claim": "c308"
+    },
+    {
+     "date": "2026-11-02",
+     "name": "Arrival of Indentured Labourers",
+     "claim": "c309"
+    },
+    {
+     "date": "2026-11-09",
+     "name": "Divali",
+     "claim": "c310"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas",
+     "claim": "c311"
+    }
+   ],
+   "early_closes": [
+    {
+     "date": "2026-12-24",
+     "close": "12:00",
+     "name": "Early close (24 December)",
+     "claim": "c312"
+    },
+    {
+     "date": "2026-12-31",
+     "close": "12:00",
+     "name": "Early close (31 December)",
+     "claim": "c313"
+    }
+   ],
+   "special_sessions": [],
+   "phases": [
+    {
+     "name": "Pre-opening",
+     "from": "09:00",
+     "to": "09:30",
+     "scope": "",
+     "claim": "c295"
+    },
+    {
+     "name": "BoM Bills and T-Bills",
+     "from": "09:30",
+     "to": "11:30",
+     "scope": "Debt board",
+     "claim": "c297"
+    },
+    {
+     "name": "Weekly closing auction",
+     "from": "14:00",
+     "to": "15:00",
+     "scope": "SEMX Board",
+     "claim": "c296"
+    }
+   ],
+   "facts": [
+    {
+     "label": "In force since",
+     "value": "20 April 2026, when the continuous session grew by one hour.",
+     "claim": "c298"
+    },
+    {
+     "label": "Hours before that",
+     "value": "10:00 to 14:30.",
+     "claim": "c299"
+    },
+    {
+     "label": "Markets on these hours",
+     "value": "The Official Market (Equity, SEMX and Odd Lot boards), the DEM and the Venture Market.",
+     "claim": "c300"
+    },
+    {
+     "label": "Daily Market Information Sheet",
+     "value": "Published at 4:15 PM for the Official Market and the DEM.",
+     "claim": "c301"
+    }
+   ]
+  },
+  {
+   "slug": "rse",
+   "name": "Rwanda Stock Exchange",
+   "short": "RSE",
+   "country": "RW",
+   "tz": "Africa/Kigali",
+   "hours_note": "The RSE calls these its typical hours. Its holiday list shows the day and month without the year: Good Friday on 3 April and its \"observed\" days match 2026.",
+   "weekdays": "Mon-Fri",
+   "sessions": [
+    {
+     "name": "Trading session",
+     "open": "09:00",
+     "claims": [
+      "c279",
+      "c280"
+     ],
+     "close": "12:00"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-01-01",
+     "name": "New Year's Day",
+     "claim": "c350"
+    },
+    {
+     "date": "2026-01-02",
+     "name": "Day after New Year's Day",
+     "claim": "c351"
+    },
+    {
+     "date": "2026-02-02",
+     "name": "National Heroes Day (observed)",
+     "claim": "c352"
+    },
+    {
+     "date": "2026-03-20",
+     "name": "Eid al-Fitr (tentative on the RSE list)",
+     "claim": "c353"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "claim": "c354"
+    },
+    {
+     "date": "2026-04-06",
+     "name": "Easter Monday",
+     "claim": "c355"
+    },
+    {
+     "date": "2026-04-07",
+     "name": "Genocide Against the Tutsi Memorial Day",
+     "claim": "c356"
+    },
+    {
+     "date": "2026-05-01",
+     "name": "Labor Day",
+     "claim": "c357"
+    },
+    {
+     "date": "2026-05-27",
+     "name": "Eid al-Adha (tentative on the RSE list)",
+     "claim": "c358"
+    },
+    {
+     "date": "2026-07-01",
+     "name": "Independence Day",
+     "claim": "c359"
+    },
+    {
+     "date": "2026-07-06",
+     "name": "Liberation Day (observed)",
+     "claim": "c360"
+    },
+    {
+     "date": "2026-08-07",
+     "name": "Umuganura Day",
+     "claim": "c361"
+    },
+    {
+     "date": "2026-08-17",
+     "name": "Assumption of Mary (observed)",
+     "claim": "c362"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "claim": "c363"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "Boxing Day (observed)",
+     "claim": "c364"
+    }
+   ],
+   "early_closes": [],
+   "special_sessions": [],
+   "facts": [
+    {
+     "label": "Settlement",
+     "value": "T+2: two business days after the trade date.",
+     "claim": "c346"
+    },
+    {
+     "label": "How trades are made",
+     "value": "Through licensed stockbrokers on the RSE's trading platform.",
+     "claim": "c347"
+    },
+    {
+     "label": "Who can invest",
+     "value": "Local and foreign individuals, institutions and companies.",
+     "claim": "c348"
+    },
+    {
+     "label": "Holiday on a weekend",
+     "value": "The next working day is a holiday instead, except for 7 April.",
+     "claim": "c349"
+    }
+   ]
+  },
+  {
+   "slug": "luse",
+   "name": "Lusaka Securities Exchange",
+   "short": "LuSE",
+   "country": "ZM",
+   "tz": "Africa/Lusaka",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": []
+  }
+ ]
+}

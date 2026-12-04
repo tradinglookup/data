@@ -1,0 +1,1351 @@
+{
+ "dataset": "halal",
+ "title": "Halal Check: scholars' and firms' own words, re-checked weekly",
+ "as_of": "2026-12-01",
+ "version": "0.1.0",
+ "entities": [
+  {
+   "entity_slug": "aaoifi_ss1_ifcom",
+   "entity_name": "IslamicFinance.com (summary of AAOIFI SS 1)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "aaoifi_ss1_ifcom",
+     "url": "https://www.islamicfinance.com/2015/06/aaoifi-standard-number-one-trading-currencies/",
+     "purpose": "IslamicFinance.com (summary of AAOIFI SS 1): AAOIFI SS 1 (summary)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "d5e551ae89c2898c1d923f2e0d17dbc21ba482ce551d23d3dfa8f39d513732a3"
+    }
+   ]
+  },
+  {
+   "entity_slug": "aaoifi_srb_2018",
+   "entity_name": "Shariyah Review Bureau (Bahrain)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "aaoifi_srb_2018",
+     "url": "https://shariyah.net/wp-content/uploads/2021/06/Retail-Forex-Trading-Views-from-the-front-lines-of-Islamic-Finance-Dis.pdf",
+     "purpose": "Shariyah Review Bureau (Bahrain): Paper: Retail Forex Trading: Views from the front lines of Islamic Finance",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 72d054b2a97341d6…",
+     "checked_at": "2026-12-01",
+     "sha256": "9568621173dabc8238ee2f954e50385123d229ccb9871657281efba4450140ac"
+    }
+   ]
+  },
+  {
+   "entity_slug": "iifa_102",
+   "entity_name": "International Islamic Fiqh Academy (OIC)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "iifa_102",
+     "url": "https://iifa-aifi.org/en/32566.html",
+     "purpose": "International Islamic Fiqh Academy (OIC): Resolution No. 102 (5/11)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "7e77015e412f540492d116397fef4661ec3324dd2ab86282a80550781260cbd8"
+    }
+   ]
+  },
+  {
+   "entity_slug": "iifa_63",
+   "entity_name": "International Islamic Fiqh Academy (OIC)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "iifa_63",
+     "url": "https://iifa-aifi.org/en/32438.html",
+     "purpose": "International Islamic Fiqh Academy (OIC): Resolution No. 63 (1/7) Financial Markets",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "34164a6b50d42092fa161b94647cf349515062b0ce022a2b3022eb7b7a8638e6"
+    }
+   ]
+  },
+  {
+   "entity_slug": "iifa_197",
+   "entity_name": "International Islamic Fiqh Academy (OIC)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "iifa_197",
+     "url": "https://iifa-aifi.org/en/33060.html",
+     "purpose": "International Islamic Fiqh Academy (OIC): Resolution No. 197 (3/21)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "115798ff689c2bd68614cba05fc77838d612c39f440ea4d818189e9e738d9836"
+    }
+   ]
+  },
+  {
+   "entity_slug": "daman_reviews",
+   "entity_name": "daman.reviews (review site)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "daman_reviews",
+     "url": "https://daman.reviews/articles/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D9%81%D9%88%D8%B1%D9%83%D8%B3",
+     "purpose": "daman.reviews (review site): page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "0c007d77b2c44689cd96773cfab7229d4eec814f74b67f012026ab3ccd8c1bc2"
+    }
+   ]
+  },
+  {
+   "entity_slug": "mwl_ifc_2006",
+   "entity_name": "Islamic Fiqh Council, Muslim World League",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "mwl_ifc_2006",
+     "url": "https://islamqa.info/en/answers/106094",
+     "purpose": "Islamic Fiqh Council, Muslim World League: 18th session resolution on margin trading",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "478f8a731f9179bad97b29698646321536c58dfeaa896db89b68ab3e957d686c"
+    }
+   ]
+  },
+  {
+   "entity_slug": "mwl_ifc_2024_r1",
+   "entity_name": "Islamic Fiqh Council, Muslim World League",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "mwl_ifc_2024_r1",
+     "url": "https://www.themwl.org/ar/alqraru-alawwlu-mn-aldwrt-al23-llmjm-alfqhy-alaslamy-altab-lrabtt-alalm-alaslamy-bshan-almutajrt-fy",
+     "purpose": "Islamic Fiqh Council, Muslim World League: 23rd session, First Resolution: trading in currencies via modern means incl. electronic platforms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "3adf307361f1292208a8cfbca2c95a09820a2a1562566fa99eb45e48ac9b7013"
+    }
+   ]
+  },
+  {
+   "entity_slug": "dsn_mui_28_ma",
+   "entity_name": "Dewan Syariah Nasional - Majelis Ulama Indonesia (DSN-MUI)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "dsn_mui_28_ma",
+     "url": "https://putusan3.mahkamahagung.go.id/peraturan/detail/11eaecf1749c422088c9313435333537.html",
+     "purpose": "Dewan Syariah Nasional - Majelis Ulama Indonesia (DSN-MUI): 28/DSN-MUI/III/2002",
+     "outcome": "robots",
+     "http_status": "0",
+     "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "nu_online_2018",
+   "entity_name": "NU Online (Bahtsul Masail rubric)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "nu_online_2018",
+     "url": "https://www.nu.or.id/bahtsul-masail/hukum-trading-forex-Nt7DY",
+     "purpose": "NU Online (Bahtsul Masail rubric): Hukum Trading Forex (Nt7DY)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "85fab342799f687b777265714a54c7dafda07635d28fc3979777de9fc9ebe57c"
+    }
+   ]
+  },
+  {
+   "entity_slug": "nu_online_2022",
+   "entity_name": "NU Online (Syariah)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "nu_online_2022",
+     "url": "https://nu.or.id/syariah/broker-trading-forex-legal-pasti-halal-shhtd",
+     "purpose": "NU Online (Syariah): Broker Trading Forex Legal Pasti Halal? (shhtd)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "6fb84f5f64ba81c41f5df9bb29fb67b939e9f6196f2f1c2966d307d3b7a40da4"
+    }
+   ]
+  },
+  {
+   "entity_slug": "nu_online_leverage_2020",
+   "entity_name": "NU Online (Syariah)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "nu_online_leverage_2020",
+     "url": "https://islam.nu.or.id/syariah/menggunakan-fitur-leverage-pada-trading-forex-menurut-hukum-islam-Y5NmY",
+     "purpose": "NU Online (Syariah): Menggunakan Fitur Leverage pada Trading Forex menurut Hukum Islam (Y5NmY)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "5416e4af74410c3fdc5c39d1c4b053ffe179e88f5cdb1419d22f50c1cac95a2c"
+    }
+   ]
+  },
+  {
+   "entity_slug": "nu_online_derivatif_2021",
+   "entity_name": "NU Online (Bahtsul Masail)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "nu_online_derivatif_2021",
+     "url": "https://nu.or.id/bahtsul-masail/hukum-forex-online-di-pasar-derivatif-benarkah-ulama-salaf-mengharamkannya-Myj4S",
+     "purpose": "NU Online (Bahtsul Masail): Hukum Forex Online di Pasar Derivatif: Benarkah Ulama Salaf Mengharamkannya? (Myj4S)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "c6fdbad37fc27938dd49c08b70bb943dde4a9c9c4193c534f9185482924710c6"
+    }
+   ]
+  },
+  {
+   "entity_slug": "usmani_albalagh",
+   "entity_name": "Albalagh.net",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "usmani_albalagh",
+     "url": "https://albalagh.net/qa/forex-currency-trading",
+     "purpose": "Albalagh.net: Q&A: Forex Currency Trading",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "4fe0c953525937129dde7eb6c12590ddf318b39e41ea9c53792ca331c542776b"
+    }
+   ]
+  },
+  {
+   "entity_slug": "usmani_islamqa_mirror",
+   "entity_name": "IslamQA.org (mirror of Albalagh)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "usmani_islamqa_mirror",
+     "url": "https://islamqa.org/hanafi/albalagh/22184/forex-currency-trading/",
+     "purpose": "IslamQA.org (mirror of Albalagh): islamqa.org/hanafi/albalagh/22184",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "2de34d3a0d9f21f6cff428937962317a31d8a76c77492ab909aa11761465eea3"
+    }
+   ]
+  },
+  {
+   "entity_slug": "sg_forex_2012",
+   "entity_name": "SeekersGuidance",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "sg_forex_2012",
+     "url": "https://seekersguidance.org/answers/hanafi-fiqh/is-forex-trading-permissible/",
+     "purpose": "SeekersGuidance: Is Forex Trading Permissible?",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "bd2b7820881ce7557a818db63739acaad1e92924a3d8d7f04c8665e5ecf9c48b"
+    }
+   ]
+  },
+  {
+   "entity_slug": "banuri_144411102153",
+   "entity_name": "Darul Ifta, Jamia Uloom-ul-Islamia, Allama Banuri Town",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "banuri_144411102153",
+     "url": "https://www.banuri.edu.pk/readquestion/144411102153/12-06-2023",
+     "purpose": "Darul Ifta, Jamia Uloom-ul-Islamia, Allama Banuri Town: 144411102153",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "ffadb7c5ef1358522d8005c8075e2421bf421cf262e68759c3fa8e59dfc919f9"
+    }
+   ]
+  },
+  {
+   "entity_slug": "banuri_144507100043",
+   "entity_name": "Darul Ifta, Jamia Uloom-ul-Islamia, Allama Banuri Town",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "banuri_144507100043",
+     "url": "https://www.banuri.edu.pk/readquestion/144507100043/13-01-2024",
+     "purpose": "Darul Ifta, Jamia Uloom-ul-Islamia, Allama Banuri Town: 144507100043",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "7054643ea9d1eea8f11e14eb79651ec6b4559b10d688d82a078d2410a5cf566a"
+    }
+   ]
+  },
+  {
+   "entity_slug": "banuri_144408101574",
+   "entity_name": "Darul Ifta, Jamia Uloom-ul-Islamia, Allama Banuri Town",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "banuri_144408101574",
+     "url": "https://www.banuri.edu.pk/readquestion/144408101574/13-03-2023",
+     "purpose": "Darul Ifta, Jamia Uloom-ul-Islamia, Allama Banuri Town: 144408101574",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "44651177ca9fdbbbabedbdd5eb9bdbc1532ac064aa874f32d2e7c768b347e5c3"
+    }
+   ]
+  },
+  {
+   "entity_slug": "banuri_144308101649",
+   "entity_name": "Darul Ifta, Jamia Uloom-ul-Islamia, Allama Banuri Town",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "banuri_144308101649",
+     "url": "https://www.banuri.edu.pk/readquestion/144308101649/24-03-2022",
+     "purpose": "Darul Ifta, Jamia Uloom-ul-Islamia, Allama Banuri Town: 144308101649",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "03353de69a7c263b085021479907937222c4616b3888351da5bc01db07c6e0af"
+    }
+   ]
+  },
+  {
+   "entity_slug": "banuri_144210201148",
+   "entity_name": "Darul Ifta, Jamia Uloom-ul-Islamia, Allama Banuri Town",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "banuri_144210201148",
+     "url": "https://www.banuri.edu.pk/readquestion/144210201148/03-06-2021",
+     "purpose": "Darul Ifta, Jamia Uloom-ul-Islamia, Allama Banuri Town: 144210201148",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "e251b5c677a2babf837c2fa09d03891f7268801aaf1d0fc50b8cf5dc750c5fb7"
+    }
+   ]
+  },
+  {
+   "entity_slug": "banuri_144008200861",
+   "entity_name": "Darul Ifta, Jamia Uloom-ul-Islamia, Allama Banuri Town",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "banuri_144008200861",
+     "url": "https://www.banuri.edu.pk/readquestion/144008200861/09-05-2019",
+     "purpose": "Darul Ifta, Jamia Uloom-ul-Islamia, Allama Banuri Town: 144008200861",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "43b7f1c14eaa7fe8246c6d3e022f597fb460d520bd18930b5fcc71ad28355bba"
+    }
+   ]
+  },
+  {
+   "entity_slug": "deoband_1314",
+   "entity_name": "Darul Ifta, Darul Uloom Deoband",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "deoband_1314",
+     "url": "https://darulifta-deoband.com/home/en/qa/24926",
+     "purpose": "Darul Ifta, Darul Uloom Deoband: Fatwa 1314/1314/M=1431 (Answer ID 24926)",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "deoband_1340",
+   "entity_name": "Darul Ifta, Darul Uloom Deoband",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "deoband_1340",
+     "url": "https://islamqa.org/hanafi/darulifta-deoband/109771/what-is-forex-online-business/",
+     "purpose": "Darul Ifta, Darul Uloom Deoband: Fatwa 1340/1073/D=11/1434 (Answer ID 48283)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "3b6d202d5bca56006a9923d76197b27a52fcff2aa6a8bcdcf6dc856d15624eca"
+    }
+   ]
+  },
+  {
+   "entity_slug": "deoband_1717",
+   "entity_name": "Darul Ifta, Darul Uloom Deoband",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "deoband_1717",
+     "url": "https://darulifta-deoband.com/home/en/qa/42283",
+     "purpose": "Darul Ifta, Darul Uloom Deoband: Fatwa 1717/1119/L=1434 (Answer ID 42283)",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "egypt_daralifta_3615",
+   "entity_name": "Dar al-Ifta al-Misriyya",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "egypt_daralifta_3615",
+     "url": "https://www.dar-alifta.org/ar/fatwa/details/13136/%d8%ad%d9%83%d9%85-%d8%a7%d9%84%d9%81%d9%88%d8%b1%d9%83%d8%b3",
+     "purpose": "Dar al-Ifta al-Misriyya: Fatwa No. 3615 (URL id 13136)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "d3f7d896ad999f3785ecd84278b920d9f767bfd629622611a57c4a94e62124ab"
+    }
+   ]
+  },
+  {
+   "entity_slug": "egypt_youm7_2023",
+   "entity_name": "Youm7 (news report) of Dar al-Ifta fatwa secretary",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "egypt_youm7_2023",
+     "url": "https://www.youm7.com/story/2023/5/15/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%81%D9%89-%D8%A7%D9%84%D9%81%D9%88%D8%B1%D9%83%D8%B3-%D8%AD%D9%84%D8%A7%D9%84-%D8%A3%D9%85-%D8%AD%D8%B1%D8%A7%D9%85-%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%81%D8%AA%D9%88%D9%89-%D9%8A%D8%AC%D9%8A%D8%A8-%D9%84%D9%80/6181471",
+     "purpose": "Youm7 (news report) of Dar al-Ifta fatwa secretary: Youm7 story 6181471",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "2e0a7c105cd67eed95206498a7d41b7d55908c1de7342fcb206a81e0d2c0a665"
+    }
+   ]
+  },
+  {
+   "entity_slug": "jordan_3871",
+   "entity_name": "General Iftaa' Department, Jordan",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "jordan_3871",
+     "url": "https://www.aliftaa.jo/research-fatwa-english/3871/What-is-the-Islamic-ruling-on-trading-in-Forex-knowing-that-some-companies-have-informed",
+     "purpose": "General Iftaa' Department, Jordan: Fatwa 3871: It is Prohibited to Trade with the Financial Leverage System",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "b90be4cbfb709698eb79c1716fe5a4518e2957fa0f3233dab759fb6881f3e677"
+    }
+   ]
+  },
+  {
+   "entity_slug": "jordan_article_5861",
+   "entity_name": "General Iftaa' Department, Jordan (website article)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "jordan_article_5861",
+     "url": "https://www.aliftaa.jo/article-en/5861/Common-Fiqh-Issues-in-Forex-Trading-Platforms",
+     "purpose": "General Iftaa' Department, Jordan (website article): Article 5861: Common Fiqh Issues in Forex Trading Platforms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "eb53ad35df17fdef264818b07a6cecb6154f3b429572f61102314c55c0eb7b4d"
+    }
+   ]
+  },
+  {
+   "entity_slug": "malaysia_nfc_sarawak",
+   "entity_name": "Jabatan Mufti Negeri Sarawak (Q&A citing National Fatwa Council Muzakarah 98th)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "malaysia_nfc_sarawak",
+     "url": "https://itibyan.sarawak.gov.my/web/itibyan/share/public_att_dl/U1AyOXRrK0JOSUhTWUU2TlpGa3VLUT09OjrFiVNZTYz6dolI13_kUXvo",
+     "purpose": "Jabatan Mufti Negeri Sarawak (Q&A citing National Fatwa Council Muzakarah 98th): Muzakarah Jawatankuasa Fatwa MKI kali ke-98",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-10-21",
+     "checked_at": "2026-10-21",
+     "sha256": "4be14274c48fad0c7bf6b7ddb6db5df188564a757d6d6a883912c9213ab2297f"
+    }
+   ]
+  },
+  {
+   "entity_slug": "malaysia_nfc_hurriyet",
+   "entity_name": "Hurriyet Daily News (Bernama report)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "malaysia_nfc_hurriyet",
+     "url": "https://www.hurriyetdailynews.com/malaysia-islamic-clerics-forbid-forex-trading-13903",
+     "purpose": "Hurriyet Daily News (Bernama report): news 13903",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "d0057dab9eb9386c2f8167db5f54b15f995df11d981f275c83ff9ed4ffac5365"
+    }
+   ]
+  },
+  {
+   "entity_slug": "malaysia_perlis",
+   "entity_name": "Jawatankuasa Fatwa Negeri Perlis",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "malaysia_perlis",
+     "url": "https://muftiperlis.gov.my/index.php/fatwa-insights/muamalah/1388-ruling-on-online-forex-trading",
+     "purpose": "Jawatankuasa Fatwa Negeri Perlis: 24th & 25th Meeting of the Perlis State Fatwa Committee / 2016",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "d9287ae9bc55adc33f4ae9b7979a4be002f30ccb5cb3180e1ba6e17647ae7061"
+    }
+   ]
+  },
+  {
+   "entity_slug": "sistani_0286",
+   "entity_name": "Office of Grand Ayatollah al-Sistani (Q&A)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "sistani_0286",
+     "url": "https://www.sistani.org/arabic/qa/0286/",
+     "purpose": "Office of Grand Ayatollah al-Sistani (Q&A): qa/0286 (section: الاستثمار)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "03f5f554a87e6eed86c1b82af2b67ca83eb9ba600e02cb5329bef11359c901cd"
+    }
+   ]
+  },
+  {
+   "entity_slug": "sistani_0365",
+   "entity_name": "Office of Grand Ayatollah al-Sistani (Q&A)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "sistani_0365",
+     "url": "https://www.sistani.org/arabic/qa/0365/",
+     "purpose": "Office of Grand Ayatollah al-Sistani (Q&A): qa/0365 (section: البورصة)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "aa2b6a75d46834ae38aaf0d15fe81aa68ac601ded5b7cf59405c9fb2089b5937"
+    }
+   ]
+  },
+  {
+   "entity_slug": "imam_6276",
+   "entity_name": "I.M.A.M. (Imam Mahdi Association of Marjaeya), relays Sistani",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "imam_6276",
+     "url": "https://ask.imam-us.org/qa/6276/what-is-the-ruling-on-foreign-exchange-forex-trading-according-to-ayatollah",
+     "purpose": "I.M.A.M. (Imam Mahdi Association of Marjaeya), relays Sistani: qa/6276",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "620f90dd0fc065dbe1f076cbb8e98725aa1102a9f8ab69f9096b35a06f5886c2"
+    }
+   ]
+  },
+  {
+   "entity_slug": "imam_7687",
+   "entity_name": "I.M.A.M., relays Sistani",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "imam_7687",
+     "url": "https://ask.imam-us.org/qa/7687/is-forex-trading-involving-contracts-for-differences-cfds-permissible-halal",
+     "purpose": "I.M.A.M., relays Sistani: qa/7687",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "620f90dd0fc065dbe1f076cbb8e98725aa1102a9f8ab69f9096b35a06f5886c2"
+    }
+   ]
+  },
+  {
+   "entity_slug": "darulifta_birmingham",
+   "entity_name": "Darul Ifta Birmingham (Institute of Islamic Jurisprudence)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "darulifta_birmingham",
+     "url": "https://daruliftabirmingham.co.uk/the-ruling-on-forex-trading-through-an-islamic-broker/",
+     "purpose": "Darul Ifta Birmingham (Institute of Islamic Jurisprudence): The Ruling On Forex Trading Through An 'Islamic' Broker",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1e0dc1be5b3ae6ef0035166fa5b3bc2feea07e807eb15a891afe030346dd218f"
+    }
+   ]
+  },
+  {
+   "entity_slug": "islamweb_262402",
+   "entity_name": "Islamweb (Qatar Ministry of Awqaf) fatwa centre",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "islamweb_262402",
+     "url": "https://www.islamweb.net/en/fatwa/262402/ruling-on-online-forex-margin-trading",
+     "purpose": "Islamweb (Qatar Ministry of Awqaf) fatwa centre: Fatwa 262402",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "fcbca543ee18518db87a8515b0b96d1552effc2ec0cf8ad064d0555fb9029ea0"
+    }
+   ]
+  },
+  {
+   "entity_slug": "islamweb_466705",
+   "entity_name": "Islamweb (Qatar Ministry of Awqaf) fatwa centre",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "islamweb_466705",
+     "url": "https://www.islamweb.net/ar/fatwa/466705",
+     "purpose": "Islamweb (Qatar Ministry of Awqaf) fatwa centre: Fatwa 466705",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "fc4a54b5d36f46214981b8fdd861d8c376d8920016280bc02553022d5353335d"
+    }
+   ]
+  },
+  {
+   "entity_slug": "darulifta_zambia_61",
+   "entity_name": "Darul Iftaa Mahmudiyyah (Zambia)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "darulifta_zambia_61",
+     "url": "https://daruliftaazambia.com/fatwa/?id=61",
+     "purpose": "Darul Iftaa Mahmudiyyah (Zambia): Fatwa #61: Leverage in Forex Trading",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (http_error: HTTP 0; not retried); kept read of 2026-11-25",
+     "checked_at": "2026-11-25",
+     "sha256": "a4a8730ac74ef746e1e0cdcd418827296dd3f2cd26a0cd6d7f9dd6baf152aeac"
+    }
+   ]
+  },
+  {
+   "entity_slug": "ask_ghamidi_86236",
+   "entity_name": "Ask Ghamidi forum (Ghamidi Center of Islamic Learning)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "ask_ghamidi_86236",
+     "url": "https://ask.ghamidi.org/forums/discussion/86236/",
+     "purpose": "Ask Ghamidi forum (Ghamidi Center of Islamic Learning): Forum discussion 86236",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "4ef0fa060d5c0c851ba37964e71302e91cbdc4cf0bdd68a1a6bcb1ee96332c8a"
+    }
+   ]
+  },
+  {
+   "entity_slug": "sg_prop_patel",
+   "entity_name": "SeekersGuidance",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "sg_prop_patel",
+     "url": "https://seekersguidance.org/answers/hanafi-fiqh/is-trading-with-prop-firms-halal/",
+     "purpose": "SeekersGuidance: Is Trading With Prop Firms Halal?",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "91565d7532aed8a2fbfd7749d9ba1aea7f7f1e9a1a4e742d2d1a1ea1ed88970a"
+    }
+   ]
+  },
+  {
+   "entity_slug": "sg_demo_carr",
+   "entity_name": "SeekersGuidance",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "sg_demo_carr",
+     "url": "https://seekersguidance.org/answers/shafii-fiqh/is-prop-firm-demo-trading-forex-permissible/",
+     "purpose": "SeekersGuidance: Is Prop Firm Demo Trading (Forex) Permissible?",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "d873d68bd082b17667136af9c70666b664fd4c5979c80a87c28b93afa3390116"
+    }
+   ]
+  },
+  {
+   "entity_slug": "askthemufti_2590",
+   "entity_name": "Darul Iftaa New York (askthemufti.us)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "askthemufti_2590",
+     "url": "https://askthemufti.us/is-prop-firm-trading-halal/",
+     "purpose": "Darul Iftaa New York (askthemufti.us): Fatwaa ID 2590",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "e8ca56b95fac32b1e557a3e91a2b2eb74058e32a95f40f42abf9e4b00b82dae3"
+    }
+   ]
+  },
+  {
+   "entity_slug": "darulfiqh_faraz_adam",
+   "entity_name": "Darul Fiqh (darulfiqh.com)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "darulfiqh_faraz_adam",
+     "url": "https://darulfiqh.com/qa/commerce-finance/is-prop-firm-trading-halal/",
+     "purpose": "Darul Fiqh (darulfiqh.com): Is Prop Firm Trading Halal?",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "75b7865d64ef2e11a041520a1a7868272f7429a7b1ea82fc65c659cfb019c4e3"
+    }
+   ]
+  },
+  {
+   "entity_slug": "linkedin_faraz_adam",
+   "entity_name": "LinkedIn post",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "linkedin_faraz_adam",
+     "url": "https://www.linkedin.com/posts/farazadam_4-reasons-why-prop-firm-trading-is-not-halal-activity-7230845890343677953-Z6VH",
+     "purpose": "LinkedIn post: 4 Reasons Why Prop Firm Trading is Not Halal",
+     "outcome": "robots",
+     "http_status": "0",
+     "note": "robots.txt disallows this path for our user-agent",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "aboutislam_kutty_copy",
+   "entity_name": "AboutIslam (Ask the Scholar)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "aboutislam_kutty_copy",
+     "url": "https://aboutislam.net/counseling/ask-the-scholar/financial-issues/is-prop-firm-trading-halal-if-firms-copy-your-trades/",
+     "purpose": "AboutIslam (Ask the Scholar): Is Prop Firm Trading Halal If Firms Copy Your Trades?",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "08accddba02712d41882e6ce8ddcf2b3bb7f11e5c25510f7850145329b19c40a"
+    }
+   ]
+  },
+  {
+   "entity_slug": "aboutislam_kutty_prop",
+   "entity_name": "AboutIslam (Ask the Scholar)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "aboutislam_kutty_prop",
+     "url": "https://aboutislam.net/counseling/ask-the-scholar/financial-issues/is-prop-firm-trading-halal/",
+     "purpose": "AboutIslam (Ask the Scholar): Is Prop Firm Trading Halal?",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "2aa76404d7dbb76c54cb130716e38dce2e197d05804f1a54fb918d5649b65427"
+    }
+   ]
+  },
+  {
+   "entity_slug": "aboutislam_kutty_propfx",
+   "entity_name": "AboutIslam (Ask the Scholar)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "aboutislam_kutty_propfx",
+     "url": "https://aboutislam.net/counseling/ask-the-scholar/financial-issues/is-prop-firm-forex-trading-halal/",
+     "purpose": "AboutIslam (Ask the Scholar): Is Prop Firm Forex Trading Halal?",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "03874e1ca047489752683804b8494e517873d3ca35bd0bb0656a60c9a722267a"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tradersyard_blog",
+   "entity_name": "TradersYard (prop firm marketing blog)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "tradersyard_blog",
+     "url": "https://tradersyard.com/blog-posts/is-there-any-sheikh-that-says-prop-firms-are-halal",
+     "purpose": "TradersYard (prop firm marketing blog): blog post",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "92b5d8853637ce96e4c1d156434c8689b263223288b909f29e3da65e4a978a4b"
+    }
+   ]
+  },
+  {
+   "entity_slug": "fundednext",
+   "entity_name": "FundedNext",
+   "kind": "prop",
+   "sources": [
+    {
+     "key": "fundednext",
+     "url": "https://help.fundednext.com/en/articles/17252927-stellar-1-step-account",
+     "purpose": "FundedNext: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "3e125ed994d7558714823560138fc9617c74d10122c0956ba95fa5a7b86c4b71"
+    }
+   ]
+  },
+  {
+   "entity_slug": "the5ers",
+   "entity_name": "The5ers",
+   "kind": "prop",
+   "sources": [
+    {
+     "key": "the5ers",
+     "url": "https://the5ers.com/high-stakes/",
+     "purpose": "The5ers: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "f2bb8dc43c91c49a991a55c743941543137a8fa41b2fd7f434f03f0e9e5543c6"
+    }
+   ]
+  },
+  {
+   "entity_slug": "alpha-capital-group",
+   "entity_name": "Alpha Capital Group",
+   "kind": "prop",
+   "sources": [
+    {
+     "key": "alpha-capital-group",
+     "url": "https://help.alphacapitalgroup.uk/en/articles/16004122-90-profit-split-and-swap-free-add-ons",
+     "purpose": "Alpha Capital Group: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "5b5410c21dfa120b8f344c01bf651e1ee6e79283da824c30e5062d2d87502ee5"
+    }
+   ]
+  },
+  {
+   "entity_slug": "maven-trading",
+   "entity_name": "Maven Trading",
+   "kind": "prop",
+   "sources": [
+    {
+     "key": "maven-trading",
+     "url": "https://maventrading.com/faqs",
+     "purpose": "Maven Trading: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "d72c9b434614de727cd54b5cf18476e16c0a08dc9df1c3d397524250d0fe9213"
+    }
+   ]
+  },
+  {
+   "entity_slug": "blue-guardian",
+   "entity_name": "Blue Guardian",
+   "kind": "prop",
+   "sources": [
+    {
+     "key": "blue-guardian",
+     "url": "https://blueguardian.com/faq/articles/18426782-1-step-standard-rules",
+     "purpose": "Blue Guardian: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1190163c6bc65195f18b74bbf6a36b8fd838ac6dfa8ece83986b8f988fc0d1b3"
+    }
+   ]
+  },
+  {
+   "entity_slug": "fxify",
+   "entity_name": "FXIFY",
+   "kind": "prop",
+   "sources": [
+    {
+     "key": "fxify",
+     "url": "https://fxify.com/faqs/all-faqs/swap-free-accounts/",
+     "purpose": "FXIFY: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "b2aaa3c46438448d146bc270b475820a0e851c373a37d3e570662eb3515f4932"
+    }
+   ]
+  },
+  {
+   "entity_slug": "brightfunded",
+   "entity_name": "BrightFunded",
+   "kind": "prop",
+   "sources": [
+    {
+     "key": "brightfunded",
+     "url": "https://help.brightfunded.com/en/articles/9268323-is-it-allowed-to-hold-positions-over-the-weekend",
+     "purpose": "BrightFunded: swap-free terms",
+     "outcome": "http_error",
+     "http_status": "404",
+     "note": "HTTP 404; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "audacity-capital",
+   "entity_name": "Audacity Capital",
+   "kind": "prop",
+   "sources": [
+    {
+     "key": "audacity-capital",
+     "url": "https://audacity.capital/knowledge-center/ftp/",
+     "purpose": "Audacity Capital: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "51573d7d1db092a2b52b822acf78a551cb6467c1bac9d6f213d6f9e9dd95b77b"
+    }
+   ]
+  },
+  {
+   "entity_slug": "blueberry-funded",
+   "entity_name": "Blueberry Funded",
+   "kind": "prop",
+   "sources": [
+    {
+     "key": "blueberry-funded",
+     "url": "https://help.blueberryfunded.com/en/articles/9715159-trading-commissions",
+     "purpose": "Blueberry Funded: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "66b71ea48c78e79501c230c584364aa15cbf8a5db56a82d90f906cfdae9f28ee"
+    }
+   ]
+  },
+  {
+   "entity_slug": "hola-prime",
+   "entity_name": "Hola Prime",
+   "kind": "prop",
+   "sources": [
+    {
+     "key": "hola-prime",
+     "url": "https://www.holaprime.com/forex/challenge-comparison/",
+     "purpose": "Hola Prime: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 429: HTTP 429; not retried); kept read of 2026-11-10",
+     "checked_at": "2026-11-10",
+     "sha256": "e2a4284e5bb07817983c33a7a86d6869ba44b3292194a838afa4208b6b2ffd3d"
+    }
+   ]
+  },
+  {
+   "entity_slug": "instant-funding",
+   "entity_name": "Instant Funding",
+   "kind": "prop",
+   "sources": [
+    {
+     "key": "instant-funding",
+     "url": "https://instantfunding.com/",
+     "purpose": "Instant Funding: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "de126f2a8a2961dcd022170f31fb9fedca10c4f160512d6bf25d8047a40c43a8"
+    }
+   ]
+  },
+  {
+   "entity_slug": "think-capital",
+   "entity_name": "Think Capital",
+   "kind": "prop",
+   "sources": [
+    {
+     "key": "think-capital",
+     "url": "https://www.thinkcapital.com/tc-faqs/general-faqs/leverage-commission-and-swap-charges-structure/",
+     "purpose": "Think Capital: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "ecea890581ac634dd72db52b55113e4f21a2406e426e08a3b85af11fbd432858"
+    }
+   ]
+  },
+  {
+   "entity_slug": "deriv",
+   "entity_name": "Deriv",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "deriv",
+     "url": "https://deriv.com/ae/academy/trading-guides/swap-free-trading-deriv-mt5",
+     "purpose": "Deriv: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "21ff8602a8c92ddb00a88689b0d4864c09895f3ba6f4a8e0a20a6e5935df379a"
+    }
+   ]
+  },
+  {
+   "entity_slug": "etoro",
+   "entity_name": "eToro",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "etoro",
+     "url": "https://www.etoro.com/trading/swap-free-account/",
+     "purpose": "eToro: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "bd1500dfefe210d3664d663263feed8b522a976319cd1c957a3cd553a150dc28"
+    }
+   ]
+  },
+  {
+   "entity_slug": "darwinex",
+   "entity_name": "Darwinex",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "darwinex",
+     "url": "https://help.darwinex.com/apply-for-a-darwinex-account",
+     "purpose": "Darwinex: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "23c2b878277486e0f286c21164194f2a3054b57ea7a1fa8c688cfb22fdcc9130"
+    }
+   ]
+  },
+  {
+   "entity_slug": "saxo",
+   "entity_name": "Saxo",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "saxo",
+     "url": "https://www.home.saxo/rates-and-conditions/forex/spreads-and-commissions",
+     "purpose": "Saxo: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1fda53bb1f9c2ee00459c268c33e6a16066fe2d32ccf3c503aa03cb39c7c87b7"
+    }
+   ]
+  },
+  {
+   "entity_slug": "spreadex",
+   "entity_name": "Spreadex",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "spreadex",
+     "url": "https://www.spreadex.com/financials/help-support/faqs/",
+     "purpose": "Spreadex: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "9b746262b78e22f8895b202e639b16a5a8326a1e32589831918917c86d1bf082"
+    }
+   ]
+  },
+  {
+   "entity_slug": "fxcm-europe",
+   "entity_name": "FXCM Europe",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "fxcm-europe",
+     "url": "https://www.fxcm.com/markets/forms/interest-free/",
+     "purpose": "FXCM Europe: swap-free terms",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "fxcm-uk",
+   "entity_name": "FXCM UK",
+   "kind": "broker",
+   "sources": []
+  },
+  {
+   "entity_slug": "tickmill",
+   "entity_name": "Tickmill",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "tickmill",
+     "url": "https://www.tickmill.com/trading/islamic-account",
+     "purpose": "Tickmill: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1f08e5870c740d90611ccffc83780fd22311828d18d1779dede51bd59faf02e2"
+    }
+   ]
+  },
+  {
+   "entity_slug": "activtrades",
+   "entity_name": "ActivTrades",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "activtrades",
+     "url": "https://www.activtrades.com/en/tradingaccounts/islamic-account",
+     "purpose": "ActivTrades: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "edd1dd4f0d8be1eca4bfe7e38d110dc316aeac5d463cde179942679f2aa25b27"
+    }
+   ]
+  },
+  {
+   "entity_slug": "ig",
+   "entity_name": "IG",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "ig",
+     "url": "https://www.ig.com/uk/about-us/international-offering",
+     "purpose": "IG: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "9a3b097a1b2f0946e48ada30c05c0569f563ba0975e8ca37c4a94efa921103c2"
+    }
+   ]
+  },
+  {
+   "entity_slug": "ic-markets-eu",
+   "entity_name": "IC Markets EU",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "ic-markets-eu",
+     "url": "https://www.icmarkets.eu/en/help-resources/faqs",
+     "purpose": "IC Markets EU: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "70b4624b9410742ade9e1421815d49be9fd279f2d75244b32b1ba2713d154d3a"
+    }
+   ]
+  },
+  {
+   "entity_slug": "ig-eu",
+   "entity_name": "IG EU",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "ig-eu",
+     "url": "https://www.ig.com/en-ch/compare-our-leveraged-trading",
+     "purpose": "IG EU: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "5d5c3f3ef0945bff0f240e025d370c89435a51c3d16b8f08c0c21142d06b6986"
+    }
+   ]
+  },
+  {
+   "entity_slug": "trading-212",
+   "entity_name": "Trading 212",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "trading-212",
+     "url": "https://helpcentre.trading212.com/hc/en-us/articles/360008696538-Do-you-offer-an-Islamic-Account-option",
+     "purpose": "Trading 212: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "06c203d1866893b65a4e79c7d1a14c5aa350c77bdd48089419bd00b8a0825d5d"
+    }
+   ]
+  },
+  {
+   "entity_slug": "xtb",
+   "entity_name": "XTB",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "xtb",
+     "url": "https://www.xtb.com/int/help-center/trading-account-1/swap-free-accounts",
+     "purpose": "XTB: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "c93c3267d45c87746d48a276549a092c20be57cf5acfdef2b4091518eab02f8d"
+    }
+   ]
+  },
+  {
+   "entity_slug": "pepperstone-eu",
+   "entity_name": "Pepperstone EU",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "pepperstone-eu",
+     "url": "https://files.pepperstone.com/legal/CYSEC/Costs_and_Charges_Information_Examples.pdf",
+     "purpose": "Pepperstone EU: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 f4c01c6152f8ce4e…",
+     "checked_at": "2026-12-01",
+     "sha256": "62fedfa93b9d9b3c86d07e6eaf1809c81d1546d52fc735db24945d750d4b8cb2"
+    }
+   ]
+  },
+  {
+   "entity_slug": "eightcap",
+   "entity_name": "Eightcap",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "eightcap",
+     "url": "https://www.eightcap.com/en-uk/faqs/",
+     "purpose": "Eightcap: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "317a6eb6f48ab1fdc084f36b57ef49d84d2e9ac8ce3c522965152eb2e5c2b532"
+    }
+   ]
+  },
+  {
+   "entity_slug": "swissquote",
+   "entity_name": "Swissquote",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "swissquote",
+     "url": "https://www.swissquote.com/en-ch/private/help/legal-tax/documents-forms",
+     "purpose": "Swissquote: swap-free terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "65f62526e1a7f7ca7d81413e2814c5e1c3e95c460eec522f85a40252102dafe8"
+    }
+   ]
+  }
+ ],
+ "fetcher": {
+  "user_agent": "TradingLookupBot/0.1 (honest UA, robots.txt respected, no bot-wall bypass)",
+  "network_note": "Fetched from the refresh runner; scholars', fatwa bodies' and firms' own pages"
+ },
+ "counts": {
+  "claims": 79,
+  "measured": 56,
+  "unverified": 23,
+  "pages_ok": 72,
+  "pages_total": 78
+ }
+}

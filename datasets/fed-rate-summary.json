@@ -1,0 +1,190 @@
+{
+ "method_version": "0.1",
+ "built": "2026-12-01T16:38Z",
+ "current": {
+  "date": "2026-12-01",
+  "low": 3.75,
+  "high": 4.0
+ },
+ "last_change": {
+  "date": "2026-09-17",
+  "low": 3.75,
+  "high": 4.0,
+  "range": true,
+  "change_bp": 25
+ },
+ "moves_since_1994": 92,
+ "hikes_since_1994": 52,
+ "cuts_since_1994": 40,
+ "cycle_peak": {
+  "from": "2023-07-27",
+  "high": 5.5,
+  "moves_since": 7,
+  "bp_since": -150
+ },
+ "by_year": [
+  {
+   "year": "1994",
+   "hikes": 6,
+   "cuts": 0,
+   "net_bp": 250
+  },
+  {
+   "year": "1995",
+   "hikes": 1,
+   "cuts": 2,
+   "net_bp": 0
+  },
+  {
+   "year": "1996",
+   "hikes": 0,
+   "cuts": 1,
+   "net_bp": -25
+  },
+  {
+   "year": "1997",
+   "hikes": 1,
+   "cuts": 0,
+   "net_bp": 25
+  },
+  {
+   "year": "1998",
+   "hikes": 0,
+   "cuts": 3,
+   "net_bp": -75
+  },
+  {
+   "year": "1999",
+   "hikes": 3,
+   "cuts": 0,
+   "net_bp": 75
+  },
+  {
+   "year": "2000",
+   "hikes": 3,
+   "cuts": 0,
+   "net_bp": 100
+  },
+  {
+   "year": "2001",
+   "hikes": 0,
+   "cuts": 11,
+   "net_bp": -475
+  },
+  {
+   "year": "2002",
+   "hikes": 0,
+   "cuts": 1,
+   "net_bp": -50
+  },
+  {
+   "year": "2003",
+   "hikes": 0,
+   "cuts": 1,
+   "net_bp": -25
+  },
+  {
+   "year": "2004",
+   "hikes": 5,
+   "cuts": 0,
+   "net_bp": 125
+  },
+  {
+   "year": "2005",
+   "hikes": 8,
+   "cuts": 0,
+   "net_bp": 200
+  },
+  {
+   "year": "2006",
+   "hikes": 4,
+   "cuts": 0,
+   "net_bp": 100
+  },
+  {
+   "year": "2007",
+   "hikes": 0,
+   "cuts": 3,
+   "net_bp": -100
+  },
+  {
+   "year": "2008",
+   "hikes": 0,
+   "cuts": 7,
+   "net_bp": -413
+  },
+  {
+   "year": "2015",
+   "hikes": 1,
+   "cuts": 0,
+   "net_bp": 25
+  },
+  {
+   "year": "2016",
+   "hikes": 1,
+   "cuts": 0,
+   "net_bp": 25
+  },
+  {
+   "year": "2017",
+   "hikes": 3,
+   "cuts": 0,
+   "net_bp": 75
+  },
+  {
+   "year": "2018",
+   "hikes": 4,
+   "cuts": 0,
+   "net_bp": 100
+  },
+  {
+   "year": "2019",
+   "hikes": 0,
+   "cuts": 3,
+   "net_bp": -75
+  },
+  {
+   "year": "2020",
+   "hikes": 0,
+   "cuts": 2,
+   "net_bp": -150
+  },
+  {
+   "year": "2022",
+   "hikes": 7,
+   "cuts": 0,
+   "net_bp": 425
+  },
+  {
+   "year": "2023",
+   "hikes": 4,
+   "cuts": 0,
+   "net_bp": 100
+  },
+  {
+   "year": "2024",
+   "hikes": 0,
+   "cuts": 3,
+   "net_bp": -100
+  },
+  {
+   "year": "2025",
+   "hikes": 0,
+   "cuts": 3,
+   "net_bp": -75
+  },
+  {
+   "year": "2026",
+   "hikes": 1,
+   "cuts": 0,
+   "net_bp": 25
+  }
+ ],
+ "coverage_start": "1994-01-01",
+ "sources": {
+  "DFEDTAR": "Board of Governors of the Federal Reserve System, Federal Funds Target Rate (DISCONTINUED) [DFEDTAR], 1994 to 15 Dec 2008, via FRED (public domain)",
+  "DFEDTARU": "Board of Governors of the Federal Reserve System, Federal Funds Target Range - Upper Limit [DFEDTARU], via FRED (public domain)",
+  "DFEDTARL": "Board of Governors of the Federal Reserve System, Federal Funds Target Range - Lower Limit [DFEDTARL], via FRED (public domain)"
+ },
+ "note": "A change is any day the target differs from the day before, so it includes moves between scheduled meetings. Changes are measured at the midpoint of the range."
+}

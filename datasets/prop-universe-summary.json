@@ -1,0 +1,253 @@
+{
+  "as_of": "2026-11-11",
+  "batches": [
+    "2026-10-26-directory-verified.csv",
+    "2026-10-26-firm-sites.csv"
+  ],
+  "rows_read": 248,
+  "rows_published": 207,
+  "rows_pending": 25,
+  "rows_pending_not_counted": 3,
+  "rows_dropped": 13,
+  "pending": [
+    {
+      "firm": "AlpaVex",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "Direct Funded Trader",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "Eleonex",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "Firewood Funded",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "Funded Pro FX",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "FundedFX",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "FundedX",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "Hantec Trader",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "Helios Trading Partners",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "Kapvex",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "LEVAFX",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "Pivex Funded",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "PnL Global",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "Prime Academy FX",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "PropHelix",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "Rhodium FX",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "SuperFunded",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "The Proven Trader",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "TradersEdgeFX",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "Verso Prop Firm",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "ZoraFX",
+      "batch": "2026-10-26-directory-verified.csv",
+      "verification": "own_site_not_identified"
+    },
+    {
+      "firm": "Trade The Pool",
+      "batch": "2026-10-26-firm-sites.csv",
+      "verification": "not_yet_read"
+    },
+    {
+      "firm": "PropShopTrader",
+      "batch": "2026-10-26-firm-sites.csv",
+      "verification": "not_yet_read"
+    },
+    {
+      "firm": "Darwinex Zero",
+      "batch": "2026-10-26-firm-sites.csv",
+      "verification": "not_yet_read"
+    },
+    {
+      "firm": "SurgeOptions",
+      "batch": "2026-10-26-firm-sites.csv",
+      "verification": "not_yet_read"
+    }
+  ],
+  "dropped": [
+    {
+      "firm": "Bridge Funded",
+      "batch": "2026-10-26-directory-verified.csv",
+      "why": [
+        "no market shown on the firm's own site"
+      ]
+    },
+    {
+      "firm": "DNA Funded",
+      "batch": "",
+      "why": [
+        "on the review list (exclude)"
+      ]
+    },
+    {
+      "firm": "Funded Guru",
+      "batch": "",
+      "why": [
+        "on the review list (exclude)"
+      ]
+    },
+    {
+      "firm": "Great Point Capital",
+      "batch": "",
+      "why": [
+        "on the review list (exclude)"
+      ]
+    },
+    {
+      "firm": "OANDA Prop Trader",
+      "batch": "",
+      "why": [
+        "on the review list (exclude)"
+      ]
+    },
+    {
+      "firm": "PropFunded",
+      "batch": "",
+      "why": [
+        "on the review list (exclude)"
+      ]
+    },
+    {
+      "firm": "SpiceProp",
+      "batch": "",
+      "why": [
+        "on the review list (exclude)"
+      ]
+    },
+    {
+      "firm": "Star Desk",
+      "batch": "",
+      "why": [
+        "on the review list (exclude)"
+      ]
+    },
+    {
+      "firm": "Thaurus Guru",
+      "batch": "",
+      "why": [
+        "on the review list (exclude)"
+      ]
+    },
+    {
+      "firm": "TopTier Trader",
+      "batch": "",
+      "why": [
+        "on the review list (exclude)"
+      ]
+    },
+    {
+      "firm": "Tradeify Crypto",
+      "batch": "",
+      "why": [
+        "on the review list (exclude)"
+      ]
+    },
+    {
+      "firm": "TradingFunds",
+      "batch": "",
+      "why": [
+        "on the review list (exclude)"
+      ]
+    },
+    {
+      "firm": "XHEDGERS",
+      "batch": "",
+      "why": [
+        "on the review list (exclude)"
+      ]
+    }
+  ],
+  "review": {
+    "exclude": {
+      "closed_or_paused": 15,
+      "multi_level_affiliate": 4,
+      "under_review": 7
+    },
+    "hold": {
+      "lawsuit_allegation": 2
+    }
+  },
+  "rule": "Only rows matched to the firm's own site are published (a row may have no figure read yet); every figure keeps the firm's words, the page and the date.",
+  "exclusions_on_secondary_sources_only": [
+    "Alpha Capital Group",
+    "DNA Funded",
+    "FundYourFX",
+    "Funding Traders",
+    "trader2B"
+  ],
+  "exclusions_needing_founder_decision": [
+    "DNA Funded"
+  ]
+}

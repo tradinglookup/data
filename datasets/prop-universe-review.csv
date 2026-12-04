@@ -1,0 +1,29 @@
+firm,website_host,action,reason_code,note,source_url,as_of
+Alpha Capital Group,alphacapitalgroup.uk,exclude,under_review,,,2026-10-26
+Funding Traders,fundingtraders.com,exclude,under_review,,,2026-10-26
+FundYourFX,,exclude,multi_level_affiliate,,,2026-10-26
+Goat Funded Futures,goatfundedfutures.com,exclude,multi_level_affiliate,,https://goatfundedfutures.com/,2026-10-26
+Goat Funded Trader,goatfundedtrader.com,exclude,multi_level_affiliate,,https://help.goatfundedtrader.com/en/articles/10742214-how-does-the-compensation-structure-work-in-the-affiliate-program,2026-10-26
+The Trading Pit,thetradingpit.com,exclude,multi_level_affiliate,,https://www.thetradingpit.com/affiliate-agreement,2026-10-26
+trader2B,,exclude,under_review,,,2026-10-26
+DNA Funded,dnafunded.com,exclude,under_review,,,2026-10-26
+Great Point Capital,greatpointcapital.com,exclude,under_review,,https://files.brokercheck.finra.org/firm/firm_114203.pdf,2026-10-26
+SpiceProp,spiceprop.com,exclude,under_review,,https://www.nssmc.gov.ua/en/budte-obachni-nktspfr-vyiavyla-4-novi-scam-proiekty/,2026-10-26
+Thaurus Guru,thaurusguru.com,exclude,under_review,,https://www.nssmc.gov.ua/en/budte-obachni-nktspfr-vyiavyla-4-novi-scam-proiekty/,2026-10-26
+Redline Futures Funding,redlinefuturesfunding.com,exclude,closed_or_paused,,https://redlinefuturesfunding.com/,2026-10-26
+Fortunes Funding,fortunesfunding.com,exclude,closed_or_paused,,https://fortunesfunding.com/,2026-10-26
+The Funded Trader,thefundedtraderprogram.com,exclude,closed_or_paused,,https://thefundedtraderprogram.com/,2026-10-26
+Ion Prop,ionprop.com,exclude,closed_or_paused,,https://ionprop.com/,2026-10-26
+FXRK,fxrk.com,exclude,closed_or_paused,,https://fxrk.com/,2026-10-26
+Optimal Traders,optimal-traders.com,exclude,closed_or_paused,,https://optimal-traders.com/,2026-10-26
+Precision Funding,precisionfunding.vip,exclude,closed_or_paused,,https://precisionfunding.vip/,2026-10-26
+OANDA Prop Trader,proptrader.oanda.com,exclude,closed_or_paused,,https://proptrader.oanda.com/,2026-11-11
+TradingFunds,tradingfunds.com,exclude,closed_or_paused,,https://tradingfunds.com/,2026-11-11
+Star Desk,stardesk.com.br,exclude,closed_or_paused,,https://stardesk.com.br/,2026-11-11
+TopTier Trader,toptiertrader.com,exclude,closed_or_paused,,https://www.toptiertrader.com/,2026-11-11
+PropFunded,propfunded.ai,exclude,closed_or_paused,,https://propfunded.ai/,2026-11-11
+Tradeify Crypto,tradeifycrypto.co,exclude,closed_or_paused,,https://www.tradeifyperps.co/,2026-11-11
+Funded Guru,fundedguru.com,exclude,closed_or_paused,,https://fundedguru.com/,2026-11-11
+XHEDGERS,xhedgers.com,exclude,closed_or_paused,,https://xhedgers.com/,2026-11-11
+Apex Trader Funding,apextraderfunding.com,hold,lawsuit_allegation,"Subject of a lawsuit (allegations, not findings) as of 26 Oct 2026: Lawton v. Apex Trader Funding Inc. et al., US District Court for the Western District of Texas, case 1:26-cv-02078, filed 24 Jul 2026. The plaintiff is self-represented; no court ruling on the claims.",https://dockets.justia.com/docket/texas/txwdce/1:2026cv02078/1172923548,2026-10-26
+Topstep,topstep.com,hold,lawsuit_allegation,"Subject of a lawsuit (allegations, not findings) as of 26 Oct 2026: McCrudden v. Topstepfunded LLC et al., US District Court for the Middle District of Florida, case 3:26-cv-00816, filed 9 Apr 2026. The plaintiff is self-represented; no court ruling on the claims.",https://www.pacermonitor.com/public/case/64078780/McCrudden_v_Topstepfunded_LLC_et_al,2026-10-26

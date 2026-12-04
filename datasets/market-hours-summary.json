@@ -1,0 +1,1253 @@
+{
+ "dataset": "market-hours",
+ "title": "Exchange trading hours and holidays from the exchanges' own pages",
+ "as_of": "2026-12-01",
+ "version": "0.1.0",
+ "entities": [
+  {
+   "entity_slug": "nyse",
+   "entity_name": "New York Stock Exchange",
+   "short": "NYSE",
+   "country": "US",
+   "tz": "America/New_York",
+   "homepage": "https://www.nyse.com/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "nyse-hours",
+     "url": "https://www.nyse.com/trade/hours-calendars",
+     "purpose": "NYSE hours and holidays",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "bf52f92b462c8021b1287461b7b6abadd9d49ebd520d7889bf849065dbfaceb7"
+    }
+   ]
+  },
+  {
+   "entity_slug": "nasdaq",
+   "entity_name": "Nasdaq",
+   "short": "Nasdaq",
+   "country": "US",
+   "tz": "America/New_York",
+   "homepage": "https://www.nasdaq.com/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "nasdaq-hours",
+     "url": "https://www.nasdaq.com/stock-market-trading-hours-for-nasdaq",
+     "purpose": "Nasdaq trading hours",
+     "outcome": "robots",
+     "http_status": "0",
+     "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "nasdaq-holidays",
+     "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+     "purpose": "Nasdaq holiday schedule",
+     "outcome": "robots",
+     "http_status": "0",
+     "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "nasdaqtrader-calendar",
+     "url": "https://www.nasdaqtrader.com/Trader.aspx?id=Calendar",
+     "purpose": "Nasdaq Trader holiday calendar",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (http_error: HTTP 0; not retried); kept read of 2026-11-23",
+     "checked_at": "2026-11-23",
+     "sha256": "843c782c51f2d024ce0ff72006cac0fa13c5c5e894503d924a53a90a359d0cfa"
+    },
+    {
+     "key": "nasdaq-sys-hours",
+     "url": "https://nasdaqtrader.com/content/TechnicalSupport/nasdaq_sys_hours.pdf",
+     "purpose": "Nasdaq systems hours of operation (PDF)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (http_error: HTTP 0; not retried); kept read of 2026-11-23",
+     "checked_at": "2026-11-23",
+     "sha256": "7ee136afd13db4ff385dfb0ac4b492dfff12bd482640bd93198cf1b115e16a67"
+    }
+   ]
+  },
+  {
+   "entity_slug": "lse",
+   "entity_name": "London Stock Exchange",
+   "short": "LSE",
+   "country": "GB",
+   "tz": "Europe/London",
+   "homepage": "https://www.londonstockexchange.com/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "lse-business-days",
+     "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+     "purpose": "LSE business days",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "5b5f3f4db820a02525f46d643bbca9763ae2a226917fb77f02f1f0b11c4bffa7"
+    },
+    {
+     "key": "lse-hours",
+     "url": "https://www.londonstockexchange.com/en/markets-products/market-data",
+     "purpose": "LSE trading hours",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "e6c896ac6adfc3da08835c892d6423cc668350e9674a8e098d919bb16f47287e"
+    },
+    {
+     "key": "lse-hours-lseg",
+     "url": "https://www.lseg.com/en/equities/trading-services/trading-hours",
+     "purpose": "LSEG equities trading hours",
+     "outcome": "http_error",
+     "http_status": "404",
+     "note": "HTTP 404",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "nse",
+   "entity_name": "National Stock Exchange of India",
+   "short": "NSE",
+   "country": "IN",
+   "tz": "Asia/Kolkata",
+   "homepage": "https://www.nseindia.com/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "nse-timings",
+     "url": "https://www.nseindia.com/market-data/market-timings",
+     "purpose": "NSE market timings",
+     "outcome": "error",
+     "http_status": "0",
+     "note": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.nseindia.com/market-data/market-timings",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "nse-holidays",
+     "url": "https://www.nseindia.com/resources/exchange-communication-holidays",
+     "purpose": "NSE holidays",
+     "outcome": "error",
+     "http_status": "0",
+     "note": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.nseindia.com/resources/exchange-communication-holidays",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "nse-fo-holidays-2026",
+     "url": "https://nsearchives.nseindia.com/content/circulars/FAOP71777.pdf",
+     "purpose": "NSE circular: trading holidays 2026 (equity derivatives)",
+     "outcome": "robots",
+     "http_status": "0",
+     "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "nse-cmtr-2026",
+     "url": "https://nsearchives.nseindia.com/content/circulars/CMTR72260.pdf",
+     "purpose": "NSE capital market circular (PDF)",
+     "outcome": "robots",
+     "http_status": "0",
+     "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "nse-cd-holidays-2026",
+     "url": "https://nsearchives.nseindia.com/content/circulars/CD71962.pdf",
+     "purpose": "NSE circular: currency derivatives holidays 2026",
+     "outcome": "robots",
+     "http_status": "0",
+     "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "nse-timings-manual",
+     "url": "https://www.nseindia.com/market-data/market-timings",
+     "purpose": "NSE market timings (saved by hand)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "saved by hand in a browser by Sydney on 2026-10-15; our reader is blocked (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2026-10-15",
+     "sha256": "4fe37b843a4c2f856c3aa2c63e8d30ba4c9035a416b32b337ce8e0c9830e0064"
+    },
+    {
+     "key": "nse-holidays-manual",
+     "url": "https://www.nseindia.com/resources/exchange-communication-holidays",
+     "purpose": "NSE trading holidays 2026, equities (saved by hand)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "saved by hand in a browser by Alex on 2026-10-15; our reader is blocked (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2026-10-15",
+     "sha256": "f239a3778a860cf055ec7291e0ed716294fe2841760b1813c7c9eaa0f181b4ea"
+    },
+    {
+     "key": "nse-holidays-page-manual",
+     "url": "https://www.nseindia.com/resources/exchange-communication-holidays",
+     "purpose": "NSE holidays page with the Muhurat trading note (saved by hand)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "saved by hand in a browser by Sydney on 2026-10-15; our reader is blocked (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2026-10-15",
+     "sha256": "678409f631b70bd067654e70df95c21b450c2ace18caaf0fa424f46edad87def"
+    },
+    {
+     "key": "nse-muhurat-2026-circular",
+     "url": "https://nsearchives.nseindia.com/content/circulars/CMTR76941.pdf",
+     "purpose": "NSE circular NSE/CMTR/76941: Muhurat trading 2026 schedule, equities (saved by hand)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "saved by hand in a browser by Alex on 2026-10-20; our reader is blocked (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2026-10-20",
+     "sha256": "f31403f6407966b32f4d9fbf2f549b39e3e7f30b683e4f0556ac1572e2b25030"
+    }
+   ]
+  },
+  {
+   "entity_slug": "bse",
+   "entity_name": "BSE (Bombay Stock Exchange)",
+   "short": "BSE",
+   "country": "IN",
+   "tz": "Asia/Kolkata",
+   "homepage": "https://www.bseindia.com/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "bse-holidays",
+     "url": "https://www.bseindia.com/static/markets/marketinfo/listholi.aspx",
+     "purpose": "BSE holidays",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "bse-timings",
+     "url": "https://www.bseindia.com/static/markets/marketinfo/MarketTimings.aspx",
+     "purpose": "BSE market timings",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "bse-holidays-manual",
+     "url": "https://www.bseindia.com/static/markets/marketinfo/listholi",
+     "purpose": "BSE trading holidays 2026 (saved by hand)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "saved by hand in a browser by Sydney on 2026-10-15; our reader is blocked (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2026-10-15",
+     "sha256": "1681cb04d36b3587f34e38faf195b7fa11c24bc60e4aa5802b4a3dbd065b773e"
+    }
+   ]
+  },
+  {
+   "entity_slug": "psx",
+   "entity_name": "Pakistan Stock Exchange",
+   "short": "PSX",
+   "country": "PK",
+   "tz": "Asia/Karachi",
+   "homepage": "https://www.psx.com.pk/",
+   "hours_note": "PSX's own trading-hours page shows this timetable under an old heading for Ramadan 1441 AH (2020). PSX's 2026 Ramadan notice gave different hours (09:17–13:30) and said standard timing returns after Ramadan, so we read this table as PSX's standard timetable. That reading is ours, not PSX's words: check PSX notices before trading.",
+   "sources": [
+    {
+     "key": "psx-hours",
+     "url": "https://www.psx.com.pk/psx/exchange/general/trading-hours",
+     "purpose": "PSX trading hours",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "8517db0cc3f8491cd11eaa101b563238941040ae4a600c82168463e57f9368f9"
+    },
+    {
+     "key": "psx-home",
+     "url": "https://www.psx.com.pk/",
+     "purpose": "PSX homepage (market timings)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1c487b7ffb2a7b1b4592b48d371310781ef34f84c70127fa2d31ee622bc1462f"
+    },
+    {
+     "key": "psx-holidays",
+     "url": "https://www.psx.com.pk/psx/exchange/general/calendar-holidays",
+     "purpose": "PSX calendar holidays page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "81164c01a814cf02828ef5d9c42cf1dd4d1bc4e952adbe5cec0531794d6abddd"
+    },
+    {
+     "key": "psx-holidays-2026-notice",
+     "url": "https://dps.psx.com.pk/download/attachment/268947-1.pdf",
+     "purpose": "PSX notice: holidays 2026 (PDF)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 6d0520716e884368…",
+     "checked_at": "2026-12-01",
+     "sha256": "48c7b02335c7f264623cb67af9d6914d6e19ae03b4e5a3ed68ca687c93223270"
+    },
+    {
+     "key": "psx-ramadan-2026-notice",
+     "url": "https://dps.psx.com.pk/download/attachment/270519-1.pdf",
+     "purpose": "PSX notice: Ramadan 1447 trading timings (PDF)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 461361d0884df7a9…",
+     "checked_at": "2026-12-01",
+     "sha256": "e626a463c513b8cce14512009b6e79feea2b8c12370b58de7a673ba4267ef619"
+    }
+   ]
+  },
+  {
+   "entity_slug": "ngx",
+   "entity_name": "Nigerian Exchange",
+   "short": "NGX",
+   "country": "NG",
+   "tz": "Africa/Lagos",
+   "homepage": "https://ngxgroup.com/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "ngx-home",
+     "url": "https://ngxgroup.com/exchange/trade/equities/",
+     "purpose": "NGX equities trading",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "f1f42addc99a59929319291a63d1c82be5fcde3fee394b3567c9d1f7a582672d"
+    },
+    {
+     "key": "ngx-market-structure",
+     "url": "https://ngxgroup.com/exchange/trade/equities/trading-market-structure/",
+     "purpose": "NGX equities trading market structure (session times)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "8adbe326cab401100388beaaede77eb0242b0b71f6289a618c113e100299e7d9"
+    },
+    {
+     "key": "ngx-trading-holidays",
+     "url": "https://ngxgroup.com/exchange/trade/trading-holidays/",
+     "purpose": "NGX trading holidays",
+     "outcome": "http_error",
+     "http_status": "404",
+     "note": "HTTP 404; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "ngx-trading-window-2026",
+     "url": "https://ngxgroup.com/ngx-expands-trading-window-from-900-am-to-400-pm/",
+     "purpose": "NGX press release: trading window 9:00 to 4:00 (Apr 2026)",
+     "outcome": "http_error",
+     "http_status": "404",
+     "note": "HTTP 404; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "ngx-trading-holidays-2026",
+     "url": "https://ngxgroup.com/exchange/trade/becoming-an-investor/trading-holidays/",
+     "purpose": "NGX trading holidays (becoming an investor)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "ceb7c7602e0e16a815b36c8889d5538b0ec98687e07b5e7256027ccde39a964c"
+    }
+   ]
+  },
+  {
+   "entity_slug": "jse",
+   "entity_name": "Johannesburg Stock Exchange",
+   "short": "JSE",
+   "country": "ZA",
+   "tz": "Africa/Johannesburg",
+   "homepage": "https://www.jse.co.za/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "jse-calendar-2026",
+     "url": "https://clientportal.jse.co.za/Content/JSE%20Trading%20Dates%20and%20Calendars%20Items/JSE%20Market%20Notice%2038025%20All%20Markets%20-%20JSE%20Markets%20Calendar%202026.pdf",
+     "purpose": "JSE markets calendar 2026 (PDF)",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "jse-hours",
+     "url": "https://www.jse.co.za/trade/equities-market/equities-trading-hours",
+     "purpose": "JSE equities trading hours",
+     "outcome": "http_error",
+     "http_status": "404",
+     "note": "HTTP 404",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "jse-equity-hours-pdf",
+     "url": "https://clientportal.jse.co.za/Content/JSE%20Trading%20Dates%20and%20Calendars%20Items/EquityMarketTradingHours.pdf",
+     "purpose": "JSE equity market trading hours (PDF)",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "tadawul",
+   "entity_name": "Saudi Exchange (Tadawul)",
+   "short": "Tadawul",
+   "country": "SA",
+   "tz": "Asia/Riyadh",
+   "homepage": "https://www.saudiexchange.sa/",
+   "hours_note": "Around the continuous session, the Saudi Exchange's trading times page (saved by hand 15 October 2026) also lists an opening auction from 9:30 to 10:00 AM, a closing auction from 3:00 to 3:10 PM and a trade-at-last session from 3:10 to 3:20 PM (the last two not for sukuk, bonds and ETFs). It says the market opens and closes at a variable time within 30 seconds after 10:00 AM and after 3:10 PM. Eid holiday dates follow the Umm al-Qura calendar, as the exchange's holiday calendar notes.",
+   "sources": [
+    {
+     "key": "tadawul-ramadan-2026",
+     "url": "https://www.saudiexchange.sa/wps/wcm/connect/tadawul_en/sa-tadawul/sa-pricesandindeces/sa-news/sa-marketnews/ct-marketnews-2026feb09ramadan",
+     "purpose": "Saudi Exchange notice with trading hours",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "bot wall / HTTP block; stopped, not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "tadawul-national-day-2026",
+     "url": "https://www.saudiexchange.sa/wps/wcm/connect/tadawul_en/sa-tadawul/sa-pricesandindeces/sa-news/sa-marketnews/ct-marketnews-20260902annh",
+     "purpose": "Saudi Exchange holiday notice",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "bot wall / HTTP block; stopped, not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "tadawul-trading-times",
+     "url": "https://www.saudiexchange.sa/wps/portal/saudiexchange/rules-guidance/capital-market-overview/trading-cycle-and-times?locale=en",
+     "purpose": "Saudi Exchange trading cycle and times",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "bot wall / HTTP block; stopped, not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "tadawul-holiday-calendar",
+     "url": "https://www.saudiexchange.sa/wps/portal/saudiexchange/about-saudi-exchange/exchange-media-centre/saudi-exchange-holiday-calendar?locale=en",
+     "purpose": "Saudi Exchange holiday calendar",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "bot wall / HTTP block; stopped, not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "tadawul-trading-times-manual",
+     "url": "https://www.saudiexchange.sa/wps/portal/saudiexchange/rules-guidance/capital-market-overview/trading-cycle-and-times?locale=en",
+     "purpose": "Saudi Exchange trading cycle and times (saved by hand)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "saved by hand in a browser by Alex on 2026-10-15; our reader is blocked (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2026-10-15",
+     "sha256": "918017670086f3d42ea4ce737a2cbbe51649c5a28dfbb2beb27040a4ac95ef71"
+    },
+    {
+     "key": "tadawul-holiday-calendar-manual",
+     "url": "https://www.saudiexchange.sa/wps/portal/saudiexchange/about-saudi-exchange/exchange-media-centre/saudi-exchange-holiday-calendar?locale=en",
+     "purpose": "Saudi Exchange holiday calendar (saved by hand)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "saved by hand in a browser by Alex on 2026-10-15; our reader is blocked (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2026-10-15",
+     "sha256": "8b62fce7e06c31039db350c046c3ec9aab7a6ecd29b89b86c75ce3a9bb9c17d9"
+    }
+   ]
+  },
+  {
+   "entity_slug": "cme-fx",
+   "entity_name": "CME Globex FX futures",
+   "short": "CME FX",
+   "country": "US",
+   "tz": "America/Chicago",
+   "homepage": "https://www.cmegroup.com/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "cme-fx-hours",
+     "url": "https://www.cmegroup.com/trading-hours.html",
+     "purpose": "CME Globex trading hours (FX)",
+     "outcome": "robots",
+     "http_status": "0",
+     "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "dfm",
+   "entity_name": "Dubai Financial Market",
+   "short": "DFM",
+   "country": "AE",
+   "tz": "Asia/Dubai",
+   "homepage": "https://www.dfm.ae/",
+   "hours_note": "DFM's How to Trade page gives the times but not the trading days, so Monday to Friday is our reading, not DFM's words. The same page lists a pre-opening session from 09:30 to 10:00, a pre-closing session from 14:45 to 14:55 and trading at last from 14:55 to 15:00 (UAE time).",
+   "sources": [
+    {
+     "key": "dfm-how-to-trade",
+     "url": "https://www.dfm.ae/investing/services/how-to-trade",
+     "purpose": "DFM How to Trade (DFM trading hours)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "19856b69a475968547bd91c57c45eaa34c74547c705a5acf182d5a2277090378"
+    },
+    {
+     "key": "dfm-calendar",
+     "url": "https://www.dfm.ae/the-exchange/news-disclosures/settlement-trading-calendar",
+     "purpose": "DFM settlement and trading calendar (holidays)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "bdc1e661e2988bc40ad45cf695569fa8bf7f6d8ebba363cc61ec57273c4e2cc9"
+    }
+   ]
+  },
+  {
+   "entity_slug": "nse-kenya",
+   "entity_name": "Nairobi Securities Exchange",
+   "short": "Nairobi Securities Exchange",
+   "country": "KE",
+   "tz": "Africa/Nairobi",
+   "homepage": "https://www.nse.co.ke/",
+   "hours_note": "The session time is from the NSE's FAQ page. Its equity trading rules split the day into the steps shown below.",
+   "sources": [
+    {
+     "key": "nse-kenya-faqs",
+     "url": "https://www.nse.co.ke/faqs/",
+     "purpose": "NSE Kenya FAQs (market days and trading hours)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "8348fdd6138bc1b6a39b6cf49f22585a39a32bd1f0cc7e63097b74e9f34d00de"
+    },
+    {
+     "key": "nse-kenya-equity-rules",
+     "url": "https://www.nse.co.ke/wp-content/uploads/NSE-Equity-Trading-Rules-Amended-Jul-2025.pdf",
+     "purpose": "NSE Kenya trading rules for equity securities (amended July 2025; trading sessions)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 26d03ba18d69f042…",
+     "checked_at": "2026-12-01",
+     "sha256": "24b4fb5c97e0f2aca31ecf8b17b3b1372630b0ba0d4bd12d1ba91df013855c6f"
+    }
+   ]
+  },
+  {
+   "entity_slug": "pse",
+   "entity_name": "Philippine Stock Exchange",
+   "short": "PSE",
+   "country": "PH",
+   "tz": "Asia/Manila",
+   "homepage": "https://www.pse.com.ph/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "pse-investing",
+     "url": "https://www.pse.com.ph/investing-at-pse/",
+     "purpose": "PSE Investing at PSE (trading hours)",
+     "outcome": "robots",
+     "http_status": "0",
+     "note": "robots.txt disallows this path for our user-agent",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "pse-market-calendar",
+     "url": "https://edge.pse.com.ph/companyPage/marketCalendar.do",
+     "purpose": "PSE Edge market calendar",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "6991001f709cd3f5f6dd9c65e3939959f46aa0a372538a1dc6aba651025c403f"
+    },
+    {
+     "key": "pse-non-trading-days-2026",
+     "url": "https://documents.pse.com.ph/CircularOPSPDF/CN-2025-0043.pdf",
+     "purpose": "PSE circular CN-2025-0043: non-trading days",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 53ce92e19d673d20…",
+     "checked_at": "2026-12-01",
+     "sha256": "03efdcf9a11cf9f47b767ad2602b504842d58550ae07cbb6adc05d57212abd4e"
+    }
+   ]
+  },
+  {
+   "entity_slug": "idx",
+   "entity_name": "Indonesia Stock Exchange",
+   "short": "IDX",
+   "country": "ID",
+   "tz": "Asia/Jakarta",
+   "homepage": "https://www.idx.co.id/en",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "idx-trading-hours",
+     "url": "https://www.idx.co.id/en-us/investor/trading-hours/",
+     "purpose": "IDX trading hours",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "idx-jam-perdagangan",
+     "url": "https://www.idx.co.id/id/produk/mekanisme-dan-jam-perdagangan",
+     "purpose": "IDX jam dan mekanisme perdagangan (trading hours and mechanism)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-25",
+     "checked_at": "2026-11-25",
+     "sha256": "3cec9a7b69b1a3a5020addd01d74ebb2aedd603a4949f760cce0adc9e78025df"
+    },
+    {
+     "key": "idx-holidays-2026",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/Exchange/Peng-00171%20Libur%20Bursa%202026-No.%20Peng-00171BEI.POP09-2025.pdf",
+     "purpose": "IDX announcement: exchange holiday calendar 2026 (PDF)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-25",
+     "checked_at": "2026-11-25",
+     "sha256": "317fcf792826849229b02be95d2ac362823ceb1398de3877ed8fb79db2394a0a"
+    },
+    {
+     "key": "idx-holidays-2027",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/Exchange/Libur%20Bursa%20Peng-00169%20ID-No.%20Peng-00169BEI.POP09-2026.pdf",
+     "purpose": "IDX announcement: exchange holiday calendar 2027 (PDF)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-23",
+     "checked_at": "2026-11-23",
+     "sha256": "57d952e835e3a9176d1729f7bdaae7bbc0b04d4ac6149b3d93df533ce7c06024"
+    }
+   ]
+  },
+  {
+   "entity_slug": "b3",
+   "entity_name": "B3 stock exchange",
+   "short": "B3",
+   "country": "BR",
+   "tz": "America/Sao_Paulo",
+   "homepage": "https://www.b3.com.br/en_us/",
+   "hours_note": "Times are from B3's equities table for the cash market. Holidays are from B3's 2026 circular letter, which says there is no trading session on 24 and 31 December.",
+   "sources": [
+    {
+     "key": "b3-trading-hours",
+     "url": "https://www.b3.com.br/en_us/solutions/platforms/puma-trading-system/for-members-and-traders/trading-hours/equities/",
+     "purpose": "B3 trading hours: equities",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "21f0812b05a12f300e18aaa8116adac29148cc1d01e4e936fdffb9eefeb5e976"
+    },
+    {
+     "key": "b3-holidays",
+     "url": "https://www.b3.com.br/en_us/solutions/platforms/puma-trading-system/for-members-and-traders/trading-calendar/holidays/",
+     "purpose": "B3 trading calendar: holidays",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "24a43f7467572917e71384f198a6359dffbe970e560ddf20a29d6e6cfc65b955"
+    },
+    {
+     "key": "b3-holidays-2026-circular",
+     "url": "https://b3.com.br/data/files/93/65/8E/25/9FE9B9109B5E99B9AC094EA8/CL%20003-2026-VNC%20ERRATA_CALENDARIO%20DE%20FERIADOS%20EM%202026%20E%20FUNCIONAMENTO%20DA%20B3%20EM%2018022026%20QUARTAFEIRA%20DE%20CINZAS_EN.pdf",
+     "purpose": "B3 circular letter 003-2026: holiday calendar 2026 (erratum; PDF)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 5a36ac65ad924235…",
+     "checked_at": "2026-12-01",
+     "sha256": "48bd82ae9d4f75aae2bdcc73e8548d10e992055434ddb6e1a0620d3d89345841"
+    }
+   ]
+  },
+  {
+   "entity_slug": "bursa-malaysia",
+   "entity_name": "Bursa Malaysia",
+   "short": "Bursa Malaysia",
+   "country": "MY",
+   "tz": "Asia/Kuala_Lumpur",
+   "homepage": "https://www.bursamalaysia.com/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "bursa-trading-sessions",
+     "url": "https://www.bursamalaysia.com/trade/trading_resources/equities/trading_sessions",
+     "purpose": "Bursa Malaysia equities trading sessions",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-23",
+     "checked_at": "2026-11-23",
+     "sha256": "fa4643d981adcf0d471046ab4539251303604905cb8f4cc6f3aae72b26f1a3ff"
+    },
+    {
+     "key": "bursa-calendar",
+     "url": "https://www.bursamalaysia.com/about_bursa/about_us/calendar",
+     "purpose": "Bursa Malaysia calendar (market holidays)",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "egx",
+   "entity_name": "Egyptian Exchange",
+   "short": "EGX",
+   "country": "EG",
+   "tz": "Africa/Cairo",
+   "homepage": "https://www.egx.com.eg/en/homepage.aspx",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "egx-trading-hours",
+     "url": "https://www.egx.com.eg/en/Trading_Hours.aspx",
+     "purpose": "EGX trading hours",
+     "outcome": "robots",
+     "http_status": "0",
+     "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "dse",
+   "entity_name": "Dhaka Stock Exchange",
+   "short": "DSE",
+   "country": "BD",
+   "tz": "Asia/Dhaka",
+   "homepage": "https://www.dsebd.org/",
+   "hours_note": "",
+   "sources": []
+  },
+  {
+   "entity_slug": "hose",
+   "entity_name": "Ho Chi Minh Stock Exchange",
+   "short": "HOSE",
+   "country": "VN",
+   "tz": "Asia/Ho_Chi_Minh",
+   "homepage": "https://www.hsx.vn/en",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "hose-trading-hours-pdf",
+     "url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2372209/2.Trading%20hours.pdf",
+     "purpose": "HOSE trading hours (PDF)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 9e67fce7bda11a61…",
+     "checked_at": "2026-12-01",
+     "sha256": "5896aca1fb0702a6f9477e4f157ee6698dbea3fa4274c35db179fe5a80b981f3"
+    },
+    {
+     "key": "hose-trading-hours",
+     "url": "https://www.hsx.vn/en/quy-dinh-hose/trading-hours/2372209",
+     "purpose": "HOSE trading hours page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "53bb7005c27817a3f3dc301c0ff39dc8d0aba52e4e410268bc212c1e26383275"
+    }
+   ]
+  },
+  {
+   "entity_slug": "set",
+   "entity_name": "Stock Exchange of Thailand",
+   "short": "SET",
+   "country": "TH",
+   "tz": "Asia/Bangkok",
+   "homepage": "https://www.set.or.th/en/home",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "set-trading-hours",
+     "url": "https://www.set.or.th/en/market/information/trading-procedure/trading-hours",
+     "purpose": "SET trading hours",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "66bc85e80f25e69c3baaf40bb12cec92c11204591d32ebdc58a15710b70256d9"
+    },
+    {
+     "key": "set-holidays",
+     "url": "https://www.set.or.th/en/about/event-calendar/holiday",
+     "purpose": "SET holidays",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "5d77978c51384a3ee51d3e704d9c70b040e9ee5319ce8add1746e9e70a71996b"
+    }
+   ]
+  },
+  {
+   "entity_slug": "gse",
+   "entity_name": "Ghana Stock Exchange",
+   "short": "GSE",
+   "country": "GH",
+   "tz": "Africa/Accra",
+   "homepage": "https://gse.com.gh/",
+   "hours_note": "The GSE's rules give no weekdays, so Monday to Friday is our reading of \"all business days\". The GSE's 2026 list gives Republic Day and Boxing Day two possible dates and says Eid dates depend on the moon, so those are left out here.",
+   "sources": [
+    {
+     "key": "gse-trading-rules",
+     "url": "https://gse.com.gh/wp-content/uploads/2024/06/GSE-APPROVED-TRADING-RULES-UPDATE-1.pdf",
+     "purpose": "GSE trading rules for equities (May 2020; trading hours)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 c310f735906ce821…",
+     "checked_at": "2026-12-01",
+     "sha256": "5c9b4ffa7edc9c386281a0a61dcb48c5d10c1c83ef60cb6c38c9be7e4ad4db20"
+    },
+    {
+     "key": "gse-faq",
+     "url": "https://gse.com.gh/frequently-asked-questions/",
+     "purpose": "GSE frequently asked questions",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "7283e4fe6fa92cec43ad7f627f2fd30c9992f2e9ad884aebba3b283eab4d8158"
+    },
+    {
+     "key": "gse-events",
+     "url": "https://gse.com.gh/events/today/",
+     "purpose": "GSE events (public holidays)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "c20358a10d05fc8cf79d6ab22a7564aae95762bdfdfc9106ec2a1fe0503af85c"
+    }
+   ]
+  },
+  {
+   "entity_slug": "adx",
+   "entity_name": "Abu Dhabi Securities Exchange",
+   "short": "ADX",
+   "country": "AE",
+   "tz": "Asia/Dubai",
+   "homepage": "https://www.adx.ae/",
+   "hours_note": "ADX's Operational Rules Booklet (2022) gives the times but not the trading days, so Monday to Friday is our reading, not ADX's words.",
+   "sources": [
+    {
+     "key": "adx-how-to-invest",
+     "url": "https://www.adx.ae/investors/become-an-investor/how-to-invest",
+     "purpose": "ADX How to Invest (trading sessions)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1e9940513144ffdb94eac72775ef2d99f4903f4e8b0fc17aa411afa02e1926f9"
+    },
+    {
+     "key": "adx-rules-book",
+     "url": "https://www.adx.ae/-/media/adx/related-documents/market-rules/adx-rules-book.pdf",
+     "purpose": "ADX operational rules booklet (trading sessions; PDF)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 15024e10ac335818…",
+     "checked_at": "2026-12-01",
+     "sha256": "e2145aa4a107422f355d694f3849b42d27cf7c2e4e3672a728a71a67d2fe5f07"
+    }
+   ]
+  },
+  {
+   "entity_slug": "qse",
+   "entity_name": "Qatar Stock Exchange",
+   "short": "QSE",
+   "country": "QA",
+   "tz": "Asia/Qatar",
+   "homepage": "https://www.qe.com.qa/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "qse-general-overview",
+     "url": "https://www.qe.com.qa/general-overview",
+     "purpose": "QSE general overview (trading days and hours)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-11-25",
+     "checked_at": "2026-11-25",
+     "sha256": "ab2ff22b06bbfd3d2b9d3c66fe57d450c106950f7e17af8c366d705a410b4744"
+    },
+    {
+     "key": "qse-faqs",
+     "url": "https://www.qe.com.qa/faqs",
+     "purpose": "QSE FAQs",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-11-25",
+     "checked_at": "2026-11-25",
+     "sha256": "1a46f0a8af0359d11637670073eac3dbcae62c02a56d96a26624316a250ef022"
+    }
+   ]
+  },
+  {
+   "entity_slug": "boursa-kuwait",
+   "entity_name": "Boursa Kuwait",
+   "short": "Boursa Kuwait",
+   "country": "KW",
+   "tz": "Asia/Kuwait",
+   "homepage": "https://www.boursakuwait.com.kw/en/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "boursa-kuwait-trading-information",
+     "url": "https://www.boursakuwait.com.kw/en/securities/trading/trading-information/",
+     "purpose": "Boursa Kuwait trading information (sessions)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-25",
+     "checked_at": "2026-11-25",
+     "sha256": "c95f984b17581618b0342aae793dfd13a03edd9e939ace2830ec437a2837a655"
+    },
+    {
+     "key": "boursa-kuwait-holidays",
+     "url": "https://www.boursakuwait.com.kw/en/securities/trading/market-holidays/",
+     "purpose": "Boursa Kuwait stock market holidays",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-25",
+     "checked_at": "2026-11-25",
+     "sha256": "240f8a9f0ebcb89a8d0faffa0e714a97b112753b54c57941599007b49a02b876"
+    }
+   ]
+  },
+  {
+   "entity_slug": "bmv",
+   "entity_name": "Bolsa Mexicana de Valores",
+   "short": "BMV",
+   "country": "MX",
+   "tz": "America/Mexico_City",
+   "homepage": "https://www.bmv.com.mx/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "bmv-holidays",
+     "url": "https://www.bmv.com.mx/es/Grupo_BMV/Calendario_de_dias_festivos",
+     "purpose": "Grupo BMV calendario de días festivos (holiday calendar)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "cde51dc0a5017c167bd188365ab60c451fa591fd6054e129ed905358cef1653a"
+    },
+    {
+     "key": "bmv-manual-operativo",
+     "url": "https://www.bmv.com.mx/docs-pub/MARCO_NORMATIVO/CTEN_MERMO/20260211_V1.96_PPP_PteConf_Suspensi%C3%B3n_Remate_.pdf",
+     "purpose": "BMV manual operativo v1.96 (Feb 2026; session hours; PDF)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 03bf41e799ed0956…",
+     "checked_at": "2026-12-01",
+     "sha256": "9fb8163dd1b00b0ccf2357b72709ff0dd5eed9533674a17b1bba73f5c149c021"
+    },
+    {
+     "key": "bmv-trading-hours-tab",
+     "url": "https://www.bmv.com.mx/es/Grupo_BMV/Calendario_de_dias_festivos/_rid/662/_mod/TAB_HORARIOS_NEG",
+     "purpose": "Grupo BMV horarios de negociación (trading hours tab)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "9ae169698f912ea7b2526c57632930333f1550cdc2486fe7d27dafc6ef34f673"
+    }
+   ]
+  },
+  {
+   "entity_slug": "santiago",
+   "entity_name": "Bolsa de Santiago",
+   "short": "Bolsa de Santiago",
+   "country": "CL",
+   "tz": "America/Santiago",
+   "homepage": "https://www.bolsadesantiago.com/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "santiago-horarios-feriados",
+     "url": "https://www.bolsadesantiago.com/mercado_horarios_feriados",
+     "purpose": "Bolsa de Santiago horarios y feriados (hours and holidays)",
+     "outcome": "blocked",
+     "http_status": "200",
+     "note": "bot wall / HTTP block; stopped, not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "bvl",
+   "entity_name": "Bolsa de Valores de Lima",
+   "short": "BVL",
+   "country": "PE",
+   "tz": "America/Lima",
+   "homepage": "https://www.bvl.com.pe/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "bvl-horarios-feriados",
+     "url": "https://documents.bvl.com.pe/mercferiadoshorneg2.html",
+     "purpose": "BVL feriados y horario de negociación (holidays and trading hours)",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "byma",
+   "entity_name": "Bolsas y Mercados Argentinos",
+   "short": "BYMA",
+   "country": "AR",
+   "tz": "America/Argentina/Buenos_Aires",
+   "homepage": "https://www.byma.com.ar/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "byma-horarios",
+     "url": "https://www.byma.com.ar/en/market/horarios",
+     "purpose": "BYMA horarios (trading hours)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1f5d0f5ae1f11e3201be6207ac713f3ac9893b6ef5d76642fff87aceaec59f5a"
+    },
+    {
+     "key": "byma-calendario",
+     "url": "https://www.byma.com.ar/en/market/calendario-bursatil",
+     "purpose": "BYMA calendario bursátil (market calendar)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "438cd813a83a6b53dc3ace2cf46cd3945f24bee2040cbd2040d94e39fbd7ee78"
+    }
+   ]
+  },
+  {
+   "entity_slug": "casablanca",
+   "entity_name": "Casablanca Stock Exchange",
+   "short": "Casablanca SE",
+   "country": "MA",
+   "tz": "Africa/Casablanca",
+   "homepage": "https://www.casablanca-bourse.com/en",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "casablanca-trading-hours",
+     "url": "https://www.casablanca-bourse.com/en/market-data/horaires-cotation-terme",
+     "purpose": "Casablanca Stock Exchange trading hours",
+     "outcome": "robots",
+     "http_status": "0",
+     "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "casablanca-holidays",
+     "url": "https://www.casablanca-bourse.com/en/market-data/jours-feries",
+     "purpose": "Casablanca Stock Exchange public holidays",
+     "outcome": "robots",
+     "http_status": "0",
+     "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "use",
+   "entity_name": "Uganda Securities Exchange",
+   "short": "USE",
+   "country": "UG",
+   "tz": "Africa/Kampala",
+   "homepage": "https://use.or.ug/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "use-contact",
+     "url": "https://use.or.ug/about/contact-us",
+     "purpose": "Uganda Securities Exchange contact page (trading hours)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "6c910d1b2672c5c9574daeba96458e2f74e4661100ae06404ff7df19214be8d3"
+    },
+    {
+     "key": "use-investor-faqs",
+     "url": "https://use.or.ug/investors/investor-faqs",
+     "purpose": "USE investor FAQs",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "4bc645e0778cf3ef9adeb3817e30a41c9f35d784a6653ecb75755a1a8c64a892"
+    }
+   ]
+  },
+  {
+   "entity_slug": "dse-tanzania",
+   "entity_name": "Dar es Salaam Stock Exchange",
+   "short": "DSE Tanzania",
+   "country": "TZ",
+   "tz": "Africa/Dar_es_Salaam",
+   "homepage": "https://dse.co.tz/",
+   "hours_note": "",
+   "sources": []
+  },
+  {
+   "entity_slug": "sem",
+   "entity_name": "Stock Exchange of Mauritius",
+   "short": "SEM",
+   "country": "MU",
+   "tz": "Indian/Mauritius",
+   "homepage": "https://www.stockexchangeofmauritius.com/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "sem-trading-hours-2026",
+     "url": "https://www.stockexchangeofmauritius.com/media/12318/extension-of-trading-hours-at-sem-and-cds-mauritius-20-april-2026.pdf",
+     "purpose": "SEM communique: extension of trading hours from 20 April 2026 (PDF)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 1d2555afaa3edf94…",
+     "checked_at": "2026-12-01",
+     "sha256": "c4f444ad1fc39e9f9c3a75bfeddc3dc3e8a7fbcd0fc6e08cf4f7cc77ead3672c"
+    },
+    {
+     "key": "sem-holidays",
+     "url": "https://www.stockexchangeofmauritius.com/about-us/trading-settlement-holidays",
+     "purpose": "SEM trading and settlement holidays",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "140484070051c9bfde346429e8ff9e29153773a5174b3f701a7d3d25aa05ebe9"
+    }
+   ]
+  },
+  {
+   "entity_slug": "rse",
+   "entity_name": "Rwanda Stock Exchange",
+   "short": "RSE",
+   "country": "RW",
+   "tz": "Africa/Kigali",
+   "homepage": "https://rse.rw/",
+   "hours_note": "The RSE calls these its typical hours. Its holiday list shows the day and month without the year: Good Friday on 3 April and its \"observed\" days match 2026.",
+   "sources": [
+    {
+     "key": "rse-public-holidays",
+     "url": "https://rse.rw/public-holidays",
+     "purpose": "RSE public holidays and trading schedule",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1be1d30172cef31a51ff52aa867922028509c348cd71c391fa146de4c86e9658"
+    }
+   ]
+  },
+  {
+   "entity_slug": "luse",
+   "entity_name": "Lusaka Securities Exchange",
+   "short": "LuSE",
+   "country": "ZM",
+   "tz": "Africa/Lusaka",
+   "homepage": "https://www.luse.co.zm/",
+   "hours_note": "",
+   "sources": [
+    {
+     "key": "luse-faqs",
+     "url": "https://www.luse.co.zm/faqs/",
+     "purpose": "LuSE FAQs",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "luse-trading-calendar",
+     "url": "https://www.luse.co.zm/trading-calendar/",
+     "purpose": "LuSE trading calendar",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  }
+ ],
+ "fetcher": {
+  "user_agent": "TradingLookupBot/0.1 (honest UA, robots.txt respected, no bot-wall bypass)",
+  "network_note": "Fetched from a GitHub-hosted runner (US); exchanges' own pages only"
+ },
+ "counts": {
+  "claims": 377,
+  "measured": 377,
+  "unverified": 0,
+  "pages_ok": 56,
+  "pages_total": 86
+ },
+ "exchanges_with_hours": 16,
+ "holidays": 172
+}

@@ -1,0 +1,137 @@
+{
+  "title": "Stocks and Options Prop Firm Ledger",
+  "version": "0.1.0",
+  "release_status": "provisional (v0, not yet human-checked)",
+  "as_of": "2026-10-27",
+  "firms_in_ledger": 5,
+  "firms_read": 5,
+  "firms_not_read": [],
+  "claims_checked": 638,
+  "claims_verified": 638,
+  "claims_read_by_hand": 0,
+  "sources_fetched": 93,
+  "sources_ok": 84,
+  "sources_blocked_or_failed": [
+    "tf-help-commissions",
+    "tf-help-countries",
+    "tf-help-instruments",
+    "tf-help-max-payouts",
+    "tf-help-payouts",
+    "tf-help-promotions",
+    "tf-help-reset",
+    "tf-help-sizes",
+    "tf-help-target"
+  ],
+  "read_from": "United States network address, 2026-10-27",
+  "licence": "CC BY 4.0",
+  "headline": "As of 27 October 2026, the median price of the cheapest $100K evaluation, across the 5 stocks and options prop firms whose own pages state one, is $399 without a promo code, at the prices shown on each firm's check date, between 27 October 2026 and 9 November 2026 (including any activation fee). We read the pages of 5 of the 5 firms in the ledger; 0 blocked or did not answer our reader. The firms bill differently, so this median mixes one-time and monthly prices: PropShopTrader Equities and Trade The Pool charge once; trader2B and Vanquish Trader charge monthly; TradeFundrr charges once plus a monthly fee.",
+  "headline_basis": "measured prices (each firm's own page, saved and hashed on the check date); the median is judged arithmetic over the cheapest stated price per firm at that account size, plus any activation fee the plan states. A price the firm's page ties to a promo code is replaced by the firm's own price without the code; where the page states none, that plan is left out",
+  "headline_account_size_usd": "100000",
+  "median_cheapest_price_usd": 399.0,
+  "median_prices_read_from": "2026-10-27",
+  "median_prices_read_to": "2026-11-09",
+  "firms_with_measured_prices": [
+    "PropShopTrader Equities",
+    "Trade The Pool",
+    "TradeFundrr",
+    "Vanquish Trader",
+    "trader2B"
+  ],
+  "firms_stating_exclude_us": [],
+  "plan_rows": 51,
+  "plan_rows_with_price": 51,
+  "plans_needing_code": 0,
+  "firms_with_prices_needing_code": [],
+  "firms_left_out_of_median_code_only": [],
+  "cheapest_price_by_firm": [
+    {
+      "firm": "trader2B",
+      "slug": "trader2b",
+      "plan": "Toro100",
+      "account_size_usd": 100000.0,
+      "total_usd": 199.0,
+      "eval_price_usd": 199.0,
+      "needs_code": false,
+      "price_used_usd": 199.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://trader2b.com/get-funded/compare-plans/"
+    },
+    {
+      "firm": "Trade The Pool",
+      "slug": "trade-the-pool",
+      "plan": "Edge 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 266.0,
+      "eval_price_usd": 266.0,
+      "needs_code": false,
+      "price_used_usd": 266.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://tradethepool.com/the-program/"
+    },
+    {
+      "firm": "Vanquish Trader",
+      "slug": "vanquish-trader",
+      "plan": "Rapid Express 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 399.0,
+      "eval_price_usd": 399.0,
+      "needs_code": false,
+      "price_used_usd": 399.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://support.vanquishtrader.com/en/articles/17655247-rapid-express-pricing"
+    },
+    {
+      "firm": "TradeFundrr",
+      "slug": "tradefundrr",
+      "plan": "Stock Pre-Prop 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 599.0,
+      "eval_price_usd": 599.0,
+      "needs_code": false,
+      "price_used_usd": 599.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://tradefundrr.com/stock-trader-funding/pre-prop/"
+    },
+    {
+      "firm": "PropShopTrader Equities",
+      "slug": "propshoptrader-equities",
+      "plan": "Equities 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 859.0,
+      "eval_price_usd": 859.0,
+      "needs_code": false,
+      "price_used_usd": 859.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://propshoptrader.com/help"
+    }
+  ],
+  "notes": [
+    "Data only. 'Not stated' means the firm's pages we read do not say. It is not a finding either way.",
+    "Prices change often and promotions are frequent. Each value is the price shown on the check date.",
+    "Regulatory status is shown only where the firm states it."
+  ],
+  "billing_by_firm": {
+    "PropShopTrader Equities": [
+      "one-off"
+    ],
+    "Trade The Pool": [
+      "one-time fee"
+    ],
+    "TradeFundrr": [
+      "one-time program fee plus $99 a month (live market data and account services)"
+    ],
+    "Vanquish Trader": [
+      "monthly; the fee continues on the Performance Account"
+    ],
+    "trader2B": [
+      "monthly subscription, renews automatically; 3-month option at $133/month",
+      "monthly subscription, renews automatically; 3-month option at $199/month",
+      "monthly subscription, renews automatically; 3-month option at $66/month"
+    ]
+  }
+}

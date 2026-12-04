@@ -1,0 +1,1838 @@
+{
+ "dataset": "economic-calendar",
+ "title": "Economic calendar from official release schedules",
+ "as_of": "2026-12-01",
+ "version": "0.1.0",
+ "entities": [
+  {
+   "entity_slug": "fomc",
+   "entity_name": "FOMC interest rate decision",
+   "short": "Fed rate decision",
+   "agency": "Federal Reserve",
+   "country": "US",
+   "currency": "USD",
+   "impact": "high",
+   "tz": "America/New_York",
+   "homepage": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "sources": [
+    {
+     "key": "fed-fomc",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+     "purpose": "FOMC meeting calendar",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "68f14b0382619c0273e4b212f8fda7b614f0d172959fe9bdc626203735ad0849"
+    },
+    {
+     "key": "fed-openmarket",
+     "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+     "purpose": "FOMC target federal funds rate changes (policy rate block)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "42199bac1272075667603c4c221f62d73227e49b08835de74c9ae7451fa8c896"
+    }
+   ]
+  },
+  {
+   "entity_slug": "us-cpi",
+   "entity_name": "US Consumer Price Index (CPI)",
+   "short": "US CPI",
+   "agency": "Bureau of Labor Statistics",
+   "country": "US",
+   "currency": "USD",
+   "impact": "high",
+   "tz": "America/New_York",
+   "homepage": "https://www.bls.gov/cpi/",
+   "sources": [
+    {
+     "key": "bls-cpi",
+     "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+     "purpose": "CPI release schedule",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "55afb71ce8a87b9951a7533664eebd55f319ea88bade0b95bb64430e9ababa6e"
+    },
+    {
+     "key": "bls-2026-10",
+     "url": "https://www.bls.gov/schedule/2026/10_sched_list.htm",
+     "purpose": "BLS releases October 2026",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1c366b81eac08da57bb97d17502a6d6bb1c406497d75eb903f6a8df248242392"
+    },
+    {
+     "key": "bls-2026-11",
+     "url": "https://www.bls.gov/schedule/2026/11_sched_list.htm",
+     "purpose": "BLS releases November 2026",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "b8e4ca68fac6fe0122563ed9c9f057d99f25c191016eaafac8ceeda84ce21a3a"
+    },
+    {
+     "key": "bls-2026-12",
+     "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+     "purpose": "BLS releases December 2026",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "8de02cea1ebc413a6a3a2048509d8803154e9587fa78237b08e78750ac80f66b"
+    }
+   ]
+  },
+  {
+   "entity_slug": "us-nfp",
+   "entity_name": "US Employment Situation (non-farm payrolls)",
+   "short": "US jobs report (NFP)",
+   "agency": "Bureau of Labor Statistics",
+   "country": "US",
+   "currency": "USD",
+   "impact": "high",
+   "tz": "America/New_York",
+   "homepage": "https://www.bls.gov/ces/",
+   "sources": [
+    {
+     "key": "bls-empsit",
+     "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+     "purpose": "Employment Situation release schedule",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "a62a7b8079fd9665fd5d2753c2a9ede5aeafec2602b72ef75b4c34ffb2b0ac6a"
+    }
+   ]
+  },
+  {
+   "entity_slug": "us-ppi",
+   "entity_name": "US Producer Price Index (PPI)",
+   "short": "US PPI",
+   "agency": "Bureau of Labor Statistics",
+   "country": "US",
+   "currency": "USD",
+   "impact": "medium",
+   "tz": "America/New_York",
+   "homepage": "https://www.bls.gov/ppi/",
+   "sources": [
+    {
+     "key": "bls-ppi",
+     "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
+     "purpose": "PPI release schedule",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "9a558fcdd84eea2db0769ca14c6ee05729aec5c5ab6a623c03fd69261a06172b"
+    }
+   ]
+  },
+  {
+   "entity_slug": "us-jolts",
+   "entity_name": "US Job Openings and Labor Turnover (JOLTS)",
+   "short": "US JOLTS",
+   "agency": "Bureau of Labor Statistics",
+   "country": "US",
+   "currency": "USD",
+   "impact": "medium",
+   "tz": "America/New_York",
+   "homepage": "https://www.bls.gov/jlt/",
+   "sources": [
+    {
+     "key": "bls-jolts",
+     "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
+     "purpose": "JOLTS release schedule",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "4a0b6d0143c90caf0100bc5c37152c390f7940da67bce3fff88fcf85edd4dc00"
+    }
+   ]
+  },
+  {
+   "entity_slug": "us-gdp",
+   "entity_name": "US GDP",
+   "short": "US GDP",
+   "agency": "Bureau of Economic Analysis",
+   "country": "US",
+   "currency": "USD",
+   "impact": "high",
+   "tz": "America/New_York",
+   "homepage": "https://www.bea.gov/data/gdp/gross-domestic-product",
+   "sources": [
+    {
+     "key": "bea-schedule",
+     "url": "https://www.bea.gov/news/schedule",
+     "purpose": "BEA release schedule",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "ad0ee3e9a68b6335b7bc5158c6ec4b068f81b7e17bfd639558f1dba42974602a"
+    },
+    {
+     "key": "bea-schedule-full",
+     "url": "https://www.bea.gov/news/schedule/full",
+     "purpose": "BEA full release schedule",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "20a5cbec0f2eb61f18ea9039c49255f204154fc3abe126c95dfbef0765a84a69"
+    },
+    {
+     "key": "bea-next-year",
+     "url": "https://www.bea.gov/news/schedule/next-year",
+     "purpose": "BEA next-year release schedule",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "ad687f1d0b256497578b76c64ccfe3d633fcc25623c90363958757aaa35b4b2b"
+    }
+   ]
+  },
+  {
+   "entity_slug": "us-pce",
+   "entity_name": "US Personal Income and Outlays (PCE inflation)",
+   "short": "US PCE",
+   "agency": "Bureau of Economic Analysis",
+   "country": "US",
+   "currency": "USD",
+   "impact": "high",
+   "tz": "America/New_York",
+   "homepage": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
+   "sources": []
+  },
+  {
+   "entity_slug": "us-retail-sales",
+   "entity_name": "US Advance Retail Sales",
+   "short": "US retail sales",
+   "agency": "US Census Bureau",
+   "country": "US",
+   "currency": "USD",
+   "impact": "high",
+   "tz": "America/New_York",
+   "homepage": "https://www.census.gov/retail/index.html",
+   "sources": [
+    {
+     "key": "census-calendar",
+     "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
+     "purpose": "Census economic indicators calendar",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "aacc1b606c63922c05a4619663d8b40549ccd60bf38b203ed0d880cd25d50af3"
+    },
+    {
+     "key": "census-retail-schedule",
+     "url": "https://www.census.gov/retail/release_schedule.html",
+     "purpose": "Census retail release schedule",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "d0d3603756d39fa2286f1b5dd81aa1640419a89d075d92d1eb5cca25845ba66c"
+    }
+   ]
+  },
+  {
+   "entity_slug": "ecb",
+   "entity_name": "ECB monetary policy decision",
+   "short": "ECB rate decision",
+   "agency": "European Central Bank",
+   "country": "EU",
+   "currency": "EUR",
+   "impact": "high",
+   "tz": "Europe/Berlin",
+   "homepage": "https://www.ecb.europa.eu/",
+   "sources": [
+    {
+     "key": "ecb-calendar",
+     "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+     "purpose": "ECB Governing Council meeting calendar",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "99a4b8d089c64006130c47b15ba57abf16708cc0b4c96197770f7ae0d50d36b6"
+    }
+   ]
+  },
+  {
+   "entity_slug": "boe",
+   "entity_name": "Bank of England MPC decision",
+   "short": "BoE rate decision",
+   "agency": "Bank of England",
+   "country": "GB",
+   "currency": "GBP",
+   "impact": "high",
+   "tz": "Europe/London",
+   "homepage": "https://www.bankofengland.co.uk/",
+   "sources": [
+    {
+     "key": "boe-upcoming",
+     "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+     "purpose": "BoE upcoming MPC dates",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "e1bb86eb72e2c6891870ded08c77455b414820221b68e048b2b9e2be0e545748"
+    },
+    {
+     "key": "boe-2026",
+     "url": "https://www.bankofengland.co.uk/news/2024/december/mpc-dates-for-2026",
+     "purpose": "BoE MPC dates for 2026",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "c79614ebc14d9327c546beaf7d8496753f9a6ed8a16b35e51beeee533748a08d"
+    },
+    {
+     "key": "boe-2027",
+     "url": "https://www.bankofengland.co.uk/news/2025/december/mpc-dates-for-2027",
+     "purpose": "BoE MPC dates for 2027",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "5a1265b5267fd19bade81ff11b4712dd257f45b99202b44aa571312e198167dc"
+    },
+    {
+     "key": "boe-bank-rate",
+     "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
+     "purpose": "BoE Bank Rate page (policy rate block)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "f848d5a60e211a0af065c7748cee6e83af7498522f1aa6e9fbfa87449be12f6c"
+    },
+    {
+     "key": "boe-rates-explainer",
+     "url": "https://www.bankofengland.co.uk/explainers/current-interest-rate",
+     "purpose": "BoE interest rate explainer (official name of the rate)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "e33b7313fa911d446070b262f5228f068d0992650f24e1ff3111db0299992938"
+    }
+   ]
+  },
+  {
+   "entity_slug": "uk-cpi",
+   "entity_name": "UK Consumer Price Inflation",
+   "short": "UK CPI",
+   "agency": "Office for National Statistics",
+   "country": "GB",
+   "currency": "GBP",
+   "impact": "high",
+   "tz": "Europe/London",
+   "homepage": "https://www.ons.gov.uk/",
+   "sources": [
+    {
+     "key": "ons-calendar",
+     "url": "https://www.ons.gov.uk/releasecalendar",
+     "purpose": "ONS release calendar",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "57f10dbae7e09fd77eb1d1579bed8f1e8d89f4daf1530d8b760574a3069d1118"
+    },
+    {
+     "key": "ons-cpi-sep",
+     "url": "https://www.ons.gov.uk/releases/consumerpriceinflationukseptember2026",
+     "purpose": "ONS CPI release page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "761bd2ffc91e2d95120d82bcad0b91767f3ae17dedc2c9d0e2315eba22071a6c"
+    },
+    {
+     "key": "ons-cpi-oct",
+     "url": "https://www.ons.gov.uk/releases/consumerpriceinflationukoctober2026",
+     "purpose": "ONS CPI release page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "287faed5a1e1755db55e1b81a2560611089a958118ab29abdeb30139d15a0ebf"
+    },
+    {
+     "key": "ons-cpi-nov",
+     "url": "https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026",
+     "purpose": "ONS CPI release page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "f086ef476211936416a6e78a199bcf18653f257d389145e64e6f578daeb9cb64"
+    }
+   ]
+  },
+  {
+   "entity_slug": "uk-labour",
+   "entity_name": "UK Labour market overview",
+   "short": "UK jobs data",
+   "agency": "Office for National Statistics",
+   "country": "GB",
+   "currency": "GBP",
+   "impact": "medium",
+   "tz": "Europe/London",
+   "homepage": "https://www.ons.gov.uk/",
+   "sources": [
+    {
+     "key": "ons-labour-nov",
+     "url": "https://www.ons.gov.uk/releases/labourmarketoverviewuknovember2026",
+     "purpose": "ONS labour market release page",
+     "outcome": "http_error",
+     "http_status": "404",
+     "note": "HTTP 404; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "ons-labour-dec",
+     "url": "https://www.ons.gov.uk/releases/labourmarketoverviewukdecember2026",
+     "purpose": "ONS labour market release page",
+     "outcome": "http_error",
+     "http_status": "404",
+     "note": "HTTP 404; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "uk-gdp",
+   "entity_name": "UK GDP monthly estimate",
+   "short": "UK GDP",
+   "agency": "Office for National Statistics",
+   "country": "GB",
+   "currency": "GBP",
+   "impact": "medium",
+   "tz": "Europe/London",
+   "homepage": "https://www.ons.gov.uk/",
+   "sources": [
+    {
+     "key": "ons-gdp-sep",
+     "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukseptember2026",
+     "purpose": "ONS GDP release page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "c3769799f524e19c427298d8915a8375cd2d3bb745a0775bc853bc8d09a3d8c8"
+    },
+    {
+     "key": "ons-gdp-oct",
+     "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026",
+     "purpose": "ONS GDP release page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "3a7094eb81910c1669cb924f951d62c691b7a37f8be466689e4d91629f9fcde5"
+    }
+   ]
+  },
+  {
+   "entity_slug": "boj",
+   "entity_name": "Bank of Japan monetary policy meeting",
+   "short": "BoJ rate decision",
+   "agency": "Bank of Japan",
+   "country": "JP",
+   "currency": "JPY",
+   "impact": "high",
+   "tz": "Asia/Tokyo",
+   "homepage": "https://www.boj.or.jp/en/",
+   "sources": [
+    {
+     "key": "boj-schedule",
+     "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+     "purpose": "BoJ MPM schedule",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "35be69b32f12a58b2f2b8634407769d767d4f793c8136f4e189a95619357260f"
+    },
+    {
+     "key": "boj-2027",
+     "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/m_ref/mref260731a.pdf",
+     "purpose": "BoJ 2027 MPM schedule (PDF)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 dd626e55bee21a6b…",
+     "checked_at": "2026-12-01",
+     "sha256": "3a5fe207ae88d61d0a330dc85892e8e6421994b1ee395aadb9af80cbe570f08d"
+    }
+   ]
+  },
+  {
+   "entity_slug": "boc",
+   "entity_name": "Bank of Canada rate announcement",
+   "short": "BoC rate decision",
+   "agency": "Bank of Canada",
+   "country": "CA",
+   "currency": "CAD",
+   "impact": "high",
+   "tz": "America/Toronto",
+   "homepage": "https://www.bankofcanada.ca/",
+   "sources": [
+    {
+     "key": "boc-2027",
+     "url": "https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rate-announcements-other-major-publications/",
+     "purpose": "BoC 2027 schedule announcement",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "a3f919dd4616a39f0b4994aa6adb0d7a7542e6d11607afa33d56ffb1325b8260"
+    },
+    {
+     "key": "boc-schedule",
+     "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+     "purpose": "BoC policy rate page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "e0d699bbdbf90c6e6ce47e0c700f9cd607f8fbca88183723b1276ba02d118629"
+    }
+   ]
+  },
+  {
+   "entity_slug": "rba",
+   "entity_name": "RBA cash rate decision",
+   "short": "RBA rate decision",
+   "agency": "Reserve Bank of Australia",
+   "country": "AU",
+   "currency": "AUD",
+   "impact": "high",
+   "tz": "Australia/Sydney",
+   "homepage": "https://www.rba.gov.au/",
+   "sources": [
+    {
+     "key": "rba-2026",
+     "url": "https://www.rba.gov.au/media-releases/2025/mr-25-02.html",
+     "purpose": "RBA 2026 board meeting dates",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "a5b8e7ac3eaef667d5d246874e491624e5eacae1ef00323e6083c0abb9d6fe19"
+    },
+    {
+     "key": "rba-schedule",
+     "url": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html",
+     "purpose": "RBA board meeting schedules",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1c63672b42ccce94032a4e0de3e922cccfb785ec0e5c393317524fe87ac317c9"
+    },
+    {
+     "key": "rba-cash-rate",
+     "url": "https://www.rba.gov.au/statistics/cash-rate/",
+     "purpose": "RBA cash rate target decisions (policy rate block)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "f072847ce71bfa8ee657764411457627c659204c977cfe713bf4003bd8403cd7"
+    }
+   ]
+  },
+  {
+   "entity_slug": "snb",
+   "entity_name": "SNB monetary policy assessment",
+   "short": "SNB rate decision",
+   "agency": "Swiss National Bank",
+   "country": "CH",
+   "currency": "CHF",
+   "impact": "high",
+   "tz": "Europe/Zurich",
+   "homepage": "https://www.snb.ch/",
+   "sources": [
+    {
+     "key": "snb-events",
+     "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
+     "purpose": "SNB events calendar",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "5e28d2f658cb68421b7ba6a121ffa7ac96db7b25196f5fdc062c5fc75ebc6c9b"
+    }
+   ]
+  },
+  {
+   "entity_slug": "rbi",
+   "entity_name": "RBI Monetary Policy Committee decision",
+   "short": "RBI policy",
+   "agency": "Reserve Bank of India",
+   "country": "IN",
+   "currency": "INR",
+   "impact": "high",
+   "tz": "Asia/Kolkata",
+   "homepage": "https://www.rbi.org.in/",
+   "sources": [
+    {
+     "key": "rbi-mpc",
+     "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62422",
+     "purpose": "RBI MPC schedule press release",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "32d2ccd42ce715f869b0ef9a7f29d554ea64b1a1747f38dfa7b827409106e34b"
+    },
+    {
+     "key": "rbi-annual",
+     "url": "https://www.rbi.org.in/scripts/AnnualPolicy.aspx",
+     "purpose": "RBI monetary policy page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "5a1358a0cfed3f22f25534dc6fa7ee5815e4418da94812bc622fbfb64e38e71f"
+    },
+    {
+     "key": "rbi-home",
+     "url": "https://www.rbi.org.in/",
+     "purpose": "RBI current policy rates (policy rate block)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "0640bb4c2eb13f90f210303fc8e41b4fd6c079530f902ffcc375cbd601bfa1b1"
+    },
+    {
+     "key": "rbi-mpc-resolution",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+     "purpose": "RBI MPC resolution October 2026 (policy rate block)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "2fbe56fc966939f47c1d2591c6544423fdf8e78fc116f42d9c561186d4d08e5f"
+    }
+   ]
+  },
+  {
+   "entity_slug": "sbp",
+   "entity_name": "SBP Monetary Policy Committee decision",
+   "short": "SBP policy",
+   "agency": "State Bank of Pakistan",
+   "country": "PK",
+   "currency": "PKR",
+   "impact": "high",
+   "tz": "Asia/Karachi",
+   "homepage": "https://www.sbp.org.pk/",
+   "sources": [
+    {
+     "key": "sbp-calendar",
+     "url": "https://www.sbp.org.pk/our-operations/monetary-policy",
+     "purpose": "SBP MPC calendar",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "73ceec0ab55d72da2155b65f4896b50cee279f6711eeec3fdbb70b06d2c9e85f"
+    },
+    {
+     "key": "sbp-calendar-archive",
+     "url": "https://archive.sbp.org.pk/m_policy/mp-calendar.asp",
+     "purpose": "SBP MPC calendar (archive host)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "0487383d4473446d69c3d221c431fdb556186ade14ed6ad94452187ed2f01f56"
+    },
+    {
+     "key": "sbp-home",
+     "url": "https://www.sbp.org.pk/",
+     "purpose": "SBP latest MPC decision (policy rate block)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "9c6f494158bf346ad393789bda6cd805df6bec16c3b78d9db16337c56d7acadc"
+    }
+   ]
+  },
+  {
+   "entity_slug": "cbn",
+   "entity_name": "CBN Monetary Policy Committee decision",
+   "short": "CBN MPC",
+   "agency": "Central Bank of Nigeria",
+   "country": "NG",
+   "currency": "NGN",
+   "impact": "high",
+   "tz": "Africa/Lagos",
+   "homepage": "https://www.cbn.gov.ng/",
+   "sources": [
+    {
+     "key": "cbn-calendar",
+     "url": "https://www.cbn.gov.ng/MonetaryPolicy/calendar.asp",
+     "purpose": "CBN MPC calendar",
+     "outcome": "robots",
+     "http_status": "0",
+     "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "bank-indonesia",
+   "entity_name": "Bank Indonesia Board of Governors Meeting rate decision",
+   "short": "BI rate decision",
+   "agency": "Bank Indonesia",
+   "country": "ID",
+   "currency": "IDR",
+   "impact": "high",
+   "tz": "Asia/Jakarta",
+   "homepage": "https://www.bi.go.id/en/",
+   "sources": [
+    {
+     "key": "bank-indonesia-rdg",
+     "url": "https://www.bi.go.id/en/publikasi/kalender/default.aspx",
+     "purpose": "Bank Indonesia Board of Governors Meeting schedule (calendar page)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "8357b43f8431c49ba958e81e32b8d8d9e1b6e7d7ab7c92f21534e7fbbac218de"
+    },
+    {
+     "key": "bi-rate",
+     "url": "https://www.bi.go.id/en/statistik/indikator/bi-rate.aspx",
+     "purpose": "BI-Rate decisions (policy rate block)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "2bf92794e4c1f96a7642b9d59edf01191484737e9af6a602f2450271b739cd02"
+    }
+   ]
+  },
+  {
+   "entity_slug": "sarb",
+   "entity_name": "SARB Monetary Policy Committee decision",
+   "short": "SARB MPC",
+   "agency": "South African Reserve Bank",
+   "country": "ZA",
+   "currency": "ZAR",
+   "impact": "high",
+   "tz": "Africa/Johannesburg",
+   "homepage": "https://www.resbank.co.za/",
+   "sources": [
+    {
+     "key": "sarb-dates",
+     "url": "https://www.resbank.co.za/en/home/what-we-do/monetary-policy/monetary-policy-committee",
+     "purpose": "SARB MPC dates",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "25bc056b7f2548f519380d474c50242c1bb63693d31466112ae617c716b9ef8e"
+    },
+    {
+     "key": "sarb-mpc-statement",
+     "url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/september",
+     "purpose": "SARB MPC statement September 2026 (policy rate block)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "b087be76a63d390b365b17c93f4184e45354780921342bcbd86caa639d2b16d6"
+    },
+    {
+     "key": "sarb-monetary-policy",
+     "url": "https://www.resbank.co.za/en/home/what-we-do/monetary-policy",
+     "purpose": "SARB monetary policy page (official name of the rate)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "8c8dd30db5ea39dc377d557a74980fa8d856bb7f3e409801da85c3e8e793a18b"
+    }
+   ]
+  },
+  {
+   "entity_slug": "copom",
+   "entity_name": "Copom interest rate decision (Banco Central do Brasil)",
+   "short": "Copom decision",
+   "agency": "Banco Central do Brasil",
+   "country": "BR",
+   "currency": "BRL",
+   "impact": "high",
+   "tz": "America/Sao_Paulo",
+   "homepage": "https://www.bcb.gov.br/en/monetarypolicy/copom",
+   "sources": [
+    {
+     "key": "bcb-copom-calendar",
+     "url": "https://www.bcb.gov.br/api/servico/sitebcb/calendario/anual?inicioAgenda=%272026-01-01%27&fimAgenda=%272028-12-31%27&lista=Reuni%C3%B5es%20do%20Copom",
+     "purpose": "BCB calendar of Copom meetings (the JSON the BCB's Copom page reads)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "a32f19c69ce0974dcb83bf57752bdc4bd595cad4017cc643f241879d45b78874"
+    },
+    {
+     "key": "bcb-copom-statements",
+     "url": "https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados?quantidade=2",
+     "purpose": "BCB list of Copom statements, newest first (policy rate block)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "3770ae1d4934556c738aa678a4365c798160411bcfbbf28e4a9d66974f7d57ef"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tcmb",
+   "entity_name": "CBRT Monetary Policy Committee rate decision",
+   "short": "CBRT rate decision",
+   "agency": "Central Bank of the Republic of Türkiye",
+   "country": "TR",
+   "currency": "TRY",
+   "impact": "high",
+   "tz": "Europe/Istanbul",
+   "homepage": "https://www.tcmb.gov.tr/",
+   "sources": [
+    {
+     "key": "tcmb-mpc-calendar",
+     "url": "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Announcements/Calendar",
+     "purpose": "CBRT Monetary Policy Committee meeting and reports calendar",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "28ccf71b8da5bf37cd4e9a2ba2f76d6d6778783ab474ae596e07a22808c1f752"
+    },
+    {
+     "key": "tcmb-rate-release",
+     "url": "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Announcements/Press+Releases/2026/ANO2026-45",
+     "purpose": "CBRT press release on interest rates October 2026 (policy rate block)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "74dee4d3d6ec6cd06d3b47a0162ea4e91fc0f5c5c3db940669a97127366dcbd7"
+    },
+    {
+     "key": "evds-tcmb-policy-rate",
+     "url": "https://evds3.tcmb.gov.tr/igmevdsms-dis/series=TP.BISPOLFAIZ.TUR&startDate=01-01-2025&endDate=31-12-2030&type=json",
+     "purpose": "CBRT EVDS API: policy rate month-end levels (BIS series TP.BISPOLFAIZ.TUR; policy rate block; key sent in a header, EVDS_API_KEY)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-23",
+     "checked_at": "2026-11-23",
+     "sha256": "e1979ae461bb56e546b8eda3bc3749c28c106ed86f507234ca1035a453653792"
+    }
+   ]
+  },
+  {
+   "entity_slug": "bnm",
+   "entity_name": "Bank Negara Malaysia OPR decision",
+   "short": "BNM OPR decision",
+   "agency": "Bank Negara Malaysia",
+   "country": "MY",
+   "currency": "MYR",
+   "impact": "high",
+   "tz": "Asia/Kuala_Lumpur",
+   "homepage": "https://www.bnm.gov.my/",
+   "sources": [
+    {
+     "key": "bnm-opr",
+     "url": "https://api.bnm.gov.my/public/opr",
+     "purpose": "BNM open data API: latest OPR decision (policy rate block)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-25",
+     "checked_at": "2026-11-25",
+     "sha256": "2217db36c214d4415729b495bcbff7c71461fa3c20df6fbf0962565e269291a8"
+    },
+    {
+     "key": "bnm-opr-2026",
+     "url": "https://api.bnm.gov.my/public/opr/year/2026",
+     "purpose": "BNM open data API: OPR decisions in 2026",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-25",
+     "checked_at": "2026-11-25",
+     "sha256": "94ecc200ceba836744ed507a9a8eeeb4bd3bb990ac7aec487c1cf8c619ad6c88"
+    },
+    {
+     "key": "bnm-mps-2026-11",
+     "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026",
+     "purpose": "BNM Monetary Policy Statement 5 Nov 2026 (2027 MPC schedule)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-25",
+     "checked_at": "2026-11-25",
+     "sha256": "4ab7bb45b2e2c2d6fc377c1d10268ca00754da4aec196274ae12721f61c040cb"
+    }
+   ]
+  },
+  {
+   "entity_slug": "cbk",
+   "entity_name": "CBK Monetary Policy Committee decision",
+   "short": "CBK MPC",
+   "agency": "Central Bank of Kenya",
+   "country": "KE",
+   "currency": "KES",
+   "impact": "high",
+   "tz": "Africa/Nairobi",
+   "homepage": "https://www.centralbank.go.ke/",
+   "sources": [
+    {
+     "key": "cbk-next-mpc-2026-02",
+     "url": "https://www.centralbank.go.ke/2026/01/09/next-mpc-meeting/",
+     "purpose": "CBK notice: next MPC meeting (February 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1ad8c6401398f1dcd34f74851a2792ec5abc37a5e3306fc756f666bb090f1607"
+    },
+    {
+     "key": "cbk-next-mpc-2026-04",
+     "url": "https://www.centralbank.go.ke/2026/03/05/next-mpc-meeting-2/",
+     "purpose": "CBK notice: next MPC meeting (April 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "df24e24f5e468050cd4a25c15695800982f0ba8ab13a29a1d44fe441cab23fc6"
+    },
+    {
+     "key": "cbk-next-mpc-2026-06",
+     "url": "https://www.centralbank.go.ke/2026/05/11/next-mpc-meeting-3/",
+     "purpose": "CBK notice: next MPC meeting (June 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "4100fe60fa168934bd6c9edfdd63c8ee050fe5f8b48bb44291bc51038c97d564"
+    },
+    {
+     "key": "cbk-next-mpc-2026-08",
+     "url": "https://www.centralbank.go.ke/2026/07/13/next-mpc-meeting-4/",
+     "purpose": "CBK notice: next MPC meeting (August 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "03ec596fab2dbe53778881f154fb0b878ab5d1b80d7f960a2feca1b10b4546f6"
+    },
+    {
+     "key": "cbk-next-mpc-2026-10",
+     "url": "https://www.centralbank.go.ke/2026/09/07/next-mpc-meeting-5/",
+     "purpose": "CBK notice: next MPC meeting (October 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "89a15b85b5185aa43856f3b5b88b6abdd6f98365153d1b9425391f8159913afb"
+    },
+    {
+     "key": "cbk-next-mpc-2026-12",
+     "url": "https://www.centralbank.go.ke/2026/11/09/next-mpc-meeting-6/",
+     "purpose": "CBK notice: next MPC meeting (December 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "282d85d55c0e7f40a128d96a7d9e501d1bf390c5fce0c7683df56ac1884567a1"
+    }
+   ]
+  },
+  {
+   "entity_slug": "bsp",
+   "entity_name": "BSP Monetary Board policy meeting",
+   "short": "BSP rate decision",
+   "agency": "Bangko Sentral ng Pilipinas",
+   "country": "PH",
+   "currency": "PHP",
+   "impact": "high",
+   "tz": "Asia/Manila",
+   "homepage": "https://www.bsp.gov.ph/",
+   "sources": [
+    {
+     "key": "bsp-mb-schedule",
+     "url": "https://www.bsp.gov.ph/Pages/PriceStability/ScheduleOfMeetingsOfTheAdvisoryCommitteeAndMonetaryBoardOnMonetaryPolicy.aspx",
+     "purpose": "BSP calendar of monetary policy meetings",
+     "outcome": "robots",
+     "http_status": "0",
+     "note": "robots.txt disallows this path for our user-agent",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "cbe",
+   "entity_name": "CBE Monetary Policy Committee decision",
+   "short": "CBE MPC",
+   "agency": "Central Bank of Egypt",
+   "country": "EG",
+   "currency": "EGP",
+   "impact": "high",
+   "tz": "Africa/Cairo",
+   "homepage": "https://www.cbe.org.eg/en/",
+   "sources": [
+    {
+     "key": "cbe-mp-framework",
+     "url": "https://www.cbe.org.eg/en/monetary-policy/monetary-policy-framework",
+     "purpose": "CBE monetary policy framework (how often the MPC meets)",
+     "outcome": "blocked",
+     "http_status": "200",
+     "note": "bot wall text on page; stopped",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    },
+    {
+     "key": "cbe-home",
+     "url": "https://www.cbe.org.eg/en/",
+     "purpose": "CBE home page (MPC notices)",
+     "outcome": "blocked",
+     "http_status": "200",
+     "note": "bot wall text on page; stopped",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "banxico",
+   "entity_name": "Banco de México monetary policy announcement",
+   "short": "Banxico rate decision",
+   "agency": "Banco de México",
+   "country": "MX",
+   "currency": "MXN",
+   "impact": "high",
+   "tz": "America/Mexico_City",
+   "homepage": "https://www.banxico.org.mx/",
+   "sources": [
+    {
+     "key": "banxico-calendar-2026",
+     "url": "https://www.banxico.org.mx/monetary-policy/d/%7B0C35369C-BF8F-E5A8-7710-FD5A6716474F%7D.pdf",
+     "purpose": "Banco de México calendar of monetary policy announcements 2026 (PDF)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 db3cc7725f46a5c1…",
+     "checked_at": "2026-12-01",
+     "sha256": "3b54ae43b7cabfa2713289c178c3ce52c0f15af1095ef987323ab443ec8da900"
+    },
+    {
+     "key": "banxico-home",
+     "url": "https://www.banxico.org.mx/indexen.html",
+     "purpose": "Banco de México home page (target rate)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "a6e9827fd8880805deee5f935fd20e38983d2a4417000813318776cb74bab257"
+    }
+   ]
+  },
+  {
+   "entity_slug": "bot",
+   "entity_name": "Bank of Thailand Monetary Policy Committee decision",
+   "short": "BoT rate decision",
+   "agency": "Bank of Thailand",
+   "country": "TH",
+   "currency": "THB",
+   "impact": "high",
+   "tz": "Asia/Bangkok",
+   "homepage": "https://www.bot.or.th/en/home.html",
+   "sources": [
+    {
+     "key": "bot-mpc-meeting",
+     "url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
+     "purpose": "Bank of Thailand MPC meeting schedule",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "e2dd9d674385ea7446bcac044ed7c9ff32d0e919ea3ee604d23dd683daf1983d"
+    }
+   ]
+  },
+  {
+   "entity_slug": "bog",
+   "entity_name": "Bank of Ghana Monetary Policy Committee decision",
+   "short": "BoG MPC",
+   "agency": "Bank of Ghana",
+   "country": "GH",
+   "currency": "GHS",
+   "impact": "high",
+   "tz": "Africa/Accra",
+   "homepage": "https://www.bog.gov.gh/",
+   "sources": [
+    {
+     "key": "bog-notice-131",
+     "url": "https://www.bog.gov.gh/news/notice-of-131st-mpc-meetings/",
+     "purpose": "Bank of Ghana notice of the 131st MPC meetings",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "7fba375546ea370b15be9ef26210509e6dc77519a9aa1b8e41287925a5b6ca87"
+    },
+    {
+     "key": "bog-notice-132",
+     "url": "https://www.bog.gov.gh/news/notice-of-132nd-monetary-policy-committee-meeting/",
+     "purpose": "Bank of Ghana notice of the 132nd MPC meetings",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "0b162dd1bd7f280cde1add6b4f5227665ba16984e0af14fcb45137872c33afda"
+    },
+    {
+     "key": "bog-monetary-policy",
+     "url": "https://www.bog.gov.gh/monetary-policy/",
+     "purpose": "Bank of Ghana monetary policy page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "b9223c029b93f01d76ba109d543c8086610565c929bfe63299988ec959bda57d"
+    }
+   ]
+  },
+  {
+   "entity_slug": "banrep",
+   "entity_name": "Banco de la República board decision on the policy rate",
+   "short": "BanRep rate decision",
+   "agency": "Banco de la República",
+   "country": "CO",
+   "currency": "COP",
+   "impact": "high",
+   "tz": "America/Bogota",
+   "homepage": "https://www.banrep.gov.co/en",
+   "sources": [
+    {
+     "key": "banrep-calendar",
+     "url": "https://www.banrep.gov.co/en/board-of-directors-calendar",
+     "purpose": "Banco de la República board of directors calendar",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "ad264a8d4084c84abf2fc5017275d8b134bd6df6da1f1d3ba7ef9d5d58ea6336"
+    }
+   ]
+  },
+  {
+   "entity_slug": "bcch",
+   "entity_name": "Banco Central de Chile monetary policy meeting",
+   "short": "BCCh rate decision",
+   "agency": "Banco Central de Chile",
+   "country": "CL",
+   "currency": "CLP",
+   "impact": "high",
+   "tz": "America/Santiago",
+   "homepage": "https://www.bcentral.cl/en/home",
+   "sources": [
+    {
+     "key": "bcch-calendar",
+     "url": "https://www.bcentral.cl/en/news-and-publications/press/monetary-and-financial-policy-calendar",
+     "purpose": "Banco Central de Chile monetary and financial policy calendar",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "fecbef599221e7ce5eea9da64586461eccb4d38a0219e2fa3627e26982c187bc"
+    },
+    {
+     "key": "bcch-calendar-2026",
+     "url": "https://www.bcentral.cl/en/content/-/detalle/calendario-de-politica-monetaria-2026",
+     "purpose": "Banco Central de Chile monetary policy calendar 2026",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "d13646501a2c05400c1b5ff93e3b79ab0f95da6485c76948faee22c3f1203088"
+    }
+   ]
+  },
+  {
+   "entity_slug": "bot-tanzania",
+   "entity_name": "Bank of Tanzania Monetary Policy Committee meeting",
+   "short": "Bank of Tanzania MPC",
+   "agency": "Bank of Tanzania",
+   "country": "TZ",
+   "currency": "TZS",
+   "impact": "medium",
+   "tz": "Africa/Dar_es_Salaam",
+   "homepage": "https://www.bot.go.tz/",
+   "sources": [
+    {
+     "key": "bot-tanzania-mpc-calendar",
+     "url": "https://www.bot.go.tz/webdocs/Other/MPC_Calendar.pdf",
+     "purpose": "Bank of Tanzania MPC meetings calendar 2026/27 (PDF)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 d023e0af6c1cbba1…",
+     "checked_at": "2026-12-01",
+     "sha256": "1112ce9ef91c54a7f681da07fc80390b94bfa9ac2c1cca81f19ceae8e5507677"
+    },
+    {
+     "key": "bot-tanzania-home",
+     "url": "https://www.bot.go.tz/?lang=en",
+     "purpose": "Bank of Tanzania home page (Central Bank Rate)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "b163f92068d693b6587e6180a8edba39b56ecdc1e5826a8e7588ef06023ed1d5"
+    }
+   ]
+  },
+  {
+   "entity_slug": "bou",
+   "entity_name": "Bank of Uganda Monetary Policy Committee meeting",
+   "short": "Bank of Uganda MPC",
+   "agency": "Bank of Uganda",
+   "country": "UG",
+   "currency": "UGX",
+   "impact": "medium",
+   "tz": "Africa/Kampala",
+   "homepage": "https://bou.or.ug/",
+   "sources": [
+    {
+     "key": "bou-monetary-policy",
+     "url": "https://bou.or.ug/monetary_policy",
+     "purpose": "Bank of Uganda monetary policy page",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "1bfdc42ec0a86e42d1721be15464bcb57f327dddf9b4dba0c58efcb40915bb8d"
+    }
+   ]
+  },
+  {
+   "entity_slug": "cbsl",
+   "entity_name": "Central Bank of Sri Lanka monetary policy review",
+   "short": "CBSL policy review",
+   "agency": "Central Bank of Sri Lanka",
+   "country": "LK",
+   "currency": "LKR",
+   "impact": "medium",
+   "tz": "Asia/Colombo",
+   "homepage": "https://www.cbsl.gov.lk/",
+   "sources": [
+    {
+     "key": "cbsl-advance-release-2026",
+     "url": "https://www.cbsl.gov.lk/en/advance-release-calendar-2026",
+     "purpose": "CBSL advance release calendar 2026",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "b8475ca2d51d85412d4d28917d8e55f9a8dc1a7fc8abb523a93ccd66d7d4e2bc"
+    },
+    {
+     "key": "cbsl-mpb-calendar",
+     "url": "https://www.cbsl.gov.lk/en/node/3260",
+     "purpose": "CBSL Monetary Policy Board meetings and advance release calendar",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "6715023eb2668a8ae98bdb0adba53337a28230f14d36379adc5f32e75ca09b97"
+    }
+   ]
+  },
+  {
+   "entity_slug": "bank-of-botswana",
+   "entity_name": "Bank of Botswana Monetary Policy Committee meeting",
+   "short": "Bank of Botswana MPC",
+   "agency": "Bank of Botswana",
+   "country": "BW",
+   "currency": "BWP",
+   "impact": "medium",
+   "tz": "Africa/Gaborone",
+   "homepage": "https://www.bankofbotswana.bw/",
+   "sources": [
+    {
+     "key": "bank-of-botswana-mpc",
+     "url": "https://www.bankofbotswana.bw/content/monetary-policy-committee",
+     "purpose": "Bank of Botswana Monetary Policy Committee page (meeting schedule)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "e4e8d4deaca2106bc1795abec788bed4508f1f19e081bd1cda80f0d7163336b1"
+    }
+   ]
+  },
+  {
+   "entity_slug": "bcrp",
+   "entity_name": "BCRP monetary program meeting",
+   "short": "BCRP rate decision",
+   "agency": "Banco Central de Reserva del Perú",
+   "country": "PE",
+   "currency": "PEN",
+   "impact": "medium",
+   "tz": "America/Lima",
+   "homepage": "https://www.bcrp.gob.pe/",
+   "sources": [
+    {
+     "key": "bcrp-informative-notes",
+     "url": "https://www.bcrp.gob.pe/en/monetary-policy/informative-notes-on-the-monetary-program.html",
+     "purpose": "BCRP informative notes on the monetary program",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "0d7af0e2148331ff2ae9f4555d60806c51920705d010d19d0c5ed5d944640b08"
+    }
+   ]
+  }
+ ],
+ "fetcher": {
+  "user_agent": "TradingLookupBot/0.1 (honest UA, robots.txt respected, no bot-wall bypass)",
+  "network_note": "Fetched from a GitHub-hosted runner (US); official agency and central-bank pages only"
+ },
+ "counts": {
+  "claims": 287,
+  "measured": 264,
+  "unverified": 23,
+  "pages_ok": 76,
+  "pages_total": 82
+ },
+ "events": 222,
+ "first": "2026-02-05",
+ "last": "2027-12-22",
+ "event_types": [
+  "bank-indonesia",
+  "banrep",
+  "banxico",
+  "bnm",
+  "boc",
+  "boe",
+  "boj",
+  "bot",
+  "bot-tanzania",
+  "cbk",
+  "copom",
+  "ecb",
+  "fomc",
+  "rba",
+  "rbi",
+  "sarb",
+  "sbp",
+  "snb",
+  "tcmb",
+  "uk-cpi",
+  "uk-gdp",
+  "us-cpi",
+  "us-gdp",
+  "us-jolts",
+  "us-nfp",
+  "us-pce",
+  "us-ppi",
+  "us-retail-sales"
+ ],
+ "policy_rates": {
+  "fomc": {
+   "rate": {
+    "value": "3.75-4.00",
+    "status": "measured",
+    "claim_id": "c180",
+    "source_url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+    "checked_at": "2026-12-01",
+    "quote": "2026 Date Increase Decrease Level (%) September 17 25 0 3.75-4.00",
+    "name": "Target range for the federal funds rate",
+    "unit": "%"
+   },
+   "decision": {
+    "value": "2026-09-17",
+    "status": "measured",
+    "claim_id": "c181",
+    "source_url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+    "checked_at": "2026-12-01",
+    "quote": "2026 Date Increase Decrease Level (%) September 17 25 0 3.75-4.00",
+    "kind": "effective",
+    "change_pp": "+0.25"
+   }
+  },
+  "boe": {
+   "rate": {
+    "value": "",
+    "status": "unverified",
+    "claim_id": "c182",
+    "source_url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
+    "checked_at": "2026-12-01",
+    "quote": "Current Bank Rate 3.75% Next due: 5 November 2026",
+    "name": "Bank Rate",
+    "unit": "%"
+   },
+   "decision": {
+    "value": "",
+    "status": "unverified",
+    "claim_id": "c183",
+    "source_url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
+    "checked_at": "2026-12-01",
+    "quote": "Our latest decision: Bank Rate held at 3.75% || 17 September 2026 Bank rate maintained at 3.75%",
+    "kind": "decided",
+    "change_pp": ""
+   },
+   "official_name": {
+    "value": "Bank Rate",
+    "status": "measured",
+    "claim_id": "c194",
+    "source_url": "https://www.bankofengland.co.uk/explainers/current-interest-rate",
+    "checked_at": "2026-12-01",
+    "quote": "The Bank of England sets Bank Rate."
+   }
+  },
+  "rba": {
+   "rate": {
+    "value": "",
+    "status": "unverified",
+    "claim_id": "c184",
+    "source_url": "https://www.rba.gov.au/statistics/cash-rate/",
+    "checked_at": "2026-12-01",
+    "quote": "Effective Date Change % points Cash rate target % Related Documents 30 Sep 2026 +0.25 4.60",
+    "name": "Cash rate target",
+    "unit": "%"
+   },
+   "decision": {
+    "value": "",
+    "status": "unverified",
+    "claim_id": "c185",
+    "source_url": "https://www.rba.gov.au/statistics/cash-rate/",
+    "checked_at": "2026-12-01",
+    "quote": "Effective Date Change % points Cash rate target % Related Documents 30 Sep 2026 +0.25 4.60",
+    "kind": "effective",
+    "change_pp": ""
+   }
+  },
+  "rbi": {
+   "rate": {
+    "value": "5.50",
+    "status": "measured",
+    "claim_id": "c186",
+    "source_url": "https://www.rbi.org.in/",
+    "checked_at": "2026-12-01",
+    "quote": "Policy Repo Rate : 5.50%",
+    "name": "Policy repo rate",
+    "unit": "%"
+   },
+   "decision": {
+    "value": "2026-10-07",
+    "status": "measured",
+    "claim_id": "c187",
+    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+    "checked_at": "2026-12-01",
+    "quote": "Date : Oct 07, 2026 … Resolution of the Monetary Policy Committee October 5 to 7, 2026 … voted unanimously to increase the policy repo rate under the liquidity adjustment facility (LAF) by 25 bps to 5.50 per cent",
+    "kind": "decided",
+    "change_pp": "+0.25"
+   }
+  },
+  "sbp": {
+   "rate": {
+    "value": "12",
+    "status": "measured",
+    "claim_id": "c188",
+    "source_url": "https://www.sbp.org.pk/",
+    "checked_at": "2026-12-01",
+    "quote": "MPC has decided to increase the policy rate by 50 bps to 12% w.e.f. October 27, 2026",
+    "name": "Policy rate",
+    "unit": "%"
+   },
+   "decision": {
+    "value": "2026-10-27",
+    "status": "measured",
+    "claim_id": "c189",
+    "source_url": "https://www.sbp.org.pk/",
+    "checked_at": "2026-12-01",
+    "quote": "MPC has decided to increase the policy rate by 50 bps to 12% w.e.f. October 27, 2026",
+    "kind": "effective",
+    "change_pp": "+0.50"
+   }
+  },
+  "sarb": {
+   "rate": {
+    "value": "7.25",
+    "status": "measured",
+    "claim_id": "c190",
+    "source_url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/september",
+    "checked_at": "2026-12-01",
+    "quote": "Current SARB Policy Rate (SPR) 7.25%",
+    "name": "SARB policy rate (SPR)",
+    "unit": "%"
+   },
+   "decision": {
+    "value": "2026-09-25",
+    "status": "measured",
+    "claim_id": "c191",
+    "source_url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/september",
+    "checked_at": "2026-12-01",
+    "quote": "Statement of the Monetary Policy Committee September 2026 … the committee decided to raise the policy rate by 25 basis points, to 7.25%, effective from 25 September",
+    "kind": "effective",
+    "change_pp": "+0.25"
+   },
+   "official_name": {
+    "value": "SARB policy rate (SPR)",
+    "status": "measured",
+    "claim_id": "c195",
+    "source_url": "https://www.resbank.co.za/en/home/what-we-do/monetary-policy",
+    "checked_at": "2026-12-01",
+    "quote": "Monetary policy is implemented by setting the SPR … This instrument was previously known as the 'repo rate'"
+   }
+  },
+  "bank-indonesia": {
+   "rate": {
+    "value": "",
+    "status": "unverified",
+    "claim_id": "c192",
+    "source_url": "https://www.bi.go.id/en/statistik/indikator/bi-rate.aspx",
+    "checked_at": "2026-12-01",
+    "quote": "1 21 October 2026 5.75 % View 2 23 September 2026 5.75 %",
+    "name": "BI-Rate",
+    "unit": "%"
+   },
+   "decision": {
+    "value": "",
+    "status": "unverified",
+    "claim_id": "c193",
+    "source_url": "https://www.bi.go.id/en/statistik/indikator/bi-rate.aspx",
+    "checked_at": "2026-12-01",
+    "quote": "1 21 October 2026 5.75 % View 2 23 September 2026 5.75 %",
+    "kind": "decided",
+    "change_pp": ""
+   }
+  },
+  "copom": {
+   "rate": {
+    "value": "13.75",
+    "status": "measured",
+    "claim_id": "c221",
+    "source_url": "https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados?quantidade=2",
+    "checked_at": "2026-12-01",
+    "quote": "\"dataReferencia\":\"2026-11-04\",\"titulo\":\"282ª reunião - Copom mantém a taxa Selic em 13,75% a.a.\"",
+    "name": "Selic rate target",
+    "unit": "%"
+   },
+   "decision": {
+    "value": "2026-11-04",
+    "status": "measured",
+    "claim_id": "c222",
+    "source_url": "https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados?quantidade=2",
+    "checked_at": "2026-12-01",
+    "quote": "\"dataReferencia\":\"2026-11-04\",\"titulo\":\"282ª reunião - Copom mantém a taxa Selic em 13,75% a.a.\" … \"dataReferencia\":\"2026-09-16\",\"titulo\":\"281ª reunião - Copom reduz a taxa Selic para 13,75% a.a.\"",
+    "kind": "decided",
+    "change_pp": "0.00"
+   }
+  },
+  "tcmb": {
+   "rate": {
+    "value": "36",
+    "status": "measured",
+    "claim_id": "c223",
+    "source_url": "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Announcements/Press+Releases/2026/ANO2026-45",
+    "checked_at": "2026-12-01",
+    "quote": "has decided to reduce the policy rate (the one-week repo auction rate) from 37 percent to 36 percent",
+    "name": "One-week repo auction rate (policy rate)",
+    "unit": "%"
+   },
+   "decision": {
+    "value": "2026-10-22",
+    "status": "measured",
+    "claim_id": "c224",
+    "source_url": "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Announcements/Press+Releases/2026/ANO2026-45",
+    "checked_at": "2026-12-01",
+    "quote": "No: 2026-45 October 22, 2026 Press Release on Interest Rates … has decided to reduce the policy rate (the one-week repo auction rate) from 37 percent to 36 percent",
+    "kind": "decided",
+    "change_pp": "-1.00"
+   }
+  },
+  "bnm": {
+   "rate": {
+    "value": "",
+    "status": "unverified",
+    "claim_id": "c225",
+    "source_url": "https://api.bnm.gov.my/public/opr",
+    "checked_at": "2026-11-25",
+    "quote": "\"date\":\"2026-09-03\",\"change_in_opr\":0,\"new_opr_level\":2.75",
+    "name": "Overnight Policy Rate (OPR)",
+    "unit": "%"
+   },
+   "decision": {
+    "value": "",
+    "status": "unverified",
+    "claim_id": "c226",
+    "source_url": "https://api.bnm.gov.my/public/opr",
+    "checked_at": "2026-11-25",
+    "quote": "\"date\":\"2026-09-03\",\"change_in_opr\":0,\"new_opr_level\":2.75",
+    "kind": "decided",
+    "change_pp": ""
+   }
+  },
+  "banrep": {
+   "rate": {
+    "value": "12.25",
+    "status": "measured",
+    "claim_id": "c255",
+    "source_url": "https://www.banrep.gov.co/en/board-of-directors-calendar",
+    "checked_at": "2026-12-01",
+    "quote": "Effective rate 12.25% … As of November 3, 2026",
+    "name": "Monetary policy interest rate",
+    "unit": "%"
+   },
+   "decision": {
+    "value": "2026-10-30",
+    "status": "measured",
+    "claim_id": "c256",
+    "source_url": "https://www.banrep.gov.co/en/board-of-directors-calendar",
+    "checked_at": "2026-12-01",
+    "quote": "The Board decided by majority vote to keep the monetary policy interest rate unchanged at 12.25% Published: October 30, 2026.",
+    "kind": "decided",
+    "change_pp": "0.00"
+   }
+  },
+  "cbk": {
+   "rate": {
+    "value": "8.75",
+    "status": "measured",
+    "claim_id": "c261",
+    "source_url": "https://www.centralbank.go.ke/2026/11/09/next-mpc-meeting-6/",
+    "checked_at": "2026-12-01",
+    "quote": "Key Rates Central Bank Rate 8.75% 07/10/2026",
+    "name": "Central Bank Rate",
+    "unit": "%"
+   },
+   "decision": {
+    "value": "2026-10-07",
+    "status": "measured",
+    "claim_id": "c262",
+    "source_url": "https://www.centralbank.go.ke/2026/11/09/next-mpc-meeting-6/",
+    "checked_at": "2026-12-01",
+    "quote": "Key Rates Central Bank Rate 8.75% 07/10/2026",
+    "kind": "decided",
+    "change_pp": "0.00"
+   }
+  },
+  "banxico": {
+   "rate": {
+    "value": "6.25",
+    "status": "measured",
+    "claim_id": "c263",
+    "source_url": "https://www.banxico.org.mx/indexen.html",
+    "checked_at": "2026-12-01",
+    "quote": "Target rate indicator value 6.25",
+    "name": "Target for the overnight interbank rate",
+    "unit": "%"
+   },
+   "decision": {
+    "value": "2026-11-05",
+    "status": "measured",
+    "claim_id": "c264",
+    "source_url": "https://www.banxico.org.mx/indexen.html",
+    "checked_at": "2026-12-01",
+    "quote": "11/05/2026 The target for the overnight interbank funding rate is decreased by 25 basis points",
+    "kind": "decided",
+    "change_pp": "-0.25"
+   }
+  },
+  "bot-tanzania": {
+   "rate": {
+    "value": "6.25",
+    "status": "measured",
+    "claim_id": "c283",
+    "source_url": "https://www.bot.go.tz/?lang=en",
+    "checked_at": "2026-12-01",
+    "quote": "CENTRAL BANK RATE 6.25% 4th Quarter 2026",
+    "name": "Central Bank Rate, 4th Quarter 2026",
+    "unit": "%"
+   }
+  }
+ },
+ "also_dates": {
+  "banxico": [
+   {
+    "date": "2026-11-26",
+    "name": "Quarterly Report for the third quarter of 2026",
+    "claim_id": "c265",
+    "source_url": "https://www.banxico.org.mx/monetary-policy/d/%7B0C35369C-BF8F-E5A8-7710-FD5A6716474F%7D.pdf",
+    "checked_at": "2026-12-01"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "Financial stability report",
+    "claim_id": "c266",
+    "source_url": "https://www.banxico.org.mx/monetary-policy/d/%7B0C35369C-BF8F-E5A8-7710-FD5A6716474F%7D.pdf",
+    "checked_at": "2026-12-01"
+   },
+   {
+    "date": "2027-01-07",
+    "name": "Minutes of the December 2026 decision",
+    "claim_id": "c267",
+    "source_url": "https://www.banxico.org.mx/monetary-policy/d/%7B0C35369C-BF8F-E5A8-7710-FD5A6716474F%7D.pdf",
+    "checked_at": "2026-12-01"
+   }
+  ],
+  "bot": [
+   {
+    "date": "2026-12-09",
+    "name": "Monetary Policy Report, October 2026 meeting",
+    "claim_id": "c268",
+    "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
+    "checked_at": "2026-12-01"
+   },
+   {
+    "date": "2027-01-06",
+    "name": "MPC minutes, December 2026 meeting",
+    "claim_id": "c269",
+    "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
+    "checked_at": "2026-12-01"
+   },
+   {
+    "date": "2027-01-13",
+    "name": "Monetary Policy Forum slides, December 2026 meeting",
+    "claim_id": "c270",
+    "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
+    "checked_at": "2026-12-01"
+   },
+   {
+    "date": "2027-02-03",
+    "name": "Monetary Policy Report, December 2026 meeting",
+    "claim_id": "c271",
+    "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
+    "checked_at": "2026-12-01"
+   },
+   {
+    "date": "2027-03-17",
+    "name": "MPC minutes, March 2027 meeting",
+    "claim_id": "c272",
+    "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
+    "checked_at": "2026-12-01"
+   },
+   {
+    "date": "2027-05-12",
+    "name": "MPC minutes, April 2027 meeting",
+    "claim_id": "c273",
+    "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
+    "checked_at": "2026-12-01"
+   },
+   {
+    "date": "2027-05-19",
+    "name": "Monetary Policy Forum slides, April 2027 meeting",
+    "claim_id": "c274",
+    "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
+    "checked_at": "2026-12-01"
+   },
+   {
+    "date": "2027-06-09",
+    "name": "Monetary Policy Report, April 2027 meeting",
+    "claim_id": "c275",
+    "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
+    "checked_at": "2026-12-01"
+   },
+   {
+    "date": "2027-07-07",
+    "name": "MPC minutes, June 2027 meeting",
+    "claim_id": "c276",
+    "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
+    "checked_at": "2026-12-01"
+   },
+   {
+    "date": "2027-07-14",
+    "name": "Monetary Policy Forum slides, June 2027 meeting",
+    "claim_id": "c277",
+    "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
+    "checked_at": "2026-12-01"
+   },
+   {
+    "date": "2027-08-04",
+    "name": "Monetary Policy Report, June 2027 meeting",
+    "claim_id": "c278",
+    "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
+    "checked_at": "2026-12-01"
+   },
+   {
+    "date": "2027-09-08",
+    "name": "MPC minutes, August 2027 meeting",
+    "claim_id": "c279",
+    "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
+    "checked_at": "2026-12-01"
+   },
+   {
+    "date": "2027-11-10",
+    "name": "MPC minutes, October 2027 meeting",
+    "claim_id": "c280",
+    "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
+    "checked_at": "2026-12-01"
+   },
+   {
+    "date": "2027-11-17",
+    "name": "Monetary Policy Forum slides, October 2027 meeting",
+    "claim_id": "c281",
+    "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
+    "checked_at": "2026-12-01"
+   },
+   {
+    "date": "2027-12-08",
+    "name": "Monetary Policy Report, October 2027 meeting",
+    "claim_id": "c282",
+    "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
+    "checked_at": "2026-12-01"
+   }
+  ],
+  "bot-tanzania": [
+   {
+    "date": "2027-01-07",
+    "name": "MPC statement and media briefing",
+    "claim_id": "c284",
+    "source_url": "https://www.bot.go.tz/webdocs/Other/MPC_Calendar.pdf",
+    "checked_at": "2026-12-01"
+   },
+   {
+    "date": "2027-04-01",
+    "name": "MPC statement and media briefing",
+    "claim_id": "c285",
+    "source_url": "https://www.bot.go.tz/webdocs/Other/MPC_Calendar.pdf",
+    "checked_at": "2026-12-01"
+   }
+  ],
+  "banrep": [
+   {
+    "date": "2026-12-12",
+    "name": "Media blackout period starts, before the December meeting",
+    "claim_id": "c287",
+    "source_url": "https://www.banrep.gov.co/en/board-of-directors-calendar",
+    "checked_at": "2026-12-01"
+   }
+  ]
+ }
+}

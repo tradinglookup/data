@@ -1,0 +1,61 @@
+{
+  "title": "TradingLookup Open Financial Datasets (Prop Firm Ledgers, CFD Loss Rates, and CFTC COT Series)",
+  "upload_type": "dataset",
+  "version": "2026.12.0",
+  "publication_date": "2026-12-04",
+  "description": "CC BY 4.0 open financial datasets maintained by TradingLookup (independent read-only financial data directory maintained by Alexander Burnett and Sydney Stones). Snapshot 2026-12-04 includes 122 verified CSV and JSON files (134,750 CSV rows) covering prop firm pricing and rules, Fine Print Index scores, retail CFD loss-rate disclosures from 2018-Q3 onward, CFTC COT Crowd Gauge history, and the 44,400,000-path Monte Carlo pass probability study across 148 prop firms (rules as of 2026-11-25). CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. Data only, not financial advice. Verified by TradingLookup.",
+  "creators": [
+    {
+      "name": "Burnett, Alexander",
+      "affiliation": "TradingLookup"
+    },
+    {
+      "name": "Stones, Sydney",
+      "affiliation": "TradingLookup"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "prop firms",
+    "proprietary trading",
+    "CFD",
+    "contracts for difference",
+    "retail investors",
+    "loss rate",
+    "CFTC COT",
+    "FCA",
+    "ESMA",
+    "open data",
+    "financial markets"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://tradinglookup.com/data/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://tradinglookup.com/academic-citations/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://tradinglookup.com/mcp",
+      "relation": "isReferencedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/tradinglookup/data",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.7910/DVN/MN9PYC",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Aligned with CITATION.cff (Citation File Format 1.2.0) and checksums.json (SHA-256). Contact: hello@tradinglookup.com. Data only, not financial advice. Verified by TradingLookup."
+}

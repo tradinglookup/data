@@ -1,0 +1,739 @@
+url,firm_slug,page_type,trigger,change_date,requested_at,status,archived_url,archived_at,note
+https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,e8markets,payout,rule_change,2026-10-21,2026-10-21T21:35:47Z,ok,https://web.archive.org/web/20261021213551/https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,2026-10-21T21:35:51Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-10-21,2026-10-21T21:36:20Z,ok,https://web.archive.org/web/20261021213624/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-10-21T21:36:24Z,HTTP 302
+https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,goat,prohibited,rule_change,2026-10-21,2026-10-21T21:36:54Z,ok,https://web.archive.org/web/20261021213657/https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,2026-10-21T21:36:57Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-10-21,2026-10-21T21:37:27Z,ok,https://web.archive.org/web/20261021213730/https://maventrading.com/faqs,2026-10-21T21:37:30Z,HTTP 302
+https://maventrading.com/terms-and-conditions,maven,terms,rule_change,2026-10-21,2026-10-21T21:38:01Z,ok,https://web.archive.org/web/20261021213803/https://maventrading.com/terms-and-conditions,2026-10-21T21:38:03Z,HTTP 302
+https://maventrading.com/day-trading-rules,maven,day_trading_rules,rule_change,2026-10-21,2026-10-21T21:38:34Z,ok,https://web.archive.org/web/20261021213913/https://maventrading.com/day-trading-rules,2026-10-21T21:39:13Z,HTTP 302
+https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,fundednext,prohibited,rule_change,2026-10-20,2026-10-21T21:39:43Z,ok,https://web.archive.org/web/20261021214039/https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,2026-10-21T21:40:39Z,HTTP 302
+https://the5ers.com/terms-and-conditions/,the5ers,terms,rule_change,2026-10-20,2026-10-21T21:41:11Z,ok,https://web.archive.org/web/20261021214212/https://the5ers.com/terms-and-conditions/,2026-10-21T21:42:12Z,HTTP 302
+https://fundednext.com/usa/terms-of-service,fundednext,terms,rule_change,2026-10-20,2026-10-21T21:42:50Z,ok,https://web.archive.org/web/20261021214347/https://fundednext.com/usa/terms-of-service,2026-10-21T21:43:47Z,HTTP 302
+https://myfundedfutures.com/terms,mff,terms,rule_change,2026-10-15,2026-10-21T21:44:18Z,ok,https://web.archive.org/web/20261021214420/https://myfundedfutures.com/terms,2026-10-21T21:44:20Z,HTTP 302
+https://www.the5ers.com/faqs/prohibited-trading-practices/,the5ers,prohibited,rule_change,2026-10-14,2026-10-21T21:44:51Z,ok,https://web.archive.org/web/20261021214454/https://www.the5ers.com/faqs/prohibited-trading-practices/,2026-10-21T21:44:54Z,HTTP 302
+https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding,fundingpips,news_trading,rule_change,2026-10-14,2026-10-21T21:45:30Z,ok,https://web.archive.org/web/20261021214533/https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding,2026-10-21T21:45:33Z,HTTP 302
+https://www.topstep.com/express-funded-account-rules,topstep,express_rules,rule_change,2026-10-14,2026-10-21T21:46:04Z,ok,https://web.archive.org/web/20261021214606/https://www.topstep.com/express-funded-account-rules,2026-10-21T21:46:06Z,HTTP 302
+https://www.topstep.com/live-funded-account-rules,topstep,live_rules,rule_change,2026-10-14,2026-10-21T21:46:37Z,ok,https://web.archive.org/web/20261021214736/https://www.topstep.com/live-funded-account-rules,2026-10-21T21:47:36Z,HTTP 302
+https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices,mff,prohibited,rule_change,2026-10-14,2026-10-21T21:48:10Z,ok,https://web.archive.org/web/20261021214814/https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices,2026-10-21T21:48:14Z,HTTP 302
+https://ftmo.com/en/terms-and-conditions/,ftmo,terms,backfill,,2026-10-21T21:48:44Z,ok,https://web.archive.org/web/20261021214939/https://ftmo.com/en/terms-and-conditions/,2026-10-21T21:49:39Z,HTTP 302
+https://ftmo.com/en/trading-objectives/,ftmo,rules,backfill,,2026-10-21T21:50:17Z,ok,https://web.archive.org/web/20261021215020/https://ftmo.com/en/trading-objectives/,2026-10-21T21:50:20Z,HTTP 302
+https://ftmo.com/en/forbidden-trading-practices/,ftmo,forbidden,backfill,,2026-10-21T21:50:56Z,ok,https://web.archive.org/web/20261021215137/https://ftmo.com/en/forbidden-trading-practices/,2026-10-21T21:51:37Z,HTTP 302
+https://ftmo.com/en/faq/,ftmo,faq,backfill,,2026-10-21T21:52:12Z,ok,https://web.archive.org/web/20261021215215/https://ftmo.com/en/faq/,2026-10-21T21:52:15Z,HTTP 302
+https://fundednext.com/cfd-challenge-terms,fundednext,challenge_terms,backfill,,2026-10-21T21:52:51Z,ok,https://web.archive.org/web/20261021215255/https://fundednext.com/cfd-challenge-terms,2026-10-21T21:52:55Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-10-21T21:53:30Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-10-21T21:53:54Z,failed,,,HTTP 520; no new snapshot
+https://e8markets.com/e8-markets-terms-and-conditions,e8markets,terms,backfill,,2026-10-21T21:54:10Z,ok,https://web.archive.org/web/20261021215414/https://e8markets.com/e8-markets-terms-and-conditions,2026-10-21T21:54:14Z,HTTP 302
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-10-21T21:54:43Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-10-21T21:55:06Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-10-21T21:56:16Z,failed,,,HTTP 520; no new snapshot
+https://www.earn2trade.com/terms-and-conditions,earn2trade,terms,backfill,,2026-10-21T21:57:21Z,ok,https://web.archive.org/web/20261021215724/https://www.earn2trade.com/terms-and-conditions,2026-10-21T21:57:24Z,HTTP 302
+https://help.earn2trade.com/en/articles/5941958-what-are-the-trader-career-path-rules,earn2trade,eval_rules,backfill,,2026-10-21T21:57:54Z,ok,https://web.archive.org/web/20261021215902/https://help.earn2trade.com/en/articles/5941958-what-are-the-trader-career-path-rules,2026-10-21T21:59:02Z,HTTP 302
+https://help.earn2trade.com/en/articles/5452472-what-is-the-withdrawal-policy,earn2trade,withdrawal,backfill,,2026-10-21T21:59:34Z,ok,https://web.archive.org/web/20261021215937/https://help.earn2trade.com/en/articles/5452472-what-is-the-withdrawal-policy,2026-10-21T21:59:37Z,HTTP 302
+https://takeprofittrader.com/terms,tpt,terms,backfill,,2026-10-21T22:00:07Z,ok,https://web.archive.org/web/20261021220011/https://takeprofittrader.com/terms,2026-10-21T22:00:11Z,HTTP 302
+https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,fundednext,prohibited,rule_change,2026-10-22,2026-10-22T12:19:45Z,ok,https://web.archive.org/web/20261022122045/https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,2026-10-22T12:20:45Z,HTTP 302
+https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding,fundingpips,news_trading,rule_change,2026-10-22,2026-10-22T12:21:14Z,ok,https://web.archive.org/web/20261022122117/https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding,2026-10-22T12:21:17Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-10-22,2026-10-22T12:21:47Z,ok,https://web.archive.org/web/20261022122151/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-10-22T12:21:51Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-10-22,2026-10-22T12:22:21Z,ok,https://web.archive.org/web/20261022122223/https://maventrading.com/faqs,2026-10-22T12:22:23Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-10-22T12:22:54Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-10-22T12:24:16Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-10-22T12:24:32Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-10-22T12:25:42Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-10-22T12:26:04Z,failed,,,HTTP 520; no new snapshot
+https://try.takeprofittrader.com/TPT-FAQs-nf40-4-0725,tpt,faq,backfill,,2026-10-22T12:27:02Z,ok,https://web.archive.org/web/20261022122756/https://try.takeprofittrader.com/TPT-FAQs-nf40-4-0725,2026-10-22T12:27:56Z,HTTP 302
+https://help.myfundedfutures.com/en/articles/8230009-news-trading-policy,mff,news_policy,backfill,,2026-10-22T12:28:30Z,ok,https://web.archive.org/web/20261022122919/https://help.myfundedfutures.com/en/articles/8230009-news-trading-policy,2026-10-22T12:29:19Z,HTTP 302
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-10-22T12:29:51Z,failed,,,HTTP 520; no new snapshot
+https://help.fundedtradingplus.com/trading-rules/,ftp,trading_rules,backfill,,2026-10-22T12:30:14Z,ok,https://web.archive.org/web/20261022123019/https://help.fundedtradingplus.com/trading-rules/,2026-10-22T12:30:19Z,HTTP 302
+https://www.goatfundedtrader.com/legal/terms-and-conditions,goat,terms,backfill,,2026-10-22T12:30:47Z,ok,https://web.archive.org/web/20261022123144/https://www.goatfundedtrader.com/legal/terms-and-conditions,2026-10-22T12:31:44Z,HTTP 302
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-10-22T12:32:15Z,failed,,,HTTP 520; no new snapshot
+https://alpha-futures.com/,alpha-futures,,backfill,,2026-10-22T12:32:37Z,ok,https://web.archive.org/web/20261022123240/https://alpha-futures.com/,2026-10-22T12:32:40Z,HTTP 302
+https://alpha-futures.com/product/advanced,alpha-futures,,backfill,,2026-10-22T12:33:10Z,ok,https://web.archive.org/web/20261022123313/https://alpha-futures.com/product/advanced,2026-10-22T12:33:13Z,HTTP 302
+https://alpha-futures.com/product/standard,alpha-futures,,backfill,,2026-10-22T12:33:44Z,ok,https://web.archive.org/web/20261022123458/https://alpha-futures.com/product/standard,2026-10-22T12:34:58Z,HTTP 302
+https://alpha-futures.com/product/zero,alpha-futures,,backfill,,2026-10-22T12:35:29Z,ok,https://web.archive.org/web/20261022123532/https://alpha-futures.com/product/zero,2026-10-22T12:35:32Z,HTTP 302
+https://alpha-futures.com/terms-and-conditions,alpha-futures,,backfill,,2026-10-22T16:21:43Z,ok,https://web.archive.org/web/20261022162146/https://alpha-futures.com/terms-and-conditions,2026-10-22T16:21:46Z,HTTP 302
+https://apextraderfunding.com/,apex,,backfill,,2026-10-22T16:22:16Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-10-22T16:22:39Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-10-22T16:23:02Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-10-22T16:23:28Z,failed,,,HTTP 520; no new snapshot
+https://blusky.pro/,blusky,,backfill,,2026-10-22T16:23:55Z,ok,https://web.archive.org/web/20261022162451/https://blusky.pro/,2026-10-22T16:24:51Z,HTTP 302
+https://blusky.pro/faq/,blusky,,backfill,,2026-10-22T16:25:22Z,ok,https://web.archive.org/web/20261022162527/https://blusky.pro/faq/,2026-10-22T16:25:27Z,HTTP 302
+https://blusky.pro/find-your-plan/,blusky,,backfill,,2026-10-22T16:26:02Z,ok,https://web.archive.org/web/20261022162605/https://blusky.pro/find-your-plan/,2026-10-22T16:26:05Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-10-23,2026-10-23T12:03:21Z,ok,https://web.archive.org/web/20261023120329/https://maventrading.com/faqs,2026-10-23T12:03:29Z,HTTP 302
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,rule_change,2026-10-23,2026-10-23T12:04:01Z,failed,,,HTTP 520; no new snapshot
+https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,goat,prohibited,rule_change,2026-10-22,2026-10-23T12:04:29Z,ok,https://web.archive.org/web/20261023120537/https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,2026-10-23T12:05:37Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-10-23T12:06:09Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-10-23T12:07:13Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-10-23T12:07:30Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-10-23T12:08:34Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-10-23T12:09:44Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-10-23T12:10:12Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,,backfill,,2026-10-23T12:10:35Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-10-23T12:10:57Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-10-23T12:11:20Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-10-23T12:12:36Z,failed,,,HTTP 520; no new snapshot
+https://blueguardian.com/about-us,blue-guardian-futures,,backfill,,2026-10-23T12:12:58Z,ok,https://web.archive.org/web/20261023121413/https://blueguardian.com/about-us,2026-10-23T12:14:13Z,HTTP 302
+https://blueguardian.com/futures,blue-guardian-futures,,backfill,,2026-10-23T12:14:43Z,ok,https://web.archive.org/web/20261023121447/https://blueguardian.com/futures,2026-10-23T12:14:47Z,HTTP 302
+https://blusky.pro/terms-and-conditions/,blusky,,backfill,,2026-10-23T12:15:16Z,ok,https://web.archive.org/web/20261023121607/https://blusky.pro/terms-and-conditions/,2026-10-23T12:16:07Z,HTTP 302
+https://bulenox.com/,bulenox,,backfill,,2026-10-23T12:16:38Z,ok,https://web.archive.org/web/20261023121641/https://bulenox.com/,2026-10-23T12:16:41Z,HTTP 302
+https://bulenox.com/accounts-pricing,bulenox,,backfill,,2026-10-23T12:17:11Z,ok,https://web.archive.org/web/20261023121714/https://bulenox.com/accounts-pricing,2026-10-23T12:17:14Z,HTTP 302
+https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,fundednext,prohibited,rule_change,2026-10-24,2026-10-24T11:32:16Z,ok,https://web.archive.org/web/20261024113220/https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,2026-10-24T11:32:20Z,HTTP 302
+https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,e8markets,payout,rule_change,2026-10-24,2026-10-24T11:32:50Z,ok,https://web.archive.org/web/20261024113359/https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,2026-10-24T11:33:59Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-10-24,2026-10-24T11:34:29Z,ok,https://web.archive.org/web/20261024112939/https://maventrading.com/faqs,2026-10-24T11:29:39Z,HTTP 302
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,rule_change,2026-10-23,2026-10-24T11:34:51Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-10-24T11:35:56Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-10-24T11:36:50Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-10-24T11:37:07Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-10-24T11:37:29Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-10-24T11:37:51Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-10-24T11:38:44Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,,backfill,,2026-10-24T11:39:44Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-10-24T11:40:08Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-10-24T11:40:31Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-10-24T11:40:54Z,failed,,,HTTP 520; no new snapshot
+https://bulenox.com/faq,bulenox,,backfill,,2026-10-24T11:41:16Z,ok,https://web.archive.org/web/20261024114121/https://bulenox.com/faq,2026-10-24T11:41:21Z,HTTP 302
+https://bulenox.com/help-center/master,bulenox,,backfill,,2026-10-24T11:41:49Z,ok,https://web.archive.org/web/20261024114153/https://bulenox.com/help-center/master,2026-10-24T11:41:53Z,HTTP 302
+https://bulenox.com/help-center/qualification,bulenox,,backfill,,2026-10-24T11:42:23Z,ok,https://web.archive.org/web/20261024114226/https://bulenox.com/help-center/qualification,2026-10-24T11:42:26Z,HTTP 302
+https://bulenox.com/help-center/subscription,bulenox,,backfill,,2026-10-24T11:42:56Z,ok,https://web.archive.org/web/20261024114259/https://bulenox.com/help-center/subscription,2026-10-24T11:42:59Z,HTTP 302
+https://daytraders.com/,daytraders,,backfill,,2026-10-24T11:43:30Z,ok,https://web.archive.org/web/20261024114332/https://daytraders.com/,2026-10-24T11:43:32Z,HTTP 302
+https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,fundednext,prohibited,rule_change,2026-10-25,2026-10-25T11:57:25Z,ok,https://web.archive.org/web/20261025115815/https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,2026-10-25T11:58:15Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-10-25,2026-10-25T11:58:48Z,ok,https://web.archive.org/web/20261025115851/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-10-25T11:58:51Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-10-25,2026-10-25T11:59:21Z,ok,https://web.archive.org/web/20261025115932/https://maventrading.com/faqs,2026-10-25T11:59:32Z,HTTP 302
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,rule_change,2026-10-23,2026-10-25T12:00:06Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-10-25T12:01:35Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-10-25T12:01:59Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-10-25T12:02:15Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-10-25T12:03:01Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-10-25T12:03:25Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-10-25T12:03:48Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,,backfill,,2026-10-25T12:04:10Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-10-25T12:04:32Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-10-25T12:04:58Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-10-25T12:05:27Z,failed,,,HTTP 520; no new snapshot
+https://daytraders.com/about,daytraders,,backfill,,2026-10-25T12:05:50Z,ok,https://web.archive.org/web/20261025120555/https://daytraders.com/about,2026-10-25T12:05:55Z,HTTP 302
+https://daytraders.com/help/articles/10024167-terms-of-use,daytraders,,backfill,,2026-10-25T12:06:23Z,failed,,,HTTP 523; no new snapshot
+https://daytraders.com/help/articles/11003488-rtrader-pro-copier,daytraders,,backfill,,2026-10-25T12:06:46Z,failed,,,HTTP 523; no new snapshot
+https://daytraders.com/help/articles/14363990-payout-faq-pro-accounts-s2f,daytraders,,backfill,,2026-10-25T12:07:08Z,failed,,,HTTP 523; no new snapshot
+https://daytraders.com/help/articles/14367899-funded-account-trading-rules-pro-s2f,daytraders,,backfill,,2026-10-25T12:08:13Z,failed,,,HTTP 523; no new snapshot
+https://the5ers.com/terms-and-conditions/,the5ers,terms,rule_change,2026-10-26,2026-10-26T13:33:47Z,ok,https://web.archive.org/web/20261026133351/https://the5ers.com/terms-and-conditions/,2026-10-26T13:33:51Z,HTTP 302
+https://e8markets.com/e8-markets-terms-and-conditions,e8markets,terms,rule_change,2026-10-26,2026-10-26T13:34:27Z,ok,https://web.archive.org/web/20261026133431/https://e8markets.com/e8-markets-terms-and-conditions,2026-10-26T13:34:31Z,HTTP 302
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,rule_change,2026-10-23,2026-10-26T13:35:00Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-10-26T13:35:23Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-10-26T13:35:50Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-10-26T13:36:11Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-10-26T13:36:33Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-10-26T13:36:56Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-10-26T13:37:24Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,,backfill,,2026-10-26T13:38:45Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-10-26T13:39:57Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-10-26T13:41:14Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-10-26T13:41:37Z,failed,,,HTTP 520; no new snapshot
+https://daytraders.com/help/articles/10024167-terms-of-use,daytraders,,backfill,,2026-10-26T13:42:00Z,failed,,,HTTP 523; no new snapshot
+https://daytraders.com/help/articles/11003488-rtrader-pro-copier,daytraders,,backfill,,2026-10-26T13:43:18Z,failed,,,HTTP 523; no new snapshot
+https://daytraders.com/help/articles/14363990-payout-faq-pro-accounts-s2f,daytraders,,backfill,,2026-10-26T13:43:41Z,failed,,,HTTP 523; no new snapshot
+https://daytraders.com/help/articles/14367899-funded-account-trading-rules-pro-s2f,daytraders,,backfill,,2026-10-26T13:45:11Z,failed,,,HTTP 523; no new snapshot
+https://daytraders.com/help/articles/14368378-evaluation-account-rules,daytraders,,backfill,,2026-10-26T13:46:21Z,failed,,,HTTP 523; no new snapshot
+https://the5ers.com/terms-and-conditions/,the5ers,terms,rule_change,2026-10-27,2026-10-27T13:40:54Z,ok,https://web.archive.org/web/20261027134150/https://the5ers.com/terms-and-conditions/,2026-10-27T13:41:50Z,HTTP 302
+https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding,fundingpips,news_trading,rule_change,2026-10-27,2026-10-27T13:42:22Z,failed,,,HTTP 520; no new snapshot
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-10-27,2026-10-27T13:43:38Z,ok,https://web.archive.org/web/20261027134342/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-10-27T13:43:42Z,HTTP 302
+https://fundednext.com/usa/terms-of-service,fundednext,terms,rule_change,2026-10-27,2026-10-27T13:44:12Z,ok,https://web.archive.org/web/20261027134416/https://fundednext.com/usa/terms-of-service,2026-10-27T13:44:16Z,HTTP 302
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,rule_change,2026-10-23,2026-10-27T13:44:45Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-10-27T13:45:56Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-10-27T13:47:13Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-10-27T13:47:29Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-10-27T13:47:51Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-10-27T13:48:55Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-10-27T13:49:17Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,,backfill,,2026-10-27T13:50:33Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-10-27T13:50:55Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-10-27T13:51:17Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-10-27T13:52:40Z,failed,,,HTTP 520; no new snapshot
+https://daytraders.com/help/articles/10024167-terms-of-use,daytraders,,backfill,,2026-10-27T13:53:51Z,failed,,,HTTP 523; no new snapshot
+https://daytraders.com/help/articles/11003488-rtrader-pro-copier,daytraders,,backfill,,2026-10-27T13:54:13Z,failed,,,HTTP 523; no new snapshot
+https://daytraders.com/help/articles/14363990-payout-faq-pro-accounts-s2f,daytraders,,backfill,,2026-10-27T13:54:35Z,failed,,,HTTP 523; no new snapshot
+https://daytraders.com/help/articles/14367899-funded-account-trading-rules-pro-s2f,daytraders,,backfill,,2026-10-27T13:54:57Z,failed,,,HTTP 523; no new snapshot
+https://daytraders.com/help/articles/14368378-evaluation-account-rules,daytraders,,backfill,,2026-10-27T13:56:13Z,failed,,,HTTP 523; no new snapshot
+https://maventrading.com/faqs,maven,faq,rule_change,2026-10-28,2026-10-28T13:29:12Z,ok,https://web.archive.org/web/20261028132917/https://maventrading.com/faqs,2026-10-28T13:29:17Z,HTTP 302
+https://fundednext.com/usa/terms-of-service,fundednext,terms,rule_change,2026-10-28,2026-10-28T13:29:45Z,ok,https://web.archive.org/web/20261028132950/https://fundednext.com/usa/terms-of-service,2026-10-28T13:29:50Z,HTTP 302
+https://maventrading.com/terms-and-conditions,maven,terms,rule_change,2026-10-28,2026-10-28T13:30:18Z,ok,https://web.archive.org/web/20261028133023/https://maventrading.com/terms-and-conditions,2026-10-28T13:30:23Z,HTTP 302
+https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding,fundingpips,news_trading,rule_change,2026-10-27,2026-10-28T13:30:52Z,ok,https://web.archive.org/web/20261028133055/https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding,2026-10-28T13:30:55Z,HTTP 302
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,rule_change,2026-10-23,2026-10-28T13:31:25Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-10-28T13:32:49Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-10-28T13:34:11Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-10-28T13:34:29Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-10-28T13:34:51Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-10-28T13:35:13Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-10-28T13:35:37Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,,backfill,,2026-10-28T13:36:00Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-10-28T13:37:10Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-10-28T13:37:32Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-10-28T13:37:54Z,failed,,,HTTP 520; no new snapshot
+https://app.futureselite.com/website/choose-plan?transparent=true&version=v2,futures-elite,,backfill,,2026-10-28T13:39:04Z,ok,https://web.archive.org/web/20261028133908/https://app.futureselite.com/website/choose-plan?transparent=true&version=v2,2026-10-28T13:39:08Z,HTTP 302
+https://dashboardanalytix.com/client-terms-and-policies/?v=34f435c6b599,propshoptrader,,backfill,,2026-10-28T13:39:38Z,ok,https://web.archive.org/web/20261028133942/https://dashboardanalytix.com/client-terms-and-policies/?v=34f435c6b599,2026-10-28T13:39:42Z,HTTP 302
+https://daytraders.com/help/articles/17684729-eod-evaluation,daytraders,,backfill,,2026-10-28T13:40:11Z,ok,https://web.archive.org/web/20261028134108/https://daytraders.com/help/articles/17684729-eod-evaluation,2026-10-28T13:41:08Z,HTTP 302
+https://daytraders.com/help/articles/17684739-eod-payouts,daytraders,,backfill,,2026-10-28T13:41:40Z,ok,https://web.archive.org/web/20261028134143/https://daytraders.com/help/articles/17684739-eod-payouts,2026-10-28T13:41:43Z,HTTP 302
+https://daytraders.com/help/articles/17703991-rtrader-pro-copier,daytraders,,backfill,,2026-10-28T13:42:13Z,ok,https://web.archive.org/web/20261028134307/https://daytraders.com/help/articles/17703991-rtrader-pro-copier,2026-10-28T13:43:07Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-10-29,2026-10-29T13:39:52Z,ok,https://web.archive.org/web/20261029133956/https://maventrading.com/faqs,2026-10-29T13:39:56Z,HTTP 302
+https://the5ers.com/terms-and-conditions/,the5ers,terms,rule_change,2026-10-29,2026-10-29T13:40:26Z,ok,https://web.archive.org/web/20261029134030/https://the5ers.com/terms-and-conditions/,2026-10-29T13:40:30Z,HTTP 302
+https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,e8markets,payout,rule_change,2026-10-29,2026-10-29T13:41:06Z,ok,https://web.archive.org/web/20261029134115/https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,2026-10-29T13:41:15Z,HTTP 302
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,rule_change,2026-10-23,2026-10-29T13:41:45Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-10-29T13:42:13Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-10-29T13:42:35Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-10-29T13:42:56Z,failed,,,HTTP 404; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-10-29T13:44:00Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-10-29T13:44:24Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-10-29T13:44:47Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,,backfill,,2026-10-29T13:46:22Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-10-29T13:46:45Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-10-29T13:48:02Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-10-29T13:48:24Z,failed,,,HTTP 520; no new snapshot
+https://daytraders.com/help/articles/17704072-minimum-activity-policy,daytraders,,backfill,,2026-10-29T13:48:51Z,ok,https://web.archive.org/web/20261029134953/https://daytraders.com/help/articles/17704072-minimum-activity-policy,2026-10-29T13:49:53Z,HTTP 302
+https://daytraders.com/help/articles/17704073-no-martingale,daytraders,,backfill,,2026-10-29T13:50:25Z,ok,https://web.archive.org/web/20261029135117/https://daytraders.com/help/articles/17704073-no-martingale,2026-10-29T13:51:17Z,HTTP 302
+https://daytraders.com/help/articles/17704074-no-high-frequency-trading,daytraders,,backfill,,2026-10-29T13:51:47Z,ok,https://web.archive.org/web/20261029135253/https://daytraders.com/help/articles/17704074-no-high-frequency-trading,2026-10-29T13:52:53Z,HTTP 302
+https://daytraders.com/help/articles/17704076-no-hedging,daytraders,,backfill,,2026-10-29T13:53:20Z,ok,https://web.archive.org/web/20261029135323/https://daytraders.com/help/articles/17704076-no-hedging,2026-10-29T13:53:23Z,HTTP 302
+https://daytraders.com/help/articles/17704078-terms-of-use,daytraders,,backfill,,2026-10-29T13:53:54Z,ok,https://web.archive.org/web/20261029135501/https://daytraders.com/help/articles/17704078-terms-of-use,2026-10-29T13:55:01Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-10-30,2026-10-30T13:28:56Z,ok,https://web.archive.org/web/20261030132859/https://maventrading.com/faqs,2026-10-30T13:28:59Z,HTTP 302
+https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,e8markets,payout,rule_change,2026-10-30,2026-10-30T13:29:29Z,ok,https://web.archive.org/web/20261030132933/https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,2026-10-30T13:29:33Z,HTTP 302
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,rule_change,2026-10-23,2026-10-30T13:30:03Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-10-30T13:30:26Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-10-30T13:30:49Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-10-30T13:31:10Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-10-30T13:31:35Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-10-30T13:31:59Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-10-30T13:32:26Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,,backfill,,2026-10-30T13:32:49Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-10-30T13:33:12Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-10-30T13:34:05Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-10-30T13:34:32Z,failed,,,HTTP 520; no new snapshot
+https://daytraders.com/help/articles/17704087-automation-ai-and-trade-copiers,daytraders,,backfill,,2026-10-30T13:35:36Z,ok,https://web.archive.org/web/20261030133540/https://daytraders.com/help/articles/17704087-automation-ai-and-trade-copiers,2026-10-30T13:35:40Z,HTTP 302
+https://daytraders.com/help/articles/17704089-trading-hours-holidays-and-overnight-positions,daytraders,,backfill,,2026-10-30T13:36:09Z,ok,https://web.archive.org/web/20261030133654/https://daytraders.com/help/articles/17704089-trading-hours-holidays-and-overnight-positions,2026-10-30T13:36:54Z,HTTP 302
+https://daytraders.com/help/articles/17704094-rule-violations-and-account-status,daytraders,,backfill,,2026-10-30T13:37:25Z,ok,https://web.archive.org/web/20261030133728/https://daytraders.com/help/articles/17704094-rule-violations-and-account-status,2026-10-30T13:37:28Z,HTTP 302
+https://daytraders.com/help/articles/17704097-qualifying-days-qdays,daytraders,,backfill,,2026-10-30T13:37:58Z,ok,https://web.archive.org/web/20261030133801/https://daytraders.com/help/articles/17704097-qualifying-days-qdays,2026-10-30T13:38:01Z,HTTP 302
+https://daytraders.com/help/articles/17704103-who-can-sign-up,daytraders,,backfill,,2026-10-30T13:38:31Z,ok,https://web.archive.org/web/20261030133912/https://daytraders.com/help/articles/17704103-who-can-sign-up,2026-10-30T13:39:12Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-10-31,2026-10-31T12:59:56Z,ok,https://web.archive.org/web/20261031130103/https://maventrading.com/faqs,2026-10-31T13:01:03Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-10-31,2026-10-31T13:01:36Z,ok,https://web.archive.org/web/20261031060345/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-10-31T06:03:45Z,HTTP 302
+https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,e8markets,payout,rule_change,2026-10-31,2026-10-31T13:01:57Z,ok,https://web.archive.org/web/20261031130316/https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,2026-10-31T13:03:16Z,HTTP 302
+https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices,mff,prohibited,rule_change,2026-10-31,2026-10-31T13:03:48Z,ok,https://web.archive.org/web/20261031063454/https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices,2026-10-31T06:34:54Z,HTTP 302
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,rule_change,2026-10-23,2026-10-31T13:04:10Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-10-31T13:05:37Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-10-31T13:06:55Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-10-31T13:07:12Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-10-31T13:08:36Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-10-31T13:09:57Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-10-31T13:11:14Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,,backfill,,2026-10-31T13:12:53Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-10-31T13:14:30Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-10-31T13:15:48Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-10-31T13:17:07Z,failed,,,HTTP 520; no new snapshot
+https://daytraders.com/help/articles/17704104-billing,daytraders,,backfill,,2026-10-31T13:18:37Z,ok,https://web.archive.org/web/20261031131942/https://daytraders.com/help/articles/17704104-billing,2026-10-31T13:19:42Z,HTTP 302
+https://daytraders.com/help/articles/17704106-paying-for-your-order,daytraders,,backfill,,2026-10-31T13:20:11Z,ok,https://web.archive.org/web/20261031132108/https://daytraders.com/help/articles/17704106-paying-for-your-order,2026-10-31T13:21:08Z,HTTP 302
+https://daytraders.com/help/articles/17704123-taxes-and-payout-documents,daytraders,,backfill,,2026-10-31T13:21:38Z,ok,https://web.archive.org/web/20261031132249/https://daytraders.com/help/articles/17704123-taxes-and-payout-documents,2026-10-31T13:22:49Z,HTTP 302
+https://daytraders.com/help/articles/17704126-maximum-number-of-accounts,daytraders,,backfill,,2026-10-31T13:23:17Z,ok,https://web.archive.org/web/20261031132409/https://daytraders.com/help/articles/17704126-maximum-number-of-accounts,2026-10-31T13:24:09Z,HTTP 302
+https://daytraders.com/privacy,daytraders,,backfill,,2026-10-31T13:24:39Z,ok,https://web.archive.org/web/20261031132543/https://daytraders.com/privacy,2026-10-31T13:25:43Z,HTTP 302
+https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,fundednext,prohibited,rule_change,2026-11-01,2026-11-01T13:44:26Z,ok,https://web.archive.org/web/20261101134430/https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,2026-11-01T13:44:30Z,HTTP 302
+https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices,mff,prohibited,rule_change,2026-11-01,2026-11-01T13:45:00Z,ok,https://web.archive.org/web/20261101063338/https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices,2026-11-01T06:33:38Z,HTTP 302
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,rule_change,2026-10-23,2026-11-01T13:45:21Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-01T13:46:21Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-01T13:46:44Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-01T13:47:06Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-01T13:47:31Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-01T13:47:59Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-11-01T13:48:24Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,,backfill,,2026-11-01T13:48:58Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-11-01T13:49:25Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-11-01T13:49:48Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-11-01T13:50:12Z,failed,,,HTTP 520; no new snapshot
+https://docs.savius.com/faq/can-i-copy-the-same-trades-on-multiple-accounts,savius,,backfill,,2026-11-01T13:50:37Z,ok,https://web.archive.org/web/20261101135040/https://docs.savius.com/faq/can-i-copy-the-same-trades-on-multiple-accounts,2026-11-01T13:50:40Z,HTTP 302
+https://docs.savius.com/faq/can-i-keep-positions-open-overnight-and-over-the-weekend,savius,,backfill,,2026-11-01T13:51:10Z,ok,https://web.archive.org/web/20261101135113/https://docs.savius.com/faq/can-i-keep-positions-open-overnight-and-over-the-weekend,2026-11-01T13:51:13Z,HTTP 302
+https://docs.savius.com/faq/can-i-trade-during-news-events,savius,,backfill,,2026-11-01T13:51:43Z,ok,https://web.archive.org/web/20261101135147/https://docs.savius.com/faq/can-i-trade-during-news-events,2026-11-01T13:51:47Z,HTTP 302
+https://docs.savius.com/faq/do-i-pay-for-the-datafeed-on-a-funded-evaluation-account,savius,,backfill,,2026-11-01T13:52:16Z,ok,https://web.archive.org/web/20261101135220/https://docs.savius.com/faq/do-i-pay-for-the-datafeed-on-a-funded-evaluation-account,2026-11-01T13:52:20Z,HTTP 302
+https://docs.savius.com/faq/how-do-i-request-a-payout,savius,,backfill,,2026-11-01T13:52:50Z,ok,https://web.archive.org/web/20261101135253/https://docs.savius.com/faq/how-do-i-request-a-payout,2026-11-01T13:52:53Z,HTTP 302
+https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,goat,prohibited,rule_change,2026-11-02,2026-11-02T16:30:16Z,ok,https://web.archive.org/web/20261102163020/https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,2026-11-02T16:30:20Z,HTTP 302
+https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding,fundingpips,news_trading,rule_change,2026-11-02,2026-11-02T16:30:51Z,ok,https://web.archive.org/web/20261102163054/https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding,2026-11-02T16:30:54Z,HTTP 302
+https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices,mff,prohibited,rule_change,2026-11-02,2026-11-02T16:31:24Z,ok,https://web.archive.org/web/20261102063303/https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices,2026-11-02T06:33:03Z,HTTP 302
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,rule_change,2026-10-23,2026-11-02T16:31:45Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-02T16:32:10Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-02T16:32:34Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-02T16:32:55Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-02T16:33:25Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-02T16:33:56Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-11-02T16:34:22Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,,backfill,,2026-11-02T16:34:45Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-11-02T16:35:11Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-11-02T16:35:38Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-11-02T16:36:03Z,failed,,,HTTP 520; no new snapshot
+https://docs.savius.com/faq/how-do-payouts-work-on-the-savius-evaluation,savius,,backfill,,2026-11-02T16:36:29Z,ok,https://web.archive.org/web/20261102163714/https://docs.savius.com/faq/how-do-payouts-work-on-the-savius-evaluation,2026-11-02T16:37:14Z,HTTP 302
+https://docs.savius.com/faq/how-long-does-it-take-to-receive-my-payout,savius,,backfill,,2026-11-02T16:37:45Z,ok,https://web.archive.org/web/20261102163849/https://docs.savius.com/faq/how-long-does-it-take-to-receive-my-payout,2026-11-02T16:38:49Z,HTTP 302
+https://docs.savius.com/faq/how-many-accounts-can-i-have-active-at-once,savius,,backfill,,2026-11-02T16:39:18Z,ok,https://web.archive.org/web/20261102163922/https://docs.savius.com/faq/how-many-accounts-can-i-have-active-at-once,2026-11-02T16:39:22Z,HTTP 302
+https://docs.savius.com/faq/how-much-does-the-savius-evaluation-cost,savius,,backfill,,2026-11-02T16:39:52Z,ok,https://web.archive.org/web/20261102163956/https://docs.savius.com/faq/how-much-does-the-savius-evaluation-cost,2026-11-02T16:39:56Z,HTTP 302
+https://docs.savius.com/faq/is-copy-trading-from-third-party-sources-allowed,savius,,backfill,,2026-11-02T16:40:25Z,ok,https://web.archive.org/web/20261102164029/https://docs.savius.com/faq/is-copy-trading-from-third-party-sources-allowed,2026-11-02T16:40:29Z,HTTP 302
+https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,fundednext,prohibited,rule_change,2026-11-03,2026-11-03T15:36:55Z,ok,https://web.archive.org/web/20261103153659/https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,2026-11-03T15:36:59Z,HTTP 302
+https://the5ers.com/terms-and-conditions/,the5ers,terms,rule_change,2026-11-03,2026-11-03T15:37:29Z,ok,https://web.archive.org/web/20261103153732/https://the5ers.com/terms-and-conditions/,2026-11-03T15:37:32Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-11-03,2026-11-03T15:38:08Z,ok,https://web.archive.org/web/20261103060205/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-11-03T06:02:05Z,HTTP 302
+https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,goat,prohibited,rule_change,2026-11-03,2026-11-03T15:38:29Z,ok,https://web.archive.org/web/20261103153833/https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,2026-11-03T15:38:33Z,HTTP 302
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,rule_change,2026-10-23,2026-11-03T15:39:03Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-03T15:39:27Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-03T15:39:49Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-03T15:40:04Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-03T15:40:27Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-03T15:42:52Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-11-03T15:43:14Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,,backfill,,2026-11-03T15:43:36Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-11-03T15:44:04Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-11-03T15:44:26Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-11-03T15:44:49Z,failed,,,HTTP 520; no new snapshot
+https://docs.savius.com/faq/is-hedging-allowed,savius,,backfill,,2026-11-03T15:45:12Z,ok,https://web.archive.org/web/20261103154516/https://docs.savius.com/faq/is-hedging-allowed,2026-11-03T15:45:16Z,HTTP 302
+https://docs.savius.com/faq/is-there-an-activation-fee-for-the-savius-evaluation,savius,,backfill,,2026-11-03T15:45:46Z,ok,https://web.archive.org/web/20261103154651/https://docs.savius.com/faq/is-there-an-activation-fee-for-the-savius-evaluation,2026-11-03T15:46:51Z,HTTP 302
+https://docs.savius.com/faq/what-are-the-rules-of-the-savius-evaluation,savius,,backfill,,2026-11-03T15:47:25Z,ok,https://web.archive.org/web/20261103154729/https://docs.savius.com/faq/what-are-the-rules-of-the-savius-evaluation,2026-11-03T15:47:29Z,HTTP 302
+https://docs.savius.com/faq/what-does-30-consistency-mean-on-the-savius-evaluation,savius,,backfill,,2026-11-03T15:47:59Z,ok,https://web.archive.org/web/20261103154802/https://docs.savius.com/faq/what-does-30-consistency-mean-on-the-savius-evaluation,2026-11-03T15:48:02Z,HTTP 302
+https://docs.savius.com/faq/what-profit-split-do-i-get-on-the-savius-evaluation,savius,,backfill,,2026-11-03T15:48:32Z,ok,https://web.archive.org/web/20261103154920/https://docs.savius.com/faq/what-profit-split-do-i-get-on-the-savius-evaluation,2026-11-03T15:49:20Z,HTTP 302
+https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,e8markets,payout,rule_change,2026-11-04,2026-11-04T14:50:58Z,ok,https://web.archive.org/web/20261104145209/https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,2026-11-04T14:52:09Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-11-04,2026-11-04T14:52:38Z,ok,https://web.archive.org/web/20261104060150/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-11-04T06:01:50Z,HTTP 302
+https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,fundednext,prohibited,rule_change,2026-11-04,2026-11-04T14:52:59Z,ok,https://web.archive.org/web/20261104145303/https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,2026-11-04T14:53:03Z,HTTP 302
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,rule_change,2026-10-23,2026-11-04T14:53:33Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-04T14:53:55Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-04T14:54:20Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-04T14:54:37Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-04T14:54:59Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-04T14:55:23Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-11-04T14:55:53Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,,backfill,,2026-11-04T14:56:16Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-11-04T14:56:39Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-11-04T14:57:06Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-11-04T14:58:10Z,failed,,,HTTP 520; no new snapshot
+https://docs.savius.com/faq/which-trading-platforms-are-available,savius,,backfill,,2026-11-04T14:58:33Z,ok,https://web.archive.org/web/20261104145837/https://docs.savius.com/faq/which-trading-platforms-are-available,2026-11-04T14:58:37Z,HTTP 302
+https://e8futures.com/,e8-futures,,backfill,,2026-11-04T14:59:07Z,ok,https://web.archive.org/web/20261104145949/https://e8futures.com/,2026-11-04T14:59:49Z,HTTP 302
+https://e8futures.com/e8-markets-terms-and-conditions,e8-futures,,backfill,,2026-11-04T15:00:22Z,ok,https://web.archive.org/web/20261104150025/https://e8futures.com/e8-markets-terms-and-conditions,2026-11-04T15:00:25Z,HTTP 302
+https://elitetraderfunding.app/,elite,,backfill,,2026-11-04T15:00:55Z,ok,https://web.archive.org/web/20261104150100/https://elitetraderfunding.app/,2026-11-04T15:01:00Z,HTTP 302
+https://elitetraderfunding.app/cost-to-get-funded-calculator,elite,,backfill,,2026-11-04T15:01:35Z,ok,https://web.archive.org/web/20261104150138/https://elitetraderfunding.app/cost-to-get-funded-calculator,2026-11-04T15:01:38Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-11-05,2026-11-05T14:56:18Z,ok,https://web.archive.org/web/20261105060229/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-11-05T06:02:29Z,HTTP 302
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,rule_change,2026-10-23,2026-11-05T14:56:40Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-05T14:57:57Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-05T14:59:14Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-05T14:59:33Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-05T15:01:01Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-05T15:02:24Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-11-05T15:03:47Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,,backfill,,2026-11-05T15:05:52Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-11-05T15:07:08Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-11-05T15:07:30Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-11-05T15:09:12Z,failed,,,HTTP 520; no new snapshot
+https://elitetraderfunding.app/help/countries-restricted-and-supported,elite,,backfill,,2026-11-05T15:10:49Z,ok,https://web.archive.org/web/20261105151223/https://elitetraderfunding.app/help/countries-restricted-and-supported,2026-11-05T15:12:23Z,HTTP 302
+https://elitetraderfunding.app/help/how-do-payouts-work,elite,,backfill,,2026-11-05T15:12:52Z,ok,https://web.archive.org/web/20261105151414/https://elitetraderfunding.app/help/how-do-payouts-work,2026-11-05T15:14:14Z,HTTP 302
+https://elitetraderfunding.app/help/how-the-end-of-day-plan-works,elite,,backfill,,2026-11-05T15:14:44Z,ok,https://web.archive.org/web/20261105151646/https://elitetraderfunding.app/help/how-the-end-of-day-plan-works,2026-11-05T15:16:46Z,HTTP 302
+https://elitetraderfunding.app/help/payout-withdrawal-options,elite,,backfill,,2026-11-05T15:17:18Z,ok,https://web.archive.org/web/20261105151834/https://elitetraderfunding.app/help/payout-withdrawal-options,2026-11-05T15:18:34Z,HTTP 302
+https://elitetraderfunding.app/help/supported-platforms-and-data-feed,elite,,backfill,,2026-11-05T15:19:04Z,ok,https://web.archive.org/web/20261105152008/https://elitetraderfunding.app/help/supported-platforms-and-data-feed,2026-11-05T15:20:08Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-11-06,2026-11-06T14:34:20Z,ok,https://web.archive.org/web/20261106120243/https://maventrading.com/faqs,2026-11-06T12:02:43Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-11-06,2026-11-06T14:34:42Z,ok,https://web.archive.org/web/20261106060130/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-11-06T06:01:30Z,HTTP 302
+https://maventrading.com/terms-and-conditions,maven,terms,rule_change,2026-11-06,2026-11-06T14:35:03Z,ok,https://web.archive.org/web/20261106143506/https://maventrading.com/terms-and-conditions,2026-11-06T14:35:06Z,HTTP 302
+https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,goat,prohibited,rule_change,2026-11-06,2026-11-06T14:35:36Z,ok,https://web.archive.org/web/20261106143539/https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,2026-11-06T14:35:39Z,HTTP 302
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,rule_change,2026-10-23,2026-11-06T14:36:10Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-06T14:36:32Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-06T14:36:55Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-06T14:37:12Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-06T14:38:16Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-06T14:38:40Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-11-06T14:39:08Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,,backfill,,2026-11-06T14:39:30Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-11-06T14:39:56Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-11-06T14:40:22Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-11-06T14:40:53Z,failed,,,HTTP 520; no new snapshot
+https://elitetraderfunding.app/help/trade-copier-disclaimer,elite,,backfill,,2026-11-06T14:42:15Z,ok,https://web.archive.org/web/20261106144219/https://elitetraderfunding.app/help/trade-copier-disclaimer,2026-11-06T14:42:19Z,HTTP 302
+https://elitetraderfunding.app/help/trading-major-economic-releases,elite,,backfill,,2026-11-06T14:42:49Z,ok,https://web.archive.org/web/20261106144252/https://elitetraderfunding.app/help/trading-major-economic-releases,2026-11-06T14:42:52Z,HTTP 302
+https://elitetraderfunding.app/help/what-are-the-elite-funded-account-fees,elite,,backfill,,2026-11-06T14:43:22Z,ok,https://web.archive.org/web/20261106144325/https://elitetraderfunding.app/help/what-are-the-elite-funded-account-fees,2026-11-06T14:43:25Z,HTTP 302
+https://elitetraderfunding.app/help/what-instruments-can-i-trade,elite,,backfill,,2026-11-06T14:43:56Z,ok,https://web.archive.org/web/20261106144401/https://elitetraderfunding.app/help/what-instruments-can-i-trade,2026-11-06T14:44:01Z,HTTP 302
+https://elitetraderfunding.app/terms-of-service,elite,,backfill,,2026-11-06T14:44:35Z,ok,https://web.archive.org/web/20261106144439/https://elitetraderfunding.app/terms-of-service,2026-11-06T14:44:39Z,HTTP 302
+https://fundednext.com/usa/terms-of-service,fundednext,terms,rule_change,2026-11-07,2026-11-07T13:29:30Z,ok,https://web.archive.org/web/20261107132934/https://fundednext.com/usa/terms-of-service,2026-11-07T13:29:34Z,HTTP 302
+https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices,mff,prohibited,rule_change,2026-11-07,2026-11-07T13:30:04Z,ok,https://web.archive.org/web/20261107063313/https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices,2026-11-07T06:33:13Z,HTTP 302
+https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,goat,prohibited,rule_change,2026-11-07,2026-11-07T13:30:25Z,ok,https://web.archive.org/web/20261107133028/https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,2026-11-07T13:30:28Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-07T13:30:59Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-07T13:31:40Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-07T13:31:56Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-07T13:32:23Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-07T13:32:46Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-07T13:33:09Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-11-07T13:33:33Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,,backfill,,2026-11-07T13:34:22Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-11-07T13:34:45Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-11-07T13:35:08Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-11-07T13:35:33Z,failed,,,HTTP 520; no new snapshot
+https://faq.futureselite.com/en/articles/17583611-how-futureselite-works,futures-elite,,backfill,,2026-11-07T13:35:56Z,ok,https://web.archive.org/web/20261107133559/https://faq.futureselite.com/en/articles/17583611-how-futureselite-works,2026-11-07T13:35:59Z,HTTP 302
+https://faq.futureselite.com/en/articles/17583984-which-account-is-right-for-me,futures-elite,,backfill,,2026-11-07T13:36:29Z,ok,https://web.archive.org/web/20261107133632/https://faq.futureselite.com/en/articles/17583984-which-account-is-right-for-me,2026-11-07T13:36:32Z,HTTP 302
+https://faq.futureselite.com/en/articles/17584128-how-many-accounts-can-i-have,futures-elite,,backfill,,2026-11-07T13:37:02Z,ok,https://web.archive.org/web/20261107133706/https://faq.futureselite.com/en/articles/17584128-how-many-accounts-can-i-have,2026-11-07T13:37:06Z,HTTP 302
+https://faq.futureselite.com/en/articles/17584216-elite-drawdown-daily-loss-limit-and-contracts,futures-elite,,backfill,,2026-11-07T13:37:36Z,ok,https://web.archive.org/web/20261107133739/https://faq.futureselite.com/en/articles/17584216-elite-drawdown-daily-loss-limit-and-contracts,2026-11-07T13:37:39Z,HTTP 302
+https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,e8markets,payout,rule_change,2026-11-08,2026-11-08T13:49:23Z,ok,https://web.archive.org/web/20261108134927/https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,2026-11-08T13:49:27Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-08T13:49:57Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-08T13:50:20Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-08T13:50:39Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-08T13:51:08Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-08T13:51:32Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-08T13:51:56Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-11-08T13:52:20Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,,backfill,,2026-11-08T13:52:43Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-11-08T13:53:07Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-11-08T13:53:29Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-11-08T13:53:57Z,failed,,,HTTP 520; no new snapshot
+https://faq.futureselite.com/en/articles/17584271-elite-payouts,futures-elite,,backfill,,2026-11-08T13:54:20Z,ok,https://web.archive.org/web/20261108135424/https://faq.futureselite.com/en/articles/17584271-elite-payouts,2026-11-08T13:54:24Z,HTTP 302
+https://faq.futureselite.com/en/articles/17584343-prime-rules-at-a-glance,futures-elite,,backfill,,2026-11-08T13:54:54Z,ok,https://web.archive.org/web/20261108135457/https://faq.futureselite.com/en/articles/17584343-prime-rules-at-a-glance,2026-11-08T13:54:57Z,HTTP 302
+https://faq.futureselite.com/en/articles/17584520-nitro-payouts,futures-elite,,backfill,,2026-11-08T13:55:27Z,ok,https://web.archive.org/web/20261108135530/https://faq.futureselite.com/en/articles/17584520-nitro-payouts,2026-11-08T13:55:30Z,HTTP 302
+https://faq.futureselite.com/en/articles/17584626-allowed-and-prohibited-trading-practices,futures-elite,,backfill,,2026-11-08T13:56:00Z,ok,https://web.archive.org/web/20261108135604/https://faq.futureselite.com/en/articles/17584626-allowed-and-prohibited-trading-practices,2026-11-08T13:56:04Z,HTTP 302
+https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,e8markets,payout,rule_change,2026-11-09,2026-11-09T18:09:14Z,ok,https://web.archive.org/web/20261109180947/https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,2026-11-09T18:09:47Z,HTTP 302
+https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,fundednext,prohibited,rule_change,2026-11-09,2026-11-09T18:10:18Z,ok,https://web.archive.org/web/20261109181021/https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,2026-11-09T18:10:21Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-09T18:10:51Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-09T18:11:15Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-09T18:11:31Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-09T18:11:57Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-09T18:12:56Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-09T18:13:49Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-11-09T18:14:13Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,,backfill,,2026-11-09T18:14:37Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/,apex,,backfill,,2026-11-09T18:14:59Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/,apex,,backfill,,2026-11-09T18:15:43Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/restricted-countries/,apex,,backfill,,2026-11-09T18:16:05Z,failed,,,HTTP 520; no new snapshot
+https://faq.futureselite.com/en/articles/17584655-hedging-policy,futures-elite,,backfill,,2026-11-09T18:16:28Z,ok,https://web.archive.org/web/20261109181638/https://faq.futureselite.com/en/articles/17584655-hedging-policy,2026-11-09T18:16:38Z,HTTP 302
+https://faq.futureselite.com/en/articles/17584702-scalping-rules,futures-elite,,backfill,,2026-11-09T18:17:07Z,ok,https://web.archive.org/web/20261109181711/https://faq.futureselite.com/en/articles/17584702-scalping-rules,2026-11-09T18:17:11Z,HTTP 302
+https://faq.futureselite.com/en/articles/17584717-news-trading,futures-elite,,backfill,,2026-11-09T18:17:40Z,ok,https://web.archive.org/web/20261109181744/https://faq.futureselite.com/en/articles/17584717-news-trading,2026-11-09T18:17:44Z,HTTP 302
+https://faq.futureselite.com/en/articles/17584731-high-frequency-and-automated-trading,futures-elite,,backfill,,2026-11-09T18:18:14Z,ok,https://web.archive.org/web/20261109181900/https://faq.futureselite.com/en/articles/17584731-high-frequency-and-automated-trading,2026-11-09T18:19:00Z,HTTP 302
+https://maventrading.com/terms-and-conditions,maven,terms,rule_change,2026-11-10,2026-11-11T00:26:56Z,ok,https://web.archive.org/web/20261111002659/https://maventrading.com/terms-and-conditions,2026-11-11T00:26:59Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-11-10,2026-11-11T00:27:30Z,ok,https://web.archive.org/web/20261111002733/https://maventrading.com/faqs,2026-11-11T00:27:33Z,HTTP 302
+https://the5ers.com/terms-and-conditions/,the5ers,terms,rule_change,2026-11-10,2026-11-11T00:28:03Z,ok,https://web.archive.org/web/20261111002807/https://the5ers.com/terms-and-conditions/,2026-11-11T00:28:07Z,HTTP 302
+https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,e8markets,payout,rule_change,2026-11-10,2026-11-11T00:28:42Z,ok,https://web.archive.org/web/20261111002846/https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,2026-11-11T00:28:46Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-11-10,2026-11-11T00:29:16Z,ok,https://web.archive.org/web/20261111002919/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-11-11T00:29:19Z,HTTP 302
+https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,fundednext,prohibited,rule_change,2026-11-10,2026-11-11T00:29:49Z,ok,https://web.archive.org/web/20261111002953/https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,2026-11-11T00:29:53Z,HTTP 302
+https://maventrading.com/day-trading-rules,maven,day_trading_rules,rule_change,2026-11-10,2026-11-11T00:30:23Z,ok,https://web.archive.org/web/20261111003025/https://maventrading.com/day-trading-rules,2026-11-11T00:30:25Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-11T00:30:56Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-11T00:32:01Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-11T00:32:17Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-11T00:33:28Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-11T00:33:55Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-11T00:34:18Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-11-11T00:35:47Z,failed,,,HTTP 520; no new snapshot
+https://alpha-futures.com/leaderboard,alpha-futures,payouts,backfill,,2026-11-11T00:37:04Z,ok,https://web.archive.org/web/20261111003755/https://alpha-futures.com/leaderboard,2026-11-11T00:37:55Z,HTTP 302
+https://audacity.capital/,audacity-capital,home,backfill,,2026-11-11T00:38:26Z,ok,https://web.archive.org/web/20261111003831/https://audacity.capital/,2026-11-11T00:38:31Z,HTTP 302
+https://audacity.capital/support/,audacity-capital,support,backfill,,2026-11-11T00:39:05Z,ok,https://web.archive.org/web/20261111003908/https://audacity.capital/support/,2026-11-11T00:39:08Z,HTTP 302
+https://blueberryfunded.com/,blueberry-funded,home,backfill,,2026-11-11T00:39:39Z,ok,https://web.archive.org/web/20261111003942/https://blueberryfunded.com/,2026-11-11T00:39:42Z,HTTP 302
+https://blueguardian.com/,blue-guardian,home,backfill,,2026-11-11T00:40:12Z,ok,https://web.archive.org/web/20261111004103/https://blueguardian.com/,2026-11-11T00:41:03Z,HTTP 302
+https://blueguardian.com/payouts,blue-guardian,payouts,backfill,,2026-11-11T00:41:34Z,ok,https://web.archive.org/web/20261111004138/https://blueguardian.com/payouts,2026-11-11T00:41:38Z,HTTP 302
+https://brightfunded.com/,brightfunded,home,backfill,,2026-11-11T00:42:07Z,ok,https://web.archive.org/web/20261111004257/https://brightfunded.com/,2026-11-11T00:42:57Z,HTTP 302
+https://citytradersimperium.com/,city-traders-imperium,home,backfill,,2026-11-11T00:43:29Z,ok,https://web.archive.org/web/20261111004426/https://citytradersimperium.com/,2026-11-11T00:44:26Z,HTTP 302
+https://the5ers.com/terms-and-conditions/,the5ers,terms,rule_change,2026-11-12,2026-11-16T10:49:33Z,ok,https://web.archive.org/web/20261116104937/https://the5ers.com/terms-and-conditions/,2026-11-16T10:49:37Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-11-12,2026-11-16T10:50:13Z,ok,https://web.archive.org/web/20261116105016/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-11-16T10:50:16Z,HTTP 302
+https://maventrading.com/terms-and-conditions,maven,terms,rule_change,2026-11-12,2026-11-16T10:50:46Z,ok,https://web.archive.org/web/20261116105049/https://maventrading.com/terms-and-conditions,2026-11-16T10:50:49Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-11-12,2026-11-16T10:51:20Z,ok,https://web.archive.org/web/20261116105123/https://maventrading.com/faqs,2026-11-16T10:51:23Z,HTTP 302
+https://maventrading.com/day-trading-rules,maven,day_trading_rules,rule_change,2026-11-12,2026-11-16T10:51:54Z,ok,https://web.archive.org/web/20261116105156/https://maventrading.com/day-trading-rules,2026-11-16T10:51:56Z,HTTP 302
+https://myfundedfutures.com/terms,mff,terms,rule_change,2026-11-12,2026-11-16T10:52:27Z,ok,https://web.archive.org/web/20261116105320/https://myfundedfutures.com/terms,2026-11-16T10:53:20Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-16T10:53:54Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-16T10:55:11Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-16T10:55:27Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-16T10:56:36Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-16T10:56:59Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-16T10:57:21Z,failed,,,HTTP 520; no new snapshot
+https://alphacapitalgroup.com/,alpha,homepage,backfill,,2026-11-16T10:57:43Z,ok,https://web.archive.org/web/20261116105746/https://alphacapitalgroup.com/,2026-11-16T10:57:46Z,HTTP 302
+https://alphacapitalgroup.uk/,alpha-capital-group,home,backfill,,2026-11-16T10:58:29Z,ok,https://web.archive.org/web/20261116105833/https://alphacapitalgroup.uk/,2026-11-16T10:58:33Z,HTTP 302
+https://apextraderfunding.com/,apex,home,backfill,,2026-11-16T10:59:03Z,failed,,,HTTP 520; no new snapshot
+https://cryptofundtrader.com/,crypto-fund-trader,home,backfill,,2026-11-16T10:59:25Z,ok,https://web.archive.org/web/20261116110022/https://cryptofundtrader.com/,2026-11-16T11:00:22Z,HTTP 302
+https://e8markets.com/,e8-markets,home,backfill,,2026-11-16T11:00:58Z,ok,https://web.archive.org/web/20261116103121/https://e8markets.com/,2026-11-16T10:31:21Z,HTTP 302
+https://elitetraderfunding.com/,elite,home,backfill,,2026-11-16T11:01:20Z,failed,,,HTTP 520; no new snapshot
+https://ftmo.com/en/,ftmo,home,backfill,,2026-11-16T11:01:45Z,ok,https://web.archive.org/web/20261116094547/https://ftmo.com/en/,2026-11-16T09:45:47Z,HTTP 302
+https://fundedhive.com/,fundedhive,home,backfill,,2026-11-16T11:02:06Z,ok,https://web.archive.org/web/20261116110209/https://fundedhive.com/,2026-11-16T11:02:09Z,HTTP 302
+https://fundednext.com/,fundednext,home,backfill,,2026-11-16T11:02:39Z,ok,https://web.archive.org/web/20261116094404/https://fundednext.com/,2026-11-16T09:44:04Z,HTTP 302
+https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices,mff,prohibited,rule_change,2026-11-16,2026-11-16T16:28:13Z,ok,https://web.archive.org/web/20261116162941/https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices,2026-11-16T16:29:41Z,HTTP 302
+https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,fundednext,prohibited,rule_change,2026-11-16,2026-11-16T16:30:12Z,ok,https://web.archive.org/web/20261116163145/https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,2026-11-16T16:31:45Z,HTTP 302
+https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,e8markets,payout,rule_change,2026-11-16,2026-11-16T16:32:16Z,ok,https://web.archive.org/web/20261116163344/https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,2026-11-16T16:33:44Z,HTTP 302
+https://fundednext.com/usa/terms-of-service,fundednext,terms,rule_change,2026-11-16,2026-11-16T16:34:13Z,ok,https://web.archive.org/web/20261116163610/https://fundednext.com/usa/terms-of-service,2026-11-16T16:36:10Z,HTTP 302
+https://fundednext.com/reward,fundednext,payouts,backfill,,2026-11-16T16:36:41Z,ok,https://web.archive.org/web/20261116163741/https://fundednext.com/reward,2026-11-16T16:37:41Z,HTTP 302
+https://fundedtradermarkets.com,funded-trader-markets,home,backfill,,2026-11-16T16:38:15Z,ok,https://web.archive.org/web/20261116163922/https://fundedtradermarkets.com,2026-11-16T16:39:22Z,HTTP 302
+https://funderpro.com/,funderpro,home,backfill,,2026-11-16T16:39:54Z,ok,https://web.archive.org/web/20261116102825/https://funderpro.com/,2026-11-16T10:28:25Z,HTTP 302
+https://funderpro.com/rewards/,funderpro,payouts,backfill,,2026-11-16T16:40:16Z,ok,https://web.archive.org/web/20261116164144/https://funderpro.com/rewards/,2026-11-16T16:41:44Z,HTTP 302
+https://fundingtraders.com/,funding-traders,home,backfill,,2026-11-16T16:42:14Z,ok,https://web.archive.org/web/20261116111047/https://fundingtraders.com/,2026-11-16T11:10:47Z,HTTP 302
+https://futureselite.com/,futures-elite,home,backfill,,2026-11-16T16:42:35Z,ok,https://web.archive.org/web/20261116164402/https://futureselite.com/,2026-11-16T16:44:02Z,HTTP 302
+https://fxify.com/,fxify,home,backfill,,2026-11-16T16:44:33Z,ok,https://web.archive.org/web/20261116164644/https://fxify.com/,2026-11-16T16:46:44Z,HTTP 302
+https://the5ers.com/terms-and-conditions/,the5ers,terms,rule_change,2026-11-16,2026-11-17T16:53:03Z,ok,https://web.archive.org/web/20261117165307/https://the5ers.com/terms-and-conditions/,2026-11-17T16:53:07Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-11-16,2026-11-17T16:53:43Z,ok,https://web.archive.org/web/20261117165346/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-11-17T16:53:46Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-11-16,2026-11-17T16:54:17Z,ok,https://web.archive.org/web/20261117165420/https://maventrading.com/faqs,2026-11-17T16:54:20Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-17T16:54:50Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-17T16:56:13Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-17T16:56:34Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-17T16:56:58Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-17T16:58:21Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-17T16:58:44Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,home,backfill,,2026-11-17T16:59:07Z,failed,,,HTTP 520; no new snapshot
+https://elitetraderfunding.com/,elite,home,backfill,,2026-11-17T16:59:31Z,failed,,,HTTP 520; no new snapshot
+https://goatfundedtrader.com/,goat-funded-trader,home,backfill,,2026-11-17T17:01:01Z,ok,https://web.archive.org/web/20261117170105/https://goatfundedtrader.com/,2026-11-17T17:01:05Z,HTTP 302
+https://holaprime.com/,hola-prime,home,backfill,,2026-11-17T17:01:35Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/payout-transparency-report/,hola-prime,report,backfill,,2026-11-17T17:01:58Z,failed,,,HTTP 520; no new snapshot
+https://hypernova.xyz/,hypernova,home,backfill,,2026-11-17T17:02:14Z,ok,https://web.archive.org/web/20261117170217/https://hypernova.xyz/,2026-11-17T17:02:17Z,HTTP 302
+https://instantfunding.com/,instant-funding,home,backfill,,2026-11-17T17:02:48Z,failed,,,HTTP 520; no new snapshot
+https://lucidtrading.com/,lucid,home,backfill,,2026-11-17T17:05:39Z,failed,,,HTTP 520; no new snapshot
+https://maventrading.com/,maven-trading,home,backfill,,2026-11-17T17:06:01Z,ok,https://web.archive.org/web/20261117170604/https://maventrading.com/,2026-11-17T17:06:04Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-11-18,2026-11-18T15:57:02Z,ok,https://web.archive.org/web/20261118062709/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-11-18T06:27:09Z,HTTP 302
+https://maventrading.com/terms-and-conditions,maven,terms,rule_change,2026-11-18,2026-11-18T15:57:24Z,ok,https://web.archive.org/web/20261118155727/https://maventrading.com/terms-and-conditions,2026-11-18T15:57:27Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-11-18,2026-11-18T15:57:57Z,ok,https://web.archive.org/web/20261118155800/https://maventrading.com/faqs,2026-11-18T15:58:00Z,HTTP 302
+https://maventrading.com/day-trading-rules,maven,day_trading_rules,rule_change,2026-11-18,2026-11-18T15:58:31Z,ok,https://web.archive.org/web/20261118155924/https://maventrading.com/day-trading-rules,2026-11-18T15:59:24Z,HTTP 302
+https://e8markets.com/e8-markets-terms-and-conditions,e8markets,terms,rule_change,2026-11-17,2026-11-18T15:59:52Z,ok,https://web.archive.org/web/20261118155955/https://e8markets.com/e8-markets-terms-and-conditions,2026-11-18T15:59:55Z,HTTP 302
+https://www.topstep.com/express-funded-account-rules,topstep,express_rules,rule_change,2026-11-17,2026-11-18T16:00:25Z,ok,https://web.archive.org/web/20261118160028/https://www.topstep.com/express-funded-account-rules,2026-11-18T16:00:28Z,HTTP 302
+https://www.topstep.com/live-funded-account-rules,topstep,live_rules,rule_change,2026-11-17,2026-11-18T16:00:59Z,ok,https://web.archive.org/web/20261118160146/https://www.topstep.com/live-funded-account-rules,2026-11-18T16:01:46Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-18T16:02:14Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-18T16:03:13Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-18T16:03:34Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-18T16:05:09Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-18T16:06:02Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-18T16:06:25Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,home,backfill,,2026-11-18T16:06:54Z,failed,,,HTTP 520; no new snapshot
+https://elitetraderfunding.com/,elite,home,backfill,,2026-11-18T16:07:17Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/,hola-prime,home,backfill,,2026-11-18T16:07:58Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/payout-transparency-report/,hola-prime,report,backfill,,2026-11-18T16:08:23Z,failed,,,HTTP 520; no new snapshot
+https://instantfunding.com/,instant-funding,home,backfill,,2026-11-18T16:08:45Z,ok,https://web.archive.org/web/20261118160847/https://instantfunding.com/,2026-11-18T16:08:47Z,HTTP 302
+https://lucidtrading.com/,lucid,home,backfill,,2026-11-18T16:09:24Z,failed,,,HTTP 520; no new snapshot
+https://myfundedfutures.com/,mffu,home,backfill,,2026-11-18T16:10:50Z,ok,https://web.archive.org/web/20261118161053/https://myfundedfutures.com/,2026-11-18T16:10:53Z,HTTP 302
+https://myfundedperpetuals.com/,myfundedperps,home,backfill,,2026-11-18T16:11:23Z,ok,https://web.archive.org/web/20261118161136/https://myfundedperpetuals.com/,2026-11-18T16:11:36Z,HTTP 302
+https://payoutjunction.com/firms/alphacapitalgroup,alpha-capital-group,tracker,backfill,,2026-11-18T16:12:09Z,ok,https://web.archive.org/web/20261118161215/https://payoutjunction.com/firms/alphacapitalgroup,2026-11-18T16:12:15Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-11-19,2026-11-19T16:00:31Z,ok,https://web.archive.org/web/20261119160045/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-11-19T16:00:45Z,HTTP 302
+https://maventrading.com/terms-and-conditions,maven,terms,rule_change,2026-11-19,2026-11-19T16:01:17Z,ok,https://web.archive.org/web/20261119160120/https://maventrading.com/terms-and-conditions,2026-11-19T16:01:20Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-11-19,2026-11-19T16:01:50Z,ok,https://web.archive.org/web/20261119160231/https://maventrading.com/faqs,2026-11-19T16:02:31Z,HTTP 302
+https://maventrading.com/day-trading-rules,maven,day_trading_rules,rule_change,2026-11-19,2026-11-19T16:03:00Z,ok,https://web.archive.org/web/20261119160302/https://maventrading.com/day-trading-rules,2026-11-19T16:03:02Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-19T16:03:33Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-19T16:06:21Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-19T16:07:26Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-19T16:07:48Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-19T16:08:30Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-19T16:09:13Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,home,backfill,,2026-11-19T16:09:36Z,failed,,,HTTP 520; no new snapshot
+https://elitetraderfunding.com/,elite,home,backfill,,2026-11-19T16:10:00Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/,hola-prime,home,backfill,,2026-11-19T16:10:26Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/payout-transparency-report/,hola-prime,report,backfill,,2026-11-19T16:11:36Z,failed,,,HTTP 520; no new snapshot
+https://lucidtrading.com/,lucid,home,backfill,,2026-11-19T16:11:53Z,failed,,,HTTP 520; no new snapshot
+https://payoutjunction.com/firms/alphafutures,alpha-futures,tracker,backfill,,2026-11-19T16:12:16Z,ok,https://web.archive.org/web/20261119161222/https://payoutjunction.com/firms/alphafutures,2026-11-19T16:12:22Z,HTTP 302
+https://payoutjunction.com/firms/aquafunded,aquafunded,tracker,backfill,,2026-11-19T16:12:49Z,ok,https://web.archive.org/web/20261119161402/https://payoutjunction.com/firms/aquafunded,2026-11-19T16:14:02Z,HTTP 302
+https://payoutjunction.com/firms/blueguardian,blue-guardian,tracker,backfill,,2026-11-19T16:14:35Z,ok,https://web.archive.org/web/20261119161437/https://payoutjunction.com/firms/blueguardian,2026-11-19T16:14:37Z,HTTP 302
+https://payoutjunction.com/firms/blusky-pro,blusky,tracker,backfill,,2026-11-19T16:15:08Z,ok,https://web.archive.org/web/20261119161519/https://payoutjunction.com/firms/blusky-pro,2026-11-19T16:15:19Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-11-20,2026-11-20T15:44:15Z,ok,https://web.archive.org/web/20261120154513/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-11-20T15:45:13Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-11-20,2026-11-20T15:45:44Z,ok,https://web.archive.org/web/20261120154549/https://maventrading.com/faqs,2026-11-20T15:45:49Z,HTTP 302
+https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices,mff,prohibited,rule_change,2026-11-20,2026-11-20T15:46:17Z,ok,https://web.archive.org/web/20261120063423/https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices,2026-11-20T06:34:23Z,HTTP 302
+https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,fundednext,prohibited,rule_change,2026-11-20,2026-11-20T15:46:39Z,ok,https://web.archive.org/web/20261120154757/https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,2026-11-20T15:47:57Z,HTTP 302
+https://www.topstep.com/express-funded-account-rules,topstep,express_rules,rule_change,2026-11-20,2026-11-20T15:48:30Z,ok,https://web.archive.org/web/20261120154943/https://www.topstep.com/express-funded-account-rules,2026-11-20T15:49:43Z,HTTP 302
+https://www.topstep.com/live-funded-account-rules,topstep,live_rules,rule_change,2026-11-20,2026-11-20T15:50:16Z,ok,https://web.archive.org/web/20261120155019/https://www.topstep.com/live-funded-account-rules,2026-11-20T15:50:19Z,HTTP 302
+https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding,fundingpips,news_trading,rule_change,2026-11-20,2026-11-20T15:50:49Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-20T15:51:13Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-20T15:52:18Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-20T15:52:37Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-20T15:52:59Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-20T15:53:25Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-20T15:53:47Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,home,backfill,,2026-11-20T15:54:10Z,failed,,,HTTP 520; no new snapshot
+https://elitetraderfunding.com/,elite,home,backfill,,2026-11-20T15:54:35Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/,hola-prime,home,backfill,,2026-11-20T15:54:57Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/payout-transparency-report/,hola-prime,report,backfill,,2026-11-20T15:55:20Z,failed,,,HTTP 520; no new snapshot
+https://lucidtrading.com/,lucid,home,backfill,,2026-11-20T15:55:37Z,failed,,,HTTP 520; no new snapshot
+https://payoutjunction.com/firms/breakout,breakout,tracker,backfill,,2026-11-20T15:55:59Z,ok,https://web.archive.org/web/20261120155603/https://payoutjunction.com/firms/breakout,2026-11-20T15:56:03Z,HTTP 302
+https://payoutjunction.com/firms/brightfunded,brightfunded,tracker,backfill,,2026-11-20T15:56:33Z,ok,https://web.archive.org/web/20261120155636/https://payoutjunction.com/firms/brightfunded,2026-11-20T15:56:36Z,HTTP 302
+https://payoutjunction.com/firms/e8markets,e8-markets,tracker,backfill,,2026-11-20T15:57:06Z,ok,https://web.archive.org/web/20261120155709/https://payoutjunction.com/firms/e8markets,2026-11-20T15:57:09Z,HTTP 302
+https://payoutjunction.com/firms/elite-trader-funding,elite,tracker,backfill,,2026-11-20T15:57:39Z,ok,https://web.archive.org/web/20261120155743/https://payoutjunction.com/firms/elite-trader-funding,2026-11-20T15:57:43Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-11-21,2026-11-21T14:55:06Z,ok,https://web.archive.org/web/20261121062708/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-11-21T06:27:08Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-11-21,2026-11-21T14:55:28Z,ok,https://web.archive.org/web/20261121145614/https://maventrading.com/faqs,2026-11-21T14:56:14Z,HTTP 302
+https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding,fundingpips,news_trading,rule_change,2026-11-20,2026-11-21T14:56:43Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-21T14:57:06Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-21T14:58:04Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-21T14:58:21Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-21T14:58:43Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-21T15:00:06Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-21T15:00:28Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,home,backfill,,2026-11-21T15:01:01Z,failed,,,HTTP 520; no new snapshot
+https://elitetraderfunding.com/,elite,home,backfill,,2026-11-21T15:01:23Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/,hola-prime,home,backfill,,2026-11-21T15:01:50Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/payout-transparency-report/,hola-prime,report,backfill,,2026-11-21T15:02:19Z,failed,,,HTTP 520; no new snapshot
+https://lucidtrading.com/,lucid,home,backfill,,2026-11-21T15:02:36Z,failed,,,HTTP 520; no new snapshot
+https://payoutjunction.com/firms/fundedfuturesfamily,funded-futures-family,tracker,backfill,,2026-11-21T15:02:58Z,ok,https://web.archive.org/web/20261121150350/https://payoutjunction.com/firms/fundedfuturesfamily,2026-11-21T15:03:50Z,HTTP 302
+https://payoutjunction.com/firms/fundedhive,fundedhive,tracker,backfill,,2026-11-21T15:04:20Z,ok,https://web.archive.org/web/20261121150437/https://payoutjunction.com/firms/fundedhive,2026-11-21T15:04:37Z,HTTP 302
+https://payoutjunction.com/firms/fundednext,fundednext,tracker,backfill,,2026-11-21T15:05:06Z,ok,https://web.archive.org/web/20261121150611/https://payoutjunction.com/firms/fundednext,2026-11-21T15:06:11Z,HTTP 302
+https://payoutjunction.com/firms/fundedtradermarkets,funded-trader-markets,tracker,backfill,,2026-11-21T15:06:39Z,ok,https://web.archive.org/web/20261121150642/https://payoutjunction.com/firms/fundedtradermarkets,2026-11-21T15:06:42Z,HTTP 302
+https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,e8markets,payout,rule_change,2026-11-22,2026-11-22T14:51:46Z,ok,https://web.archive.org/web/20261122145150/https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,2026-11-22T14:51:50Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-11-22,2026-11-22T14:52:19Z,ok,https://web.archive.org/web/20261122062858/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-11-22T06:28:58Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-11-22,2026-11-22T14:52:41Z,ok,https://web.archive.org/web/20261122145244/https://maventrading.com/faqs,2026-11-22T14:52:44Z,HTTP 302
+https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding,fundingpips,news_trading,rule_change,2026-11-20,2026-11-22T14:53:14Z,ok,https://web.archive.org/web/20261122145410/https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding,2026-11-22T14:54:10Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-22T14:54:41Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-22T14:55:11Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-22T14:55:28Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-22T14:55:50Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-22T14:56:12Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-22T14:57:23Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,home,backfill,,2026-11-22T14:58:34Z,failed,,,HTTP 520; no new snapshot
+https://elitetraderfunding.com/,elite,home,backfill,,2026-11-22T14:58:58Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/,hola-prime,home,backfill,,2026-11-22T14:59:21Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/payout-transparency-report/,hola-prime,report,backfill,,2026-11-22T15:00:14Z,failed,,,HTTP 520; no new snapshot
+https://lucidtrading.com/,lucid,home,backfill,,2026-11-22T15:00:31Z,failed,,,HTTP 520; no new snapshot
+https://payoutjunction.com/firms/fundingpips,fundingpips,tracker,backfill,,2026-11-22T15:00:53Z,ok,https://web.archive.org/web/20261122150056/https://payoutjunction.com/firms/fundingpips,2026-11-22T15:00:56Z,HTTP 302
+https://payoutjunction.com/firms/futureselite,futures-elite,tracker,backfill,,2026-11-22T15:01:27Z,ok,https://web.archive.org/web/20261122150130/https://payoutjunction.com/firms/futureselite,2026-11-22T15:01:30Z,HTTP 302
+https://payoutjunction.com/firms/fxify,fxify,tracker,backfill,,2026-11-22T15:02:00Z,ok,https://web.archive.org/web/20261122150209/https://payoutjunction.com/firms/fxify,2026-11-22T15:02:09Z,HTTP 302
+https://payoutjunction.com/firms/goatfundedtrader,goat-funded-trader,tracker,backfill,,2026-11-22T15:02:39Z,ok,https://web.archive.org/web/20261122150250/https://payoutjunction.com/firms/goatfundedtrader,2026-11-22T15:02:50Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-11-23,2026-11-23T18:42:20Z,ok,https://web.archive.org/web/20261123184223/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-11-23T18:42:23Z,HTTP 302
+https://maventrading.com/terms-and-conditions,maven,terms,rule_change,2026-11-23,2026-11-23T18:42:53Z,ok,https://web.archive.org/web/20261123184256/https://maventrading.com/terms-and-conditions,2026-11-23T18:42:56Z,HTTP 302
+https://maventrading.com/day-trading-rules,maven,day_trading_rules,rule_change,2026-11-23,2026-11-23T18:43:27Z,ok,https://web.archive.org/web/20261123184330/https://maventrading.com/day-trading-rules,2026-11-23T18:43:30Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-11-23,2026-11-23T18:44:00Z,ok,https://web.archive.org/web/20261123184404/https://maventrading.com/faqs,2026-11-23T18:44:04Z,HTTP 302
+https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,goat,prohibited,rule_change,2026-11-23,2026-11-23T18:44:40Z,ok,https://web.archive.org/web/20261123184443/https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,2026-11-23T18:44:43Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-23T18:45:13Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-23T18:45:36Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-23T18:45:57Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-23T18:46:44Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-23T18:47:07Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-23T18:47:29Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,home,backfill,,2026-11-23T18:47:51Z,failed,,,HTTP 520; no new snapshot
+https://elitetraderfunding.com/,elite,home,backfill,,2026-11-23T18:48:16Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/,hola-prime,home,backfill,,2026-11-23T18:49:40Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/payout-transparency-report/,hola-prime,report,backfill,,2026-11-23T18:50:15Z,failed,,,HTTP 520; no new snapshot
+https://lucidtrading.com/,lucid,home,backfill,,2026-11-23T18:50:35Z,failed,,,HTTP 520; no new snapshot
+https://payoutjunction.com/firms/holaprime,hola-prime,tracker,backfill,,2026-11-23T18:51:08Z,ok,https://web.archive.org/web/20261123185113/https://payoutjunction.com/firms/holaprime,2026-11-23T18:51:13Z,HTTP 302
+https://payoutjunction.com/firms/hypernova,hypernova,tracker,backfill,,2026-11-23T18:51:42Z,ok,https://web.archive.org/web/20261123185216/https://payoutjunction.com/firms/hypernova,2026-11-23T18:52:16Z,HTTP 302
+https://payoutjunction.com/firms/hyrotrader,hyrotrader,tracker,backfill,,2026-11-23T18:52:45Z,ok,https://web.archive.org/web/20261123185259/https://payoutjunction.com/firms/hyrotrader,2026-11-23T18:52:59Z,HTTP 302
+https://payoutjunction.com/firms/instantfunding,instant-funding,tracker,backfill,,2026-11-23T18:53:30Z,ok,https://web.archive.org/web/20261123185359/https://payoutjunction.com/firms/instantfunding,2026-11-23T18:53:59Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-24T21:39:19Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-24T21:40:30Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-24T21:40:47Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-24T21:41:09Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-24T21:41:31Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-24T21:41:54Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,home,backfill,,2026-11-24T21:42:16Z,failed,,,HTTP 520; no new snapshot
+https://elitetraderfunding.com/,elite,home,backfill,,2026-11-24T21:43:14Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/,hola-prime,home,backfill,,2026-11-24T21:43:37Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/payout-transparency-report/,hola-prime,report,backfill,,2026-11-24T21:43:59Z,failed,,,HTTP 520; no new snapshot
+https://lucidtrading.com/,lucid,home,backfill,,2026-11-24T21:44:16Z,failed,,,HTTP 520; no new snapshot
+https://payoutjunction.com/firms/legends-trading,legends-trading,tracker,backfill,,2026-11-24T21:44:42Z,ok,https://web.archive.org/web/20261124214445/https://payoutjunction.com/firms/legends-trading,2026-11-24T21:44:45Z,HTTP 302
+https://payoutjunction.com/firms/myfundedfutures,mffu,tracker,backfill,,2026-11-24T21:45:15Z,ok,https://web.archive.org/web/20261124214518/https://payoutjunction.com/firms/myfundedfutures,2026-11-24T21:45:18Z,HTTP 302
+https://payoutjunction.com/firms/myfundedperps,myfundedperps,tracker,backfill,,2026-11-24T21:45:48Z,ok,https://web.archive.org/web/20261124214551/https://payoutjunction.com/firms/myfundedperps,2026-11-24T21:45:51Z,HTTP 302
+https://payoutjunction.com/firms/orionfunded,orion-funded,tracker,backfill,,2026-11-24T21:46:21Z,ok,https://web.archive.org/web/20261124214659/https://payoutjunction.com/firms/orionfunded,2026-11-24T21:46:59Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-11-24,2026-11-25T17:34:48Z,ok,https://web.archive.org/web/20261125173452/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-11-25T17:34:52Z,HTTP 302
+https://maventrading.com/terms-and-conditions,maven,terms,rule_change,2026-11-24,2026-11-25T17:35:22Z,ok,https://web.archive.org/web/20261125173531/https://maventrading.com/terms-and-conditions,2026-11-25T17:35:31Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-11-24,2026-11-25T17:36:01Z,ok,https://web.archive.org/web/20261125173604/https://maventrading.com/faqs,2026-11-25T17:36:04Z,HTTP 302
+https://www.topstep.com/express-funded-account-rules,topstep,express_rules,rule_change,2026-11-24,2026-11-25T17:36:34Z,ok,https://web.archive.org/web/20261125173715/https://www.topstep.com/express-funded-account-rules,2026-11-25T17:37:15Z,HTTP 302
+https://www.topstep.com/live-funded-account-rules,topstep,live_rules,rule_change,2026-11-24,2026-11-25T17:37:44Z,ok,https://web.archive.org/web/20261125173746/https://www.topstep.com/live-funded-account-rules,2026-11-25T17:37:46Z,HTTP 302
+https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,goat,prohibited,rule_change,2026-11-24,2026-11-25T17:38:17Z,ok,https://web.archive.org/web/20261125173821/https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,2026-11-25T17:38:21Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-25T17:38:50Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-25T17:39:13Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-25T17:39:29Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-25T17:40:41Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-25T17:41:04Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-25T17:41:26Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,home,backfill,,2026-11-25T17:41:49Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/payouts.php,apex,payouts,backfill,,2026-11-25T17:42:11Z,failed,,,HTTP 520; no new snapshot
+https://elitetraderfunding.com/,elite,home,backfill,,2026-11-25T17:43:22Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/,hola-prime,home,backfill,,2026-11-25T17:43:45Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/payout-transparency-report/,hola-prime,report,backfill,,2026-11-25T17:44:07Z,failed,,,HTTP 520; no new snapshot
+https://lucidtrading.com/,lucid,home,backfill,,2026-11-25T17:44:24Z,failed,,,HTTP 520; no new snapshot
+https://payoutjunction.com/firms/phidiaspropfirm,phidias,tracker,backfill,,2026-11-25T17:45:44Z,ok,https://web.archive.org/web/20261125174547/https://payoutjunction.com/firms/phidiaspropfirm,2026-11-25T17:45:47Z,HTTP 302
+https://payoutjunction.com/firms/propr,propr,tracker,backfill,,2026-11-25T17:46:17Z,ok,https://web.archive.org/web/20261125174620/https://payoutjunction.com/firms/propr,2026-11-25T17:46:20Z,HTTP 302
+https://payoutjunction.com/firms/savius,savius,tracker,backfill,,2026-11-25T17:46:50Z,ok,https://web.archive.org/web/20261125174653/https://payoutjunction.com/firms/savius,2026-11-25T17:46:53Z,HTTP 302
+https://the5ers.com/terms-and-conditions/,the5ers,terms,rule_change,2026-11-26,2026-11-26T17:16:15Z,ok,https://web.archive.org/web/20261126171740/https://the5ers.com/terms-and-conditions/,2026-11-26T17:17:40Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-11-26,2026-11-26T17:18:14Z,ok,https://web.archive.org/web/20261126062816/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-11-26T06:28:16Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-11-26,2026-11-26T17:18:35Z,ok,https://web.archive.org/web/20261126171947/https://maventrading.com/faqs,2026-11-26T17:19:47Z,HTTP 302
+https://fundednext.com/usa/terms-of-service,fundednext,terms,rule_change,2026-11-26,2026-11-26T17:20:15Z,ok,https://web.archive.org/web/20261126172152/https://fundednext.com/usa/terms-of-service,2026-11-26T17:21:52Z,HTTP 302
+https://e8markets.com/e8-markets-terms-and-conditions,e8markets,terms,rule_change,2026-11-26,2026-11-26T17:22:25Z,ok,https://web.archive.org/web/20261126172418/https://e8markets.com/e8-markets-terms-and-conditions,2026-11-26T17:24:18Z,HTTP 302
+https://www.topstep.com/live-funded-account-rules,topstep,live_rules,rule_change,2026-11-26,2026-11-26T17:24:47Z,ok,https://web.archive.org/web/20261126172618/https://www.topstep.com/live-funded-account-rules,2026-11-26T17:26:18Z,HTTP 302
+https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding,fundingpips,news_trading,rule_change,2026-11-26,2026-11-26T17:26:51Z,ok,https://web.archive.org/web/20261126172819/https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding,2026-11-26T17:28:19Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-26T17:28:48Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-26T17:30:23Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-26T17:30:40Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-26T17:32:39Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-26T17:34:44Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-26T17:36:25Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,home,backfill,,2026-11-26T17:38:12Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/payouts.php,apex,payouts,backfill,,2026-11-26T17:39:29Z,failed,,,HTTP 520; no new snapshot
+https://elitetraderfunding.com/,elite,home,backfill,,2026-11-26T17:41:15Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/,hola-prime,home,backfill,,2026-11-26T17:43:05Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/payout-transparency-report/,hola-prime,report,backfill,,2026-11-26T17:44:52Z,failed,,,HTTP 520; no new snapshot
+https://lucidtrading.com/,lucid,home,backfill,,2026-11-26T17:45:09Z,failed,,,HTTP 520; no new snapshot
+https://payoutjunction.com/firms/the5ers,the5ers,tracker,backfill,,2026-11-26T17:46:31Z,ok,https://web.archive.org/web/20261126174732/https://payoutjunction.com/firms/the5ers,2026-11-26T17:47:32Z,HTTP 302
+https://payoutjunction.com/firms/toponetrader,top-one-trader,tracker,backfill,,2026-11-26T17:47:59Z,ok,https://web.archive.org/web/20261126174901/https://payoutjunction.com/firms/toponetrader,2026-11-26T17:49:01Z,HTTP 302
+https://payoutjunction.com/firms/tradeday,tradeday,tracker,backfill,,2026-11-26T17:49:27Z,ok,https://web.archive.org/web/20261126175023/https://payoutjunction.com/firms/tradeday,2026-11-26T17:50:23Z,HTTP 302
+https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,fundednext,prohibited,rule_change,2026-11-27,2026-11-27T16:57:02Z,ok,https://web.archive.org/web/20261127165756/https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies,2026-11-27T16:57:56Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-11-27,2026-11-27T16:58:24Z,ok,https://web.archive.org/web/20261127062810/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-11-27T06:28:10Z,HTTP 302
+https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices,mff,prohibited,rule_change,2026-11-27,2026-11-27T16:58:46Z,ok,https://web.archive.org/web/20261127063332/https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices,2026-11-27T06:33:32Z,HTTP 302
+https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,goat,prohibited,rule_change,2026-11-27,2026-11-27T16:59:08Z,ok,https://web.archive.org/web/20261127170004/https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,2026-11-27T17:00:04Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-27T17:00:36Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-27T17:01:53Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-27T17:02:10Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-27T17:03:02Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-27T17:03:30Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-27T17:04:23Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,home,backfill,,2026-11-27T17:05:57Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/payouts.php,apex,payouts,backfill,,2026-11-27T17:07:08Z,failed,,,HTTP 520; no new snapshot
+https://elitetraderfunding.com/,elite,home,backfill,,2026-11-27T17:08:18Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/,hola-prime,home,backfill,,2026-11-27T17:09:29Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/payout-transparency-report/,hola-prime,report,backfill,,2026-11-27T17:10:22Z,failed,,,HTTP 520; no new snapshot
+https://lucidtrading.com/,lucid,home,backfill,,2026-11-27T17:10:38Z,failed,,,HTTP 520; no new snapshot
+https://payoutjunction.com/firms/tradeify-futures,tradeify,tracker,backfill,,2026-11-27T17:11:37Z,ok,https://web.archive.org/web/20261127171240/https://payoutjunction.com/firms/tradeify-futures,2026-11-27T17:12:40Z,HTTP 302
+https://payoutjunction.com/firms/vanta-trading,vanta-trading,tracker,backfill,,2026-11-27T17:13:10Z,ok,https://web.archive.org/web/20261127171358/https://payoutjunction.com/firms/vanta-trading,2026-11-27T17:13:58Z,HTTP 302
+https://payoutjunction.com/methodology,fundednext,method,backfill,,2026-11-27T17:14:25Z,ok,https://web.archive.org/web/20261127171521/https://payoutjunction.com/methodology,2026-11-27T17:15:21Z,HTTP 302
+https://fundednext.com/usa/terms-of-service,fundednext,terms,rule_change,2026-11-28,2026-11-28T15:48:03Z,ok,https://web.archive.org/web/20261128154902/https://fundednext.com/usa/terms-of-service,2026-11-28T15:49:02Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-11-28,2026-11-28T15:49:31Z,ok,https://web.archive.org/web/20261128155025/https://maventrading.com/faqs,2026-11-28T15:50:25Z,HTTP 302
+https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,goat,prohibited,rule_change,2026-11-28,2026-11-28T15:50:53Z,ok,https://web.archive.org/web/20261128155140/https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices,2026-11-28T15:51:40Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-28T15:52:08Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-28T15:52:31Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-28T15:53:41Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-28T15:54:46Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-28T15:55:50Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-28T15:57:13Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,home,backfill,,2026-11-28T15:58:24Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/payouts.php,apex,payouts,backfill,,2026-11-28T15:59:41Z,failed,,,HTTP 520; no new snapshot
+https://elitetraderfunding.com/,elite,home,backfill,,2026-11-28T16:00:58Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/,hola-prime,home,backfill,,2026-11-28T16:03:46Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/payout-transparency-report/,hola-prime,report,backfill,,2026-11-28T16:05:09Z,failed,,,HTTP 520; no new snapshot
+https://lucidtrading.com/,lucid,home,backfill,,2026-11-28T16:05:28Z,failed,,,HTTP 520; no new snapshot
+https://phidiaspropfirm.com/,phidias,home,backfill,,2026-11-28T16:06:28Z,ok,https://web.archive.org/web/20261128160709/https://phidiaspropfirm.com/,2026-11-28T16:07:09Z,HTTP 302
+https://savius.com/,savius,home,backfill,,2026-11-28T16:07:43Z,ok,https://web.archive.org/web/20261128160818/https://savius.com/,2026-11-28T16:08:18Z,HTTP 302
+https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts,lucid,help,backfill,,2026-11-28T16:08:59Z,ok,https://web.archive.org/web/20261128160927/https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts,2026-11-28T16:09:27Z,HTTP 302
+https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,e8markets,payout,rule_change,2026-11-29,2026-11-29T15:50:18Z,ok,https://web.archive.org/web/20261129155035/https://help.e8markets.com/en/articles/9448349-what-is-the-payout-on-demand,2026-11-29T15:50:35Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-11-29,2026-11-29T15:51:04Z,ok,https://web.archive.org/web/20261129155107/https://maventrading.com/faqs,2026-11-29T15:51:07Z,HTTP 302
+https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding,fundingpips,news_trading,rule_change,2026-11-29,2026-11-29T15:51:37Z,ok,https://web.archive.org/web/20261129155140/https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding,2026-11-29T15:51:40Z,HTTP 302
+https://myfundedfutures.com/terms,mff,terms,rule_change,2026-11-29,2026-11-29T15:52:10Z,ok,https://web.archive.org/web/20261129060133/https://myfundedfutures.com/terms,2026-11-29T06:01:33Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-29T15:52:31Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-29T15:52:55Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-29T15:53:12Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-29T15:53:40Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-29T15:54:02Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-29T15:54:29Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,home,backfill,,2026-11-29T15:55:03Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/payouts.php,apex,payouts,backfill,,2026-11-29T15:55:26Z,failed,,,HTTP 520; no new snapshot
+https://elitetraderfunding.com/,elite,home,backfill,,2026-11-29T15:56:12Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/,hola-prime,home,backfill,,2026-11-29T15:56:40Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/payout-transparency-report/,hola-prime,report,backfill,,2026-11-29T15:57:05Z,failed,,,HTTP 520; no new snapshot
+https://lucidtrading.com/,lucid,home,backfill,,2026-11-29T15:57:26Z,failed,,,HTTP 520; no new snapshot
+https://takeprofittrader.com/,tpt,home,backfill,,2026-11-29T15:57:55Z,ok,https://web.archive.org/web/20261129155758/https://takeprofittrader.com/,2026-11-29T15:57:58Z,HTTP 302
+https://takeprofittrader.com/rewards,tpt,payouts,backfill,,2026-11-29T15:58:28Z,ok,https://web.archive.org/web/20261129155831/https://takeprofittrader.com/rewards,2026-11-29T15:58:31Z,HTTP 302
+https://the5ers.com/,the5ers,home,backfill,,2026-11-29T15:59:01Z,ok,https://web.archive.org/web/20261129155922/https://the5ers.com/,2026-11-29T15:59:22Z,HTTP 302
+https://the5ers.com/terms-and-conditions/,the5ers,terms,rule_change,2026-11-30,2026-11-30T19:53:52Z,ok,https://web.archive.org/web/20261130195454/https://the5ers.com/terms-and-conditions/,2026-11-30T19:54:54Z,HTTP 302
+https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices,mff,prohibited,rule_change,2026-11-30,2026-11-30T19:55:26Z,ok,https://web.archive.org/web/20261130195619/https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices,2026-11-30T19:56:19Z,HTTP 302
+https://myfundedfutures.com/terms,mff,terms,rule_change,2026-11-30,2026-11-30T19:56:47Z,ok,https://web.archive.org/web/20261130140602/https://myfundedfutures.com/terms,2026-11-30T14:06:02Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-11-30T19:57:09Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-11-30T19:58:13Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-11-30T19:58:30Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-11-30T19:59:28Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-11-30T20:00:45Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-11-30T20:01:40Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,home,backfill,,2026-11-30T20:04:11Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/payouts.php,apex,payouts,backfill,,2026-11-30T20:05:27Z,failed,,,HTTP 520; no new snapshot
+https://elitetraderfunding.com/,elite,home,backfill,,2026-11-30T20:06:38Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/,hola-prime,home,backfill,,2026-11-30T20:07:51Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/payout-transparency-report/,hola-prime,report,backfill,,2026-11-30T20:09:08Z,failed,,,HTTP 520; no new snapshot
+https://lucidtrading.com/,lucid,home,backfill,,2026-11-30T20:09:27Z,failed,,,HTTP 520; no new snapshot
+https://the5ers.com/what-is-a-prop-firm/,the5ers,blog,backfill,,2026-11-30T20:10:51Z,ok,https://web.archive.org/web/20261130201156/https://the5ers.com/what-is-a-prop-firm/,2026-11-30T20:11:56Z,HTTP 302
+https://thelegendstrading.com/,legends-trading,home,backfill,,2026-11-30T20:12:31Z,ok,https://web.archive.org/web/20261130201328/https://thelegendstrading.com/,2026-11-30T20:13:28Z,HTTP 302
+https://tradeify.co/,tradeify,home,backfill,,2026-11-30T20:13:59Z,ok,https://web.archive.org/web/20261130201454/https://tradeify.co/,2026-11-30T20:14:54Z,HTTP 302
+https://help.topstep.com/en/articles/8284233-topstep-payout-policy,topstep,payout_policy,rule_change,2026-12-03,2026-12-03T08:08:47Z,ok,https://web.archive.org/web/20261203080851/https://help.topstep.com/en/articles/8284233-topstep-payout-policy,2026-12-03T08:08:51Z,HTTP 302
+https://maventrading.com/terms-and-conditions,maven,terms,rule_change,2026-12-03,2026-12-03T08:09:21Z,ok,https://web.archive.org/web/20261203080924/https://maventrading.com/terms-and-conditions,2026-12-03T08:09:24Z,HTTP 302
+https://maventrading.com/day-trading-rules,maven,day_trading_rules,rule_change,2026-12-03,2026-12-03T08:10:13Z,ok,https://web.archive.org/web/20261203081015/https://maventrading.com/day-trading-rules,2026-12-03T08:10:15Z,HTTP 302
+https://maventrading.com/faqs,maven,faq,rule_change,2026-12-03,2026-12-03T08:10:46Z,ok,https://web.archive.org/web/20261203081049/https://maventrading.com/faqs,2026-12-03T08:10:49Z,HTTP 302
+https://www.topstep.com/express-funded-account-rules,topstep,express_rules,rule_change,2026-12-03,2026-12-03T08:11:25Z,ok,https://web.archive.org/web/20261203081128/https://www.topstep.com/express-funded-account-rules,2026-12-03T08:11:28Z,HTTP 302
+https://www.topstep.com/live-funded-account-rules,topstep,live_rules,rule_change,2026-12-03,2026-12-03T08:11:58Z,ok,https://web.archive.org/web/20261203081201/https://www.topstep.com/live-funded-account-rules,2026-12-03T08:12:01Z,HTTP 302
+https://the5ers.com/terms-and-conditions/,the5ers,terms,rule_change,2026-12-03,2026-12-03T08:12:32Z,ok,https://web.archive.org/web/20261203081237/https://the5ers.com/terms-and-conditions/,2026-12-03T08:12:37Z,HTTP 302
+https://fundingpips.com/terms-and-conditions,fundingpips,terms,backfill,,2026-12-03T08:13:12Z,failed,,,HTTP 520; no new snapshot
+https://fundingpips.com/trading-objectives,fundingpips,rules,backfill,,2026-12-03T08:13:35Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/terms-conditions,apex,terms,backfill,,2026-12-03T08:13:51Z,failed,,,HTTP 520; no new snapshot
+https://support.apextraderfunding.com/hc/en-us/articles/40463003786267-Performance-Account-PA-Trading-Rules,apex,pa_rules,backfill,,2026-12-03T08:14:14Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/help-center/getting-started/prohibited-activities/,apex,prohibited,backfill,,2026-12-03T08:14:37Z,failed,,,HTTP 520; no new snapshot
+https://www.fundedtradingplus.com/terms-conditions/,ftp,terms,backfill,,2026-12-03T08:14:59Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/,apex,home,backfill,,2026-12-03T08:16:11Z,failed,,,HTTP 520; no new snapshot
+https://apextraderfunding.com/payouts.php,apex,payouts,backfill,,2026-12-03T08:16:35Z,failed,,,HTTP 520; no new snapshot
+https://elitetraderfunding.com/,elite,home,backfill,,2026-12-03T08:17:00Z,ok,https://web.archive.org/web/20261203081704/https://elitetraderfunding.com/,2026-12-03T08:17:04Z,HTTP 302
+https://holaprime.com/,hola-prime,home,backfill,,2026-12-03T08:17:40Z,failed,,,HTTP 520; no new snapshot
+https://holaprime.com/payout-transparency-report/,hola-prime,report,backfill,,2026-12-03T08:18:07Z,failed,,,HTTP 520; no new snapshot
+https://lucidtrading.com/,lucid,home,backfill,,2026-12-03T08:18:26Z,failed,,,HTTP 520; no new snapshot
+https://www.aquafunded.com/,aquafunded,home,backfill,,2026-12-03T08:18:51Z,ok,https://web.archive.org/web/20261203081854/https://www.aquafunded.com/,2026-12-03T08:18:54Z,HTTP 302
+https://www.aquafunded.com/rewards,aquafunded,payouts,backfill,,2026-12-03T08:19:25Z,ok,https://web.archive.org/web/20261203081928/https://www.aquafunded.com/rewards,2026-12-03T08:19:28Z,HTTP 302
+https://www.breakoutprop.com/,breakout,home,backfill,,2026-12-03T08:19:58Z,ok,https://web.archive.org/web/20261203082001/https://www.breakoutprop.com/,2026-12-03T08:20:01Z,HTTP 302

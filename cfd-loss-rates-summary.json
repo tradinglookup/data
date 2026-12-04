@@ -421,5 +421,6 @@
     "Figures are trailing 12 months and refreshed quarterly by each firm.",
     "Regulator comes from our own list of firms, not yet checked on a regulator's register. Where the legal entity is not confirmed, the regulator is 'Not confirmed' and the row is left out of the regulator split and fca_only."
   ],
-  "licence": "CC-BY-4.0"
+  "licence": "CC-BY-4.0",
+  "licence_scope": "CC BY 4.0 covers only TradingLookup's own medians, bands and counts. Each provider's loss figure is its own disclosed statement and remains the provider's; we quote it with its source page and read date."
 }

@@ -1,0 +1,186 @@
+{
+ "method_version": "0.1",
+ "built": "2026-12-01T16:38Z",
+ "yields": {
+  "date": "2026-11-27",
+  "dgs3mo": 4.35,
+  "dgs2": 4.69,
+  "dgs10": 4.94
+ },
+ "10y2y": {
+  "spread": "10-year minus 2-year",
+  "date": "2026-11-27",
+  "value_pp": 0.25,
+  "inverted": false,
+  "current_streak_days": 0,
+  "trading_days_since_last_inversion": 555,
+  "last_inversion": {
+   "start": "2024-09-05",
+   "end": "2024-09-05",
+   "days": 1,
+   "deepest": -0.02,
+   "deepest_date": "2024-09-05"
+  },
+  "longest_inversion": {
+   "start": "2022-07-06",
+   "end": "2024-08-26",
+   "days": 537,
+   "deepest": -1.08,
+   "deepest_date": "2023-07-03"
+  },
+  "episodes_20d_plus": 10,
+  "episodes_20d_plus_list": [
+   {
+    "start": "1978-08-18",
+    "end": "1980-05-01",
+    "days": 423,
+    "deepest": -2.41,
+    "deepest_date": "1980-03-20"
+   },
+   {
+    "start": "1980-09-12",
+    "end": "1981-10-23",
+    "days": 278,
+    "deepest": -1.7,
+    "deepest_date": "1980-12-17"
+   },
+   {
+    "start": "1982-01-20",
+    "end": "1982-05-19",
+    "days": 83,
+    "deepest": -0.71,
+    "deepest_date": "1982-02-18"
+   },
+   {
+    "start": "1982-06-04",
+    "end": "1982-07-09",
+    "days": 25,
+    "deepest": -0.34,
+    "deepest_date": "1982-06-18"
+   },
+   {
+    "start": "1989-01-04",
+    "end": "1989-06-29",
+    "days": 123,
+    "deepest": -0.45,
+    "deepest_date": "1989-03-28"
+   },
+   {
+    "start": "1989-08-11",
+    "end": "1989-09-13",
+    "days": 23,
+    "deepest": -0.18,
+    "deepest_date": "1989-09-01"
+   },
+   {
+    "start": "2000-02-11",
+    "end": "2000-12-26",
+    "days": 220,
+    "deepest": -0.52,
+    "deepest_date": "2000-04-07"
+   },
+   {
+    "start": "2006-01-31",
+    "end": "2006-03-07",
+    "days": 25,
+    "deepest": -0.16,
+    "deepest_date": "2006-02-23"
+   },
+   {
+    "start": "2006-08-17",
+    "end": "2007-03-20",
+    "days": 147,
+    "deepest": -0.19,
+    "deepest_date": "2006-11-15"
+   },
+   {
+    "start": "2022-07-06",
+    "end": "2024-08-26",
+    "days": 537,
+    "deepest": -1.08,
+    "deepest_date": "2023-07-03"
+   }
+  ],
+  "coverage_start": "1976-06-01",
+  "min_episode_days": 20
+ },
+ "10y3m": {
+  "spread": "10-year minus 3-month",
+  "date": "2026-11-27",
+  "value_pp": 0.59,
+  "inverted": false,
+  "current_streak_days": 0,
+  "trading_days_since_last_inversion": 278,
+  "last_inversion": {
+   "start": "2025-10-16",
+   "end": "2025-10-16",
+   "days": 1,
+   "deepest": -0.03,
+   "deepest_date": "2025-10-16"
+  },
+  "longest_inversion": {
+   "start": "2022-10-25",
+   "end": "2024-12-12",
+   "days": 534,
+   "deepest": -1.89,
+   "deepest_date": "2023-06-01"
+  },
+  "episodes_20d_plus": 7,
+  "episodes_20d_plus_list": [
+   {
+    "start": "1989-05-24",
+    "end": "1989-07-03",
+    "days": 28,
+    "deepest": -0.35,
+    "deepest_date": "1989-06-09"
+   },
+   {
+    "start": "1989-07-13",
+    "end": "1989-08-16",
+    "days": 25,
+    "deepest": -0.32,
+    "deepest_date": "1989-07-21"
+   },
+   {
+    "start": "2000-07-19",
+    "end": "2001-01-19",
+    "days": 127,
+    "deepest": -0.95,
+    "deepest_date": "2001-01-02"
+   },
+   {
+    "start": "2006-07-19",
+    "end": "2007-05-29",
+    "days": 217,
+    "deepest": -0.64,
+    "deepest_date": "2007-02-27"
+   },
+   {
+    "start": "2019-05-23",
+    "end": "2019-07-22",
+    "days": 41,
+    "deepest": -0.28,
+    "deepest_date": "2019-06-03"
+   },
+   {
+    "start": "2019-07-24",
+    "end": "2019-10-10",
+    "days": 56,
+    "deepest": -0.52,
+    "deepest_date": "2019-08-28"
+   },
+   {
+    "start": "2022-10-25",
+    "end": "2024-12-12",
+    "days": 534,
+    "deepest": -1.89,
+    "deepest_date": "2023-06-01"
+   }
+  ],
+  "coverage_start": "1981-09-01",
+  "min_episode_days": 20
+ },
+ "sources": {
+  "H15": "Board of Governors of the Federal Reserve System, H.15 Selected Interest Rates: DGS10, DGS2, DGS3MO via FRED (public domain). Spreads computed by TradingLookup."
+ }
+}

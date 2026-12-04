@@ -1,0 +1,156 @@
+{
+ "dataset": "market-holidays",
+ "title": "US market holiday status: federal dates, bond market and futures",
+ "as_of": "2026-11-13",
+ "version": "0.1.0",
+ "entities": [
+  {
+   "entity_slug": "us-federal",
+   "entity_name": "US Office of Personnel Management (federal holidays)",
+   "short": "OPM",
+   "country": "US",
+   "tz": "America/New_York",
+   "homepage": "https://www.opm.gov/",
+   "market": "federal",
+   "sources": [
+    {
+     "key": "opm-federal-holidays",
+     "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "purpose": "US federal holiday dates (OPM)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-11-13",
+     "sha256": "a33e5ef70c2719e462a7fbe80d59296666f523ec7a87609116c947b707e20cd1"
+    }
+   ]
+  },
+  {
+   "entity_slug": "sifma",
+   "entity_name": "SIFMA (US bond market recommendations)",
+   "short": "SIFMA",
+   "country": "US",
+   "tz": "America/New_York",
+   "homepage": "https://www.sifma.org/",
+   "market": "bonds",
+   "sources": [
+    {
+     "key": "sifma-holidays",
+     "url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "purpose": "SIFMA holiday recommendations (US bond market)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-11-13",
+     "sha256": "81a8e2db1866d37001b0a1c5e0ae1493d9bbaa08c0762cda4fad8445f647cff0"
+    }
+   ]
+  },
+  {
+   "entity_slug": "cme",
+   "entity_name": "CME Group (futures)",
+   "short": "CME",
+   "country": "US",
+   "tz": "America/Chicago",
+   "homepage": "https://www.cmegroup.com/",
+   "market": "futures",
+   "sources": [
+    {
+     "key": "cme-holidays",
+     "url": "https://www.cmegroup.com/tools-information/holiday-calendar.html",
+     "purpose": "CME Group holiday calendar (futures)",
+     "outcome": "robots",
+     "http_status": "0",
+     "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
+     "checked_at": "2026-11-13",
+     "sha256": ""
+    },
+    {
+     "key": "cme-holidays-manual",
+     "url": "https://www.cmegroup.com/trading-hours.html",
+     "purpose": "CME Globex holiday trading hours (saved by hand)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "saved by hand in a browser by Alex on 2026-10-15; our reader is blocked (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2026-10-15",
+     "sha256": "8891916e9d29f1e1893588e6c201af54caa24d364d87f41f9f8b8b6e36495157"
+    }
+   ]
+  },
+  {
+   "entity_slug": "fed",
+   "entity_name": "Federal Reserve System (bank holidays)",
+   "short": "Fed",
+   "country": "US",
+   "tz": "America/New_York",
+   "homepage": "https://www.federalreserve.gov/",
+   "market": "banks",
+   "sources": [
+    {
+     "key": "fed-k8",
+     "url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "purpose": "Holidays observed by the Federal Reserve System (K.8)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-11-13",
+     "sha256": "782d20606876363e1e375d99b4036b387a5fb630649639e75e2ada3afc5be443"
+    }
+   ]
+  },
+  {
+   "entity_slug": "finra",
+   "entity_name": "FINRA (settlement holidays)",
+   "short": "FINRA",
+   "country": "US",
+   "tz": "America/New_York",
+   "homepage": "https://www.finra.org/",
+   "market": "settlement",
+   "sources": [
+    {
+     "key": "finra-settlement-holidays",
+     "url": "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-extension-holiday-schedule",
+     "purpose": "FINRA holiday calendar: exchange and settlement holidays",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-11-13",
+     "sha256": "13c805f4e982612edd01e4bbe5eabaea7cb720837cfbc6eec64185cbe151ad9f"
+    }
+   ]
+  },
+  {
+   "entity_slug": "sec",
+   "entity_name": "US Securities and Exchange Commission",
+   "short": "SEC",
+   "country": "US",
+   "tz": "America/New_York",
+   "homepage": "https://www.sec.gov/",
+   "market": "rules",
+   "sources": [
+    {
+     "key": "sec-t1",
+     "url": "https://www.sec.gov/newsroom/press-releases/2023-29",
+     "purpose": "SEC press release: settlement cycle shortened to T+1",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-11-13",
+     "sha256": "f627450b2f323e206cfc1a5299288a1755843b6a5f3e0ba7cd7792b380b9ca1f"
+    }
+   ]
+  }
+ ],
+ "fetcher": {
+  "user_agent": "TradingLookupBot/0.1 (honest UA, robots.txt respected, no bot-wall bypass)",
+  "network_note": "Official pages only (OPM, SIFMA, CME); robots.txt respected"
+ },
+ "counts": {
+  "claims": 109,
+  "measured": 109,
+  "unverified": 0,
+  "pages_ok": 6,
+  "pages_total": 7
+ },
+ "days": 106
+}

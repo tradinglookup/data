@@ -1,0 +1,10 @@
+firm,website_host,kind,currency,amount,plan,note,source_url,as_of
+The Concept Trading,prop.theconcepttrader.com,currency,AUD,,,Prices are in Australian dollars: the firm's store lists every plan in AUD. Kept off the US-dollar charts; no conversion.,https://prop.theconcepttrader.com/wp-json/wc/store/v1/products,2026-10-26
+The Concept Trading,prop.theconcepttrader.com,native_price,AUD,5000,XTREME GOAT 100K,,https://prop.theconcepttrader.com/product/goat/,2026-10-26
+The Concept Trading,prop.theconcepttrader.com,native_price,AUD,9997,Empire (Inca),,https://prop.theconcepttrader.com/product/inca/,2026-10-26
+The Concept Trading,prop.theconcepttrader.com,native_price,AUD,19997,Empire (Aztec),,https://prop.theconcepttrader.com/product/aztec/,2026-10-26
+Apex Trader Funding,apextraderfunding.com,fee_unconfirmed,,,,Activation fee not confirmed on the firm's page on 26 Oct 2026; shown without it.,https://apextraderfunding.com/,2026-10-26
+Bulenox,bulenox.com,fee_unconfirmed,,,,Activation fee not confirmed on the firm's page on 26 Oct 2026; shown without it.,https://bulenox.com/help-center/master,2026-10-26
+Leeloo Trading,leelootrading.com,fee_unconfirmed,,,,Activation fee not confirmed on the firm's page on 26 Oct 2026; shown without it.,https://leelootrading.com/,2026-10-26
+Purdia Capital,purdia.com,fee_unconfirmed,,,,Activation fee not confirmed on the firm's page on 26 Oct 2026; shown without it.,https://purdia.com/,2026-10-26
+Legends Trading,thelegendstrading.com,code_price,,,,The lower price the firm shows needs a code at checkout; we show the list price.,https://thelegendstrading.com/plans,2026-10-26

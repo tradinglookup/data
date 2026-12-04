@@ -1,0 +1,446 @@
+{
+  "title": "Black Friday 2026 prop firm price check",
+  "generated_at_utc": "2026-11-27T08:26:13.858230+00:00",
+  "history_start": "2026-10-13",
+  "ref_date": "2026-11-01",
+  "sale_start": "2026-11-12",
+  "sale_end": "2026-12-01",
+  "last_reading_date": "2026-11-27",
+  "last_changed_date": "2026-11-25",
+  "firms": 33,
+  "plans": 82,
+  "rows": 124,
+  "readings": 4479,
+  "overrides": 0,
+  "own_sale_readings": 2,
+  "code_price_readings_replaced": 707,
+  "code_status": {
+    "code": 18,
+    "likely_code": 4,
+    "no_code": 16
+  },
+  "code_checked_rows": 101,
+  "codes_redacted": 80,
+  "non_us_readings_skipped": 5,
+  "no_code_plans": 22,
+  "expiry_rows": 0,
+  "original_date_rows": 0,
+  "conflicts": 0,
+  "latest_vs_ref": {
+    "lower": 0,
+    "same": 111,
+    "higher": 0,
+    "no_reference": 11,
+    "changed_without_code": 2
+  },
+  "held": [
+    {
+      "firm_slug": "city-traders-imperium",
+      "firm_name": "City Traders Imperium",
+      "plan": "2-Step Challenge 2.5K",
+      "account_size_usd": "2500",
+      "field": "eval_price",
+      "date": "2026-11-20",
+      "kind": "unmarked"
+    },
+    {
+      "firm_slug": "city-traders-imperium",
+      "firm_name": "City Traders Imperium",
+      "plan": "2-Step Challenge 2.5K",
+      "account_size_usd": "2500",
+      "field": "eval_price",
+      "date": "2026-11-21",
+      "kind": "unmarked"
+    },
+    {
+      "firm_slug": "city-traders-imperium",
+      "firm_name": "City Traders Imperium",
+      "plan": "2-Step Challenge 5K",
+      "account_size_usd": "5000",
+      "field": "eval_price",
+      "date": "2026-11-20",
+      "kind": "unmarked"
+    },
+    {
+      "firm_slug": "city-traders-imperium",
+      "firm_name": "City Traders Imperium",
+      "plan": "2-Step Challenge 5K",
+      "account_size_usd": "5000",
+      "field": "eval_price",
+      "date": "2026-11-21",
+      "kind": "unmarked"
+    },
+    {
+      "firm_slug": "city-traders-imperium",
+      "firm_name": "City Traders Imperium",
+      "plan": "2-Step Challenge 10K",
+      "account_size_usd": "10000",
+      "field": "eval_price",
+      "date": "2026-11-20",
+      "kind": "unmarked"
+    },
+    {
+      "firm_slug": "city-traders-imperium",
+      "firm_name": "City Traders Imperium",
+      "plan": "2-Step Challenge 10K",
+      "account_size_usd": "10000",
+      "field": "eval_price",
+      "date": "2026-11-21",
+      "kind": "unmarked"
+    },
+    {
+      "firm_slug": "city-traders-imperium",
+      "firm_name": "City Traders Imperium",
+      "plan": "2-Step Challenge 25K",
+      "account_size_usd": "25000",
+      "field": "eval_price",
+      "date": "2026-11-20",
+      "kind": "unmarked"
+    },
+    {
+      "firm_slug": "city-traders-imperium",
+      "firm_name": "City Traders Imperium",
+      "plan": "2-Step Challenge 25K",
+      "account_size_usd": "25000",
+      "field": "eval_price",
+      "date": "2026-11-21",
+      "kind": "unmarked"
+    },
+    {
+      "firm_slug": "city-traders-imperium",
+      "firm_name": "City Traders Imperium",
+      "plan": "2-Step Challenge 50K",
+      "account_size_usd": "50000",
+      "field": "eval_price",
+      "date": "2026-11-20",
+      "kind": "unmarked"
+    },
+    {
+      "firm_slug": "city-traders-imperium",
+      "firm_name": "City Traders Imperium",
+      "plan": "2-Step Challenge 50K",
+      "account_size_usd": "50000",
+      "field": "eval_price",
+      "date": "2026-11-21",
+      "kind": "unmarked"
+    },
+    {
+      "firm_slug": "city-traders-imperium",
+      "firm_name": "City Traders Imperium",
+      "plan": "2-Step Challenge 100K",
+      "account_size_usd": "100000",
+      "field": "eval_price",
+      "date": "2026-11-20",
+      "kind": "unmarked"
+    },
+    {
+      "firm_slug": "city-traders-imperium",
+      "firm_name": "City Traders Imperium",
+      "plan": "2-Step Challenge 100K",
+      "account_size_usd": "100000",
+      "field": "eval_price",
+      "date": "2026-11-21",
+      "kind": "unmarked"
+    }
+  ],
+  "by_firm": [
+    {
+      "firm_slug": "alpha-capital-group",
+      "firm_name": "Alpha Capital Group",
+      "market": "forex",
+      "plans": 1,
+      "first_date": "2026-10-31",
+      "latest_date": "2026-11-21",
+      "readings": 19
+    },
+    {
+      "firm_slug": "alpha-futures",
+      "firm_name": "Alpha Futures",
+      "market": "futures",
+      "plans": 11,
+      "first_date": "2026-10-13",
+      "latest_date": "2026-11-21",
+      "readings": 461
+    },
+    {
+      "firm_slug": "aqua-futures",
+      "firm_name": "Aqua Futures",
+      "market": "futures",
+      "plans": 1,
+      "first_date": "2026-10-13",
+      "latest_date": "2026-11-18",
+      "readings": 60
+    },
+    {
+      "firm_slug": "blueberry-funded",
+      "firm_name": "Blueberry Funded",
+      "market": "forex",
+      "plans": 1,
+      "first_date": "2026-10-31",
+      "latest_date": "2026-11-21",
+      "readings": 19
+    },
+    {
+      "firm_slug": "blusky",
+      "firm_name": "BluSky Trading",
+      "market": "futures",
+      "plans": 1,
+      "first_date": "2026-10-31",
+      "latest_date": "2026-11-21",
+      "readings": 19
+    },
+    {
+      "firm_slug": "bulenox",
+      "firm_name": "Bulenox",
+      "market": "futures",
+      "plans": 4,
+      "first_date": "2026-10-13",
+      "latest_date": "2026-11-21",
+      "readings": 128
+    },
+    {
+      "firm_slug": "city-traders-imperium",
+      "firm_name": "City Traders Imperium",
+      "market": "forex",
+      "plans": 6,
+      "first_date": "2026-10-31",
+      "latest_date": "2026-11-19",
+      "readings": 102
+    },
+    {
+      "firm_slug": "daytraders",
+      "firm_name": "DayTraders.com",
+      "market": "futures",
+      "plans": 1,
+      "first_date": "2026-10-13",
+      "latest_date": "2026-11-21",
+      "readings": 78
+    },
+    {
+      "firm_slug": "e8-futures",
+      "firm_name": "E8 Futures",
+      "market": "futures",
+      "plans": 1,
+      "first_date": "2026-10-31",
+      "latest_date": "2026-11-21",
+      "readings": 19
+    },
+    {
+      "firm_slug": "earn2trade",
+      "firm_name": "Earn2Trade",
+      "market": "futures",
+      "plans": 1,
+      "first_date": "2026-10-31",
+      "latest_date": "2026-11-21",
+      "readings": 14
+    },
+    {
+      "firm_slug": "elite",
+      "firm_name": "Elite Trader Funding",
+      "market": "futures",
+      "plans": 1,
+      "first_date": "2026-10-13",
+      "latest_date": "2026-11-21",
+      "readings": 66
+    },
+    {
+      "firm_slug": "funded-futures-family",
+      "firm_name": "Funded Futures Family",
+      "market": "futures",
+      "plans": 3,
+      "first_date": "2026-10-31",
+      "latest_date": "2026-11-14",
+      "readings": 36
+    },
+    {
+      "firm_slug": "funded-trading-plus",
+      "firm_name": "Funded Trading Plus",
+      "market": "forex",
+      "plans": 1,
+      "first_date": "2026-10-31",
+      "latest_date": "2026-11-21",
+      "readings": 38
+    },
+    {
+      "firm_slug": "fundednext-futures",
+      "firm_name": "FundedNext Futures",
+      "market": "futures",
+      "plans": 3,
+      "first_date": "2026-10-13",
+      "latest_date": "2026-11-21",
+      "readings": 117
+    },
+    {
+      "firm_slug": "futureify",
+      "firm_name": "Futureify (FXIFY Futures)",
+      "market": "futures",
+      "plans": 4,
+      "first_date": "2026-10-31",
+      "latest_date": "2026-11-21",
+      "readings": 76
+    },
+    {
+      "firm_slug": "fxify",
+      "firm_name": "FXIFY",
+      "market": "forex",
+      "plans": 1,
+      "first_date": "2026-10-31",
+      "latest_date": "2026-11-12",
+      "readings": 3
+    },
+    {
+      "firm_slug": "goat-funded-futures",
+      "firm_name": "Goat Funded Futures",
+      "market": "futures",
+      "plans": 2,
+      "first_date": "2026-10-31",
+      "latest_date": "2026-11-25",
+      "readings": 68
+    },
+    {
+      "firm_slug": "leeloo",
+      "firm_name": "Leeloo Trading",
+      "market": "futures",
+      "plans": 3,
+      "first_date": "2026-10-13",
+      "latest_date": "2026-11-15",
+      "readings": 162
+    },
+    {
+      "firm_slug": "legends-trading",
+      "firm_name": "Legends Trading",
+      "market": "futures",
+      "plans": 2,
+      "first_date": "2026-10-31",
+      "latest_date": "2026-11-21",
+      "readings": 76
+    },
+    {
+      "firm_slug": "maven-trading",
+      "firm_name": "Maven Trading",
+      "market": "forex",
+      "plans": 6,
+      "first_date": "2026-10-31",
+      "latest_date": "2026-11-27",
+      "readings": 150
+    },
+    {
+      "firm_slug": "mffu",
+      "firm_name": "MyFundedFutures",
+      "market": "futures",
+      "plans": 3,
+      "first_date": "2026-10-13",
+      "latest_date": "2026-11-21",
+      "readings": 206
+    },
+    {
+      "firm_slug": "oneup",
+      "firm_name": "OneUp Trader",
+      "market": "futures",
+      "plans": 4,
+      "first_date": "2026-10-16",
+      "latest_date": "2026-11-21",
+      "readings": 124
+    },
+    {
+      "firm_slug": "papaya-funding-futures",
+      "firm_name": "Papaya Funding Futures",
+      "market": "futures",
+      "plans": 1,
+      "first_date": "2026-10-31",
+      "latest_date": "2026-11-21",
+      "readings": 19
+    },
+    {
+      "firm_slug": "phidias",
+      "firm_name": "Phidias",
+      "market": "futures",
+      "plans": 1,
+      "first_date": "2026-10-13",
+      "latest_date": "2026-11-21",
+      "readings": 56
+    },
+    {
+      "firm_slug": "purdia",
+      "firm_name": "Purdia Capital",
+      "market": "futures",
+      "plans": 1,
+      "first_date": "2026-10-13",
+      "latest_date": "2026-11-21",
+      "readings": 66
+    },
+    {
+      "firm_slug": "the5ers",
+      "firm_name": "The5ers",
+      "market": "forex",
+      "plans": 1,
+      "first_date": "2026-10-31",
+      "latest_date": "2026-11-21",
+      "readings": 19
+    },
+    {
+      "firm_slug": "topone",
+      "firm_name": "Top One Futures",
+      "market": "futures",
+      "plans": 3,
+      "first_date": "2026-10-13",
+      "latest_date": "2026-11-19",
+      "readings": 111
+    },
+    {
+      "firm_slug": "topstep",
+      "firm_name": "Topstep",
+      "market": "futures",
+      "plans": 3,
+      "first_date": "2026-10-13",
+      "latest_date": "2026-11-21",
+      "readings": 196
+    },
+    {
+      "firm_slug": "tradeday",
+      "firm_name": "TradeDay",
+      "market": "futures",
+      "plans": 4,
+      "first_date": "2026-10-13",
+      "latest_date": "2026-11-12",
+      "readings": 192
+    },
+    {
+      "firm_slug": "tradeify",
+      "firm_name": "Tradeify",
+      "market": "futures",
+      "plans": 1,
+      "first_date": "2026-10-13",
+      "latest_date": "2026-11-21",
+      "readings": 78
+    },
+    {
+      "firm_slug": "traders-launch",
+      "firm_name": "Traders Launch",
+      "market": "futures",
+      "plans": 1,
+      "first_date": "2026-10-31",
+      "latest_date": "2026-11-21",
+      "readings": 34
+    },
+    {
+      "firm_slug": "tradingpit",
+      "firm_name": "The Trading Pit (futures)",
+      "market": "futures",
+      "plans": 3,
+      "first_date": "2026-10-13",
+      "latest_date": "2026-11-21",
+      "readings": 120
+    },
+    {
+      "firm_slug": "uprofit",
+      "firm_name": "UProfit",
+      "market": "futures",
+      "plans": 2,
+      "first_date": "2026-10-13",
+      "latest_date": "2026-11-21",
+      "readings": 128
+    }
+  ],
+  "method": "Prices are read once a day from each firm's own page by our script. The reference is the first price we read on or after 1 Nov 2026, before the sale period. Differences are latest minus reference. No promo codes are applied: we show the price the page shows, and where that price needs a promo code we show the firm's own price without the code. Every reading keeps the page text's SHA-256 and, where available, a Wayback Machine copy."
+}

@@ -1,0 +1,349 @@
+{
+ "as_of": "2026-10-13",
+ "version": "0.1.0",
+ "tools": [
+  {
+   "tool_slug": "blockpit",
+   "tool_name": "Blockpit",
+   "homepage": "https://www.blockpit.io/",
+   "affiliate_programme": "Partner programme found (revenue share; terms not yet confirmed by us); we have not joined",
+   "affiliate_source": "content/tax-test/tools.md (13 Oct 2026; search snippet of blockpit.io/partner)",
+   "sources": [
+    {
+     "key": "blockpit-pricing",
+     "url": "https://www.blockpit.io/pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "3bd91e1410752d3ad647a35a321b25f8bd3db469e825cc844d97a8b9853b7544"
+    },
+    {
+     "key": "blockpit-pricing-gb",
+     "url": "https://www.blockpit.io/intl/uk",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "722eec7761618aa8c7439a816514471ccfb46ca9136ac2f7d88ac7ad4a798c60"
+    },
+    {
+     "key": "blockpit-pricing-us",
+     "url": "https://www.blockpit.io/intl/usa",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "7a1f32cc4d7fb661d3b383515c50aa7cbfa30a2e97a18cf0d0ddd6c319d02cf7"
+    },
+    {
+     "key": "blockpit-us-guide",
+     "url": "https://www.blockpit.io/tax-guides/crypto-tax-usa",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "14f5aecaebc6ed836ff3f5f4ab07869d034566c7ab9aa8b888563d0dbdb7c32e"
+    }
+   ]
+  },
+  {
+   "tool_slug": "coinledger",
+   "tool_name": "CoinLedger",
+   "homepage": "https://coinledger.io/",
+   "affiliate_programme": "Affiliate programme found; we have not joined",
+   "affiliate_source": "content/tax-test/tools.md (13 Oct 2026; coinledger.io/affiliate-program)",
+   "sources": [
+    {
+     "key": "coinledger-pricing",
+     "url": "https://coinledger.io/pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "4a9c6c6adbc6f6ffb15e03b230854bb1a3818a0135ca775e3f3deb95c8c3480d"
+    },
+    {
+     "key": "coinledger-uk",
+     "url": "https://coinledger.io/uk",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "3c2c5ce4840b091519637ef2f58d5b4be4672d1e17aac7c7208f6f1ca1df8fb7"
+    },
+    {
+     "key": "coinledger-uk-guide",
+     "url": "https://coinledger.io/guides/crypto-tax-uk",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "a5d089a55a56b942ffaa740f6ce7c613a06f620aa50d012383c7aadda8892354"
+    },
+    {
+     "key": "coinledger-1099da",
+     "url": "https://coinledger.io/blog/form-1099-da",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "e71d5d56ba8ef0a290b79b33d0ad85b4cef179b71aadbd2de215c9878fbd4266"
+    }
+   ]
+  },
+  {
+   "tool_slug": "cointracker",
+   "tool_name": "CoinTracker",
+   "homepage": "https://www.cointracker.com/",
+   "affiliate_programme": "User referral scheme only; we have not joined",
+   "affiliate_source": "content/tax-test/tools.md (13 Oct 2026; CoinTracker support article)",
+   "sources": [
+    {
+     "key": "cointracker-pricing",
+     "url": "https://www.cointracker.com/pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "9ab78421218ad59443c9679089bffbfe2504ea9fe573d25f1c895c354e7efaed"
+    },
+    {
+     "key": "cointracker-pricing-help",
+     "url": "https://support.cointracker.com/hc/en-us/articles/4413049695249-CoinTracker-Personal-plan-pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "2b478b78f4f008e8d4592f9f33b22b3407f264add403087d484a3b8b6cb65d33"
+    },
+    {
+     "key": "cointracker-uk",
+     "url": "https://www.cointracker.com/uk",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "f3b89649160b0ae4eac8f103ccb149e682bca3772781dbc4dd1eb1cb8d457e96"
+    }
+   ]
+  },
+  {
+   "tool_slug": "koinly",
+   "tool_name": "Koinly",
+   "homepage": "https://koinly.io/",
+   "affiliate_programme": "Affiliate programme found; we have not joined",
+   "affiliate_source": "content/tax-test/tools.md (13 Oct 2026; koinly.io/affiliate)",
+   "sources": [
+    {
+     "key": "koinly-pricing",
+     "url": "https://koinly.io/pricing/",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "ea65ab8fcd57aa0d6cf099c30591f96fe65b64f62818610c105724877bf2349f"
+    },
+    {
+     "key": "koinly-uk",
+     "url": "https://koinly.io/gb/",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "f2faa524dd3090822590f011fb759b064f249a82ef28ae04c6ea9f8fdb0524ec"
+    },
+    {
+     "key": "koinly-us",
+     "url": "https://koinly.io/us/",
+     "outcome": "http_error",
+     "http_status": "404",
+     "note": "HTTP 404",
+     "checked_at": "2026-10-13",
+     "sha256": ""
+    },
+    {
+     "key": "koinly-free-plan",
+     "url": "https://support.koinly.io/en/articles/9489958-how-pricing-works-in-koinly",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "7b13fc5e862516a95d9a1358693b69ee4dea7030c5efb79645a844419caa4392"
+    },
+    {
+     "key": "koinly-uk-guide",
+     "url": "https://koinly.io/guides/hmrc-cryptocurrency-tax-guide/",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "8f47735e72b533e8141859f82f44f364e8919a39995e31230efae6ad7d210703"
+    },
+    {
+     "key": "koinly-1099da",
+     "url": "https://koinly.io/blog/form-1099-da/",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "c3f0867decbdb4432e8bf9c64d4553a3874007d531733b4e03f12764c5947b05"
+    }
+   ]
+  },
+  {
+   "tool_slug": "recap",
+   "tool_name": "Recap",
+   "homepage": "https://recap.io/",
+   "affiliate_programme": "None found",
+   "affiliate_source": "content/tax-test/tools.md (13 Oct 2026; recap.io/affiliate returned 404)",
+   "sources": [
+    {
+     "key": "recap-pricing",
+     "url": "https://recap.io/pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "a8905fddbcf2159f3765cdadb22785d2fb2799cae1dab8c41aaa8f3a9aecd48d"
+    },
+    {
+     "key": "recap-home",
+     "url": "https://recap.io/",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "636b9a5e9237ef5aefbef4f4e20be819d8bd03fe65aeb5342a70b699a381e1e8"
+    }
+   ]
+  },
+  {
+   "tool_slug": "summ",
+   "tool_name": "Summ (formerly CryptoTaxCalculator)",
+   "homepage": "https://summ.com/",
+   "affiliate_programme": "None found",
+   "affiliate_source": "content/tax-test/tools.md (13 Oct 2026; search)",
+   "sources": [
+    {
+     "key": "summ-uk-pricing",
+     "url": "https://summ.com/uk/pricing/personal",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "bot wall / HTTP block; stopped, not retried",
+     "checked_at": "2026-10-13",
+     "sha256": ""
+    },
+    {
+     "key": "summ-us-pricing",
+     "url": "https://summ.com/us/pricing/personal",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "bot wall / HTTP block; stopped, not retried",
+     "checked_at": "2026-10-13",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "tool_slug": "tokentax",
+   "tool_name": "TokenTax",
+   "homepage": "https://tokentax.co/",
+   "affiliate_programme": "Affiliate programme found; we have not joined",
+   "affiliate_source": "content/tax-test/tools.md (13 Oct 2026; tokentax.co blog snippet)",
+   "sources": [
+    {
+     "key": "tokentax-pricing",
+     "url": "https://tokentax.co/pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "55fcb1ae284a0da43b67aa3fd573efece916a230f3d0f7c7d6e5ce2b10a24932"
+    },
+    {
+     "key": "tokentax-home",
+     "url": "https://tokentax.co/",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "33c647cb8b5ece6e78dfc6e881b6cdba7aa90994b40c4695edbb4065fdefc931"
+    }
+   ]
+  },
+  {
+   "tool_slug": "zenledger",
+   "tool_name": "ZenLedger",
+   "homepage": "https://zenledger.io/",
+   "affiliate_programme": "Affiliate programme found; we have not joined",
+   "affiliate_source": "content/tax-test/tools.md (13 Oct 2026; zenledger.io/partner)",
+   "sources": [
+    {
+     "key": "zenledger-pricing",
+     "url": "https://zenledger.io/pricing/",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "596a35743973ee3257ac626b59b8671750fef4f50aa433430111ea9ede558388"
+    },
+    {
+     "key": "zenledger-home",
+     "url": "https://zenledger.io/",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "5869c4663d13a8272bdc06cec800872c4e54d1f9cc05aa9fa446976036061f30"
+    },
+    {
+     "key": "zenledger-us-guide",
+     "url": "https://zenledger.io/crypto-tax-guides/us-crypto-tax-guide/",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-10-13",
+     "sha256": "b5ec67b46525d5c7d2b158769c812732bbedf339c59ee0e2e0815111162226f6"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "hmrc-crypto22200",
+   "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto22200",
+   "outcome": "ok",
+   "checked_at": "2026-10-13",
+   "sha256": "59c6dbd60f946994081969db5d916b0c036a51990700aa68d3747c3b429d62fd",
+   "purpose": "HMRC pooling + same-day + 30-day rules (official)"
+  },
+  {
+   "key": "hmrc-sa108",
+   "url": "https://www.gov.uk/government/publications/self-assessment-capital-gains-summary-sa108",
+   "outcome": "ok",
+   "checked_at": "2026-10-13",
+   "sha256": "95ead45d0df3893df87d5ce2653bf6f20b91061d3786870c7d59fd319176471d",
+   "purpose": "SA108 form page (official)"
+  },
+  {
+   "key": "irs-broker-faq",
+   "url": "https://www.irs.gov/filing/frequently-asked-questions-about-broker-reporting",
+   "outcome": "ok",
+   "checked_at": "2026-10-13",
+   "sha256": "f7fdfe7514382b58800b66b98a4a4ebfc432c2600ab5462927b7d0be5ae112c1",
+   "purpose": "1099-DA start date (official)"
+  }
+ ],
+ "fetcher": {
+  "user_agent": "TradingLookupBot/0.1 (honest UA, robots.txt respected, no bot-wall bypass)",
+  "network_note": "Fetched from a cloud network outside the UK; several vendors showed USD prices to it"
+ },
+ "counts": {
+  "claims": 103,
+  "measured": 101,
+  "unverified": 2,
+  "pages_ok": 26,
+  "pages_total": 29
+ }
+}

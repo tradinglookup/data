@@ -1,0 +1,1177 @@
+platform_slug,platform_name,state,state_name,status,basis,note,claim_ids,carveout_claim_ids,verdict,rung,evidence,ladder_basis,reason,verdict_claim_ids
+binance-us,Binance.US,AL,Alabama,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,AK,Alaska,not_available,stated,,c006,,No,own,measured,stated,Binance.US's own page says it does not serve Alaska.,c006
+binance-us,Binance.US,AZ,Arizona,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,AR,Arkansas,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,CA,California,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,CO,Colorado,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,CT,Connecticut,not_available,stated,,c006,,No,own,measured,stated,Binance.US's own page says it does not serve Connecticut.,c006
+binance-us,Binance.US,DE,Delaware,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,DC,District of Columbia,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,FL,Florida,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,GA,Georgia,not_available,stated,,c006,,No,own,measured,stated,Binance.US's own page says it does not serve Georgia.,c006
+binance-us,Binance.US,HI,Hawaii,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,ID,Idaho,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,IL,Illinois,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,IN,Indiana,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,IA,Iowa,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,KS,Kansas,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,KY,Kentucky,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,LA,Louisiana,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,ME,Maine,not_available,stated,,c006,,No,own,measured,stated,Binance.US's own page says it does not serve Maine.,c006
+binance-us,Binance.US,MD,Maryland,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,MA,Massachusetts,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,MI,Michigan,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,MN,Minnesota,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,MS,Mississippi,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,MO,Missouri,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,MT,Montana,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,NE,Nebraska,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,NV,Nevada,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,NH,New Hampshire,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,NJ,New Jersey,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,NM,New Mexico,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,NY,New York,not_available,stated,,c006,,No,own,measured,stated,Binance.US's own page says it does not serve New York.,c006
+binance-us,Binance.US,NC,North Carolina,not_available,stated,,c006,,No,own,measured,stated,Binance.US's own page says it does not serve North Carolina.,c006
+binance-us,Binance.US,ND,North Dakota,not_available,stated,,c006,,No,own,measured,stated,Binance.US's own page says it does not serve North Dakota.,c006
+binance-us,Binance.US,OH,Ohio,not_available,stated,,c006,,No,own,measured,stated,Binance.US's own page says it does not serve Ohio.,c006
+binance-us,Binance.US,OK,Oklahoma,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,OR,Oregon,not_available,stated,,c006,,No,own,measured,stated,Binance.US's own page says it does not serve Oregon.,c006
+binance-us,Binance.US,PA,Pennsylvania,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,RI,Rhode Island,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,SC,South Carolina,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,SD,South Dakota,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,TN,Tennessee,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,TX,Texas,not_available,stated,,c006,,No,own,measured,stated,Binance.US's own page says it does not serve Texas.,c006
+binance-us,Binance.US,UT,Utah,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,VT,Vermont,not_available,stated,,c006,,No,own,measured,stated,Binance.US's own page says it does not serve Vermont.,c006
+binance-us,Binance.US,VA,Virginia,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,WA,Washington,not_available,stated,,c006,,No,own,measured,stated,Binance.US's own page says it does not serve Washington.,c006
+binance-us,Binance.US,WV,West Virginia,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,WI,Wisconsin,limited,stated,Crypto only: no USD deposits or bank links,c007;c008,,Partly,own,measured,stated,Binance.US's own page names a limit in Wisconsin: Crypto only: no USD deposits or bank links.,c007;c008
+binance-us,Binance.US,WY,Wyoming,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,PR,Puerto Rico,available,inclusion_list,,c007,,Yes,own,measured,inclusion_list,On Binance.US's own list of states it serves.,c007
+binance-us,Binance.US,VI,U.S. Virgin Islands,not_available,stated,,c006,,No,own,measured,stated,Binance.US's own page says it does not serve U.S. Virgin Islands.,c006
+binance-us,Binance.US,GU,Guam,not_available,stated,,c006,,No,own,measured,stated,Binance.US's own page says it does not serve Guam.,c006
+binance-us,Binance.US,AS,American Samoa,not_available,stated,,c006,,No,own,measured,stated,Binance.US's own page says it does not serve American Samoa.,c006
+binance-us,Binance.US,MP,Northern Mariana Islands,not_available,stated,,c006,,No,own,measured,stated,Binance.US's own page says it does not serve Northern Mariana Islands.,c006
+bitstamp,Bitstamp,AL,Alabama,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,AK,Alaska,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,AZ,Arizona,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,AR,Arkansas,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,CA,California,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,CO,Colorado,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,CT,Connecticut,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,DE,Delaware,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,DC,District of Columbia,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,FL,Florida,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,GA,Georgia,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,HI,Hawaii,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,ID,Idaho,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,IL,Illinois,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,IN,Indiana,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,IA,Iowa,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,KS,Kansas,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,KY,Kentucky,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,LA,Louisiana,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,ME,Maine,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,MD,Maryland,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,MA,Massachusetts,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,MI,Michigan,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,MN,Minnesota,not_stated,,,,,Yes,other,judged,served_older,Bitstamp's blog named Minnesota as served (said Feb 2022).,c054
+bitstamp,Bitstamp,MS,Mississippi,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,MO,Missouri,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,MT,Montana,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,NE,Nebraska,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,NV,Nevada,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,NH,New Hampshire,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,NJ,New Jersey,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,NM,New Mexico,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,NY,New York,not_stated,,,,,Yes,other,judged,licensed,Bitstamp lists a New York licence. A licence is not a promise of service.,c053
+bitstamp,Bitstamp,NC,North Carolina,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,ND,North Dakota,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,OH,Ohio,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,OK,Oklahoma,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,OR,Oregon,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,PA,Pennsylvania,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,RI,Rhode Island,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,SC,South Carolina,not_stated,,,,,Yes,other,judged,served_older,Bitstamp's blog named South Carolina as served (said Feb 2022).,c054
+bitstamp,Bitstamp,SD,South Dakota,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,TN,Tennessee,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,TX,Texas,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,UT,Utah,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,VT,Vermont,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,VA,Virginia,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,WA,Washington,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,WV,West Virginia,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,WI,Wisconsin,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,WY,Wyoming,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,PR,Puerto Rico,not_stated,,,,,Yes,other,judged,served_older,Bitstamp's blog named Puerto Rico as served (said Feb 2022).,c054
+bitstamp,Bitstamp,VI,U.S. Virgin Islands,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,GU,Guam,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,AS,American Samoa,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+bitstamp,Bitstamp,MP,Northern Mariana Islands,not_stated,,,,,Unclear,none,none,not_stated,Bitstamp's pages we read don't say which states it serves.,
+cash-app,Cash App (bitcoin),AL,Alabama,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),AK,Alaska,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),AZ,Arizona,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),AR,Arkansas,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),CA,California,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),CO,Colorado,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),CT,Connecticut,not_stated,,,,,Yes,other,judged,disclosure,Cash App has a disclosure for Connecticut customers. That is not a promise of service.,c041
+cash-app,Cash App (bitcoin),DE,Delaware,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),DC,District of Columbia,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),FL,Florida,not_stated,,,,,Yes,other,judged,disclosure,Cash App has a disclosure for Florida customers. That is not a promise of service.,c042
+cash-app,Cash App (bitcoin),GA,Georgia,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),HI,Hawaii,not_stated,,,,,Yes,other,judged,disclosure,Cash App has a disclosure for Hawaii customers. That is not a promise of service.,c043
+cash-app,Cash App (bitcoin),ID,Idaho,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),IL,Illinois,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),IN,Indiana,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),IA,Iowa,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),KS,Kansas,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),KY,Kentucky,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),LA,Louisiana,not_stated,,,,,Yes,other,judged,disclosure,Cash App has a disclosure for Louisiana customers. That is not a promise of service.,c044
+cash-app,Cash App (bitcoin),ME,Maine,not_stated,,,,,Yes,other,judged,disclosure,Cash App has a disclosure for Maine customers. That is not a promise of service.,c045
+cash-app,Cash App (bitcoin),MD,Maryland,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),MA,Massachusetts,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),MI,Michigan,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),MN,Minnesota,not_stated,,,,,Yes,other,judged,disclosure,Cash App has a disclosure for Minnesota customers. That is not a promise of service.,c046
+cash-app,Cash App (bitcoin),MS,Mississippi,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),MO,Missouri,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),MT,Montana,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),NE,Nebraska,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),NV,Nevada,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),NH,New Hampshire,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),NJ,New Jersey,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),NM,New Mexico,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),NY,New York,not_stated,,,,,Yes,other,measured,served,Cash App's own page names New York as served.,c039
+cash-app,Cash App (bitcoin),NC,North Carolina,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),ND,North Dakota,not_stated,,,,,Yes,other,judged,disclosure,Cash App has a disclosure for North Dakota customers. That is not a promise of service.,c047
+cash-app,Cash App (bitcoin),OH,Ohio,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),OK,Oklahoma,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),OR,Oregon,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),PA,Pennsylvania,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),RI,Rhode Island,not_stated,,,,,Yes,other,judged,disclosure,Cash App has a disclosure for Rhode Island customers. That is not a promise of service.,c048
+cash-app,Cash App (bitcoin),SC,South Carolina,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),SD,South Dakota,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),TN,Tennessee,not_stated,,,,,Yes,other,judged,disclosure,Cash App has a disclosure for Tennessee customers. That is not a promise of service.,c049
+cash-app,Cash App (bitcoin),TX,Texas,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),UT,Utah,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),VT,Vermont,not_stated,,,,,Yes,other,judged,disclosure,Cash App has a disclosure for Vermont customers. That is not a promise of service.,c050
+cash-app,Cash App (bitcoin),VA,Virginia,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),WA,Washington,not_stated,,,,,Yes,other,judged,disclosure,Cash App has a disclosure for Washington customers. That is not a promise of service.,c051
+cash-app,Cash App (bitcoin),WV,West Virginia,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),WI,Wisconsin,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),WY,Wyoming,not_stated,,,,,Yes,judged,judged,us_scope,Cash App says it serves US customers and names no state it leaves out.,c040
+cash-app,Cash App (bitcoin),PR,Puerto Rico,not_stated,,,,,Unclear,none,none,not_stated,Cash App's pages we read don't say which states it serves.,
+cash-app,Cash App (bitcoin),VI,U.S. Virgin Islands,not_stated,,,,,Unclear,none,none,not_stated,Cash App's pages we read don't say which states it serves.,
+cash-app,Cash App (bitcoin),GU,Guam,not_stated,,,,,Unclear,none,none,not_stated,Cash App's pages we read don't say which states it serves.,
+cash-app,Cash App (bitcoin),AS,American Samoa,not_stated,,,,,Unclear,none,none,not_stated,Cash App's pages we read don't say which states it serves.,
+cash-app,Cash App (bitcoin),MP,Northern Mariana Islands,not_stated,,,,,Unclear,none,none,not_stated,Cash App's pages we read don't say which states it serves.,
+coinbase,Coinbase,AL,Alabama,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Alabama licence. A licence is not a promise of service.,c058
+coinbase,Coinbase,AK,Alaska,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Alaska licence. A licence is not a promise of service.,c057
+coinbase,Coinbase,AZ,Arizona,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Arizona licence. A licence is not a promise of service.,c060
+coinbase,Coinbase,AR,Arkansas,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Arkansas licence. A licence is not a promise of service.,c059
+coinbase,Coinbase,CA,California,not_stated,,,,,Yes,other,judged,disclosure,Coinbase has a disclosure for California customers. That is not a promise of service.,c052
+coinbase,Coinbase,CO,Colorado,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Colorado licence. A licence is not a promise of service.,c061
+coinbase,Coinbase,CT,Connecticut,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Connecticut licence. A licence is not a promise of service.,c062
+coinbase,Coinbase,DE,Delaware,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Delaware licence. A licence is not a promise of service.,c064
+coinbase,Coinbase,DC,District of Columbia,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a District of Columbia licence. A licence is not a promise of service.,c063
+coinbase,Coinbase,FL,Florida,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Florida licence. A licence is not a promise of service.,c065
+coinbase,Coinbase,GA,Georgia,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Georgia licence. A licence is not a promise of service.,c066
+coinbase,Coinbase,HI,Hawaii,not_stated,,,,,Unclear,none,none,no_licence_listed,Coinbase's licence page doesn't list Hawaii. Some states license no one. Another of its pages refused our reader.,
+coinbase,Coinbase,ID,Idaho,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Idaho licence. A licence is not a promise of service.,c068
+coinbase,Coinbase,IL,Illinois,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Illinois licence. A licence is not a promise of service.,c069
+coinbase,Coinbase,IN,Indiana,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Indiana licence. A licence is not a promise of service.,c070
+coinbase,Coinbase,IA,Iowa,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Iowa licence. A licence is not a promise of service.,c067
+coinbase,Coinbase,KS,Kansas,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Kansas licence. A licence is not a promise of service.,c071
+coinbase,Coinbase,KY,Kentucky,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Kentucky licence. A licence is not a promise of service.,c072
+coinbase,Coinbase,LA,Louisiana,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Louisiana licence. A licence is not a promise of service.,c073
+coinbase,Coinbase,ME,Maine,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Maine licence. A licence is not a promise of service.,c075
+coinbase,Coinbase,MD,Maryland,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Maryland licence. A licence is not a promise of service.,c074
+coinbase,Coinbase,MA,Massachusetts,not_stated,,,,,Unclear,none,none,no_licence_listed,Coinbase's licence page doesn't list Massachusetts. Some states license no one. Another of its pages refused our reader.,
+coinbase,Coinbase,MI,Michigan,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Michigan licence. A licence is not a promise of service.,c076
+coinbase,Coinbase,MN,Minnesota,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Minnesota licence. A licence is not a promise of service.,c077
+coinbase,Coinbase,MS,Mississippi,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Mississippi licence. A licence is not a promise of service.,c079
+coinbase,Coinbase,MO,Missouri,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Missouri licence. A licence is not a promise of service.,c078
+coinbase,Coinbase,MT,Montana,not_stated,,,,,Unclear,none,none,no_licence_listed,Coinbase's licence page doesn't list Montana. Some states license no one. Another of its pages refused our reader.,
+coinbase,Coinbase,NE,Nebraska,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Nebraska licence. A licence is not a promise of service.,c082
+coinbase,Coinbase,NV,Nevada,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Nevada licence. A licence is not a promise of service.,c086
+coinbase,Coinbase,NH,New Hampshire,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a New Hampshire licence. A licence is not a promise of service.,c083
+coinbase,Coinbase,NJ,New Jersey,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a New Jersey licence. A licence is not a promise of service.,c084
+coinbase,Coinbase,NM,New Mexico,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a New Mexico licence. A licence is not a promise of service.,c085
+coinbase,Coinbase,NY,New York,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a New York licence. A licence is not a promise of service.,c087
+coinbase,Coinbase,NC,North Carolina,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a North Carolina licence. A licence is not a promise of service.,c080
+coinbase,Coinbase,ND,North Dakota,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a North Dakota licence. A licence is not a promise of service.,c081
+coinbase,Coinbase,OH,Ohio,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Ohio licence. A licence is not a promise of service.,c088
+coinbase,Coinbase,OK,Oklahoma,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Oklahoma licence. A licence is not a promise of service.,c089
+coinbase,Coinbase,OR,Oregon,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Oregon licence. A licence is not a promise of service.,c090
+coinbase,Coinbase,PA,Pennsylvania,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Pennsylvania licence. A licence is not a promise of service.,c091
+coinbase,Coinbase,RI,Rhode Island,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Rhode Island licence. A licence is not a promise of service.,c093
+coinbase,Coinbase,SC,South Carolina,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a South Carolina licence. A licence is not a promise of service.,c094
+coinbase,Coinbase,SD,South Dakota,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a South Dakota licence. A licence is not a promise of service.,c095
+coinbase,Coinbase,TN,Tennessee,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Tennessee licence. A licence is not a promise of service.,c096
+coinbase,Coinbase,TX,Texas,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Texas licence. A licence is not a promise of service.,c097
+coinbase,Coinbase,UT,Utah,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Utah licence. A licence is not a promise of service.,c098
+coinbase,Coinbase,VT,Vermont,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Vermont licence. A licence is not a promise of service.,c100
+coinbase,Coinbase,VA,Virginia,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Virginia licence. A licence is not a promise of service.,c099
+coinbase,Coinbase,WA,Washington,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Washington licence. A licence is not a promise of service.,c101
+coinbase,Coinbase,WV,West Virginia,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a West Virginia licence. A licence is not a promise of service.,c103
+coinbase,Coinbase,WI,Wisconsin,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Wisconsin licence. A licence is not a promise of service.,c102
+coinbase,Coinbase,WY,Wyoming,not_stated,,,,,Unclear,none,none,no_licence_listed,Coinbase's licence page doesn't list Wyoming. Some states license no one. Another of its pages refused our reader.,
+coinbase,Coinbase,PR,Puerto Rico,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Puerto Rico licence. A licence is not a promise of service.,c092
+coinbase,Coinbase,VI,U.S. Virgin Islands,not_stated,,,,,Unclear,none,none,no_licence_listed,Coinbase's licence page doesn't list U.S. Virgin Islands. Some states license no one. Another of its pages refused our reader.,
+coinbase,Coinbase,GU,Guam,not_stated,,,,,Unclear,none,none,no_licence_listed,Coinbase's licence page doesn't list Guam. Some states license no one. Another of its pages refused our reader.,
+coinbase,Coinbase,AS,American Samoa,not_stated,,,,,Unclear,none,none,no_licence_listed,Coinbase's licence page doesn't list American Samoa. Some states license no one. Another of its pages refused our reader.,
+coinbase,Coinbase,MP,Northern Mariana Islands,not_stated,,,,,Unclear,none,none,no_licence_listed,Coinbase's licence page doesn't list Northern Mariana Islands. Some states license no one. Another of its pages refused our reader.,
+crypto-com,Crypto.com (app),AL,Alabama,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),AK,Alaska,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),AZ,Arizona,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),AR,Arkansas,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),CA,California,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),CO,Colorado,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),CT,Connecticut,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),DE,Delaware,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),DC,District of Columbia,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),FL,Florida,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),GA,Georgia,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),HI,Hawaii,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),ID,Idaho,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),IL,Illinois,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),IN,Indiana,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),IA,Iowa,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),KS,Kansas,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),KY,Kentucky,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),LA,Louisiana,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),ME,Maine,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),MD,Maryland,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),MA,Massachusetts,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),MI,Michigan,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),MN,Minnesota,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),MS,Mississippi,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),MO,Missouri,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),MT,Montana,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),NE,Nebraska,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),NV,Nevada,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),NH,New Hampshire,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),NJ,New Jersey,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),NM,New Mexico,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),NY,New York,not_available,stated,,c011,,No,own,measured,stated,Crypto.com's own page says it does not serve New York.,c011
+crypto-com,Crypto.com (app),NC,North Carolina,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),ND,North Dakota,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),OH,Ohio,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),OK,Oklahoma,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),OR,Oregon,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),PA,Pennsylvania,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),RI,Rhode Island,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),SC,South Carolina,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),SD,South Dakota,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),TN,Tennessee,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),TX,Texas,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),UT,Utah,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),VT,Vermont,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),VA,Virginia,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),WA,Washington,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),WV,West Virginia,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),WI,Wisconsin,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),WY,Wyoming,available,inclusion_list,,c009,,Yes,own,measured,inclusion_list,On Crypto.com's own list of states it serves.,c009
+crypto-com,Crypto.com (app),PR,Puerto Rico,available,inclusion_list,,c010,c012,Partly,own,measured,inclusion_list,On Crypto.com's own list of states it serves. It names a product limit here.,c010;c012
+crypto-com,Crypto.com (app),VI,U.S. Virgin Islands,available,inclusion_list,,c010,c012,Partly,own,measured,inclusion_list,On Crypto.com's own list of states it serves. It names a product limit here.,c010;c012
+crypto-com,Crypto.com (app),GU,Guam,available,inclusion_list,,c010,c012,Partly,own,measured,inclusion_list,On Crypto.com's own list of states it serves. It names a product limit here.,c010;c012
+crypto-com,Crypto.com (app),AS,American Samoa,available,inclusion_list,,c010,c012,Partly,own,measured,inclusion_list,On Crypto.com's own list of states it serves. It names a product limit here.,c010;c012
+crypto-com,Crypto.com (app),MP,Northern Mariana Islands,available,inclusion_list,,c010,c012,Partly,own,measured,inclusion_list,On Crypto.com's own list of states it serves. It names a product limit here.,c010;c012
+etoro-us,eToro US,AL,Alabama,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,AK,Alaska,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,AZ,Arizona,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,AR,Arkansas,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,CA,California,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,CO,Colorado,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,CT,Connecticut,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,DE,Delaware,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,DC,District of Columbia,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,FL,Florida,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,GA,Georgia,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,HI,Hawaii,not_available,stated,,c018,,No,own,measured,stated,eToro US's own page says it does not serve Hawaii.,c018
+etoro-us,eToro US,ID,Idaho,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,IL,Illinois,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,IN,Indiana,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,IA,Iowa,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,KS,Kansas,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,KY,Kentucky,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,LA,Louisiana,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,ME,Maine,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,MD,Maryland,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,MA,Massachusetts,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,MI,Michigan,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,MN,Minnesota,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,MS,Mississippi,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,MO,Missouri,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,MT,Montana,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,NE,Nebraska,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,NV,Nevada,not_available,stated,,c018,,No,own,measured,stated,eToro US's own page says it does not serve Nevada.,c018
+etoro-us,eToro US,NH,New Hampshire,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,NJ,New Jersey,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,NM,New Mexico,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,NY,New York,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,NC,North Carolina,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,ND,North Dakota,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,OH,Ohio,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,OK,Oklahoma,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,OR,Oregon,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,PA,Pennsylvania,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,RI,Rhode Island,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,SC,South Carolina,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,SD,South Dakota,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,TN,Tennessee,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,TX,Texas,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,UT,Utah,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,VT,Vermont,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,VA,Virginia,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,WA,Washington,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,WV,West Virginia,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,WI,Wisconsin,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,WY,Wyoming,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
+etoro-us,eToro US,PR,Puerto Rico,not_available,stated,,c018,,No,own,measured,stated,eToro US's own page says it does not serve Puerto Rico.,c018
+etoro-us,eToro US,VI,U.S. Virgin Islands,not_available,stated,,c018,,No,own,measured,stated,eToro US's own page says it does not serve U.S. Virgin Islands.,c018
+etoro-us,eToro US,GU,Guam,not_stated,,,,,Unclear,none,none,not_named,eToro US's state list doesn't name Guam. Not stated is not no.,
+etoro-us,eToro US,AS,American Samoa,not_stated,,,,,Unclear,none,none,not_named,eToro US's state list doesn't name American Samoa. Not stated is not no.,
+etoro-us,eToro US,MP,Northern Mariana Islands,not_stated,,,,,Unclear,none,none,not_named,eToro US's state list doesn't name Northern Mariana Islands. Not stated is not no.,
+gemini,Gemini,AL,Alabama,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,AK,Alaska,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,AZ,Arizona,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,AR,Arkansas,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,CA,California,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,CO,Colorado,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,CT,Connecticut,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,DE,Delaware,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,DC,District of Columbia,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,FL,Florida,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,GA,Georgia,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,HI,Hawaii,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,ID,Idaho,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,IL,Illinois,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,IN,Indiana,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,IA,Iowa,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,KS,Kansas,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,KY,Kentucky,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,LA,Louisiana,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,ME,Maine,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,MD,Maryland,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,MA,Massachusetts,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,MI,Michigan,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,MN,Minnesota,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,MS,Mississippi,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,MO,Missouri,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,MT,Montana,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,NE,Nebraska,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,NV,Nevada,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,NH,New Hampshire,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,NJ,New Jersey,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,NM,New Mexico,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,NY,New York,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,NC,North Carolina,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,ND,North Dakota,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,OH,Ohio,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,OK,Oklahoma,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,OR,Oregon,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,PA,Pennsylvania,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,RI,Rhode Island,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,SC,South Carolina,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,SD,South Dakota,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,TN,Tennessee,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,TX,Texas,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,UT,Utah,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,VT,Vermont,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,VA,Virginia,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,WA,Washington,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,WV,West Virginia,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,WI,Wisconsin,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,WY,Wyoming,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,PR,Puerto Rico,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,VI,U.S. Virgin Islands,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
+gemini,Gemini,GU,Guam,not_stated,,,,,Unclear,none,none,not_named,Gemini's state list doesn't name Guam. Not stated is not no.,
+gemini,Gemini,AS,American Samoa,not_stated,,,,,Unclear,none,none,not_named,Gemini's state list doesn't name American Samoa. Not stated is not no.,
+gemini,Gemini,MP,Northern Mariana Islands,not_stated,,,,,Unclear,none,none,not_named,Gemini's state list doesn't name Northern Mariana Islands. Not stated is not no.,
+kraken,Kraken,AL,Alabama,available,exclusion_list,,c001,c005,Partly,own,measured,exclusion_list,Not on Kraken's own list of excluded states. It names a product limit here.,c001;c005
+kraken,Kraken,AK,Alaska,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,AZ,Arizona,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,AR,Arkansas,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,CA,California,available,exclusion_list,,c001,c005,Partly,own,measured,exclusion_list,Not on Kraken's own list of excluded states. It names a product limit here.,c001;c005
+kraken,Kraken,CO,Colorado,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,CT,Connecticut,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,DE,Delaware,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,DC,District of Columbia,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,FL,Florida,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,GA,Georgia,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,HI,Hawaii,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,ID,Idaho,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,IL,Illinois,available,exclusion_list,,c001,c005,Partly,own,measured,exclusion_list,Not on Kraken's own list of excluded states. It names a product limit here.,c001;c005
+kraken,Kraken,IN,Indiana,available,exclusion_list,,c001,c003;c004,Partly,own,measured,exclusion_list,Not on Kraken's own list of excluded states. It names a product limit here.,c001;c003;c004
+kraken,Kraken,IA,Iowa,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,KS,Kansas,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,KY,Kentucky,available,exclusion_list,,c001,c005,Partly,own,measured,exclusion_list,Not on Kraken's own list of excluded states. It names a product limit here.,c001;c005
+kraken,Kraken,LA,Louisiana,available,exclusion_list,,c001,c004,Partly,own,measured,exclusion_list,Not on Kraken's own list of excluded states. It names a product limit here.,c001;c004
+kraken,Kraken,ME,Maine,not_available,stated,,c002,,No,own,measured,stated,Kraken's own page says it does not serve Maine.,c002
+kraken,Kraken,MD,Maryland,available,exclusion_list,,c001,c005,Partly,own,measured,exclusion_list,Not on Kraken's own list of excluded states. It names a product limit here.,c001;c005
+kraken,Kraken,MA,Massachusetts,available,exclusion_list,,c001,c004,Partly,own,measured,exclusion_list,Not on Kraken's own list of excluded states. It names a product limit here.,c001;c004
+kraken,Kraken,MI,Michigan,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,MN,Minnesota,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,MS,Mississippi,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,MO,Missouri,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,MT,Montana,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,NE,Nebraska,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,NV,Nevada,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,NH,New Hampshire,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,NJ,New Jersey,available,exclusion_list,,c001,c005,Partly,own,measured,exclusion_list,Not on Kraken's own list of excluded states. It names a product limit here.,c001;c005
+kraken,Kraken,NM,New Mexico,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,NY,New York,not_available,stated,,c002,,No,own,measured,stated,Kraken's own page says it does not serve New York.,c002
+kraken,Kraken,NC,North Carolina,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,ND,North Dakota,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,OH,Ohio,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,OK,Oklahoma,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,OR,Oregon,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,PA,Pennsylvania,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,RI,Rhode Island,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,SC,South Carolina,available,exclusion_list,,c001,c005,Partly,own,measured,exclusion_list,Not on Kraken's own list of excluded states. It names a product limit here.,c001;c005
+kraken,Kraken,SD,South Dakota,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,TN,Tennessee,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,TX,Texas,available,exclusion_list,,c001,c005,Partly,own,measured,exclusion_list,Not on Kraken's own list of excluded states. It names a product limit here.,c001;c005
+kraken,Kraken,UT,Utah,available,exclusion_list,,c001,c004,Partly,own,measured,exclusion_list,Not on Kraken's own list of excluded states. It names a product limit here.,c001;c004
+kraken,Kraken,VT,Vermont,available,exclusion_list,,c001,c005,Partly,own,measured,exclusion_list,Not on Kraken's own list of excluded states. It names a product limit here.,c001;c005
+kraken,Kraken,VA,Virginia,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,WA,Washington,available,exclusion_list,,c001,c005,Partly,own,measured,exclusion_list,Not on Kraken's own list of excluded states. It names a product limit here.,c001;c005
+kraken,Kraken,WV,West Virginia,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,WI,Wisconsin,available,exclusion_list,,c001,c005,Partly,own,measured,exclusion_list,Not on Kraken's own list of excluded states. It names a product limit here.,c001;c005
+kraken,Kraken,WY,Wyoming,available,exclusion_list,,c001,,Yes,own,measured,exclusion_list,Not on Kraken's own list of excluded states.,c001
+kraken,Kraken,PR,Puerto Rico,not_stated,,,,,Unclear,none,none,not_named,Kraken's state list doesn't name Puerto Rico. Not stated is not no.,
+kraken,Kraken,VI,U.S. Virgin Islands,not_stated,,,,,Unclear,none,none,not_named,Kraken's state list doesn't name U.S. Virgin Islands. Not stated is not no.,
+kraken,Kraken,GU,Guam,not_stated,,,,,Unclear,none,none,not_named,Kraken's state list doesn't name Guam. Not stated is not no.,
+kraken,Kraken,AS,American Samoa,not_stated,,,,,Unclear,none,none,not_named,Kraken's state list doesn't name American Samoa. Not stated is not no.,
+kraken,Kraken,MP,Northern Mariana Islands,not_stated,,,,,Unclear,none,none,not_named,Kraken's state list doesn't name Northern Mariana Islands. Not stated is not no.,
+okx-us,OKX US,AL,Alabama,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,AK,Alaska,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,AZ,Arizona,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,AR,Arkansas,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,CA,California,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,CO,Colorado,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,CT,Connecticut,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,DE,Delaware,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,DC,District of Columbia,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,FL,Florida,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,GA,Georgia,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,HI,Hawaii,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,ID,Idaho,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,IL,Illinois,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,IN,Indiana,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,IA,Iowa,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,KS,Kansas,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,KY,Kentucky,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,LA,Louisiana,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,ME,Maine,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,MD,Maryland,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,MA,Massachusetts,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,MI,Michigan,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,MN,Minnesota,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,MS,Mississippi,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,MO,Missouri,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,MT,Montana,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,NE,Nebraska,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,NV,Nevada,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,NH,New Hampshire,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,NJ,New Jersey,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,NM,New Mexico,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,NY,New York,not_available,stated,,c017,,No,own,measured,stated,OKX US's own page says it does not serve New York.,c017
+okx-us,OKX US,NC,North Carolina,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,ND,North Dakota,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,OH,Ohio,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,OK,Oklahoma,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,OR,Oregon,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,PA,Pennsylvania,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,RI,Rhode Island,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,SC,South Carolina,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,SD,South Dakota,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,TN,Tennessee,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,TX,Texas,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,UT,Utah,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,VT,Vermont,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,VA,Virginia,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,WA,Washington,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,WV,West Virginia,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,WI,Wisconsin,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,WY,Wyoming,available,exclusion_list,,c017,,Yes,own,measured,exclusion_list,Not on OKX US's own list of excluded states.,c017
+okx-us,OKX US,PR,Puerto Rico,not_stated,,,,,Yes,other,judged,licensed,OKX US lists a Puerto Rico licence. A licence is not a promise of service.,c186
+okx-us,OKX US,VI,U.S. Virgin Islands,not_available,stated,,c017,,No,own,measured,stated,OKX US's own page says it does not serve U.S. Virgin Islands.,c017
+okx-us,OKX US,GU,Guam,not_available,stated,,c017,,No,own,measured,stated,OKX US's own page says it does not serve Guam.,c017
+okx-us,OKX US,AS,American Samoa,not_available,stated,,c017,,No,own,measured,stated,OKX US's own page says it does not serve American Samoa.,c017
+okx-us,OKX US,MP,Northern Mariana Islands,not_available,stated,,c017,,No,own,measured,stated,OKX US's own page says it does not serve Northern Mariana Islands.,c017
+paypal,PayPal (crypto),AL,Alabama,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),AK,Alaska,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),AZ,Arizona,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),AR,Arkansas,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),CA,California,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),CO,Colorado,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),CT,Connecticut,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),DE,Delaware,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),DC,District of Columbia,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),FL,Florida,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),GA,Georgia,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),HI,Hawaii,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),ID,Idaho,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),IL,Illinois,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),IN,Indiana,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),IA,Iowa,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),KS,Kansas,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),KY,Kentucky,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),LA,Louisiana,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),ME,Maine,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),MD,Maryland,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),MA,Massachusetts,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),MI,Michigan,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),MN,Minnesota,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),MS,Mississippi,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),MO,Missouri,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),MT,Montana,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),NE,Nebraska,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),NV,Nevada,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),NH,New Hampshire,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),NJ,New Jersey,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),NM,New Mexico,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),NY,New York,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),NC,North Carolina,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),ND,North Dakota,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),OH,Ohio,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),OK,Oklahoma,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),OR,Oregon,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),PA,Pennsylvania,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),RI,Rhode Island,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),SC,South Carolina,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),SD,South Dakota,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),TN,Tennessee,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),TX,Texas,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),UT,Utah,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),VT,Vermont,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),VA,Virginia,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),WA,Washington,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),WV,West Virginia,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),WI,Wisconsin,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),WY,Wyoming,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),PR,Puerto Rico,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),VI,U.S. Virgin Islands,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),GU,Guam,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),AS,American Samoa,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+paypal,PayPal (crypto),MP,Northern Mariana Islands,available,all_states_statement,,c036,,Yes,own,measured,all_states_statement,PayPal says it serves every US state.,c036
+river,River,AL,Alabama,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,AK,Alaska,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,AZ,Arizona,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,AR,Arkansas,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,CA,California,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,CO,Colorado,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,CT,Connecticut,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,DE,Delaware,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,DC,District of Columbia,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,FL,Florida,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,GA,Georgia,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,HI,Hawaii,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,ID,Idaho,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,IL,Illinois,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,IN,Indiana,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,IA,Iowa,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,KS,Kansas,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,KY,Kentucky,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,LA,Louisiana,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,ME,Maine,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,MD,Maryland,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,MA,Massachusetts,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,MI,Michigan,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,MN,Minnesota,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,MS,Mississippi,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,MO,Missouri,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,MT,Montana,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,NE,Nebraska,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,NV,Nevada,not_available,stated,,c019,,No,own,measured,stated,River's own page says it does not serve Nevada.,c019
+river,River,NH,New Hampshire,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,NJ,New Jersey,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,NM,New Mexico,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,NY,New York,not_available,stated,,c019,,No,own,measured,stated,River's own page says it does not serve New York.,c019
+river,River,NC,North Carolina,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,ND,North Dakota,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,OH,Ohio,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,OK,Oklahoma,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,OR,Oregon,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,PA,Pennsylvania,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,RI,Rhode Island,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,SC,South Carolina,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,SD,South Dakota,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,TN,Tennessee,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,TX,Texas,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,UT,Utah,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,VT,Vermont,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,VA,Virginia,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,WA,Washington,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,WV,West Virginia,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,WI,Wisconsin,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,WY,Wyoming,available,exclusion_list,,c019,,Yes,own,measured,exclusion_list,Not on River's own list of excluded states.,c019
+river,River,PR,Puerto Rico,available,inclusion_list,,c020,,Yes,own,measured,inclusion_list,On River's own list of states it serves.,c020
+river,River,VI,U.S. Virgin Islands,not_stated,,,,,Unclear,none,none,not_named,River's state list doesn't name U.S. Virgin Islands. Not stated is not no.,
+river,River,GU,Guam,not_stated,,,,,Unclear,none,none,not_named,River's state list doesn't name Guam. Not stated is not no.,
+river,River,AS,American Samoa,not_stated,,,,,Unclear,none,none,not_named,River's state list doesn't name American Samoa. Not stated is not no.,
+river,River,MP,Northern Mariana Islands,not_stated,,,,,Unclear,none,none,not_named,River's state list doesn't name Northern Mariana Islands. Not stated is not no.,
+robinhood,Robinhood Crypto,AL,Alabama,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,AK,Alaska,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,AZ,Arizona,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,AR,Arkansas,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,CA,California,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,CO,Colorado,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,CT,Connecticut,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,DE,Delaware,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,DC,District of Columbia,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,FL,Florida,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,GA,Georgia,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,HI,Hawaii,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,ID,Idaho,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,IL,Illinois,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,IN,Indiana,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,IA,Iowa,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,KS,Kansas,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,KY,Kentucky,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,LA,Louisiana,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,ME,Maine,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,MD,Maryland,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,MA,Massachusetts,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,MI,Michigan,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,MN,Minnesota,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,MS,Mississippi,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,MO,Missouri,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,MT,Montana,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,NE,Nebraska,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,NV,Nevada,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,NH,New Hampshire,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,NJ,New Jersey,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,NM,New Mexico,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,NY,New York,available,all_states_statement,,c013,c015,Partly,own,measured,all_states_statement,Robinhood Crypto says it serves every US state. It names a product limit here.,c013;c015
+robinhood,Robinhood Crypto,NC,North Carolina,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,ND,North Dakota,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,OH,Ohio,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,OK,Oklahoma,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,OR,Oregon,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,PA,Pennsylvania,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,RI,Rhode Island,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,SC,South Carolina,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,SD,South Dakota,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,TN,Tennessee,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,TX,Texas,available,all_states_statement,,c013,c016,Partly,own,measured,all_states_statement,Robinhood Crypto says it serves every US state. It names a product limit here.,c013;c016
+robinhood,Robinhood Crypto,UT,Utah,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,VT,Vermont,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,VA,Virginia,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,WA,Washington,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,WV,West Virginia,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,WI,Wisconsin,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,WY,Wyoming,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
+robinhood,Robinhood Crypto,PR,Puerto Rico,available,inclusion_list,,c014,,Yes,own,measured,inclusion_list,On Robinhood Crypto's own list of states it serves.,c014
+robinhood,Robinhood Crypto,VI,U.S. Virgin Islands,available,inclusion_list,,c014,,Yes,own,measured,inclusion_list,On Robinhood Crypto's own list of states it serves.,c014
+robinhood,Robinhood Crypto,GU,Guam,not_stated,,,,,Unclear,none,none,not_named,Robinhood Crypto's state list doesn't name Guam. Not stated is not no.,
+robinhood,Robinhood Crypto,AS,American Samoa,not_stated,,,,,Unclear,none,none,not_named,Robinhood Crypto's state list doesn't name American Samoa. Not stated is not no.,
+robinhood,Robinhood Crypto,MP,Northern Mariana Islands,not_stated,,,,,Unclear,none,none,not_named,Robinhood Crypto's state list doesn't name Northern Mariana Islands. Not stated is not no.,
+strike,Strike,AL,Alabama,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,AK,Alaska,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,AZ,Arizona,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,AR,Arkansas,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,CA,California,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,CO,Colorado,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,CT,Connecticut,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,DE,Delaware,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,DC,District of Columbia,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,FL,Florida,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,GA,Georgia,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,HI,Hawaii,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,ID,Idaho,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,IL,Illinois,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,IN,Indiana,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,IA,Iowa,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,KS,Kansas,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,KY,Kentucky,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,LA,Louisiana,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,ME,Maine,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,MD,Maryland,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,MA,Massachusetts,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,MI,Michigan,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,MN,Minnesota,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,MS,Mississippi,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,MO,Missouri,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,MT,Montana,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,NE,Nebraska,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,NV,Nevada,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,NH,New Hampshire,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,NJ,New Jersey,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,NM,New Mexico,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,NY,New York,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,NC,North Carolina,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,ND,North Dakota,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,OH,Ohio,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,OK,Oklahoma,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,OR,Oregon,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,PA,Pennsylvania,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,RI,Rhode Island,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,SC,South Carolina,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,SD,South Dakota,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,TN,Tennessee,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,TX,Texas,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,UT,Utah,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,VT,Vermont,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,VA,Virginia,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,WA,Washington,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,WV,West Virginia,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,WI,Wisconsin,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,WY,Wyoming,available,all_states_statement,,c034,,Yes,own,measured,all_states_statement,Strike says it serves every US state.,c034
+strike,Strike,PR,Puerto Rico,available,inclusion_list,,c035,,Yes,own,measured,inclusion_list,On Strike's own list of states it serves.,c035
+strike,Strike,VI,U.S. Virgin Islands,not_stated,,,,,Unclear,none,none,not_named,Strike's state list doesn't name U.S. Virgin Islands. Not stated is not no.,
+strike,Strike,GU,Guam,not_stated,,,,,Unclear,none,none,not_named,Strike's state list doesn't name Guam. Not stated is not no.,
+strike,Strike,AS,American Samoa,not_stated,,,,,Unclear,none,none,not_named,Strike's state list doesn't name American Samoa. Not stated is not no.,
+strike,Strike,MP,Northern Mariana Islands,not_stated,,,,,Unclear,none,none,not_named,Strike's state list doesn't name Northern Mariana Islands. Not stated is not no.,
+uphold,Uphold,AL,Alabama,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,AK,Alaska,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,AZ,Arizona,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,AR,Arkansas,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,CA,California,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,CO,Colorado,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,CT,Connecticut,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,DE,Delaware,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,DC,District of Columbia,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,FL,Florida,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,GA,Georgia,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,HI,Hawaii,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,ID,Idaho,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,IL,Illinois,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,IN,Indiana,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,IA,Iowa,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,KS,Kansas,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,KY,Kentucky,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,LA,Louisiana,limited,stated,No new accounts,c148;c149,,Partly,own,measured,stated,Uphold's own page names a limit in Louisiana: No new accounts.,c148;c149
+uphold,Uphold,ME,Maine,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,MD,Maryland,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,MA,Massachusetts,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,MI,Michigan,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,MN,Minnesota,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,MS,Mississippi,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,MO,Missouri,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,MT,Montana,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,NE,Nebraska,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,NV,Nevada,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,NH,New Hampshire,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,NJ,New Jersey,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,NM,New Mexico,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,NY,New York,not_available,stated,,c148,,No,own,measured,stated,Uphold's own page says it does not serve New York.,c148
+uphold,Uphold,NC,North Carolina,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,ND,North Dakota,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,OH,Ohio,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,OK,Oklahoma,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,OR,Oregon,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,PA,Pennsylvania,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,RI,Rhode Island,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,SC,South Carolina,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,SD,South Dakota,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,TN,Tennessee,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,TX,Texas,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,UT,Utah,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,VT,Vermont,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,VA,Virginia,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,WA,Washington,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,WV,West Virginia,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,WI,Wisconsin,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,WY,Wyoming,available,exclusion_list,,c148,,Yes,own,measured,exclusion_list,Not on Uphold's own list of excluded states.,c148
+uphold,Uphold,PR,Puerto Rico,limited,stated,No new accounts,c149,,Partly,own,measured,stated,Uphold's own page names a limit in Puerto Rico: No new accounts.,c149
+uphold,Uphold,VI,U.S. Virgin Islands,not_available,stated,,c148,,No,own,measured,stated,Uphold's own page says it does not serve U.S. Virgin Islands.,c148
+uphold,Uphold,GU,Guam,limited,stated,No new accounts,c149,,Partly,own,measured,stated,Uphold's own page names a limit in Guam: No new accounts.,c149
+uphold,Uphold,AS,American Samoa,limited,stated,No new accounts,c149,,Partly,own,measured,stated,Uphold's own page names a limit in American Samoa: No new accounts.,c149
+uphold,Uphold,MP,Northern Mariana Islands,limited,stated,No new accounts,c149,,Partly,own,measured,stated,Uphold's own page names a limit in Northern Mariana Islands: No new accounts.,c149
+webull,Webull (crypto via Webull Pay),AL,Alabama,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),AK,Alaska,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),AZ,Arizona,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),AR,Arkansas,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),CA,California,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),CO,Colorado,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),CT,Connecticut,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),DE,Delaware,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),DC,District of Columbia,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),FL,Florida,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),GA,Georgia,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),HI,Hawaii,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),ID,Idaho,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),IL,Illinois,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),IN,Indiana,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),IA,Iowa,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),KS,Kansas,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),KY,Kentucky,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),LA,Louisiana,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),ME,Maine,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),MD,Maryland,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),MA,Massachusetts,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),MI,Michigan,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),MN,Minnesota,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),MS,Mississippi,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),MO,Missouri,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),MT,Montana,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),NE,Nebraska,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),NV,Nevada,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),NH,New Hampshire,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),NJ,New Jersey,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),NM,New Mexico,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),NY,New York,not_stated,,,,,Yes,other,measured,served,Webull's own page names New York as served.,c037
+webull,Webull (crypto via Webull Pay),NC,North Carolina,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),ND,North Dakota,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),OH,Ohio,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),OK,Oklahoma,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),OR,Oregon,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),PA,Pennsylvania,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),RI,Rhode Island,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),SC,South Carolina,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),SD,South Dakota,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),TN,Tennessee,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),TX,Texas,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),UT,Utah,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),VT,Vermont,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),VA,Virginia,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),WA,Washington,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),WV,West Virginia,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),WI,Wisconsin,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),WY,Wyoming,not_stated,,,,,Yes,judged,judged,us_scope,Webull says it serves US customers and names no state it leaves out.,c038
+webull,Webull (crypto via Webull Pay),PR,Puerto Rico,not_stated,,,,,Unclear,none,none,not_stated,Webull's pages we read don't say which states it serves.,
+webull,Webull (crypto via Webull Pay),VI,U.S. Virgin Islands,not_stated,,,,,Unclear,none,none,not_stated,Webull's pages we read don't say which states it serves.,
+webull,Webull (crypto via Webull Pay),GU,Guam,not_stated,,,,,Yes,other,measured,served,Webull's own page names Guam as served.,c037
+webull,Webull (crypto via Webull Pay),AS,American Samoa,not_stated,,,,,Unclear,none,none,not_stated,Webull's pages we read don't say which states it serves.,
+webull,Webull (crypto via Webull Pay),MP,Northern Mariana Islands,not_stated,,,,,Yes,other,measured,served,Webull's own page names Northern Mariana Islands as served.,c037
+fidelity-crypto,Fidelity Crypto,AL,Alabama,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,AK,Alaska,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,AZ,Arizona,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,AR,Arkansas,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,CA,California,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,CO,Colorado,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,CT,Connecticut,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,DE,Delaware,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,DC,District of Columbia,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,FL,Florida,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,GA,Georgia,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,HI,Hawaii,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,ID,Idaho,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,IL,Illinois,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,IN,Indiana,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,IA,Iowa,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,KS,Kansas,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,KY,Kentucky,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,LA,Louisiana,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,ME,Maine,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,MD,Maryland,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,MA,Massachusetts,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,MI,Michigan,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,MN,Minnesota,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,MS,Mississippi,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,MO,Missouri,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,MT,Montana,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,NE,Nebraska,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,NV,Nevada,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,NH,New Hampshire,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,NJ,New Jersey,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,NM,New Mexico,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,NY,New York,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,NC,North Carolina,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,ND,North Dakota,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,OH,Ohio,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,OK,Oklahoma,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,OR,Oregon,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,PA,Pennsylvania,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,RI,Rhode Island,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,SC,South Carolina,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,SD,South Dakota,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,TN,Tennessee,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,TX,Texas,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,UT,Utah,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,VT,Vermont,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,VA,Virginia,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,WA,Washington,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,WV,West Virginia,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,WI,Wisconsin,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,WY,Wyoming,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,PR,Puerto Rico,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,VI,U.S. Virgin Islands,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,GU,Guam,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,AS,American Samoa,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+fidelity-crypto,Fidelity Crypto,MP,Northern Mariana Islands,not_stated,,,,,Unclear,none,none,not_stated,Fidelity Crypto's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),AL,Alabama,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),AK,Alaska,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),AZ,Arizona,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),AR,Arkansas,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),CA,California,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),CO,Colorado,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),CT,Connecticut,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),DE,Delaware,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),DC,District of Columbia,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),FL,Florida,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),GA,Georgia,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),HI,Hawaii,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),ID,Idaho,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),IL,Illinois,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),IN,Indiana,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),IA,Iowa,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),KS,Kansas,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),KY,Kentucky,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),LA,Louisiana,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),ME,Maine,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),MD,Maryland,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),MA,Massachusetts,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),MI,Michigan,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),MN,Minnesota,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),MS,Mississippi,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),MO,Missouri,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),MT,Montana,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),NE,Nebraska,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),NV,Nevada,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),NH,New Hampshire,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),NJ,New Jersey,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),NM,New Mexico,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),NY,New York,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),NC,North Carolina,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),ND,North Dakota,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),OH,Ohio,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),OK,Oklahoma,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),OR,Oregon,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),PA,Pennsylvania,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),RI,Rhode Island,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),SC,South Carolina,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),SD,South Dakota,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),TN,Tennessee,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),TX,Texas,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),UT,Utah,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),VT,Vermont,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),VA,Virginia,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),WA,Washington,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),WV,West Virginia,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),WI,Wisconsin,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),WY,Wyoming,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),PR,Puerto Rico,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),VI,U.S. Virgin Islands,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),GU,Guam,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),AS,American Samoa,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+coinjar-us,CoinJar (US),MP,Northern Mariana Islands,not_stated,,,,,Unclear,none,none,not_stated,CoinJar's pages we read don't say which states it serves.,
+transak-us,Transak (US),AL,Alabama,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),AK,Alaska,not_available,not_on_inclusion_list,,c030,,No,own,measured,not_on_inclusion_list,Alaska is not on Transak's own list of states.,c030
+transak-us,Transak (US),AZ,Arizona,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),AR,Arkansas,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),CA,California,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),CO,Colorado,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),CT,Connecticut,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),DE,Delaware,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),DC,District of Columbia,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),FL,Florida,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),GA,Georgia,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),HI,Hawaii,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),ID,Idaho,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),IL,Illinois,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),IN,Indiana,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),IA,Iowa,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),KS,Kansas,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),KY,Kentucky,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),LA,Louisiana,not_available,not_on_inclusion_list,,c030,,No,own,measured,not_on_inclusion_list,Louisiana is not on Transak's own list of states.,c030
+transak-us,Transak (US),ME,Maine,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),MD,Maryland,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),MA,Massachusetts,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),MI,Michigan,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),MN,Minnesota,not_available,not_on_inclusion_list,,c030,,No,own,measured,not_on_inclusion_list,Minnesota is not on Transak's own list of states.,c030
+transak-us,Transak (US),MS,Mississippi,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),MO,Missouri,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),MT,Montana,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),NE,Nebraska,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),NV,Nevada,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),NH,New Hampshire,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),NJ,New Jersey,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),NM,New Mexico,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),NY,New York,not_available,not_on_inclusion_list,,c030,,No,own,measured,not_on_inclusion_list,New York is not on Transak's own list of states.,c030
+transak-us,Transak (US),NC,North Carolina,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),ND,North Dakota,not_available,not_on_inclusion_list,,c030,,No,own,measured,not_on_inclusion_list,North Dakota is not on Transak's own list of states.,c030
+transak-us,Transak (US),OH,Ohio,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),OK,Oklahoma,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),OR,Oregon,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),PA,Pennsylvania,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),RI,Rhode Island,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),SC,South Carolina,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),SD,South Dakota,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),TN,Tennessee,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),TX,Texas,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),UT,Utah,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),VT,Vermont,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),VA,Virginia,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),WA,Washington,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),WV,West Virginia,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),WI,Wisconsin,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),WY,Wyoming,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),PR,Puerto Rico,available,inclusion_list,,c030,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c030
+transak-us,Transak (US),VI,U.S. Virgin Islands,not_stated,,,,,Unclear,none,none,not_named,Transak's state list doesn't name U.S. Virgin Islands. Not stated is not no.,
+transak-us,Transak (US),GU,Guam,available,inclusion_list,,c031,,Yes,own,measured,inclusion_list,On Transak's own list of states it serves.,c031
+transak-us,Transak (US),AS,American Samoa,not_stated,,,,,Unclear,none,none,not_named,Transak's state list doesn't name American Samoa. Not stated is not no.,
+transak-us,Transak (US),MP,Northern Mariana Islands,not_stated,,,,,Unclear,none,none,not_named,Transak's state list doesn't name Northern Mariana Islands. Not stated is not no.,
+coinmama,Coinmama,AL,Alabama,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,AK,Alaska,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,AZ,Arizona,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,AR,Arkansas,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,CA,California,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,CO,Colorado,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,CT,Connecticut,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,DE,Delaware,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,DC,District of Columbia,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,FL,Florida,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,GA,Georgia,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,HI,Hawaii,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,ID,Idaho,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,IL,Illinois,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,IN,Indiana,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,IA,Iowa,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,KS,Kansas,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,KY,Kentucky,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,LA,Louisiana,not_available,stated,,c032,,No,own,measured,stated,Coinmama's own page says it does not serve Louisiana.,c032
+coinmama,Coinmama,ME,Maine,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,MD,Maryland,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,MA,Massachusetts,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,MI,Michigan,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,MN,Minnesota,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,MS,Mississippi,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,MO,Missouri,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,MT,Montana,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,NE,Nebraska,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,NV,Nevada,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,NH,New Hampshire,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,NJ,New Jersey,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,NM,New Mexico,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,NY,New York,not_available,stated,,c032,,No,own,measured,stated,Coinmama's own page says it does not serve New York.,c032
+coinmama,Coinmama,NC,North Carolina,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,ND,North Dakota,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,OH,Ohio,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,OK,Oklahoma,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,OR,Oregon,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,PA,Pennsylvania,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,RI,Rhode Island,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,SC,South Carolina,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,SD,South Dakota,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,TN,Tennessee,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,TX,Texas,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,UT,Utah,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,VT,Vermont,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,VA,Virginia,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,WA,Washington,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,WV,West Virginia,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,WI,Wisconsin,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,WY,Wyoming,available,exclusion_list,,c032,,Yes,own,measured,exclusion_list,Not on Coinmama's own list of excluded states.,c032
+coinmama,Coinmama,PR,Puerto Rico,not_stated,,,,,Unclear,none,none,not_named,Coinmama's state list doesn't name Puerto Rico. Not stated is not no.,
+coinmama,Coinmama,VI,U.S. Virgin Islands,not_stated,,,,,Unclear,none,none,not_named,Coinmama's state list doesn't name U.S. Virgin Islands. Not stated is not no.,
+coinmama,Coinmama,GU,Guam,not_stated,,,,,Unclear,none,none,not_named,Coinmama's state list doesn't name Guam. Not stated is not no.,
+coinmama,Coinmama,AS,American Samoa,not_stated,,,,,Unclear,none,none,not_named,Coinmama's state list doesn't name American Samoa. Not stated is not no.,
+coinmama,Coinmama,MP,Northern Mariana Islands,not_stated,,,,,Unclear,none,none,not_named,Coinmama's state list doesn't name Northern Mariana Islands. Not stated is not no.,
+coinme,Coinme,AL,Alabama,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,AK,Alaska,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,AZ,Arizona,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,AR,Arkansas,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,CA,California,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,CO,Colorado,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,CT,Connecticut,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,DE,Delaware,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,DC,District of Columbia,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,FL,Florida,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,GA,Georgia,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,HI,Hawaii,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,ID,Idaho,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,IL,Illinois,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,IN,Indiana,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,IA,Iowa,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,KS,Kansas,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,KY,Kentucky,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,LA,Louisiana,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,ME,Maine,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,MD,Maryland,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,MA,Massachusetts,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,MI,Michigan,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,MN,Minnesota,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,MS,Mississippi,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,MO,Missouri,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,MT,Montana,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,NE,Nebraska,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,NV,Nevada,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,NH,New Hampshire,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,NJ,New Jersey,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,NM,New Mexico,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,NY,New York,not_available,stated,,c033,,No,own,measured,stated,Coinme's own page says it does not serve New York.,c033
+coinme,Coinme,NC,North Carolina,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,ND,North Dakota,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,OH,Ohio,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,OK,Oklahoma,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,OR,Oregon,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,PA,Pennsylvania,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,RI,Rhode Island,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,SC,South Carolina,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,SD,South Dakota,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,TN,Tennessee,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,TX,Texas,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,UT,Utah,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,VT,Vermont,not_available,stated,,c033,,No,own,measured,stated,Coinme's own page says it does not serve Vermont.,c033
+coinme,Coinme,VA,Virginia,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,WA,Washington,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,WV,West Virginia,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,WI,Wisconsin,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,WY,Wyoming,available,exclusion_list,,c033,,Yes,own,measured,exclusion_list,Not on Coinme's own list of excluded states.,c033
+coinme,Coinme,PR,Puerto Rico,not_stated,,,,,Unclear,none,none,not_named,Coinme's state list doesn't name Puerto Rico. Not stated is not no.,
+coinme,Coinme,VI,U.S. Virgin Islands,not_stated,,,,,Unclear,none,none,not_named,Coinme's state list doesn't name U.S. Virgin Islands. Not stated is not no.,
+coinme,Coinme,GU,Guam,not_stated,,,,,Unclear,none,none,not_named,Coinme's state list doesn't name Guam. Not stated is not no.,
+coinme,Coinme,AS,American Samoa,not_stated,,,,,Unclear,none,none,not_named,Coinme's state list doesn't name American Samoa. Not stated is not no.,
+coinme,Coinme,MP,Northern Mariana Islands,not_stated,,,,,Unclear,none,none,not_named,Coinme's state list doesn't name Northern Mariana Islands. Not stated is not no.,
+revolut,Revolut (US),AL,Alabama,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Alabama.,c151
+revolut,Revolut (US),AK,Alaska,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Alaska.,c151
+revolut,Revolut (US),AZ,Arizona,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Arizona.,c151
+revolut,Revolut (US),AR,Arkansas,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Arkansas.,c151
+revolut,Revolut (US),CA,California,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve California.,c151
+revolut,Revolut (US),CO,Colorado,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Colorado.,c151
+revolut,Revolut (US),CT,Connecticut,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Connecticut.,c151
+revolut,Revolut (US),DE,Delaware,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Delaware.,c151
+revolut,Revolut (US),DC,District of Columbia,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve District of Columbia.,c151
+revolut,Revolut (US),FL,Florida,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Florida.,c151
+revolut,Revolut (US),GA,Georgia,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Georgia.,c151
+revolut,Revolut (US),HI,Hawaii,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Hawaii.,c151
+revolut,Revolut (US),ID,Idaho,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Idaho.,c151
+revolut,Revolut (US),IL,Illinois,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Illinois.,c151
+revolut,Revolut (US),IN,Indiana,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Indiana.,c151
+revolut,Revolut (US),IA,Iowa,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Iowa.,c151
+revolut,Revolut (US),KS,Kansas,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Kansas.,c151
+revolut,Revolut (US),KY,Kentucky,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Kentucky.,c151
+revolut,Revolut (US),LA,Louisiana,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Louisiana.,c151
+revolut,Revolut (US),ME,Maine,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Maine.,c151
+revolut,Revolut (US),MD,Maryland,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Maryland.,c151
+revolut,Revolut (US),MA,Massachusetts,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Massachusetts.,c151
+revolut,Revolut (US),MI,Michigan,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Michigan.,c151
+revolut,Revolut (US),MN,Minnesota,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Minnesota.,c151
+revolut,Revolut (US),MS,Mississippi,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Mississippi.,c151
+revolut,Revolut (US),MO,Missouri,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Missouri.,c151
+revolut,Revolut (US),MT,Montana,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Montana.,c151
+revolut,Revolut (US),NE,Nebraska,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Nebraska.,c151
+revolut,Revolut (US),NV,Nevada,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Nevada.,c151
+revolut,Revolut (US),NH,New Hampshire,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve New Hampshire.,c151
+revolut,Revolut (US),NJ,New Jersey,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve New Jersey.,c151
+revolut,Revolut (US),NM,New Mexico,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve New Mexico.,c151
+revolut,Revolut (US),NY,New York,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve New York.,c151
+revolut,Revolut (US),NC,North Carolina,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve North Carolina.,c151
+revolut,Revolut (US),ND,North Dakota,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve North Dakota.,c151
+revolut,Revolut (US),OH,Ohio,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Ohio.,c151
+revolut,Revolut (US),OK,Oklahoma,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Oklahoma.,c151
+revolut,Revolut (US),OR,Oregon,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Oregon.,c151
+revolut,Revolut (US),PA,Pennsylvania,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Pennsylvania.,c151
+revolut,Revolut (US),RI,Rhode Island,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Rhode Island.,c151
+revolut,Revolut (US),SC,South Carolina,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve South Carolina.,c151
+revolut,Revolut (US),SD,South Dakota,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve South Dakota.,c151
+revolut,Revolut (US),TN,Tennessee,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Tennessee.,c151
+revolut,Revolut (US),TX,Texas,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Texas.,c151
+revolut,Revolut (US),UT,Utah,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Utah.,c151
+revolut,Revolut (US),VT,Vermont,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Vermont.,c151
+revolut,Revolut (US),VA,Virginia,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Virginia.,c151
+revolut,Revolut (US),WA,Washington,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Washington.,c151
+revolut,Revolut (US),WV,West Virginia,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve West Virginia.,c151
+revolut,Revolut (US),WI,Wisconsin,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Wisconsin.,c151
+revolut,Revolut (US),WY,Wyoming,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Wyoming.,c151
+revolut,Revolut (US),PR,Puerto Rico,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Puerto Rico.,c151
+revolut,Revolut (US),VI,U.S. Virgin Islands,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve U.S. Virgin Islands.,c151
+revolut,Revolut (US),GU,Guam,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Guam.,c151
+revolut,Revolut (US),AS,American Samoa,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve American Samoa.,c151
+revolut,Revolut (US),MP,Northern Mariana Islands,not_available,stated,,c151,,No,own,measured,stated,Revolut's own page says it does not serve Northern Mariana Islands.,c151

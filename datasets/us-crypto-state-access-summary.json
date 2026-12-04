@@ -1,0 +1,948 @@
+{
+ "dataset": "us-crypto-state-access",
+ "title": "US crypto platform access by state",
+ "as_of": "2026-12-01",
+ "version": "0.1.0",
+ "entities": [
+  {
+   "entity_slug": "binance-us",
+   "entity_name": "Binance.US",
+   "homepage": "https://www.binance.us/",
+   "kind": "exchange",
+   "sources": [
+    {
+     "key": "binance-us-states",
+     "url": "https://support.binance.us/en/articles/9842798-list-of-supported-and-unsupported-states-and-regions",
+     "purpose": "supported and unsupported states",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "374e602a5923e08addac7a367d9fe9c6dc586ae72ddab76a113d3fc28dd05a98"
+    },
+    {
+     "key": "binance-us-licences",
+     "url": "https://support.binance.us/en/articles/10471695-licenses",
+     "purpose": "licences by state (lane D 13 Nov 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "578e62f9fea8a3f28708599b467c22c3c502657ca438aabce4f83d73f1e07de0"
+    }
+   ]
+  },
+  {
+   "entity_slug": "bitstamp",
+   "entity_name": "Bitstamp",
+   "homepage": "https://www.bitstamp.net/",
+   "kind": "exchange",
+   "sources": [
+    {
+     "key": "bitstamp-licences",
+     "url": "https://www.bitstamp.net/legal/licenses/",
+     "purpose": "licences",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "021aae78d1c15e9726890b5c69f0a4c6434cafb28396f9ac5055829c8ed6d113"
+    },
+    {
+     "key": "bitstamp-blog-states",
+     "url": "https://blog.bitstamp.net/post/we-launched-trading-in-minnesota-and-puerto-rico/",
+     "purpose": "blog post naming states it launched in (Feb 2022)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "2d3684982991521e9f29311bbb2d9aec4ff0ccfd5fa4d61162e81c9d7a2d95c1"
+    }
+   ]
+  },
+  {
+   "entity_slug": "cash-app",
+   "entity_name": "Cash App (bitcoin)",
+   "homepage": "https://cash.app/",
+   "kind": "app",
+   "sources": [
+    {
+     "key": "cash-app-btc",
+     "url": "https://cash.app/us/en/legal/bitcoin-disclosures",
+     "purpose": "bitcoin disclosures",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "696d79f489c8cb74345ade296e3959eec1ddd7b291fc1a86dc89980daaff70d2"
+    },
+    {
+     "key": "cash-app-tos",
+     "url": "https://cash.app/us/en/legal/tos",
+     "purpose": "terms (who can use bitcoin services)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "4ea70c39df2bb5c449359eecc906f35d8928d107a19c2fe800975b6077be0f30"
+    }
+   ]
+  },
+  {
+   "entity_slug": "coinbase",
+   "entity_name": "Coinbase",
+   "homepage": "https://www.coinbase.com/",
+   "kind": "exchange",
+   "sources": [
+    {
+     "key": "coinbase-licences",
+     "url": "https://www.coinbase.com/en-gb/legal/licenses",
+     "purpose": "licences by state",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "b043d97a856b0d82d804604373522d0b7b49b3a0b25c7a725fa44b199de4ae37"
+    },
+    {
+     "key": "coinbase-staking",
+     "url": "https://help.coinbase.com/en-gb/coinbase/coinbase-staking/staking/eligibility",
+     "purpose": "product carve-out (staking states)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "37dcfe42a9c14d30a3b369335e2627f53a187f2942cd5a60bd1c9079353cb42a"
+    },
+    {
+     "key": "coinbase-locations",
+     "url": "https://help.coinbase.com/en/pro/trading-and-funding/cryptocurrency-trading-pairs/locations-and-trading-pairs.html",
+     "purpose": "US locations page (refused our reader 23 Oct 2026 with HTTP 403; waiting for a hand-saved copy)",
+     "outcome": "missing",
+     "http_status": "0",
+     "note": "no hand-saved copy yet; run add-manual",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "crypto-com",
+   "entity_name": "Crypto.com (app)",
+   "homepage": "https://crypto.com/us",
+   "kind": "app",
+   "sources": [
+    {
+     "key": "crypto-com-states",
+     "url": "https://help.crypto.com/en/articles/2692288-in-which-u-s-states-the-crypto-com-app-is-available",
+     "purpose": "supported states statement",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "b15fdcbb4e383fe4debaa7bbb75fe42f90fc7a28f062c056bea82eff0ab86bd0"
+    }
+   ]
+  },
+  {
+   "entity_slug": "etoro-us",
+   "entity_name": "eToro US",
+   "homepage": "https://www.etoro.com/en-us/",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "etoro-us-states",
+     "url": "https://www.etoro.com/en-us/customer-service/state-disclosures/",
+     "purpose": "crypto state exclusion + licences",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "76d03404924c3c2c1df5765f47856a06c00e32b404b8138ade649873d9099887"
+    }
+   ]
+  },
+  {
+   "entity_slug": "gemini",
+   "entity_name": "Gemini",
+   "homepage": "https://www.gemini.com/",
+   "kind": "exchange",
+   "sources": [
+    {
+     "key": "gemini-states",
+     "url": "https://www.gemini.com/areas-of-availability",
+     "purpose": "supported states list (blocks our reader; hand-saved by Alex 23 Oct 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "saved by hand in a browser by Alex on 2026-10-23; our reader is blocked (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2026-10-23",
+     "sha256": "2099381360d871a7ee2f1e822e44dffccdadeadea8e03ac1f9ca420422b62614"
+    }
+   ]
+  },
+  {
+   "entity_slug": "kraken",
+   "entity_name": "Kraken",
+   "homepage": "https://www.kraken.com/",
+   "kind": "exchange",
+   "sources": [
+    {
+     "key": "kraken-states",
+     "url": "https://support.kraken.com/articles/where-is-kraken-licensed-or-regulated",
+     "purpose": "state exclusion list + product carve-outs",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "56ec2ba218c369faa7a6e1bb63c80b2fd154e543b60758b7624143d8286d9366"
+    },
+    {
+     "key": "kraken-us-quickstart",
+     "url": "https://support.kraken.com/articles/quick-start-for-clients-in-the-united-states",
+     "purpose": "state exclusion + staking states",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "b2bbf91cb95a202d1e1f58a4d22fb9713322aedf5b2c7f1df70f0131e87c4341"
+    }
+   ]
+  },
+  {
+   "entity_slug": "okx-us",
+   "entity_name": "OKX US",
+   "homepage": "https://www.okx.com/en-us",
+   "kind": "exchange",
+   "sources": [
+    {
+     "key": "okx-us-states",
+     "url": "https://www.okx.com/en-us/help/us-licenses",
+     "purpose": "state exclusion list + licences",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "cbb79c29c2ff87d2cec19578f07cecb618a9dd387b7926d323e7564c9e63338f"
+    }
+   ]
+  },
+  {
+   "entity_slug": "paypal",
+   "entity_name": "PayPal (crypto)",
+   "homepage": "https://www.paypal.com/us/",
+   "kind": "app",
+   "sources": [
+    {
+     "key": "paypal-crypto-terms",
+     "url": "https://www.paypal.com/us/legalhub/paypal/cryptocurrencies-tnc",
+     "purpose": "eligibility statement",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-10-22",
+     "checked_at": "2026-10-22",
+     "sha256": "eecba039b4285d8b430db4c916e4e592c9497dbb4d8fac193c1f2192c705eb72"
+    },
+    {
+     "key": "paypal-crypto-faq",
+     "url": "https://www.paypal.com/us/cshelp/article/paypal-cryptocurrency-faqs-help565",
+     "purpose": "crypto FAQ (who can use crypto)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-10-23",
+     "checked_at": "2026-10-23",
+     "sha256": "caa847210fa96698dd14ee1117cf6128822dcbd032e322779ac3b9c6e73e0472"
+    },
+    {
+     "key": "paypal-licences",
+     "url": "https://www.paypal.com/us/webapps/mpp/licenses",
+     "purpose": "money transmission and virtual currency licences by state (lane D 13 Nov 2026)",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "river",
+   "entity_name": "River",
+   "homepage": "https://river.com/",
+   "kind": "bitcoin-only",
+   "sources": [
+    {
+     "key": "river-states",
+     "url": "https://support.river.com/hc/en-us/articles/45684651229715-Which-states-are-supported-by-River",
+     "purpose": "state exclusion list",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "ab7aa170beda458505fd7944f0e5c520e61c282eca4bb32ebaabdb07d144bb82"
+    },
+    {
+     "key": "river-licences",
+     "url": "https://river.com/legal/licenses",
+     "purpose": "licences by state (lane D 13 Nov 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "3e6889d7155650561f269330bb3c0a6626332c6923819c678241ec43347e2ee5"
+    }
+   ]
+  },
+  {
+   "entity_slug": "robinhood",
+   "entity_name": "Robinhood Crypto",
+   "homepage": "https://robinhood.com/us/en/",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "robinhood-states",
+     "url": "https://robinhood.com/us/en/support/articles/crypto/",
+     "purpose": "supported states statement",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "16817ec367ecc7707bb05c5af0b0ea8e3298b93e801865a4a83113627e7d9bf6"
+    },
+    {
+     "key": "robinhood-coins",
+     "url": "https://robinhood.com/us/en/support/articles/coin-availability/",
+     "purpose": "per-coin state limits",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "d70a28bf592551303c798a5fceb0df7ca9b781448d41c7f41a44462bb2b64382"
+    }
+   ]
+  },
+  {
+   "entity_slug": "strike",
+   "entity_name": "Strike",
+   "homepage": "https://strike.me/",
+   "kind": "bitcoin-only",
+   "sources": [
+    {
+     "key": "strike-licences",
+     "url": "https://strike.me/gb/en/legal/us-state-license-disclosures/",
+     "purpose": "licences by state",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "2f6ccea368fef98ac074b6ddffacd0b07628e8f0e5e9c978c70e2e86d17e0af8"
+    },
+    {
+     "key": "strike-where",
+     "url": "https://strike.me/gb/en/support/where-is-strike-available/",
+     "purpose": "where Strike is available (countries and US states)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "0d89f6da4bcc0d45b50ee1ee4238a15d33e8c2bfa12e53e9c873cf209cc28bf9"
+    }
+   ]
+  },
+  {
+   "entity_slug": "uphold",
+   "entity_name": "Uphold",
+   "homepage": "https://uphold.com/en-us",
+   "kind": "exchange",
+   "sources": [
+    {
+     "key": "uphold-licences",
+     "url": "https://uphold.com/en-gb/legal/regulators-for-residents-of-united-states",
+     "purpose": "licences by state",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "5792525eda51df8eeb8715bb4c19efa850cb280cd41eab0780fcc1b9de36ac6b"
+    },
+    {
+     "key": "uphold-supported",
+     "url": "https://support.uphold.com/hc/en-us/articles/360026786712-Is-my-location-supported",
+     "purpose": "supported locations page (blocks our reader; hand-saved by Alex 23 Oct 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "saved by hand in a browser by Alex on 2026-10-23; our reader is blocked (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2026-10-23",
+     "sha256": "813877a99abddb843bb22ae8cf1ab05f1903d3bfea8d5dea08e348be1769e2eb"
+    },
+    {
+     "key": "uphold-ny",
+     "url": "https://support.uphold.com/hc/en-us/articles/54363896529307-New-York-Restriction-Uphold-Wallet-Card",
+     "purpose": "New York restriction page (refused our reader 23 Oct 2026 with HTTP 403; waiting for a hand-saved copy)",
+     "outcome": "missing",
+     "http_status": "0",
+     "note": "no hand-saved copy yet; run add-manual",
+     "checked_at": "2026-12-01",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "webull",
+   "entity_name": "Webull (crypto via Webull Pay)",
+   "homepage": "https://www.webullpay.com/",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "webull-crypto-provider",
+     "url": "https://www.webullpay.com/help/faq/1319",
+     "purpose": "crypto provider by state",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "9e3991d48ecbfe1b73b4cae9e63d6ebd776f4c127f4c108e5cc8261ce56511db"
+    },
+    {
+     "key": "webull-crypto-start",
+     "url": "https://www.webull.com/help/faq/11094-Getting-Started-with-Crypto-Trading",
+     "purpose": "crypto FAQ (US customers; provider by state)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "2121727eea2a2cac7264afd5a3e8360612b85ce549f879609569caa4feb0ee1b"
+    }
+   ]
+  },
+  {
+   "entity_slug": "fidelity-crypto",
+   "entity_name": "Fidelity Crypto",
+   "homepage": "https://www.fidelity.com/crypto",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "fidelity-crypto-states",
+     "url": "https://www.fidelity.com/crypto/help/account-basics/availability-by-state",
+     "purpose": "availability by state (each state named) + territory exclusions",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "9fb0d1dfdd87d12d92d177e103c426a65e1235e198a9230966f0ef515a971ca0"
+    },
+    {
+     "key": "fidelity-crypto-about",
+     "url": "https://www.fidelity.com/crypto/help/account-basics/overview",
+     "purpose": "who provides Fidelity Crypto (lane D 13 Nov 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "108d2a89852a32a73a695b02e81edf9d41192ecc73a668fdf0e693f1a7b00e82"
+    }
+   ]
+  },
+  {
+   "entity_slug": "coinjar-us",
+   "entity_name": "CoinJar (US)",
+   "homepage": "https://www.coinjar.com/",
+   "kind": "exchange",
+   "sources": [
+    {
+     "key": "coinjar-us-states",
+     "url": "https://www.coinjar.com/uk-interstitial",
+     "purpose": "supported states list + coming-soon list",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "d43bbf7dadb6354ffcb4d1d46abb8eb116bfd8229d4d5a7291407c1b924c41d4"
+    }
+   ]
+  },
+  {
+   "entity_slug": "transak-us",
+   "entity_name": "Transak (US)",
+   "homepage": "https://transak.com/",
+   "kind": "onramp",
+   "sources": [
+    {
+     "key": "transak-us-coverage",
+     "url": "https://transak.com/global-coverage",
+     "purpose": "supported countries page (US states listed)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: bot wall / HTTP block; stopped, not retried); kept read of 2026-10-22",
+     "checked_at": "2026-10-22",
+     "sha256": "e628a8eaf68dd8f957504c569eb8004aeedfbfd0008cb6a3f694526115ae2dd5"
+    }
+   ]
+  },
+  {
+   "entity_slug": "coinmama",
+   "entity_name": "Coinmama",
+   "homepage": "https://www.coinmama.com/",
+   "kind": "broker",
+   "sources": [
+    {
+     "key": "coinmama-restricted",
+     "url": "https://www.coinmama.com/support/restricted-countries-and-states",
+     "purpose": "restricted countries and US states",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "97294254818441284205adeecc13ec69e429548f7d9358bc672e1152b2583acf"
+    }
+   ]
+  },
+  {
+   "entity_slug": "coinme",
+   "entity_name": "Coinme",
+   "homepage": "https://coinme.com/",
+   "kind": "app",
+   "sources": [
+    {
+     "key": "coinme-home",
+     "url": "https://coinme.com/",
+     "purpose": "homepage FAQ: which states",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "8c72b839b767e2daebdd623e19b342cff3796e881d4f912c87cf29c6613aa2a2"
+    },
+    {
+     "key": "wadfi-coinme",
+     "url": "https://dfi.wa.gov/news/press/washington-state-dfi-takes-action-against-coinme-halt-all-money-transfers-washington-due",
+     "purpose": "Washington DFI press release on Coinme (regulator; lane D 13 Nov 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "02dbd20bf2a01372becdc464013fc04d9b28078b353963ba6e093a4a518bfd0d"
+    },
+    {
+     "key": "idfpr-coinme",
+     "url": "https://idfpr.illinois.gov/news/2026/idfpr-joins-settlement-with-crypto-kiosk-op.html",
+     "purpose": "Illinois IDFPR news on a multistate settlement with a crypto kiosk operator (regulator; lane D 13 Nov 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-01",
+     "sha256": "f3aaeaf63c56c1a84c2ffd5ebb768f7b2bec1d02547f36b4cd0cd8ce4523d7da"
+    }
+   ]
+  },
+  {
+   "entity_slug": "revolut",
+   "entity_name": "Revolut (US)",
+   "homepage": "https://www.revolut.com/en-US/",
+   "kind": "app",
+   "sources": [
+    {
+     "key": "revolut-us-crypto",
+     "url": "https://www.revolut.com/en-US/legal/cryptocurrency-terms/",
+     "purpose": "US cryptocurrency terms (blocks our reader; hand-saved by Alex 23 Oct 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "saved by hand in a browser by Alex on 2026-10-23; our reader is blocked (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2026-10-23",
+     "sha256": "da7bf3521df6fdc3d106cdfba618e6dd14d200e0e44489c581c0705b3ced980c"
+    }
+   ]
+  }
+ ],
+ "fetcher": {
+  "user_agent": "TradingLookupBot/0.1 (honest UA, robots.txt respected, no bot-wall bypass)",
+  "network_note": "Fetched from a cloud network outside the UK (US-facing pages)"
+ },
+ "counts": {
+  "claims": 331,
+  "measured": 322,
+  "unverified": 9,
+  "pages_ok": 37,
+  "pages_total": 41
+ },
+ "platforms": [
+  {
+   "slug": "binance-us",
+   "name": "Binance.US",
+   "basis": "exclusion_list",
+   "counts_50_dc": {
+    "available": 38,
+    "not_available": 12,
+    "limited": 1,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "bitstamp",
+   "name": "Bitstamp",
+   "basis": "no_statement",
+   "counts_50_dc": {
+    "available": 0,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 51
+   }
+  },
+  {
+   "slug": "cash-app",
+   "name": "Cash App (bitcoin)",
+   "basis": "no_statement",
+   "counts_50_dc": {
+    "available": 0,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 51
+   }
+  },
+  {
+   "slug": "coinbase",
+   "name": "Coinbase",
+   "basis": "no_statement",
+   "counts_50_dc": {
+    "available": 0,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 51
+   }
+  },
+  {
+   "slug": "crypto-com",
+   "name": "Crypto.com (app)",
+   "basis": "inclusion_list",
+   "counts_50_dc": {
+    "available": 50,
+    "not_available": 1,
+    "limited": 0,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "etoro-us",
+   "name": "eToro US",
+   "basis": "crypto_exclusion_list",
+   "counts_50_dc": {
+    "available": 49,
+    "not_available": 2,
+    "limited": 0,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "gemini",
+   "name": "Gemini",
+   "basis": "inclusion_list",
+   "counts_50_dc": {
+    "available": 51,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "kraken",
+   "name": "Kraken",
+   "basis": "exclusion_list",
+   "counts_50_dc": {
+    "available": 49,
+    "not_available": 2,
+    "limited": 0,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "okx-us",
+   "name": "OKX US",
+   "basis": "exclusion_list",
+   "counts_50_dc": {
+    "available": 50,
+    "not_available": 1,
+    "limited": 0,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "paypal",
+   "name": "PayPal (crypto)",
+   "basis": "all_states_statement",
+   "counts_50_dc": {
+    "available": 51,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "river",
+   "name": "River",
+   "basis": "exclusion_list",
+   "counts_50_dc": {
+    "available": 49,
+    "not_available": 2,
+    "limited": 0,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "robinhood",
+   "name": "Robinhood Crypto",
+   "basis": "all_states_statement",
+   "counts_50_dc": {
+    "available": 51,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "strike",
+   "name": "Strike",
+   "basis": "all_states_statement",
+   "counts_50_dc": {
+    "available": 51,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "uphold",
+   "name": "Uphold",
+   "basis": "exclusion_list",
+   "counts_50_dc": {
+    "available": 49,
+    "not_available": 1,
+    "limited": 1,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "webull",
+   "name": "Webull (crypto via Webull Pay)",
+   "basis": "no_statement",
+   "counts_50_dc": {
+    "available": 0,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 51
+   }
+  },
+  {
+   "slug": "fidelity-crypto",
+   "name": "Fidelity Crypto",
+   "basis": "no_statement",
+   "counts_50_dc": {
+    "available": 0,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 51
+   }
+  },
+  {
+   "slug": "coinjar-us",
+   "name": "CoinJar (US)",
+   "basis": "no_statement",
+   "counts_50_dc": {
+    "available": 0,
+    "not_available": 0,
+    "limited": 0,
+    "not_stated": 51
+   }
+  },
+  {
+   "slug": "transak-us",
+   "name": "Transak (US)",
+   "basis": "inclusion_list",
+   "counts_50_dc": {
+    "available": 46,
+    "not_available": 5,
+    "limited": 0,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "coinmama",
+   "name": "Coinmama",
+   "basis": "exclusion_list",
+   "counts_50_dc": {
+    "available": 49,
+    "not_available": 2,
+    "limited": 0,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "coinme",
+   "name": "Coinme",
+   "basis": "exclusion_list",
+   "counts_50_dc": {
+    "available": 49,
+    "not_available": 2,
+    "limited": 0,
+    "not_stated": 0
+   }
+  },
+  {
+   "slug": "revolut",
+   "name": "Revolut (US)",
+   "basis": "no_us_service",
+   "counts_50_dc": {
+    "available": 0,
+    "not_available": 51,
+    "limited": 0,
+    "not_stated": 0
+   }
+  }
+ ],
+ "states": {
+  "AL": "Alabama",
+  "AK": "Alaska",
+  "AZ": "Arizona",
+  "AR": "Arkansas",
+  "CA": "California",
+  "CO": "Colorado",
+  "CT": "Connecticut",
+  "DE": "Delaware",
+  "DC": "District of Columbia",
+  "FL": "Florida",
+  "GA": "Georgia",
+  "HI": "Hawaii",
+  "ID": "Idaho",
+  "IL": "Illinois",
+  "IN": "Indiana",
+  "IA": "Iowa",
+  "KS": "Kansas",
+  "KY": "Kentucky",
+  "LA": "Louisiana",
+  "ME": "Maine",
+  "MD": "Maryland",
+  "MA": "Massachusetts",
+  "MI": "Michigan",
+  "MN": "Minnesota",
+  "MS": "Mississippi",
+  "MO": "Missouri",
+  "MT": "Montana",
+  "NE": "Nebraska",
+  "NV": "Nevada",
+  "NH": "New Hampshire",
+  "NJ": "New Jersey",
+  "NM": "New Mexico",
+  "NY": "New York",
+  "NC": "North Carolina",
+  "ND": "North Dakota",
+  "OH": "Ohio",
+  "OK": "Oklahoma",
+  "OR": "Oregon",
+  "PA": "Pennsylvania",
+  "RI": "Rhode Island",
+  "SC": "South Carolina",
+  "SD": "South Dakota",
+  "TN": "Tennessee",
+  "TX": "Texas",
+  "UT": "Utah",
+  "VT": "Vermont",
+  "VA": "Virginia",
+  "WA": "Washington",
+  "WV": "West Virginia",
+  "WI": "Wisconsin",
+  "WY": "Wyoming",
+  "PR": "Puerto Rico",
+  "VI": "U.S. Virgin Islands",
+  "GU": "Guam",
+  "AS": "American Samoa",
+  "MP": "Northern Mariana Islands"
+ },
+ "states_50_dc": [
+  "AL",
+  "AK",
+  "AZ",
+  "AR",
+  "CA",
+  "CO",
+  "CT",
+  "DE",
+  "DC",
+  "FL",
+  "GA",
+  "HI",
+  "ID",
+  "IL",
+  "IN",
+  "IA",
+  "KS",
+  "KY",
+  "LA",
+  "ME",
+  "MD",
+  "MA",
+  "MI",
+  "MN",
+  "MS",
+  "MO",
+  "MT",
+  "NE",
+  "NV",
+  "NH",
+  "NJ",
+  "NM",
+  "NY",
+  "NC",
+  "ND",
+  "OH",
+  "OK",
+  "OR",
+  "PA",
+  "RI",
+  "SC",
+  "SD",
+  "TN",
+  "TX",
+  "UT",
+  "VT",
+  "VA",
+  "WA",
+  "WV",
+  "WI",
+  "WY"
+ ],
+ "ladder": {
+  "cells": 1176,
+  "cells_50_dc": 1071,
+  "by_rung": {
+   "own": 804,
+   "other": 68,
+   "regulator": 0,
+   "judged": 89,
+   "none": 215
+  },
+  "by_verdict": {
+   "Yes": 836,
+   "Partly": 28,
+   "No": 97,
+   "Unclear": 215,
+   "Not read yet": 0
+  },
+  "by_evidence": {
+   "measured": 808,
+   "judged": 153,
+   "none": 215
+  },
+  "by_rung_50_dc": {
+   "own": 765,
+   "other": 63,
+   "regulator": 0,
+   "judged": 89,
+   "none": 154
+  },
+  "by_verdict_50_dc": {
+   "Yes": 817,
+   "Partly": 19,
+   "No": 81,
+   "Unclear": 154,
+   "Not read yet": 0
+  }
+ }
+}

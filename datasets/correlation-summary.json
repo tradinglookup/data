@@ -1,0 +1,163 @@
+{
+ "method_version": "0.1",
+ "built": "2026-12-01T16:38Z",
+ "assets": [
+  {
+   "key": "btc",
+   "name": "Bitcoin",
+   "series": "CBBTCUSD",
+   "change": "log return"
+  },
+  {
+   "key": "eth",
+   "name": "Ether",
+   "series": "CBETHUSD",
+   "change": "log return"
+  },
+  {
+   "key": "usd",
+   "name": "US dollar (broad index)",
+   "series": "DTWEXBGS",
+   "change": "log return"
+  },
+  {
+   "key": "ust10",
+   "name": "10-year Treasury yield",
+   "series": "DGS10",
+   "change": "daily change in percentage points"
+  },
+  {
+   "key": "real10",
+   "name": "10-year real yield (TIPS)",
+   "series": "DFII10",
+   "change": "daily change in percentage points"
+  },
+  {
+   "key": "wti",
+   "name": "WTI crude oil",
+   "series": "DCOILWTICO",
+   "change": "log return"
+  }
+ ],
+ "end_date": "2026-11-24",
+ "windows": [
+  {
+   "window": 90,
+   "start": "2026-07-16",
+   "end": "2026-11-24",
+   "n": 90,
+   "matrix": {
+    "btc": {
+     "btc": 1.0,
+     "eth": 0.9,
+     "usd": -0.31,
+     "ust10": 0.0,
+     "real10": -0.05,
+     "wti": -0.19
+    },
+    "eth": {
+     "btc": 0.9,
+     "eth": 1.0,
+     "usd": -0.33,
+     "ust10": 0.0,
+     "real10": -0.02,
+     "wti": -0.19
+    },
+    "usd": {
+     "btc": -0.31,
+     "eth": -0.33,
+     "usd": 1.0,
+     "ust10": 0.25,
+     "real10": 0.27,
+     "wti": 0.14
+    },
+    "ust10": {
+     "btc": 0.0,
+     "eth": 0.0,
+     "usd": 0.25,
+     "ust10": 1.0,
+     "real10": 0.91,
+     "wti": 0.28
+    },
+    "real10": {
+     "btc": -0.05,
+     "eth": -0.02,
+     "usd": 0.27,
+     "ust10": 0.91,
+     "real10": 1.0,
+     "wti": 0.11
+    },
+    "wti": {
+     "btc": -0.19,
+     "eth": -0.19,
+     "usd": 0.14,
+     "ust10": 0.28,
+     "real10": 0.11,
+     "wti": 1.0
+    }
+   }
+  },
+  {
+   "window": 250,
+   "start": "2025-11-21",
+   "end": "2026-11-24",
+   "n": 250,
+   "matrix": {
+    "btc": {
+     "btc": 1.0,
+     "eth": 0.91,
+     "usd": -0.22,
+     "ust10": -0.03,
+     "real10": -0.09,
+     "wti": -0.12
+    },
+    "eth": {
+     "btc": 0.91,
+     "eth": 1.0,
+     "usd": -0.23,
+     "ust10": -0.06,
+     "real10": -0.12,
+     "wti": -0.09
+    },
+    "usd": {
+     "btc": -0.22,
+     "eth": -0.23,
+     "usd": 1.0,
+     "ust10": 0.26,
+     "real10": 0.26,
+     "wti": 0.35
+    },
+    "ust10": {
+     "btc": -0.03,
+     "eth": -0.06,
+     "usd": 0.26,
+     "ust10": 1.0,
+     "real10": 0.9,
+     "wti": 0.36
+    },
+    "real10": {
+     "btc": -0.09,
+     "eth": -0.12,
+     "usd": 0.26,
+     "ust10": 0.9,
+     "real10": 1.0,
+     "wti": 0.16
+    },
+    "wti": {
+     "btc": -0.12,
+     "eth": -0.09,
+     "usd": 0.35,
+     "ust10": 0.36,
+     "real10": 0.16,
+     "wti": 1.0
+    }
+   }
+  }
+ ],
+ "sources": {
+  "CBBTCUSD/CBETHUSD": "Coinbase via FRED: used to compute correlation coefficients only; prices not republished. No free daily crypto price with republishing rights was found (checked 26 Oct 2026)",
+  "DTWEXBGS, DGS10, DFII10": "Board of Governors of the Federal Reserve System via FRED (public domain)",
+  "DCOILWTICO": "U.S. Energy Information Administration, WTI spot price via FRED (public domain)"
+ },
+ "note": "Pearson correlation of daily changes on days all six series have a value (US trading days). Gold is left out: the free reusable gold price we use is monthly."
+}

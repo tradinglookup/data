@@ -1,0 +1,1058 @@
+{
+ "as_of": "2026-11-13",
+ "sources": {
+  "us-federal": {
+   "name": "US Office of Personnel Management (federal holidays)",
+   "short": "OPM",
+   "market": "federal",
+   "tz": "America/New_York",
+   "covers": [
+    "2026-01-01",
+    "2028-12-25"
+   ],
+   "days": [
+    {
+     "date": "2026-01-01",
+     "kind": "federal_holiday",
+     "name": "New Year's Day",
+     "close": "",
+     "claim": "c046",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-01-19",
+     "kind": "federal_holiday",
+     "name": "Birthday of Martin Luther King, Jr.",
+     "close": "",
+     "claim": "c047",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-02-16",
+     "kind": "federal_holiday",
+     "name": "Washington's Birthday",
+     "close": "",
+     "claim": "c048",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-05-25",
+     "kind": "federal_holiday",
+     "name": "Memorial Day",
+     "close": "",
+     "claim": "c049",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-06-19",
+     "kind": "federal_holiday",
+     "name": "Juneteenth National Independence Day",
+     "close": "",
+     "claim": "c050",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-07-03",
+     "kind": "federal_holiday",
+     "name": "Independence Day",
+     "close": "",
+     "claim": "c051",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-09-07",
+     "kind": "federal_holiday",
+     "name": "Labor Day",
+     "close": "",
+     "claim": "c052",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-10-12",
+     "kind": "federal_holiday",
+     "name": "Columbus Day",
+     "close": "",
+     "claim": "c001",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-11-11",
+     "kind": "federal_holiday",
+     "name": "Veterans Day",
+     "close": "",
+     "claim": "c002",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-11-26",
+     "kind": "federal_holiday",
+     "name": "Thanksgiving Day",
+     "close": "",
+     "claim": "c032",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "federal_holiday",
+     "name": "Christmas Day",
+     "close": "",
+     "claim": "c033",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "federal_holiday",
+     "name": "New Year's Day",
+     "close": "",
+     "claim": "c034",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-01-18",
+     "kind": "federal_holiday",
+     "name": "Birthday of Martin Luther King, Jr.",
+     "close": "",
+     "claim": "c035",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-02-15",
+     "kind": "federal_holiday",
+     "name": "Washington's Birthday",
+     "close": "",
+     "claim": "c036",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-05-31",
+     "kind": "federal_holiday",
+     "name": "Memorial Day",
+     "close": "",
+     "claim": "c053",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-06-18",
+     "kind": "federal_holiday",
+     "name": "Juneteenth National Independence Day",
+     "close": "",
+     "claim": "c054",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-07-05",
+     "kind": "federal_holiday",
+     "name": "Independence Day",
+     "close": "",
+     "claim": "c055",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-09-06",
+     "kind": "federal_holiday",
+     "name": "Labor Day",
+     "close": "",
+     "claim": "c056",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-10-11",
+     "kind": "federal_holiday",
+     "name": "Columbus Day",
+     "close": "",
+     "claim": "c003",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-11-11",
+     "kind": "federal_holiday",
+     "name": "Veterans Day",
+     "close": "",
+     "claim": "c004",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-11-25",
+     "kind": "federal_holiday",
+     "name": "Thanksgiving Day",
+     "close": "",
+     "claim": "c037",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-12-24",
+     "kind": "federal_holiday",
+     "name": "Christmas Day",
+     "close": "",
+     "claim": "c038",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-12-31",
+     "kind": "federal_holiday",
+     "name": "New Year's Day",
+     "close": "",
+     "claim": "c039",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-01-17",
+     "kind": "federal_holiday",
+     "name": "Birthday of Martin Luther King, Jr.",
+     "close": "",
+     "claim": "c040",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-02-21",
+     "kind": "federal_holiday",
+     "name": "Washington's Birthday",
+     "close": "",
+     "claim": "c041",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-05-29",
+     "kind": "federal_holiday",
+     "name": "Memorial Day",
+     "close": "",
+     "claim": "c057",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-06-19",
+     "kind": "federal_holiday",
+     "name": "Juneteenth National Independence Day",
+     "close": "",
+     "claim": "c058",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-07-04",
+     "kind": "federal_holiday",
+     "name": "Independence Day",
+     "close": "",
+     "claim": "c059",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-09-04",
+     "kind": "federal_holiday",
+     "name": "Labor Day",
+     "close": "",
+     "claim": "c060",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-10-09",
+     "kind": "federal_holiday",
+     "name": "Columbus Day",
+     "close": "",
+     "claim": "c042",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-11-10",
+     "kind": "federal_holiday",
+     "name": "Veterans Day",
+     "close": "",
+     "claim": "c043",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-11-23",
+     "kind": "federal_holiday",
+     "name": "Thanksgiving Day",
+     "close": "",
+     "claim": "c044",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-12-25",
+     "kind": "federal_holiday",
+     "name": "Christmas Day",
+     "close": "",
+     "claim": "c045",
+     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "checked_at": "2026-11-13"
+    }
+   ]
+  },
+  "sifma": {
+   "name": "SIFMA (US bond market recommendations)",
+   "short": "SIFMA",
+   "market": "bonds",
+   "tz": "America/New_York",
+   "covers": [
+    "2026-01-01",
+    "2027-12-31"
+   ],
+   "days": [
+    {
+     "date": "2026-01-01",
+     "kind": "holiday",
+     "name": "New Year's Day",
+     "close": "",
+     "claim": "c061",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-01-19",
+     "kind": "holiday",
+     "name": "Martin Luther King Day",
+     "close": "",
+     "claim": "c062",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-02-16",
+     "kind": "holiday",
+     "name": "Presidents Day",
+     "close": "",
+     "claim": "c063",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-04-03",
+     "kind": "early_close",
+     "name": "Good Friday",
+     "close": "12:00",
+     "claim": "c064",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-05-22",
+     "kind": "early_close",
+     "name": "Day before Memorial Day",
+     "close": "14:00",
+     "claim": "c065",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-05-25",
+     "kind": "holiday",
+     "name": "Memorial Day",
+     "close": "",
+     "claim": "c066",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-06-19",
+     "kind": "holiday",
+     "name": "Juneteenth",
+     "close": "",
+     "claim": "c067",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-07-02",
+     "kind": "early_close",
+     "name": "Day before Independence Day",
+     "close": "14:00",
+     "claim": "c068",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-07-03",
+     "kind": "holiday",
+     "name": "U.S. Independence Day (observed)",
+     "close": "",
+     "claim": "c069",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-09-07",
+     "kind": "holiday",
+     "name": "Labor Day",
+     "close": "",
+     "claim": "c070",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-10-12",
+     "kind": "holiday",
+     "name": "Columbus Day",
+     "close": "",
+     "claim": "c005",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-11-11",
+     "kind": "holiday",
+     "name": "Veterans Day",
+     "close": "",
+     "claim": "c006",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-11-26",
+     "kind": "holiday",
+     "name": "Thanksgiving Day",
+     "close": "",
+     "claim": "c007",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-11-27",
+     "kind": "early_close",
+     "name": "Day after Thanksgiving",
+     "close": "14:00",
+     "claim": "c008",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-12-24",
+     "kind": "early_close",
+     "name": "Christmas Eve",
+     "close": "14:00",
+     "claim": "c009",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "holiday",
+     "name": "Christmas Day",
+     "close": "",
+     "claim": "c010",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "early_close",
+     "name": "New Year's Eve",
+     "close": "14:00",
+     "claim": "c011",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "holiday",
+     "name": "New Year's Day",
+     "close": "",
+     "claim": "c012",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-01-18",
+     "kind": "holiday",
+     "name": "Martin Luther King Day",
+     "close": "",
+     "claim": "c015",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-02-15",
+     "kind": "holiday",
+     "name": "Presidents Day",
+     "close": "",
+     "claim": "c016",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-03-25",
+     "kind": "early_close",
+     "name": "Day before Good Friday",
+     "close": "14:00",
+     "claim": "c018",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-03-26",
+     "kind": "holiday",
+     "name": "Good Friday",
+     "close": "",
+     "claim": "c017",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-05-28",
+     "kind": "early_close",
+     "name": "Day before Memorial Day",
+     "close": "14:00",
+     "claim": "c020",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-05-31",
+     "kind": "holiday",
+     "name": "Memorial Day",
+     "close": "",
+     "claim": "c019",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-06-18",
+     "kind": "holiday",
+     "name": "Juneteenth",
+     "close": "",
+     "claim": "c021",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-07-02",
+     "kind": "early_close",
+     "name": "Day before Independence Day",
+     "close": "14:00",
+     "claim": "c023",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-07-05",
+     "kind": "holiday",
+     "name": "U.S. Independence Day",
+     "close": "",
+     "claim": "c022",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-09-06",
+     "kind": "holiday",
+     "name": "Labor Day",
+     "close": "",
+     "claim": "c024",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-10-11",
+     "kind": "holiday",
+     "name": "Columbus Day",
+     "close": "",
+     "claim": "c025",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-11-11",
+     "kind": "holiday",
+     "name": "Veterans Day",
+     "close": "",
+     "claim": "c026",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-11-25",
+     "kind": "holiday",
+     "name": "Thanksgiving Day",
+     "close": "",
+     "claim": "c027",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-11-26",
+     "kind": "early_close",
+     "name": "Day after Thanksgiving",
+     "close": "14:00",
+     "claim": "c028",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-12-23",
+     "kind": "early_close",
+     "name": "Christmas Eve",
+     "close": "14:00",
+     "claim": "c030",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-12-24",
+     "kind": "holiday",
+     "name": "Christmas Day",
+     "close": "",
+     "claim": "c029",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-12-31",
+     "kind": "early_close",
+     "name": "New Year's Eve",
+     "close": "14:00",
+     "claim": "c031",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    }
+   ],
+   "rules": [
+    {
+     "kind": "applies_to",
+     "value": "U.S. dollar-denominated government securities",
+     "unit": "",
+     "name": "Scope of the recommendations",
+     "claim": "c109",
+     "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
+     "checked_at": "2026-11-13"
+    }
+   ]
+  },
+  "cme": {
+   "name": "CME Group (futures)",
+   "short": "CME",
+   "market": "futures",
+   "tz": "America/Chicago",
+   "covers": [
+    "2026-11-26",
+    "2026-11-27"
+   ],
+   "days": [
+    {
+     "date": "2026-11-26",
+     "kind": "halt",
+     "name": "Thanksgiving (Globex equity and interest-rate futures)",
+     "close": "12:00",
+     "claim": "c013",
+     "source_url": "https://www.cmegroup.com/trading-hours.html",
+     "checked_at": "2026-10-15"
+    },
+    {
+     "date": "2026-11-27",
+     "kind": "early_close",
+     "name": "Day after Thanksgiving (Globex equity and interest-rate futures)",
+     "close": "12:15",
+     "claim": "c014",
+     "source_url": "https://www.cmegroup.com/trading-hours.html",
+     "checked_at": "2026-10-15"
+    }
+   ]
+  },
+  "fed": {
+   "name": "Federal Reserve System (bank holidays)",
+   "short": "Fed",
+   "market": "banks",
+   "tz": "America/New_York",
+   "covers": [
+    "2026-01-01",
+    "2028-12-25"
+   ],
+   "days": [
+    {
+     "date": "2026-01-01",
+     "kind": "bank_holiday",
+     "name": "New Year's Day",
+     "close": "",
+     "claim": "c071",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-01-19",
+     "kind": "bank_holiday",
+     "name": "Birthday of Martin Luther King, Jr.",
+     "close": "",
+     "claim": "c072",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-02-16",
+     "kind": "bank_holiday",
+     "name": "Washington's Birthday",
+     "close": "",
+     "claim": "c073",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-05-25",
+     "kind": "bank_holiday",
+     "name": "Memorial Day",
+     "close": "",
+     "claim": "c074",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-06-19",
+     "kind": "bank_holiday",
+     "name": "Juneteenth National Independence Day",
+     "close": "",
+     "claim": "c075",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-07-03",
+     "kind": "bank_open",
+     "name": "Independence Day",
+     "close": "",
+     "claim": "c099",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-09-07",
+     "kind": "bank_holiday",
+     "name": "Labor Day",
+     "close": "",
+     "claim": "c076",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-10-12",
+     "kind": "bank_holiday",
+     "name": "Columbus Day",
+     "close": "",
+     "claim": "c077",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-11-11",
+     "kind": "bank_holiday",
+     "name": "Veterans Day",
+     "close": "",
+     "claim": "c078",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-11-26",
+     "kind": "bank_holiday",
+     "name": "Thanksgiving Day",
+     "close": "",
+     "claim": "c079",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2026-12-25",
+     "kind": "bank_holiday",
+     "name": "Christmas Day",
+     "close": "",
+     "claim": "c080",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "bank_holiday",
+     "name": "New Year's Day",
+     "close": "",
+     "claim": "c081",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-01-18",
+     "kind": "bank_holiday",
+     "name": "Birthday of Martin Luther King, Jr.",
+     "close": "",
+     "claim": "c082",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-02-15",
+     "kind": "bank_holiday",
+     "name": "Washington's Birthday",
+     "close": "",
+     "claim": "c083",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-05-31",
+     "kind": "bank_holiday",
+     "name": "Memorial Day",
+     "close": "",
+     "claim": "c084",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-06-18",
+     "kind": "bank_open",
+     "name": "Juneteenth National Independence Day",
+     "close": "",
+     "claim": "c100",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-07-05",
+     "kind": "bank_holiday",
+     "name": "Independence Day",
+     "close": "",
+     "claim": "c098",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-09-06",
+     "kind": "bank_holiday",
+     "name": "Labor Day",
+     "close": "",
+     "claim": "c085",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-10-11",
+     "kind": "bank_holiday",
+     "name": "Columbus Day",
+     "close": "",
+     "claim": "c086",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-11-11",
+     "kind": "bank_holiday",
+     "name": "Veterans Day",
+     "close": "",
+     "claim": "c087",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-11-25",
+     "kind": "bank_holiday",
+     "name": "Thanksgiving Day",
+     "close": "",
+     "claim": "c088",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-12-24",
+     "kind": "bank_open",
+     "name": "Christmas Day",
+     "close": "",
+     "claim": "c101",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-12-31",
+     "kind": "bank_open",
+     "name": "New Year's Day",
+     "close": "",
+     "claim": "c102",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-01-17",
+     "kind": "bank_holiday",
+     "name": "Birthday of Martin Luther King, Jr.",
+     "close": "",
+     "claim": "c089",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-02-21",
+     "kind": "bank_holiday",
+     "name": "Washington's Birthday",
+     "close": "",
+     "claim": "c090",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-05-29",
+     "kind": "bank_holiday",
+     "name": "Memorial Day",
+     "close": "",
+     "claim": "c091",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-06-19",
+     "kind": "bank_holiday",
+     "name": "Juneteenth National Independence Day",
+     "close": "",
+     "claim": "c092",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-07-04",
+     "kind": "bank_holiday",
+     "name": "Independence Day",
+     "close": "",
+     "claim": "c093",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-09-04",
+     "kind": "bank_holiday",
+     "name": "Labor Day",
+     "close": "",
+     "claim": "c094",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-10-09",
+     "kind": "bank_holiday",
+     "name": "Columbus Day",
+     "close": "",
+     "claim": "c095",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-11-10",
+     "kind": "bank_open",
+     "name": "Veterans Day",
+     "close": "",
+     "claim": "c103",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-11-23",
+     "kind": "bank_holiday",
+     "name": "Thanksgiving Day",
+     "close": "",
+     "claim": "c096",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2028-12-25",
+     "kind": "bank_holiday",
+     "name": "Christmas Day",
+     "close": "",
+     "claim": "c097",
+     "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+     "checked_at": "2026-11-13"
+    }
+   ]
+  },
+  "finra": {
+   "name": "FINRA (settlement holidays)",
+   "short": "FINRA",
+   "market": "settlement",
+   "tz": "America/New_York",
+   "covers": [
+    "2026-11-11",
+    "2027-11-11"
+   ],
+   "days": [
+    {
+     "date": "2026-11-11",
+     "kind": "no_settlement",
+     "name": "Veterans Day",
+     "close": "",
+     "claim": "c104",
+     "source_url": "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-extension-holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-10-11",
+     "kind": "no_settlement",
+     "name": "Columbus Day",
+     "close": "",
+     "claim": "c105",
+     "source_url": "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-extension-holiday-schedule",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "date": "2027-11-11",
+     "kind": "no_settlement",
+     "name": "Veterans Day",
+     "close": "",
+     "claim": "c106",
+     "source_url": "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-extension-holiday-schedule",
+     "checked_at": "2026-11-13"
+    }
+   ]
+  },
+  "sec": {
+   "name": "US Securities and Exchange Commission",
+   "short": "SEC",
+   "market": "rules",
+   "tz": "America/New_York",
+   "covers": [],
+   "days": [],
+   "rules": [
+    {
+     "kind": "settlement_cycle_since",
+     "value": "2024-05-28",
+     "unit": "",
+     "name": "T+1 compliance date",
+     "claim": "c108",
+     "source_url": "https://www.sec.gov/newsroom/press-releases/2023-29",
+     "checked_at": "2026-11-13"
+    },
+    {
+     "kind": "settlement_cycle",
+     "value": "T+1",
+     "unit": "business days",
+     "name": "Standard settlement cycle",
+     "claim": "c107",
+     "source_url": "https://www.sec.gov/newsroom/press-releases/2023-29",
+     "checked_at": "2026-11-13"
+    }
+   ]
+  }
+ }
+}
