@@ -1,0 +1,33 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Dataset Package: Retail Investor Loss Persistence Under Mandatory ESMA/FCA Disclosures (2018-2026, 31 Brokers)
+Files Included:
+- cfd-loss-rates-live.csv (31 rows, snapshot as of 2026-10-06 with 7 UK re-reads on 2026-10-13)
+- cfd-loss-rates-history.csv (404 rows, 18 brokers, 2018-Q3 through 2026-Q4)
+
+Publisher: TradingLookup (Alexander Burnett and Sydney Stones)
+Canonical URLs:
+- https://tradinglookup.com/brokers/cfd-loss-rates/
+- https://tradinglookup.com/data/
+- https://tradinglookup.com/academic-citations/
+
+Archival Zenodo DOIs:
+- https://doi.org/10.5281/zenodo.23735499 (brokers-cfd-loss-rates)
+- https://doi.org/10.5281/zenodo.24400045 (state-of-retail-cfd-losses)
+
+License Terms:
+This dataset compilation and accompanying teaching lab materials are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to:
+- Share: copy and redistribute the material in any medium or format for any purpose, including university coursework, syllabi, LMS uploads, and published research.
+- Adapt: remix, transform, and build upon the material for any purpose.
+
+Under the following terms:
+- Attribution: You must give appropriate credit to TradingLookup, provide a link to the license, cite the relevant Zenodo DOI, and indicate if changes were made.
+
+Scope Note:
+CC BY 4.0 covers TradingLookup's structured compilation, verification metadata, archive linkage, and analytical summaries. Each brokerage firm's disclosed retail loss-rate percentage and verbatim regulatory risk warning remain the firm's own public statutory statement quoted with source URL and read date.
+
+Disclaimer:
+Educational and empirical research material only. Not investment advice.

@@ -38,6 +38,16 @@ Every figure is read from each firm's own public pages, an official regulatory r
 - **Prop Firm Rule Stress Test:** 66 evaluation plans tested at 10,000 runs per plan across 3 risk levels (as of 2026-11-11).
 - **Monte Carlo Pass Probability Study:** 44,400,000 simulated paths across 148 prop firms and 3 trader profiles (rules as of 2026-11-25).
 
+## University Teaching Labs (Jupyter & R)
+
+Turnkey CC BY 4.0 coursework modules with executable Python notebooks, base-R Markdown scripts, 100-point student problem sets, instructor solution keys, bundled CSV snapshots, and BibTeX/RIS/CFF citations are staged under [`teaching-labs/`](teaching-labs/README.md) (see also https://tradinglookup.com/for-universities/).
+
+| Teaching Lab | Discipline | Zenodo DOI | Launch in Google Colab |
+|---|---|---|---|
+| [Lab 01: Retail Investor Loss Persistence Under Mandatory ESMA/FCA Disclosures (2018-2026, 31 Brokers)](teaching-labs/lab-01-cfd-loss-persistence/README.md) | Empirical Finance / Regulation | [10.5281/zenodo.23735499](https://doi.org/10.5281/zenodo.23735499) | <a href="https://colab.research.google.com/github/tradinglookup/data/blob/main/teaching-labs/lab-01-cfd-loss-persistence/lab_01_cfd_loss_persistence.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" /></a> |
+| [Lab 02: Path-Dependent Ruin and Trailing Drawdown Math in Retail Proprietary Trading (44.4M-Path Monte Carlo Dataset)](teaching-labs/lab-02-prop-ruin-drawdown/README.md) | Stochastic Simulation / Risk Management | [10.5281/zenodo.24400039](https://doi.org/10.5281/zenodo.24400039) | <a href="https://colab.research.google.com/github/tradinglookup/data/blob/main/teaching-labs/lab-02-prop-ruin-drawdown/lab_02_prop_ruin_drawdown.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" /></a> |
+| [Lab 03: CFTC Commitments of Traders Positioning and Central Bank Release Volatility](teaching-labs/lab-03-cot-macro-volatility/README.md) | Market Microstructure / Macroeconomics | [10.5281/zenodo.24399946](https://doi.org/10.5281/zenodo.24399946) | <a href="https://colab.research.google.com/github/tradinglookup/data/blob/main/teaching-labs/lab-03-cot-macro-volatility/lab_03_cot_macro_volatility.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" /></a> |
+
 ## Programmatic Access and Persistent Identifiers
 
 - **Canonical Data Hub:** https://tradinglookup.com/data/

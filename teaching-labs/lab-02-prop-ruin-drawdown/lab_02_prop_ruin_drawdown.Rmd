@@ -1,0 +1,170 @@
+---
+title: "Lab 02: Path-Dependent Ruin and Trailing Drawdown Math in Retail Proprietary Trading (44.4M-Path Monte Carlo Dataset)"
+author: "TradingLookup Open Data Teaching Labs (Alexander Burnett and Sydney Stones)"
+date: "2026-12-04"
+output:
+  html_document:
+    toc: true
+    toc_depth: 3
+    number_sections: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
+```
+
+## Overview and Dataset Provenance
+
+This R Markdown lab examines stopping-time ruin probabilities and expected evaluation costs across 148 retail proprietary trading firm plans simulated over 44,400,000 Monte Carlo paths (3 standardized trader profiles x 100,000 paths per plan).
+
+- **Canonical Pages:** https://tradinglookup.com/prop-firms/pass-probability-study/ and https://tradinglookup.com/data/
+- **Verified Zenodo DOIs:** `10.5281/zenodo.24400039` (`state-of-prop-firms`), `10.5281/zenodo.24400015` (`prop-firms-pass-and-payout-rates`), `10.5281/zenodo.24400002` (`prop-firms-cost-per-payout`)
+- **License:** CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+## Load Monte Carlo Dataset
+
+```{r load-data}
+mc <- read.csv("data/monte-carlo-pass-rates.csv", stringsAsFactors = FALSE)
+
+cat("Simulated firm plans:", nrow(mc), "\n")
+cat("Total paths represented:", nrow(mc) * 3L * 100000L, "\n")
+print(table(mc$market))
+print(table(mc$drawdown_type))
+print(table(mc$rule_completeness))
+```
+
+## Part 1: Headline Fee vs. Expected Total Cost to First Payout
+
+```{r cost-wedge}
+cat(sprintf("Headline fee:        median=$%.2f | mean=$%.2f | range=$%.2f-$%.2f\n",
+            median(mc$headline_fee_usd), mean(mc$headline_fee_usd),
+            min(mc$headline_fee_usd), max(mc$headline_fee_usd)))
+cat(sprintf("Expected total cost: median=$%.2f | mean=$%.2f\n",
+            median(mc$expected_total_cost_to_first_payout_usd),
+            mean(mc$expected_total_cost_to_first_payout_usd)))
+cat(sprintf("Cost multiplier:     median=%.2fx | mean=%.2fx | max=%.2fx\n",
+            median(mc$cost_multiplier), mean(mc$cost_multiplier), max(mc$cost_multiplier)))
+
+cat(sprintf("Spearman(headline_fee_usd, expected_total_cost): %.4f\n",
+            cor(mc$headline_fee_usd, mc$expected_total_cost_to_first_payout_usd, method = "spearman")))
+cat(sprintf("Spearman(headline_fee_usd, cost_multiplier):     %.4f\n",
+            cor(mc$headline_fee_usd, mc$cost_multiplier, method = "spearman")))
+cat(sprintf("Spearman(max_drawdown_pct, first_payout_prob):   %.4f\n",
+            cor(mc$max_drawdown_pct, mc$first_payout_prob_pct, method = "spearman")))
+
+has_act <- mc$activation_fee_usd > 0
+cat(sprintf("Plans with activation fee > $0: %d/%d (%.1f%%)\n",
+            sum(has_act), nrow(mc), mean(has_act) * 100))
+cat(sprintf("Median cost multiplier with activation fee: %.2fx vs without: %.2fx\n",
+            median(mc$cost_multiplier[has_act]),
+            median(mc$cost_multiplier[mc$activation_fee_usd == 0])))
+
+top5 <- mc[order(-mc$cost_multiplier), c("firm_name", "plan_name", "headline_fee_usd",
+                                         "activation_fee_usd", "expected_total_cost_to_first_payout_usd",
+                                         "cost_multiplier")][1:5, ]
+print(top5)
+```
+
+## Part 2: Drawdown Architecture Penalty and Market Stratification
+
+```{r drawdown-comparison}
+dd_summary <- aggregate(
+  cbind(eval_pass_rate_pct, first_payout_prob_pct, cost_multiplier, headline_fee_usd) ~ drawdown_type,
+  data = mc,
+  FUN = median
+)
+print(dd_summary)
+
+static_fp <- mc$first_payout_prob_pct[mc$drawdown_type == "static"]
+trailing_fp <- mc$first_payout_prob_pct[mc$drawdown_type %in% c("eod_trailing", "intraday_trailing")]
+welch_dd <- t.test(static_fp, trailing_fp, var.equal = FALSE)
+print(welch_dd)
+
+mkt_summary <- aggregate(
+  cbind(headline_fee_usd, expected_total_cost_to_first_payout_usd, first_payout_prob_pct, cost_multiplier) ~ market,
+  data = mc,
+  FUN = median
+)
+print(mkt_summary)
+```
+
+## Part 3: Over-Betting Variance Paradox and Controlled Ruin Simulation
+
+```{r variance-paradox-and-sim}
+inversions <- mc[mc$aggressive_55_first_payout_pct < mc$conservative_45_first_payout_pct,
+                 c("firm_name", "drawdown_type", "max_drawdown_pct",
+                   "conservative_45_first_payout_pct", "aggressive_55_first_payout_pct")]
+cat("Plans where aggressive_55 underperforms conservative_45:", nrow(inversions), "\n")
+print(inversions)
+
+simulate_eval_r <- function(drawdown_type, target_pct = 8.0, max_dd_pct = 5.0,
+                            n_paths = 3000L, seed = 20261130L) {
+  set.seed(seed)
+  win_rate <- 0.50
+  reward_r <- 1.3
+  risk_pct <- 0.75
+  trades_per_day <- 3L
+  max_days <- 250L
+  passed <- 0L
+  ruined <- 0L
+
+  for (p in seq_len(n_paths)) {
+    eq <- 100.0
+    peak_intraday <- 100.0
+    peak_eod <- 100.0
+    finished <- FALSE
+    for (day in seq_len(max_days)) {
+      for (tr in seq_len(trades_per_day)) {
+        if (runif(1) < win_rate) {
+          eq <- eq + risk_pct * reward_r
+        } else {
+          eq <- eq - risk_pct
+        }
+        if (eq > peak_intraday) {
+          peak_intraday <- eq
+        }
+        floor_val <- if (drawdown_type == "static") {
+          100.0 - max_dd_pct
+        } else if (drawdown_type == "eod_trailing") {
+          peak_eod - max_dd_pct
+        } else {
+          peak_intraday - max_dd_pct
+        }
+        if (eq <= floor_val) {
+          ruined <- ruined + 1L
+          finished <- TRUE
+          break
+        }
+        if (eq >= 100.0 + target_pct) {
+          passed <- passed + 1L
+          finished <- TRUE
+          break
+        }
+      }
+      if (finished) {
+        break
+      }
+      if (eq > peak_eod) {
+        peak_eod <- eq
+      }
+    }
+  }
+  c(pass_rate_pct = passed / n_paths * 100, ruin_rate_pct = ruined / n_paths * 100)
+}
+
+sim_table <- rbind(
+  static = simulate_eval_r("static"),
+  eod_trailing = simulate_eval_r("eod_trailing"),
+  intraday_trailing = simulate_eval_r("intraday_trailing")
+)
+print(round(sim_table, 2))
+```
+
+## Visualization
+
+```{r plot-drawdown, fig.width=8, fig.height=4.5}
+boxplot(first_payout_prob_pct ~ drawdown_type, data = mc,
+        xlab = "Drawdown Rule Architecture",
+        ylab = "Simulated First-Payout Probability (%)",
+        main = "First-Payout Probability by Drawdown Architecture (n = 148 Plans)")
+```

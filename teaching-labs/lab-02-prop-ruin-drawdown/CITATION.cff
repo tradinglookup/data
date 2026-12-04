@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this teaching lab or its accompanying dataset in coursework or research, please cite it using these metadata."
+type: dataset
+title: "Path-Dependent Ruin and Trailing Drawdown Math in Retail Proprietary Trading (44.4M-Path Monte Carlo Dataset)"
+version: 1.1.0
+date-released: 2026-12-04
+license: CC-BY-4.0
+url: "https://tradinglookup.com/prop-firms/pass-probability-study/"
+repository-code: "https://github.com/tradinglookup/data"
+doi: "10.5281/zenodo.24400039"
+authors:
+  - family-names: "Burnett"
+    given-names: "Alexander"
+    affiliation: "TradingLookup"
+  - family-names: "Stones"
+    given-names: "Sydney"
+    affiliation: "TradingLookup"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24400039"
+    description: "Zenodo archival record for state-of-prop-firms"
+  - type: doi
+    value: "10.5281/zenodo.24400015"
+    description: "Zenodo archival record for prop-firms-pass-and-payout-rates"
+  - type: doi
+    value: "10.5281/zenodo.24400002"
+    description: "Zenodo archival record for prop-firms-cost-per-payout"
+  - type: url
+    value: "https://tradinglookup.com/data/"
+    description: "TradingLookup Open Data Hub"
+keywords:
+  - "proprietary trading"
+  - "Monte Carlo simulation"
+  - "trailing drawdown"
+  - "gambler's ruin"
+  - "stopping times"
+  - "risk management"
+abstract: "Turnkey university stochastic simulation and risk management lab analyzing 44,400,000 Monte Carlo evaluation paths across 148 retail proprietary trading firm plans (3 trader profiles x 100,000 paths each), quantifying the pass-probability and expected-cost gap between static, end-of-day trailing, and intraday trailing drawdown rules."

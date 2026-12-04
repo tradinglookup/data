@@ -1,0 +1,159 @@
+---
+title: "Lab 03: CFTC Commitments of Traders Positioning and Central Bank Release Volatility"
+author: "TradingLookup Open Data Teaching Labs (Alexander Burnett and Sydney Stones)"
+date: "2026-12-04"
+output:
+  html_document:
+    toc: true
+    toc_depth: 3
+    number_sections: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
+```
+
+## Overview and Dataset Provenance
+
+This R Markdown lab joins 20 years of weekly CFTC-derived retail/non-reportable futures positioning (`crowd-gauge-history.csv`), 32 years of Federal Funds target-rate changes (`fed-rate-history.csv`), and the 2026-2027 global macroeconomic and central bank release schedule (`economic-calendar.csv`).
+
+- **Canonical Pages:** https://tradinglookup.com/markets/ and https://tradinglookup.com/economic-calendar/
+- **Verified Zenodo DOIs:** `10.5281/zenodo.24399946` (`crowd-gauge`), `10.5281/zenodo.24399971` (`economic-calendar`), `10.5281/zenodo.24399975` (`fed-rate-history`)
+- **License:** CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+## Load Data Snapshots
+
+```{r load-data}
+cg <- read.csv("data/crowd-gauge-history.csv", stringsAsFactors = FALSE)
+fed <- read.csv("data/fed-rate-history.csv", stringsAsFactors = FALSE)
+cal <- read.csv("data/economic-calendar.csv", stringsAsFactors = FALSE)
+
+cg$date <- as.Date(cg$date)
+fed$date <- as.Date(fed$date)
+cal$date <- as.Date(cal$date)
+
+cat("Crowd Gauge rows:", nrow(cg), "| scopes:", length(unique(cg$scope)), "\n")
+cat("Fed rate rows:", nrow(fed), "| span:", as.character(min(fed$date)), "to", as.character(max(fed$date)), "\n")
+cat("Economic calendar rows:", nrow(cal), "| countries:", length(unique(cal$country)), "\n")
+```
+
+## Part 1: Positioning Persistence and Cross-Asset Correlation
+
+```{r persistence-correlation}
+core_scopes <- c("composite", "futures", "sp500", "gold", "us-dollar-index", "euro", "crude-oil", "bitcoin")
+
+stats_rows <- lapply(core_scopes, function(sc) {
+  sub <- cg[cg$scope == sc, ]
+  sub <- sub[order(sub$date), ]
+  vals <- sub$value_0_100
+  ar1 <- cor(vals[-length(vals)], vals[-1])
+  mean_abs_dv <- mean(abs(diff(vals)))
+  data.frame(scope = sc, n = length(vals), mean = round(mean(vals), 2),
+             sd = round(sd(vals), 2), ar1 = round(ar1, 4),
+             mean_abs_dv = round(mean_abs_dv, 2))
+})
+print(do.call(rbind, stats_rows))
+
+wide_scopes <- c("sp500", "nasdaq-100", "gold", "crude-oil", "us-dollar-index", "euro", "yen")
+sub_wide <- cg[cg$scope %in% wide_scopes, c("date", "scope", "value_0_100")]
+mat <- reshape(sub_wide, idvar = "date", timevar = "scope", direction = "wide")
+names(mat) <- sub("^value_0_100\\.", "", names(mat))
+mat <- mat[complete.cases(mat), ]
+cat("Common weeks across 7 futures scopes:", nrow(mat), "\n")
+print(round(cor(mat[, wide_scopes]), 4))
+```
+
+## Part 2: FOMC Event Study (Publication-Lag Alignment) and Rate Regimes
+
+CFTC snapshots are measured on Tuesday and released Friday, so a Wednesday FOMC rate change appears in the `+7` to `+13` day Friday release rather than the `+0` to `+6` day release.
+
+```{r fomc-event-study}
+fed_moves <- fed[is.finite(as.numeric(fed$change_bp)) & fed$date >= as.Date("2006-01-06"), ]
+cat("FOMC rate moves in 2006-2026 window:", nrow(fed_moves), "\n")
+
+run_window_test <- function(scope_name, min_d, max_d) {
+  sub <- cg[cg$scope == scope_name, ]
+  sub <- sub[order(sub$date), ]
+  dv <- abs(diff(sub$value_0_100))
+  d_vec <- sub$date[-1]
+  is_ev <- rep(FALSE, length(d_vec))
+  for (md in fed_moves$date) {
+    deltas <- as.integer(d_vec - md)
+    hits <- which(deltas >= min_d & deltas <= max_d)
+    if (length(hits) > 0L) {
+      is_ev[hits[1]] <- TRUE
+    }
+  }
+  tt <- t.test(dv[is_ev], dv[is_ev == FALSE], var.equal = FALSE)
+  data.frame(
+    scope = scope_name,
+    n_ev = sum(is_ev),
+    ev_mean = round(mean(dv[is_ev]), 2),
+    non_mean = round(mean(dv[is_ev == FALSE]), 2),
+    diff = round(mean(dv[is_ev]) - mean(dv[is_ev == FALSE]), 2),
+    t_stat = round(unname(tt$statistic), 2)
+  )
+}
+
+cat("Same-week window (+0..6 days):\n")
+print(do.call(rbind, lapply(c("sp500", "euro", "us-dollar-index", "gold"), run_window_test, min_d = 0L, max_d = 6L)))
+
+cat("Post-decision lag-aligned window (+7..13 days):\n")
+print(do.call(rbind, lapply(c("sp500", "euro", "us-dollar-index", "gold"), run_window_test, min_d = 7L, max_d = 13L)))
+
+fed$mid_rate <- (fed$target_low_pct + fed$target_high_pct) / 2
+fed <- fed[order(fed$date), ]
+
+rate_on_date <- function(d_vec) {
+  idx <- findInterval(d_vec, fed$date)
+  idx[idx == 0L] <- 1L
+  fed$mid_rate[idx]
+}
+
+regime_rows <- lapply(c("us-dollar-index", "crude-oil", "futures", "sp500", "euro", "gold"), function(sc) {
+  sub <- cg[cg$scope == sc, ]
+  r_vec <- rate_on_date(sub$date)
+  hi <- sub$value_0_100[r_vec >= 4.0]
+  lo <- sub$value_0_100[r_vec <= 1.0]
+  tt <- t.test(hi, lo, var.equal = FALSE)
+  data.frame(
+    scope = sc,
+    pearson_r = round(cor(r_vec, sub$value_0_100), 4),
+    high_mean = round(mean(hi), 2),
+    low_mean = round(mean(lo), 2),
+    diff = round(mean(hi) - mean(lo), 2),
+    t_stat = round(unname(tt$statistic), 2)
+  )
+})
+print(do.call(rbind, regime_rows))
+```
+
+## Part 3: Economic Calendar Clustering and UTC Release Windows
+
+```{r calendar-clustering}
+date_counts <- table(cal$date)
+cat("Total events:", nrow(cal), "| Unique dates:", length(date_counts), "\n")
+cat("Multi-event collision dates (>=2 events):", sum(date_counts >= 2L), "\n")
+print(sort(date_counts, decreasing = TRUE)[1:5])
+
+dow <- weekdays(cal$date)
+print(table(dow))
+print(table(cal$impact))
+
+has_utc <- nzchar(cal$datetime_utc)
+utc_hhmm <- substr(cal$datetime_utc[has_utc], 12, 16)
+cat("Events with UTC timestamp:", sum(has_utc), "of", nrow(cal), "\n")
+print(sort(table(utc_hhmm), decreasing = TRUE)[1:6])
+```
+
+## Visualization
+
+```{r plot-regime, fig.width=8, fig.height=4.5}
+dxy <- cg[cg$scope == "us-dollar-index", ]
+dxy <- dxy[order(dxy$date), ]
+dxy$fed_rate <- rate_on_date(dxy$date)
+plot(dxy$date, dxy$value_0_100, type = "l", col = "gray40",
+     xlab = "Date", ylab = "Crowd Gauge Index (0-100)",
+     main = "US Dollar Index Weekly CFTC Crowd Gauge (2006-2026)")
+abline(h = 50, lty = 2)
+```

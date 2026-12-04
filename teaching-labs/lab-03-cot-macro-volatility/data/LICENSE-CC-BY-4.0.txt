@@ -1,0 +1,34 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Dataset Package: CFTC Commitments of Traders Positioning and Central Bank Release Volatility
+Files Included:
+- crowd-gauge-history.csv (21,308 weekly positioning index rows across 22 scopes, 2006-01-06 through 2026-11-27)
+- economic-calendar.csv (222 scheduled macroeconomic and central bank releases across 19 countries, 2026-02-05 through 2027-12-22)
+- fed-rate-history.csv (93 Federal Funds target rate records, 1994-01-01 through 2026-09-17)
+
+Publisher: TradingLookup (Alexander Burnett and Sydney Stones)
+Canonical URLs:
+- https://tradinglookup.com/markets/
+- https://tradinglookup.com/economic-calendar/
+- https://tradinglookup.com/data/
+- https://tradinglookup.com/academic-citations/
+
+Archival Zenodo DOIs:
+- https://doi.org/10.5281/zenodo.24399946 (crowd-gauge)
+- https://doi.org/10.5281/zenodo.24399971 (economic-calendar)
+- https://doi.org/10.5281/zenodo.24399975 (fed-rate-history)
+
+License Terms:
+TradingLookup's compiled Crowd Gauge positioning series, normalized economic calendar schedule, Federal Funds change table, and accompanying teaching lab materials are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Upstream Public-Domain Sources:
+- U.S. Commodity Futures Trading Commission (CFTC) Commitments of Traders Legacy futures-only reports (public domain).
+- Board of Governors of the Federal Reserve System target rate series DFEDTAR, DFEDTARU, and DFEDTARL via FRED (public domain).
+- Primary central bank and national statistics agency release calendars cited per row in economic-calendar.csv.
+
+Under the following terms:
+- Attribution: You must give appropriate credit to TradingLookup, provide a link to the license, cite the relevant Zenodo DOIs, and indicate if changes were made.
+
+Disclaimer:
+Educational and empirical research material only. Not investment advice.

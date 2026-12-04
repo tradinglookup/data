@@ -1,0 +1,37 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Dataset Package: Path-Dependent Ruin and Trailing Drawdown Math in Retail Proprietary Trading (44.4M-Path Monte Carlo Dataset)
+Files Included:
+- monte-carlo-pass-rates.csv (148 proprietary trading firm plans across 4 markets; 44,400,000 simulated paths = 148 firms x 3 trader profiles x 100,000 paths; rules as of 2026-11-25)
+
+Publisher: TradingLookup (Alexander Burnett and Sydney Stones)
+Canonical URLs:
+- https://tradinglookup.com/prop-firms/pass-probability-study/
+- https://tradinglookup.com/data/
+- https://tradinglookup.com/academic-citations/
+
+Archival Zenodo DOIs:
+- https://doi.org/10.5281/zenodo.24400039 (state-of-prop-firms)
+- https://doi.org/10.5281/zenodo.24400015 (prop-firms-pass-and-payout-rates)
+- https://doi.org/10.5281/zenodo.24400002 (prop-firms-cost-per-payout)
+- https://doi.org/10.5281/zenodo.24400024 (prop-firms-us-futures)
+- https://doi.org/10.5281/zenodo.24400011 (prop-firms-forex)
+- https://doi.org/10.5281/zenodo.24400004 (prop-firms-crypto)
+- https://doi.org/10.5281/zenodo.24400019 (prop-firms-stocks)
+
+License Terms:
+This dataset compilation, simulation output table, and accompanying teaching lab materials are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to:
+- Share: copy and redistribute the material in any medium or format for any purpose, including university coursework, syllabi, LMS uploads, and published research.
+- Adapt: remix, transform, and build upon the material for any purpose.
+
+Under the following terms:
+- Attribution: You must give appropriate credit to TradingLookup, provide a link to the license, cite the relevant Zenodo DOI, and indicate if changes were made.
+
+Methodology Note:
+Simulation outputs reflect deterministic fixed-seed Monte Carlo evaluation (seed 20261130) of standardized trader profiles across 52 fully measured firm rulebooks and 96 partially modeled rulebooks (where missing firm parameters use transparent market-standard fallbacks flagged in the rule_completeness and modeled_fields columns).
+
+Disclaimer:
+Educational and empirical research material only. Not investment advice or a commercial recommendation of any firm.

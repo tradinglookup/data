@@ -1,0 +1,152 @@
+---
+title: "Lab 01: Retail Investor Loss Persistence Under Mandatory ESMA/FCA Disclosures (2018-2026, 31 Brokers)"
+author: "TradingLookup Open Data Teaching Labs (Alexander Burnett and Sydney Stones)"
+date: "2026-12-04"
+output:
+  html_document:
+    toc: true
+    toc_depth: 3
+    number_sections: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
+```
+
+## Overview and Dataset Provenance
+
+This R Markdown lab analyzes statutory retail CFD losing-account disclosures under FCA COBS 22.5 (UK) and ESMA product intervention rules (EU). Every analysis uses base R and the bundled CC BY 4.0 CSV snapshots.
+
+- **Canonical Pages:** https://tradinglookup.com/brokers/cfd-loss-rates/ and https://tradinglookup.com/data/
+- **Verified Zenodo DOIs:** `10.5281/zenodo.23735499` (`brokers-cfd-loss-rates`) and `10.5281/zenodo.24400045` (`state-of-retail-cfd-losses`)
+- **License:** CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+## Load Data Snapshots
+
+```{r load-data}
+live <- read.csv("data/cfd-loss-rates-live.csv", stringsAsFactors = FALSE)
+history <- read.csv("data/cfd-loss-rates-history.csv", stringsAsFactors = FALSE)
+
+cat("Live brokers:", nrow(live), "\n")
+cat("History broker-quarters:", nrow(history), "\n")
+cat("Unique history brokers:", length(unique(history$broker)), "\n")
+cat("Quarter span:", min(history$quarter), "to", max(history$quarter), "\n")
+```
+
+## Part 1: Live Cross-Section and Regulatory Split
+
+```{r live-summary}
+rates <- as.numeric(live$loss_rate_pct)
+q_vals <- quantile(rates, probs = c(0.25, 0.50, 0.75), names = FALSE)
+
+cat(sprintf("Mean: %.2f%% | Median: %.2f%% | SD: %.2f pp\n",
+            mean(rates), median(rates), sd(rates)))
+cat(sprintf("Q1: %.2f%% | Q3: %.2f%% | IQR: %.2f pp\n",
+            q_vals[1], q_vals[3], q_vals[3] - q_vals[1]))
+cat(sprintf("Min: %.2f%% (%s) | Max: %.2f%% (%s)\n",
+            min(rates), live$broker[which.min(rates)],
+            max(rates), live$broker[which.max(rates)]))
+cat(sprintf("Brokers >= 65%%: %d/%d | Brokers >= 70%%: %d/%d\n",
+            sum(rates >= 65), length(rates), sum(rates >= 70), length(rates)))
+
+extract_regulator <- function(note_vec) {
+  sapply(note_vec, function(txt) {
+    if (grepl("Regulator: ", txt, fixed = TRUE)) {
+      after <- strsplit(txt, "Regulator: ", fixed = TRUE)[[1]][2]
+      trimws(strsplit(after, ".", fixed = TRUE)[[1]][1])
+    } else {
+      "Unknown"
+    }
+  }, USE.NAMES = FALSE)
+}
+
+live$regulator <- extract_regulator(live$notes)
+reg_summary <- aggregate(loss_rate_pct ~ regulator, data = live,
+                         FUN = function(x) c(n = length(x), mean = mean(x), median = median(x)))
+print(reg_summary)
+
+fca_rates <- live$loss_rate_pct[live$regulator == "FCA"]
+eu_rates <- live$loss_rate_pct[live$regulator %in% c("CySEC", "BaFin")]
+welch_res <- t.test(eu_rates, fca_rates, var.equal = FALSE)
+print(welch_res)
+```
+
+## Part 2: Historical Panel Hygiene and Time Trends (2018-Q3 to 2026-Q4)
+
+Five broker histories carry published caveats (`eToro`, `Spreadex`, `AvaTrade`, `Trading 212`, and `FxPro`) due to unconfirmed entity mapping, multi-quarter stale banners, or dual conflicting warnings. We separate them from the 13 unflagged brokers before estimating pooled OLS and broker fixed-effects trends.
+
+```{r panel-trends}
+flagged_brokers <- c("eToro", "Spreadex", "AvaTrade", "Trading 212", "FxPro")
+
+quarter_to_idx <- function(q_vec) {
+  yr <- as.integer(substr(q_vec, 1, 4))
+  qn <- as.integer(substr(q_vec, 7, 7))
+  (yr - 2018L) * 4L + (qn - 3L)
+}
+
+history$t_idx <- quarter_to_idx(history$quarter)
+history$year <- substr(history$quarter, 1, 4)
+
+unflagged_names <- setdiff(unique(history$broker), flagged_brokers)
+clean_hist <- history[history$broker %in% unflagged_names, ]
+
+fit_pooled_all <- lm(loss_rate_pct ~ t_idx, data = history)
+fit_pooled_clean <- lm(loss_rate_pct ~ t_idx, data = clean_hist)
+fit_fe_clean <- lm(loss_rate_pct ~ t_idx + factor(broker), data = clean_hist)
+
+cat("Pooled OLS (all 404 rows) slope (pp/qtr):", round(coef(fit_pooled_all)["t_idx"], 4), "\n")
+cat("Pooled OLS (13 unflagged, n=303) slope (pp/qtr):", round(coef(fit_pooled_clean)["t_idx"], 4), "\n")
+cat("Broker FE (13 unflagged, n=303) slope (pp/qtr):", round(coef(fit_fe_clean)["t_idx"], 4), "\n")
+print(summary(fit_fe_clean)$coefficients["t_idx", ])
+
+annual_table <- aggregate(loss_rate_pct ~ year, data = clean_hist,
+                          FUN = function(x) c(n = length(x), median = median(x), mean = mean(x)))
+print(annual_table)
+```
+
+## Part 3: AR(1) Persistence and Variance Decomposition
+
+```{r persistence-anova}
+clean_hist <- clean_hist[order(clean_hist$broker, clean_hist$t_idx), ]
+lag_x <- numeric(0)
+lag_y <- numeric(0)
+
+for (b in unique(clean_hist$broker)) {
+  sub <- clean_hist[clean_hist$broker == b, ]
+  if (nrow(sub) >= 2) {
+    for (i in 2:nrow(sub)) {
+      if ((sub$t_idx[i] - sub$t_idx[i - 1]) == 1L) {
+        lag_x <- c(lag_x, sub$loss_rate_pct[i - 1])
+        lag_y <- c(lag_y, sub$loss_rate_pct[i])
+      }
+    }
+  }
+}
+
+ar1_fit <- lm(lag_y ~ lag_x)
+alpha_hat <- unname(coef(ar1_fit)[1])
+phi_hat <- unname(coef(ar1_fit)[2])
+lr_mean <- alpha_hat / (1 - phi_hat)
+
+cat(sprintf("AR(1) consecutive pairs: %d | phi = %.4f | R2 = %.4f | implied long-run mean = %.2f%%\n",
+            length(lag_x), phi_hat, summary(ar1_fit)$r.squared, lr_mean))
+
+anova_all <- summary(aov(loss_rate_pct ~ factor(broker), data = history))[[1]]
+anova_clean <- summary(aov(loss_rate_pct ~ factor(broker), data = clean_hist))[[1]]
+
+bet_all <- anova_all[1, "Sum Sq"] / sum(anova_all[, "Sum Sq"]) * 100
+bet_clean <- anova_clean[1, "Sum Sq"] / sum(anova_clean[, "Sum Sq"]) * 100
+
+cat(sprintf("Between-broker variance share (all 18): %.2f%% | (13 unflagged): %.2f%%\n",
+            bet_all, bet_clean))
+```
+
+## Visualization
+
+```{r plot-trend, fig.width=8, fig.height=4.5}
+yr_med <- aggregate(loss_rate_pct ~ year, data = clean_hist, FUN = median)
+plot(as.integer(yr_med$year), yr_med$loss_rate_pct, type = "b", pch = 19,
+     ylim = c(65, 82), xlab = "Year", ylab = "Median Retail Loss Rate (%)",
+     main = "Annual Median Retail CFD Loss Rate (13 Unflagged Brokers, 2018-2026)")
+abline(h = 70, lty = 2)
+```

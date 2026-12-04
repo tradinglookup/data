@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this teaching lab or its accompanying dataset in coursework or research, please cite it using these metadata."
+type: dataset
+title: "Retail Investor Loss Persistence Under Mandatory ESMA/FCA Disclosures (2018-2026, 31 Brokers)"
+version: 1.0.0
+date-released: 2026-12-04
+license: CC-BY-4.0
+url: "https://tradinglookup.com/brokers/cfd-loss-rates/"
+repository-code: "https://github.com/tradinglookup/data"
+doi: "10.5281/zenodo.23735499"
+authors:
+  - family-names: "Burnett"
+    given-names: "Alexander"
+    affiliation: "TradingLookup"
+  - family-names: "Stones"
+    given-names: "Sydney"
+    affiliation: "TradingLookup"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.23735499"
+    description: "Zenodo archival record for brokers-cfd-loss-rates"
+  - type: doi
+    value: "10.5281/zenodo.24400045"
+    description: "Zenodo archival record for state-of-retail-cfd-losses"
+  - type: url
+    value: "https://tradinglookup.com/data/"
+    description: "TradingLookup Open Data Hub"
+keywords:
+  - "retail investors"
+  - "CFD loss rates"
+  - "ESMA product intervention"
+  - "FCA COBS 22.5"
+  - "empirical finance"
+  - "financial regulation"
+abstract: "Turnkey university empirical finance lab analyzing regulator-mandated retail CFD account loss-rate disclosures across 31 brokers (live UK snapshot, median 73.46%, mean 70.40%) and 404 archived quarterly observations across 18 brokers from 2018-Q3 through 2026-Q4."

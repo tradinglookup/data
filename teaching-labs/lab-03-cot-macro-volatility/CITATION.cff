@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this teaching lab or its accompanying datasets in coursework or research, please cite it using these metadata."
+type: dataset
+title: "CFTC Commitments of Traders Positioning and Central Bank Release Volatility"
+version: 1.0.0
+date-released: 2026-12-04
+license: CC-BY-4.0
+url: "https://tradinglookup.com/markets/"
+repository-code: "https://github.com/tradinglookup/data"
+doi: "10.5281/zenodo.24399946"
+authors:
+  - family-names: "Burnett"
+    given-names: "Alexander"
+    affiliation: "TradingLookup"
+  - family-names: "Stones"
+    given-names: "Sydney"
+    affiliation: "TradingLookup"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24399946"
+    description: "Zenodo archival record for crowd-gauge"
+  - type: doi
+    value: "10.5281/zenodo.24399971"
+    description: "Zenodo archival record for economic-calendar"
+  - type: doi
+    value: "10.5281/zenodo.24399975"
+    description: "Zenodo archival record for fed-rate-history"
+  - type: url
+    value: "https://tradinglookup.com/economic-calendar/"
+    description: "TradingLookup Economic Calendar"
+keywords:
+  - "CFTC Commitments of Traders"
+  - "market microstructure"
+  - "central bank policy"
+  - "FOMC event study"
+  - "macroeconomic calendar"
+  - "retail positioning"
+abstract: "Turnkey university market microstructure and macroeconomics lab combining 21,308 weekly CFTC-derived Crowd Gauge positioning records (2006-2026), 93 Federal Funds target rate records (1994-2026), and 222 scheduled global central bank and macroeconomic releases (2026-2027)."

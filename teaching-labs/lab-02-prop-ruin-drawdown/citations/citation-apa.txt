@@ -1,0 +1,1 @@
+Burnett, A., & Stones, S. (2026). Path-dependent ruin and trailing drawdown math in retail proprietary trading (44.4M-path Monte Carlo dataset) (Version 1.1.0) [Data set and teaching lab]. TradingLookup. https://doi.org/10.5281/zenodo.24400039
