@@ -49,12 +49,3 @@ Every notebook is designed for dual-mode reproducibility:
 - **Permitted classroom use:** Instructors and subject librarians may redistribute these CSVs, notebooks, R Markdown scripts, and problem sets inside university LibGuides, course repositories, and LMS portals under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with standard attribution to TradingLookup and the corresponding Zenodo DOI.
 - **Instructor solution keys:** Before publishing a module on a student-facing LMS, instructors may remove `instructor-solution-key.md` from the student distribution packet while retaining `problem-set.md`, the notebook/Rmd, and `data/`.
 
----
-
-## Automated Local Verification
-
-Run the bundled verification suite from the repository root to execute every code cell across all three notebooks against the live CSV snapshots, validate all R Markdown chunks and column references, check citation schemas, and enforce academic neutrality rules:
-
-```bash
-python3 packages/academic-snowball/teaching-labs/verify_labs.py
-```
