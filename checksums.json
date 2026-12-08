@@ -14,7 +14,7 @@
   "csv_file_count": 71,
   "json_file_count": 53,
   "total_csv_rows": 136668,
-  "total_bytes": 31272518,
+  "total_bytes": 32145352,
   "teaching_lab_file_count": 37,
   "disclaimer": "Data only, not financial advice. Verified by TradingLookup.",
   "files": [
@@ -631,16 +631,16 @@
       "file": "datasets/prop-country-access-forex.csv",
       "name": "prop-country-access-forex.csv",
       "format": "csv",
-      "bytes": 1100461,
-      "sha256": "4977af13aa873a0e324e056e341530c407cee5020bf757b8bbe4f02122d4a94c",
+      "bytes": 1591044,
+      "sha256": "e255936d704c258e6ef9e192190115bf9eca05779dbd0af357f579687f493a67",
       "rows": 2491
     },
     {
       "file": "datasets/prop-country-access.csv",
       "name": "prop-country-access.csv",
       "format": "csv",
-      "bytes": 1756267,
-      "sha256": "49bb33b7431cf50034453faf30ebbe31f958847ef0effecc0552a7a93cb32b38",
+      "bytes": 2138518,
+      "sha256": "b9e6ddf5b1b0c4fb095a8de861b6114dc0f827e668e7cbe84ba7760b5a39e7df",
       "rows": 2650
     },
     {
