@@ -1,0 +1,39 @@
+{
+  "firms_in_forecast": 40,
+  "firms_scored": 36,
+  "firms_not_scored": 4,
+  "brier": 0.3284,
+  "brier_pooled_rate": 0.2807,
+  "brier_coin_flip": 0.25,
+  "log_score": -0.8785,
+  "calibration": [
+    {
+      "forecast_band": "0.00-0.50",
+      "firms": 26,
+      "share_with_sale": 0.5769
+    },
+    {
+      "forecast_band": "0.50-0.70",
+      "firms": 10,
+      "share_with_sale": 0.5
+    },
+    {
+      "forecast_band": "0.70-0.85",
+      "firms": 0,
+      "share_with_sale": null
+    },
+    {
+      "forecast_band": "0.85-1.00",
+      "firms": 0,
+      "share_with_sale": null
+    }
+  ],
+  "depth_mae_pts": 14.5588,
+  "depth_in_80pct_range": 0.7647,
+  "n_depth": 17,
+  "start_mae_days": 5.05,
+  "start_in_80pct_range": 0.65,
+  "n_start": 20,
+  "pooled_rate_from_history": 0.3716,
+  "forecast_sha256": "51963289683b0250c8459ad37e2c1e843805e4ea046e54f560f335dba1ec37f9"
+}

@@ -2,8 +2,8 @@
  "title": "Fine Print Index (futures prop firms)",
  "version": "0.1.0",
  "release_status": "provisional (built from the provisional US Futures Prop Access Ledger)",
- "as_of": "2026-11-11",
- "headline": "Of 50 futures prop firms whose pages we could read, the median states 14 of 16 key terms on those pages; 27 of 50 publish their own pass or payout rates.",
+ "as_of": "2026-12-08",
+ "headline": "Of 50 futures prop firms whose pages we could read, the median states 14 of 16 key terms on those pages; 25 of 50 publish their own pass or payout rates.",
  "firms_scored": 50,
  "terms_checked": 16,
  "median_score": 14.0,
@@ -11,85 +11,85 @@
   {
    "term": "evaluation_price",
    "label": "Evaluation price",
-   "firms_stating": 47,
+   "firms_stating": 44,
    "firms_scored": 50
   },
   {
    "term": "billing",
    "label": "Billing (one-off or monthly)",
-   "firms_stating": 48,
+   "firms_stating": 43,
    "firms_scored": 50
   },
   {
    "term": "activation_fee",
    "label": "Activation fee",
-   "firms_stating": 47,
+   "firms_stating": 43,
    "firms_scored": 50
   },
   {
    "term": "reset_fee",
    "label": "Reset fee",
-   "firms_stating": 39,
+   "firms_stating": 38,
    "firms_scored": 50
   },
   {
    "term": "drawdown_type",
    "label": "Drawdown type",
-   "firms_stating": 50,
+   "firms_stating": 48,
    "firms_scored": 50
   },
   {
    "term": "consistency_rule",
    "label": "Consistency rule",
-   "firms_stating": 46,
+   "firms_stating": 41,
    "firms_scored": 50
   },
   {
    "term": "profit_split",
    "label": "Profit split",
-   "firms_stating": 50,
+   "firms_stating": 45,
    "firms_scored": 50
   },
   {
    "term": "payout_schedule",
    "label": "Payout schedule",
-   "firms_stating": 49,
+   "firms_stating": 47,
    "firms_scored": 50
   },
   {
    "term": "payout_minimum",
    "label": "Payout minimum",
-   "firms_stating": 38,
+   "firms_stating": 37,
    "firms_scored": 50
   },
   {
    "term": "payout_method",
    "label": "Payout method",
-   "firms_stating": 41,
+   "firms_stating": 36,
    "firms_scored": 50
   },
   {
    "term": "platforms",
    "label": "Platforms",
-   "firms_stating": 50,
+   "firms_stating": 48,
    "firms_scored": 50
   },
   {
    "term": "us_access",
    "label": "US access",
-   "firms_stating": 34,
+   "firms_stating": 32,
    "firms_scored": 50
   },
   {
    "term": "restricted_countries",
    "label": "Restricted countries",
-   "firms_stating": 39,
+   "firms_stating": 38,
    "firms_scored": 50
   },
   {
    "term": "corporate_entity",
    "label": "Corporate entity",
-   "firms_stating": 46,
+   "firms_stating": 45,
    "firms_scored": 50
   },
   {
@@ -101,7 +101,7 @@
   {
    "term": "outcome_stats",
    "label": "Pass or payout rates",
-   "firms_stating": 27,
+   "firms_stating": 25,
    "firms_scored": 50
   }
  ],
@@ -110,10 +110,12 @@
   "Alpha Futures",
   "Apex Trader Funding",
   "Earn2Trade",
+  "Funded Futures Family",
+  "Leeloo Trading",
   "Legends Trading",
   "PropShopTrader",
-  "TradeDay",
-  "UProfit"
+  "Shark Futures",
+  "TradeDay"
  ],
  "method": "Mechanical count over the US Futures Prop Access Ledger. A term is stated if the ledger value is not empty and not 'not stated' or 'not read'. Plan-level terms count if any plan row or the firm-level field states them. Equal weight, 16 terms. Firms not read are left out; partly read firms may be understated.",
  "source": "futures-prop-us.csv",

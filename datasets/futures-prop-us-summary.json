@@ -2,9 +2,9 @@
   "title": "US Futures Prop Access Ledger",
   "version": "0.1.0",
   "release_status": "provisional (v0, not yet human-checked; see publish gate in research/2026-10-13-us-futures-prop-ledger-v0.md)",
-  "as_of": "2026-11-11",
-  "last_figure_change": "2026-11-17",
-  "headline": "As of 17 November 2026, the median cost to reach a funded $50,000 futures prop account, across the 39 firms whose own pages state both a 50K evaluation price and the activation fee (or that there is none), is $170 without a promo code, at the prices shown on each firm's check date, between 19 October 2026 and 17 November 2026 ($172 before on-page discounts), assuming a first-time pass. Of the 50 futures prop firms in our ledger, 17 say on their own pages that they serve US-based traders, 17 more publish a restricted-country list that leaves the US off, 16 that we could read do not say either way, and 0 blocked or did not answer our reader.",
+  "as_of": "2026-12-08",
+  "last_figure_change": "2026-12-08",
+  "headline": "As of 8 December 2026, the median cost to reach a funded $50,000 futures prop account, across the 35 firms whose own pages state both a 50K evaluation price and the activation fee (or that there is none), is $175 without a promo code, at the prices shown on each firm's check date, between 11 November 2026 and 8 December 2026 ($179 before on-page discounts), assuming a first-time pass. Of the 50 futures prop firms in our ledger, 16 say on their own pages that they serve US-based traders, 16 more publish a restricted-country list that leaves the US off, 18 that we could read do not say either way, and 0 blocked or did not answer our reader.",
   "headline_basis": "measured inputs (each firm's own page, saved and hashed on the check date); the sum and median are judged arithmetic that assumes a first-time pass inside one billing period and excludes resets, data and platform fees. A price the firm's page ties to a promo code is replaced by the firm's own price without the code; where the page states none, that plan has no cost and is left out",
   "firms_in_ledger": 50,
   "firms_read": 50,
@@ -14,7 +14,6 @@
     "DayTraders.com",
     "E8 Futures",
     "Earn2Trade",
-    "Elite Trader Funding",
     "FTMO Futures",
     "FunderPro Futures",
     "Hola Prime Futures",
@@ -39,7 +38,6 @@
     "FuturesElite",
     "Lvlup Futures",
     "Phoenix Trader Funding",
-    "PropEd Capital",
     "Rev One Trading",
     "Shark Futures",
     "Top One Futures",
@@ -50,6 +48,7 @@
   "firms_stating_exclude_us": [],
   "firms_read_but_us_access_not_stated": [
     "BluSky Trading",
+    "Elite Trader Funding",
     "Funded Futures Network",
     "FundedHero Futures",
     "FundedNext Futures",
@@ -59,6 +58,7 @@
     "Legends Trading",
     "Nextproptrader",
     "OneUp Trader",
+    "PropEd Capital",
     "PropShopTrader",
     "Purdia Capital",
     "Savius",
@@ -68,7 +68,6 @@
   ],
   "firms_listing_us_state_limits": [
     "Earn2Trade",
-    "Elite Trader Funding",
     "FTMO Futures",
     "TradeDay"
   ],
@@ -90,7 +89,6 @@
     "FunderPro Futures",
     "FuturesElite",
     "Hola Prime Futures",
-    "Leeloo Trading",
     "Legacy Funded Futures",
     "MyFundedFutures",
     "Nextproptrader",
@@ -115,7 +113,6 @@
   "firms_with_measured_prices": [
     "Alpha Futures",
     "Apex Trader Funding",
-    "Aqua Futures",
     "BluSky Trading",
     "Blue Guardian Futures",
     "Blueberry Futures",
@@ -134,7 +131,6 @@
     "FuturesElite",
     "Goat Funded Futures",
     "Hola Prime Futures",
-    "Leeloo Trading",
     "Legacy Funded Futures",
     "Legends Trading",
     "Lucid Trading",
@@ -150,7 +146,6 @@
     "Rev One Trading",
     "Savius",
     "Shark Futures",
-    "Swiss Firmup",
     "TX3 Futures",
     "The Trading Pit (futures)",
     "The5ers Futures",
@@ -161,19 +156,19 @@
     "Traders Launch",
     "UProfit"
   ],
-  "plan_rows": 220,
-  "plan_rows_with_price": 210,
-  "median_cost_to_funded_50k_usd": 170.0,
-  "median_cost_to_funded_50k_list_usd": 172.0,
-  "median_prices_read_from": "2026-10-19",
-  "median_prices_read_to": "2026-11-17",
+  "plan_rows": 208,
+  "plan_rows_with_price": 192,
+  "median_cost_to_funded_50k_usd": 175.0,
+  "median_cost_to_funded_50k_list_usd": 179.0,
+  "median_prices_read_from": "2026-11-11",
+  "median_prices_read_to": "2026-12-08",
   "plans_needing_code": 52,
   "firms_with_prices_needing_code": [
     "Apex Trader Funding",
-    "Aqua Futures",
     "Blue Guardian Futures",
     "Blueberry Futures",
     "E8 Futures",
+    "Earn2Trade",
     "FundedNext Futures",
     "FuturesElite",
     "Goat Funded Futures",
@@ -191,7 +186,8 @@
     "Tradeify"
   ],
   "firms_left_out_of_50k_median_code_only": [
-    "Papaya Funding Futures"
+    "Papaya Funding Futures",
+    "Phoenix Trader Funding"
   ],
   "cost_to_funded_50k_by_firm": [
     {
@@ -221,14 +217,14 @@
     {
       "firm": "Topstep",
       "plan": "Trading Combine 50K (No Activation Fee path, RTA on)",
-      "eval_price_usd": "85",
+      "eval_price_usd": "95",
       "needs_code": false,
-      "price_used_usd": "85.00",
+      "price_used_usd": "95.00",
       "billing": "monthly",
       "activation_fee_usd": "0",
-      "cost_to_funded_usd": 85.0,
+      "cost_to_funded_usd": 95.0,
       "cost_to_funded_list_usd": 95.0,
-      "source_url": "https://www.topstep.com/topstep-prop"
+      "source_url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions"
     },
     {
       "firm": "The Trading Pit (futures)",
@@ -267,18 +263,6 @@
       "source_url": "https://ftmo.com/en/futures/comparison-table/"
     },
     {
-      "firm": "Swiss Firmup",
-      "plan": "Pack Pro 50K",
-      "eval_price_usd": "119",
-      "needs_code": false,
-      "price_used_usd": "119.00",
-      "billing": "one-off",
-      "activation_fee_usd": "0",
-      "cost_to_funded_usd": 119.0,
-      "cost_to_funded_list_usd": 119.0,
-      "source_url": "https://swissfirmup.com/"
-    },
-    {
       "firm": "TradeDay",
       "plan": "Daily Payouts, Intraday 50k",
       "eval_price_usd": "49",
@@ -301,18 +285,6 @@
       "cost_to_funded_usd": 125.0,
       "cost_to_funded_list_usd": 125.0,
       "source_url": "https://revonetrading.com/"
-    },
-    {
-      "firm": "Phoenix Trader Funding",
-      "plan": "Classic Growth V3 50K",
-      "eval_price_usd": "89.60",
-      "needs_code": true,
-      "price_used_usd": "128.00",
-      "billing": "monthly",
-      "activation_fee_usd": "0",
-      "cost_to_funded_usd": 128.0,
-      "cost_to_funded_list_usd": 128.0,
-      "source_url": "https://phoenixtraderfunding.com/classic-accounts"
     },
     {
       "firm": "Alpha Futures",
@@ -349,18 +321,6 @@
       "cost_to_funded_usd": 153.0,
       "cost_to_funded_list_usd": 153.0,
       "source_url": "https://myfundedfutures.com/plans/builder"
-    },
-    {
-      "firm": "Aqua Futures",
-      "plan": "One Step DLL 50K",
-      "eval_price_usd": "117",
-      "needs_code": true,
-      "price_used_usd": "156.00",
-      "billing": "one-off",
-      "activation_fee_usd": "0",
-      "cost_to_funded_usd": 156.0,
-      "cost_to_funded_list_usd": 156.0,
-      "source_url": "https://www.aquafunded.com/futures"
     },
     {
       "firm": "BluSky Trading",
@@ -411,18 +371,6 @@
       "source_url": "https://app.futureselite.com/website/choose-plan?transparent=true&version=v2"
     },
     {
-      "firm": "Tradeify",
-      "plan": "Select 50K",
-      "eval_price_usd": "116",
-      "needs_code": true,
-      "price_used_usd": "165.00",
-      "billing": "one-off",
-      "activation_fee_usd": "0",
-      "cost_to_funded_usd": 165.0,
-      "cost_to_funded_list_usd": 165.0,
-      "source_url": "https://tradeify.co/"
-    },
-    {
       "firm": "E8 Futures",
       "plan": "E8 Signature 50K",
       "eval_price_usd": "128",
@@ -435,16 +383,16 @@
       "source_url": "https://e8futures.com/"
     },
     {
-      "firm": "Lucid Trading",
-      "plan": "Lucid PRO 50K",
-      "eval_price_usd": "172",
+      "firm": "Tradeify",
+      "plan": "Select 50K",
+      "eval_price_usd": "122",
       "needs_code": true,
-      "price_used_usd": "172.00",
+      "price_used_usd": "174.00",
       "billing": "one-off",
       "activation_fee_usd": "0",
-      "cost_to_funded_usd": 172.0,
-      "cost_to_funded_list_usd": 172.0,
-      "source_url": "https://lucidtrading.com/"
+      "cost_to_funded_usd": 174.0,
+      "cost_to_funded_list_usd": 174.0,
+      "source_url": "https://tradeify.co/"
     },
     {
       "firm": "PropEd Capital",
@@ -459,18 +407,6 @@
       "source_url": "https://propedcapital.com/plans"
     },
     {
-      "firm": "Funded Futures Network",
-      "plan": "MAX Standard 50K",
-      "eval_price_usd": "178",
-      "needs_code": false,
-      "price_used_usd": "178.00",
-      "billing": "one-off",
-      "activation_fee_usd": "0",
-      "cost_to_funded_usd": 178.0,
-      "cost_to_funded_list_usd": 178.0,
-      "source_url": "https://fundedfuturesnetwork.com/"
-    },
-    {
       "firm": "Futureify (FXIFY Futures)",
       "plan": "Flex 50K",
       "eval_price_usd": "179",
@@ -481,6 +417,30 @@
       "cost_to_funded_usd": 179.0,
       "cost_to_funded_list_usd": 179.0,
       "source_url": "https://futureify.com/faqs/billing/what-is-futureify-account-payment-structure/"
+    },
+    {
+      "firm": "Lucid Trading",
+      "plan": "Lucid PRO 50K",
+      "eval_price_usd": "180",
+      "needs_code": true,
+      "price_used_usd": "180.00",
+      "billing": "one-off",
+      "activation_fee_usd": "0",
+      "cost_to_funded_usd": 180.0,
+      "cost_to_funded_list_usd": 180.0,
+      "source_url": "https://lucidtrading.com/"
+    },
+    {
+      "firm": "Funded Futures Network",
+      "plan": "MAX Standard 50K",
+      "eval_price_usd": "183",
+      "needs_code": false,
+      "price_used_usd": "183.00",
+      "billing": "one-off",
+      "activation_fee_usd": "0",
+      "cost_to_funded_usd": 183.0,
+      "cost_to_funded_list_usd": 183.0,
+      "source_url": "https://fundedfuturesnetwork.com/"
     },
     {
       "firm": "Blueberry Futures",
@@ -497,13 +457,13 @@
     {
       "firm": "FundedHero Futures",
       "plan": "Hero ONE 2-Step 50K",
-      "eval_price_usd": "89",
+      "eval_price_usd": "93",
       "needs_code": false,
-      "price_used_usd": "89.00",
+      "price_used_usd": "93.00",
       "billing": "one-off",
       "activation_fee_usd": "99",
-      "cost_to_funded_usd": 188.0,
-      "cost_to_funded_list_usd": 188.0,
+      "cost_to_funded_usd": 192.0,
+      "cost_to_funded_list_usd": 192.0,
       "source_url": "https://fundedherofutures.com/"
     },
     {
@@ -519,12 +479,24 @@
       "source_url": "https://lvlupfutures.com/"
     },
     {
+      "firm": "Goat Funded Futures",
+      "plan": "GOAT Daily Payouts 50K",
+      "eval_price_usd": "80",
+      "needs_code": true,
+      "price_used_usd": "198.00",
+      "billing": "one-off",
+      "activation_fee_usd": "0",
+      "cost_to_funded_usd": 198.0,
+      "cost_to_funded_list_usd": 198.0,
+      "source_url": "https://goatfundedfutures.com/"
+    },
+    {
       "firm": "Legacy Funded Futures",
       "plan": "Rise 50K",
       "eval_price_usd": "99",
       "needs_code": false,
       "price_used_usd": "99.00",
-      "billing": "monthly (renews until you pass, cancel or the evaluation expires; home-page cards say 'one time')",
+      "billing": "one-off (home-page cards say '/ one time'; the billing FAQ still describes evaluations as monthly subscriptions)",
       "activation_fee_usd": "99",
       "cost_to_funded_usd": 198.0,
       "cost_to_funded_list_usd": 226.0,
@@ -533,14 +505,14 @@
     {
       "firm": "Blue Guardian Futures",
       "plan": "Standard 50K",
-      "eval_price_usd": "157",
+      "eval_price_usd": "139.07",
       "needs_code": true,
-      "price_used_usd": "209.00",
+      "price_used_usd": "198.67",
       "billing": "one-off",
       "activation_fee_usd": "0",
-      "cost_to_funded_usd": 209.0,
-      "cost_to_funded_list_usd": 209.0,
-      "source_url": "https://blueguardian.com/futures"
+      "cost_to_funded_usd": 198.67,
+      "cost_to_funded_list_usd": 198.67,
+      "source_url": "https://blueguardian.com/home"
     },
     {
       "firm": "TX3 Futures",
@@ -565,18 +537,6 @@
       "cost_to_funded_usd": 218.0,
       "cost_to_funded_list_usd": 218.0,
       "source_url": "https://www.toponefutures.com/"
-    },
-    {
-      "firm": "Goat Funded Futures",
-      "plan": "GOAT Daily Payouts 50K",
-      "eval_price_usd": "107",
-      "needs_code": true,
-      "price_used_usd": "238.00",
-      "billing": "one-off",
-      "activation_fee_usd": "0",
-      "cost_to_funded_usd": 238.0,
-      "cost_to_funded_list_usd": 238.0,
-      "source_url": "https://goatfundedfutures.com/"
     },
     {
       "firm": "Funded Futures Family",
@@ -605,8 +565,8 @@
     {
       "firm": "Earn2Trade",
       "plan": "Gauntlet Mini 50K",
-      "eval_price_usd": "170",
-      "needs_code": false,
+      "eval_price_usd": "85",
+      "needs_code": true,
       "price_used_usd": "170.00",
       "billing": "monthly",
       "activation_fee_usd": "139",
@@ -649,29 +609,31 @@
       "cost_to_funded_usd": 324.0,
       "cost_to_funded_list_usd": 324.0,
       "source_url": "https://elitetraderfunding.app/cost-to-get-funded-calculator"
-    },
-    {
-      "firm": "Leeloo Trading",
-      "plan": "Launch (Foundation LL practice account)",
-      "eval_price_usd": "280",
-      "needs_code": false,
-      "price_used_usd": "280.00",
-      "billing": "monthly",
-      "activation_fee_usd": "250",
-      "cost_to_funded_usd": 530.0,
-      "cost_to_funded_list_usd": 530.0,
-      "source_url": "https://leelootrading.com/"
     }
   ],
-  "claims_checked": 2797,
-  "claims_verified": 2597,
+  "claims_checked": 2873,
+  "claims_verified": 2429,
   "claims_read_by_hand": 2,
   "sources_fetched": 832,
-  "sources_ok": 814,
+  "sources_ok": 800,
   "sources_blocked_or_failed": [
     "alpha-activation",
     "apex-support",
     "earn2trade-datafeed",
+    "fff-accounts",
+    "fff-activation",
+    "fff-behind",
+    "fff-consistency",
+    "fff-monthly",
+    "fff-news",
+    "fff-overnight",
+    "fff-payout-rules",
+    "fff-platforms",
+    "fff-s2f",
+    "fff-split",
+    "fff-who",
+    "leeloo-account",
+    "leeloo-le-products",
     "legends-kb",
     "pst-faq-algos",
     "pst-faq-billing",
@@ -685,20 +647,37 @@
     "pst-imprint",
     "pst-legal-disclosures",
     "pst-terms",
-    "tradeday-billing-1109",
-    "uprofit-best-practices"
+    "shark-basic",
+    "tradeday-billing-1109"
   ],
   "sources_blocked_kept_earlier_read": [
+    "apex-accounts",
+    "hpf-1step",
+    "hpf-1step-faq",
+    "hpf-compare",
+    "hpf-direct",
+    "hpf-eligible",
+    "hpf-faq-index",
+    "hpf-home",
+    "hpf-location",
+    "hpf-maxalloc",
+    "hpf-membership",
+    "hpf-payout-methods",
+    "hpf-payout-policy",
+    "hpf-platforms",
+    "hpf-refund",
+    "hpf-rules",
+    "hpf-split",
     "tradeify-help"
   ],
-  "read_from": "United States network address, 2026-11-11",
+  "read_from": "United States network address, 2026-12-08",
   "licence": "CC BY 4.0",
   "notes": [
     "Data only. TradingLookup has no paid links to any firm on this list on US pages (docs/compliance/prop-firms.md: the introducing-broker question is open).",
     "'Not stated' means the firm's pages we read do not say. It is not a finding that the firm does or does not do it.",
     "Regulatory status is shown only where the firm states it. We did not infer NFA or CFTC status.",
     "Prices change often and promotions are frequent. Each value is the price shown on the check date.",
-    "Promo codes: 52 plans at 20 firms show a price that the firm's own page ties to a promo code. We never publish codes. Cost to funded and the median use the firm's own price without the code; where its page states none, the plan has no cost (Papaya Funding Futures left out of the 50K median).",
+    "Promo codes: 52 plans at 20 firms show a price that the firm's own page ties to a promo code. We never publish codes. Cost to funded and the median use the firm's own price without the code; where its page states none, the plan has no cost (Papaya Funding Futures, Phoenix Trader Funding left out of the 50K median).",
     "Read by hand in a browser, with no saved copy because the firm's site blocks our reader: Funded Futures Network, Tradeify. Those values say who read the page and when."
   ]
 }

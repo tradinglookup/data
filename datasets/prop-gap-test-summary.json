@@ -1,30 +1,30 @@
 {
  "dataset": "prop-gap-test",
  "title": "Prop firm gap test: largest single stock position a one-day jump can take",
- "as_of": "2026-11-11",
+ "as_of": "2026-12-08",
  "account_size_usd": 100000,
  "moves_pct": [
   10,
   20,
   30
  ],
- "plans": 30,
- "firms": 18,
- "median_budget_pct": 3,
+ "plans": 24,
+ "firms": 14,
+ "median_budget_pct": 3.5,
  "median_largest_position_usd": {
-  "10": 30000,
-  "20": 15000,
-  "30": 10000
+  "10": 35000,
+  "20": 17500,
+  "30": 11666
  },
  "budget_pct_range": [
   0.5,
   5
  ],
  "holds_overnight": {
-  "yes": 11,
-  "with limits": 5,
+  "yes": 8,
+  "with limits": 3,
   "no": 4,
-  "not stated": 10
+  "not stated": 9
  },
  "hook": {
   "what": "Nvidia (NVDA) shares rose more than 30% in one session after Jensen Huang was reinstated as CEO",
@@ -60,7 +60,7 @@
   },
   {
    "firm_slug": "e8-markets",
-   "plan": "$100K Challenge 100K",
+   "plan": "$100K Challenge",
    "why": "no stated daily or max loss"
   },
   {
@@ -359,6 +359,11 @@
    "why": "stocks not on this plan"
   },
   {
+   "firm_slug": "orion-funded",
+   "plan": "2-Step Standard 100K",
+   "why": "no stated daily or max loss"
+  },
+  {
    "firm_slug": "the-trading-pit",
    "plan": "Prime 1-Phase 100K",
    "why": "no stated daily or max loss"
@@ -396,6 +401,11 @@
   {
    "firm_slug": "the-concept-trading",
    "plan": "XTREME GOAT 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "takecap-ft",
+   "plan": "2-Phase Consistency 100K",
    "why": "no single stocks listed"
   },
   {
@@ -494,6 +504,11 @@
    "why": "no single stocks listed"
   },
   {
+   "firm_slug": "sharkfunded",
+   "plan": "Lite 2-Step",
+   "why": "no single stocks listed"
+  },
+  {
    "firm_slug": "fundedfirm",
    "plan": "1-Step",
    "why": "no single stocks listed"
@@ -547,6 +562,11 @@
    "firm_slug": "dpfunded",
    "plan": "1-Stage Master 100K",
    "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "trade-the-pool",
+   "plan": "MAX Day 100K",
+   "why": "no stated daily or max loss"
   },
   {
    "firm_slug": "vanquish-trader",

@@ -1,60 +1,60 @@
 {
   "dataset": "Prop Firm Terms Tracker",
-  "as_of": "2026-11-22",
-  "firms": 131,
-  "pages_read": 207,
+  "as_of": "2026-12-08",
+  "firms": 130,
+  "pages_read": 205,
   "clauses": [
     {
       "clause": "payout_denial",
       "label": "Payouts can be denied or profits voided",
-      "firms_found": 55
+      "firms_found": 58
     },
     {
       "clause": "refunds",
       "label": "Refunds",
-      "firms_found": 115
+      "firms_found": 116
     },
     {
       "clause": "inactivity",
       "label": "Inactivity",
-      "firms_found": 39
+      "firms_found": 42
     },
     {
       "clause": "kyc",
       "label": "Identity checks (KYC)",
-      "firms_found": 77
+      "firms_found": 79
     },
     {
       "clause": "vpn_ip",
       "label": "VPN, VPS and IP address",
-      "firms_found": 39
+      "firms_found": 43
     },
     {
       "clause": "account_termination",
       "label": "Account closure or termination",
-      "firms_found": 103
+      "firms_found": 101
     },
     {
       "clause": "prohibited_strategies",
       "label": "Prohibited trading practices",
-      "firms_found": 82
+      "firms_found": 83
     },
     {
       "clause": "rule_changes",
       "label": "The firm can change its terms",
-      "firms_found": 72
+      "firms_found": 71
     },
     {
       "clause": "governing_law",
       "label": "Governing law",
-      "firms_found": 76
+      "firms_found": 73
     },
     {
       "clause": "arbitration",
       "label": "Disputes go to arbitration",
-      "firms_found": 61
+      "firms_found": 60
     }
   ],
-  "changed_since_previous_read": 39,
+  "changed_since_previous_read": 38,
   "method": "Newest saved copy of each firm's own terms pages; first sentence matching each clause pattern, quoted verbatim. not_found = the pages we read did not match, never 'the firm has no such rule'."
 }

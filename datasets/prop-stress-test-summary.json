@@ -1,6 +1,6 @@
 {
   "dataset": "Prop Firm Rule Stress Test",
-  "as_of": "2026-11-11",
+  "as_of": "2026-12-08",
   "runs_per_plan": 10000,
   "account_size_usd": 100000,
   "seed": 20261013,
@@ -10,28 +10,28 @@
     "risk": 500,
     "tradesPerDay": 3
   },
-  "plans": 66,
-  "firms": 45,
-  "median_pass_pct": 31.9,
+  "plans": 63,
+  "firms": 43,
+  "median_pass_pct": 32.6,
   "pass_pct_range": [
     12.2,
-    45.9
+    53.2
   ],
   "groups": {
     "static": {
-      "plans": 55,
-      "median_pass_pct": 33.6
+      "plans": 53,
+      "median_pass_pct": 33.8
     },
     "trailing": {
-      "plans": 11,
-      "median_pass_pct": 23.4
+      "plans": 10,
+      "median_pass_pct": 22.299999999999997
     },
     "one_phase": {
-      "plans": 24,
-      "median_pass_pct": 35.1
+      "plans": 23,
+      "median_pass_pct": 37
     },
     "two_phase": {
-      "plans": 41,
+      "plans": 39,
       "median_pass_pct": 31.9
     },
     "three_phase": {
@@ -45,7 +45,7 @@
     2000
   ],
   "median_pass_pct_by_risk": {
-    "500": 31.9,
+    "500": 32.6,
     "1000": 31.8,
     "2000": 17.6
   },
@@ -102,7 +102,7 @@
     },
     {
       "firm_slug": "e8-markets",
-      "plan": "$100K Challenge 100K",
+      "plan": "$100K Challenge",
       "why": "no stated target"
     },
     {
@@ -149,11 +149,6 @@
       "firm_slug": "fintokei",
       "plan": "ProTrader 100K",
       "why": "no stated drawdown type"
-    },
-    {
-      "firm_slug": "ftuk",
-      "plan": "Flex Challenge 100K",
-      "why": "no stated target"
     },
     {
       "firm_slug": "funded-trading-plus",
@@ -246,6 +241,11 @@
       "why": "no stated drawdown type"
     },
     {
+      "firm_slug": "orion-funded",
+      "plan": "2-Step Standard 100K",
+      "why": "no stated target"
+    },
+    {
       "firm_slug": "the-trading-pit",
       "plan": "Prime 1-Phase 100K",
       "why": "no stated target"
@@ -291,6 +291,11 @@
       "why": "no stated drawdown type"
     },
     {
+      "firm_slug": "wegetfunded",
+      "plan": "1 Step 100K",
+      "why": "no stated drawdown type"
+    },
+    {
       "firm_slug": "nys-markets",
       "plan": "2 Step 100K",
       "why": "no stated target"
@@ -318,7 +323,7 @@
     {
       "firm_slug": "tradeify-fx",
       "plan": "Direct (Instant Funding)",
-      "why": "instant funding: no challenge"
+      "why": "no stated target"
     },
     {
       "firm_slug": "pipcy",
@@ -343,7 +348,7 @@
     {
       "firm_slug": "texaris",
       "plan": "Instant Funding",
-      "why": "instant funding: no challenge"
+      "why": "no stated target"
     },
     {
       "firm_slug": "fundedfirm",
