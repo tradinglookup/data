@@ -1,6 +1,6 @@
 {
   "title": "Crypto exchange country lists",
-  "as_of": "2026-10-22",
+  "as_of": "2026-12-07",
   "release_status": "provisional",
   "method": "Each exchange's own country page, cut verbatim between fixed start and end markers (scripts/exchange_countries_lists.csv). Nothing typed in by hand. Blocked pages are recorded, never routed around.",
   "exchanges": 61,
@@ -8,14 +8,14 @@
   "rows": 14823,
   "status_counts": {
     "blocked": 243,
-    "no_list_published": 2671,
+    "no_list_published": 2186,
     "not_excluded": 250,
-    "not_on_list": 3668,
-    "not_on_partial_list": 2998,
-    "not_read": 486,
-    "restricted": 3695,
+    "not_on_list": 3454,
+    "not_on_partial_list": 2997,
+    "not_read": 1458,
+    "restricted": 3497,
     "restricted_part": 70,
-    "served": 742
+    "served": 668
   },
   "list_kinds": {
     "allow": [
@@ -24,7 +24,6 @@
       "Gemini",
       "Luno",
       "Revolut",
-      "Skrill (crypto)",
       "Strike"
     ],
     "allow_partial": [
@@ -38,7 +37,6 @@
     ],
     "deny": [
       "BitMart",
-      "CEX.IO",
       "Coinmama",
       "Crypto.com",
       "HTX (formerly Huobi)",
@@ -65,18 +63,20 @@
       "Binance",
       "Coinpass (OANDA)",
       "ICONOMI",
-      "IG (crypto)",
       "Nexo",
       "PayPal (crypto)",
       "Robinhood",
       "Ziglu"
     ],
     "not_found": [
-      "Bitstamp"
+      "Bitstamp",
+      "CEX.IO",
+      "IG (crypto)",
+      "Skrill (crypto)",
+      "XT.COM"
     ],
     "notice": [
-      "Bitfinex",
-      "XT.COM"
+      "Bitfinex"
     ],
     "only": [
       "Cash App (bitcoin)",
@@ -100,5 +100,5 @@
       "Ourbit"
     ]
   },
-  "evidence_folder": "data/raw/evidence-archive/exchange-countries/2026-10-22/"
+  "evidence_folder": "data/raw/evidence-archive/exchange-countries/2026-12-07/"
 }

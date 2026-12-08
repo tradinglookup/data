@@ -698,6 +698,16 @@
      "sha256": "24a43f7467572917e71384f198a6359dffbe970e560ddf20a29d6e6cfc65b955"
     },
     {
+     "key": "b3-holidays-pt",
+     "url": "https://www.b3.com.br/pt_br/solucoes/plataformas/puma-trading-system/para-participantes-e-traders/calendario-de-negociacao/feriados/",
+     "purpose": "B3 trading calendar: holidays (Portuguese; includes 2027 schedule)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-07",
+     "sha256": "b0bf2b80f8411725dc72d76946fe6858ba9340389f23cbe203d19b2c70f07337"
+    },
+    {
      "key": "b3-holidays-2026-circular",
      "url": "https://b3.com.br/data/files/93/65/8E/25/9FE9B9109B5E99B9AC094EA8/CL%20003-2026-VNC%20ERRATA_CALENDARIO%20DE%20FERIADOS%20EM%202026%20E%20FUNCIONAMENTO%20DA%20B3%20EM%2018022026%20QUARTAFEIRA%20DE%20CINZAS_EN.pdf",
      "purpose": "B3 circular letter 003-2026: holiday calendar 2026 (erratum; PDF)",
@@ -1242,12 +1252,12 @@
   "network_note": "Fetched from a GitHub-hosted runner (US); exchanges' own pages only"
  },
  "counts": {
-  "claims": 377,
-  "measured": 377,
+  "claims": 389,
+  "measured": 389,
   "unverified": 0,
-  "pages_ok": 56,
-  "pages_total": 86
+  "pages_ok": 57,
+  "pages_total": 87
  },
  "exchanges_with_hours": 16,
- "holidays": 172
+ "holidays": 184
 }

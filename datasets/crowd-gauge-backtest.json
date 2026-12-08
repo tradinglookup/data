@@ -50,28 +50,28 @@
   },
   "2018-latest": {
    "1w": {
-    "n": 6202,
+    "n": 6204,
     "regression": {
      "crowded_long": {
       "coef_pct": 0.11,
       "t": 0.67
      },
      "crowded_short": {
-      "coef_pct": 0.08,
-      "t": 0.28
+      "coef_pct": 0.06,
+      "t": 0.24
      }
     }
    },
    "4w": {
-    "n": 6154,
+    "n": 6156,
     "regression": {
      "crowded_long": {
       "coef_pct": 1.06,
       "t": 2.7
      },
      "crowded_short": {
-      "coef_pct": 1.0,
-      "t": 1.56
+      "coef_pct": 0.97,
+      "t": 1.52
      }
     }
    },
@@ -306,7 +306,7 @@
      }
     },
     "2018-latest": {
-     "readings": 465,
+     "readings": 466,
      "crowded_long_episodes": 12,
      "crowded_short_episodes": 6,
      "horizons": {
@@ -555,7 +555,7 @@
      }
     },
     "2018-latest": {
-     "readings": 465,
+     "readings": 466,
      "crowded_long_episodes": 11,
      "crowded_short_episodes": 18,
      "horizons": {
@@ -804,7 +804,7 @@
      }
     },
     "2018-latest": {
-     "readings": 465,
+     "readings": 466,
      "crowded_long_episodes": 15,
      "crowded_short_episodes": 13,
      "horizons": {
@@ -1053,7 +1053,7 @@
      }
     },
     "2018-latest": {
-     "readings": 465,
+     "readings": 466,
      "crowded_long_episodes": 6,
      "crowded_short_episodes": 20,
      "horizons": {
@@ -1302,7 +1302,7 @@
      }
     },
     "2018-latest": {
-     "readings": 465,
+     "readings": 466,
      "crowded_long_episodes": 12,
      "crowded_short_episodes": 11,
      "horizons": {
@@ -1551,7 +1551,7 @@
      }
     },
     "2018-latest": {
-     "readings": 465,
+     "readings": 466,
      "crowded_long_episodes": 9,
      "crowded_short_episodes": 6,
      "horizons": {
@@ -1800,7 +1800,7 @@
      }
     },
     "2018-latest": {
-     "readings": 465,
+     "readings": 466,
      "crowded_long_episodes": 15,
      "crowded_short_episodes": 12,
      "horizons": {
@@ -2049,7 +2049,7 @@
      }
     },
     "2018-latest": {
-     "readings": 465,
+     "readings": 466,
      "crowded_long_episodes": 7,
      "crowded_short_episodes": 13,
      "horizons": {
@@ -2298,7 +2298,7 @@
      }
     },
     "2018-latest": {
-     "readings": 465,
+     "readings": 466,
      "crowded_long_episodes": 11,
      "crowded_short_episodes": 18,
      "horizons": {
@@ -2547,7 +2547,7 @@
      }
     },
     "2018-latest": {
-     "readings": 465,
+     "readings": 466,
      "crowded_long_episodes": 12,
      "crowded_short_episodes": 14,
      "horizons": {
@@ -2796,7 +2796,7 @@
      }
     },
     "2018-latest": {
-     "readings": 465,
+     "readings": 466,
      "crowded_long_episodes": 11,
      "crowded_short_episodes": 12,
      "horizons": {
@@ -3045,9 +3045,9 @@
      }
     },
     "2018-latest": {
-     "readings": 465,
+     "readings": 466,
      "crowded_long_episodes": 17,
-     "crowded_short_episodes": 9,
+     "crowded_short_episodes": 10,
      "horizons": {
       "1w": {
        "n": 463,
@@ -3179,17 +3179,17 @@
      "horizons": {}
     },
     "2018-latest": {
-     "readings": 400,
+     "readings": 401,
      "crowded_long_episodes": 9,
      "crowded_short_episodes": 10,
      "horizons": {
       "1w": {
-       "n": 399,
-       "mean_all_pct": 0.46,
+       "n": 400,
+       "mean_all_pct": 0.43,
        "by_band": {
         "crowded_short": {
-         "n": 102,
-         "mean_pct": 0.39
+         "n": 103,
+         "mean_pct": 0.28
         },
         "leaning_short": {
          "n": 87,
@@ -3209,25 +3209,25 @@
         }
        },
        "fade_hit_rate_long_pct": 46.67,
-       "fade_hit_rate_short_pct": 52.94,
+       "fade_hit_rate_short_pct": 52.43,
        "regression": {
         "crowded_long": {
          "coef_pct": -0.1,
          "t": -0.07
         },
         "crowded_short": {
-         "coef_pct": -0.12,
-         "t": -0.16
+         "coef_pct": -0.23,
+         "t": -0.3
         }
        }
       },
       "4w": {
-       "n": 397,
-       "mean_all_pct": 1.84,
+       "n": 398,
+       "mean_all_pct": 1.75,
        "by_band": {
         "crowded_short": {
-         "n": 100,
-         "mean_pct": 0.87
+         "n": 101,
+         "mean_pct": 0.5
         },
         "leaning_short": {
          "n": 87,
@@ -3247,15 +3247,15 @@
         }
        },
        "fade_hit_rate_long_pct": 33.33,
-       "fade_hit_rate_short_pct": 41.0,
+       "fade_hit_rate_short_pct": 40.59,
        "regression": {
         "crowded_long": {
          "coef_pct": 8.37,
          "t": 2.19
         },
         "crowded_short": {
-         "coef_pct": 0.38,
-         "t": 0.15
+         "coef_pct": 0.02,
+         "t": 0.01
         }
        }
       },
@@ -3313,17 +3313,17 @@
      "horizons": {}
     },
     "2018-latest": {
-     "readings": 244,
+     "readings": 245,
      "crowded_long_episodes": 6,
      "crowded_short_episodes": 11,
      "horizons": {
       "1w": {
-       "n": 243,
-       "mean_all_pct": -0.17,
+       "n": 244,
+       "mean_all_pct": -0.18,
        "by_band": {
         "crowded_short": {
-         "n": 55,
-         "mean_pct": -0.35
+         "n": 56,
+         "mean_pct": -0.37
         },
         "leaning_short": {
          "n": 60,
@@ -3343,29 +3343,29 @@
         }
        },
        "fade_hit_rate_long_pct": 54.17,
-       "fade_hit_rate_short_pct": 61.82,
+       "fade_hit_rate_short_pct": 60.71,
        "regression": {
         "crowded_long": {
          "coef_pct": 1.11,
          "t": 0.67
         },
         "crowded_short": {
-         "coef_pct": -0.08,
-         "t": -0.07
+         "coef_pct": -0.11,
+         "t": -0.09
         }
        }
       },
       "4w": {
-       "n": 241,
-       "mean_all_pct": -0.72,
+       "n": 242,
+       "mean_all_pct": -0.81,
        "by_band": {
         "crowded_short": {
          "n": 54,
          "mean_pct": 0.08
         },
         "leaning_short": {
-         "n": 59,
-         "mean_pct": 1.09
+         "n": 60,
+         "mean_pct": 0.71
         },
         "balanced": {
          "n": 61,
@@ -3381,15 +3381,15 @@
         }
        },
        "fade_hit_rate_long_pct": 58.33,
-       "fade_hit_rate_short_pct": 51.85,
+       "fade_hit_rate_short_pct": 55.56,
        "regression": {
         "crowded_long": {
-         "coef_pct": -0.85,
-         "t": -0.2
+         "coef_pct": -0.73,
+         "t": -0.17
         },
         "crowded_short": {
-         "coef_pct": 0.92,
-         "t": 0.22
+         "coef_pct": 1.05,
+         "t": 0.25
         }
        }
       },
@@ -3467,6 +3467,6 @@
   "Pooled returns are each market's excess over its own mean; Newey-West lag = horizon in weeks.",
   "Prices: FRED (St. Louis Fed), used for this test only and not republished."
  ],
- "built_at": "2026-12-03T07:34:48Z",
- "data_as_of": "2026-11-27"
+ "built_at": "2026-12-05T15:46:24Z",
+ "data_as_of": "2026-12-04"
 }

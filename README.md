@@ -1,14 +1,14 @@
 # TradingLookup Open Financial Datasets
 
-Public CC BY 4.0 data mirror for [TradingLookup](https://tradinglookup.com/data/), an independent read-only financial data directory maintained by Alexander Burnett and Sydney Stones. Release `v2026.12.0` (December 2026, snapshot generated 2026-12-04).
+Public CC BY 4.0 data mirror for [TradingLookup](https://tradinglookup.com/data/), an independent read-only financial data directory maintained by Alexander Burnett and Sydney Stones. Release `v2026.12.1` (December 2026, snapshot generated 2026-12-08).
 
 Every figure is read from each firm's own public pages, an official regulatory register, or a primary exchange or CFTC release, with verification dates and source links preserved in the published tables.
 
 ## Release Summary
 
-- **Release Version:** `v2026.12.0` (2026-12-04)
-- **Published Files:** 122 files (70 CSV tables, 52 JSON metadata and summary files)
-- **Total CSV Rows:** 134,750
+- **Release Version:** `v2026.12.1` (2026-12-08)
+- **Published Files:** 124 files (71 CSV tables, 53 JSON metadata and summary files)
+- **Total CSV Rows:** 136,668
 - **Integrity Manifest:** `checksums.json` (SHA-256 hashes for every staged dataset file)
 - **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 - **Paid Placements:** 0 (data and methodology are never for sale)
@@ -17,25 +17,25 @@ Every figure is read from each firm's own public pages, an official regulatory r
 
 | Dataset | File | Rows / Scope | Verified As Of | SHA-256 (prefix) | Source Hub |
 |---|---|---|---|---|---|
-| US Futures Prop Firm Ledger | `datasets/futures-prop-us.csv` | 220 | 2026-11-11 | `b25f53a2320a` | [Canonical page](https://tradinglookup.com/prop-firms/futures/) |
-| Forex Prop Firm Ledger | `datasets/prop-forex.csv` | 434 | 2026-11-11 | `2f79c162b876` | [Canonical page](https://tradinglookup.com/prop-firms/forex/) |
-| Crypto Prop Firm Ledger | `datasets/prop-crypto.csv` | 207 | 2026-12-01 | `9fc10c7b99d2` | [Canonical page](https://tradinglookup.com/prop-firms/crypto/) |
-| Stocks Prop Firm Ledger | `datasets/prop-stocks.csv` | 51 | 2026-10-27 | `dcba75a3e86d` | [Canonical page](https://tradinglookup.com/prop-firms/stocks/) |
-| Prop Firm Fine Print Index | `datasets/prop-fine-print.csv` | 50 | 2026-11-11 | `f1c99d74c9ab` | [Canonical page](https://tradinglookup.com/prop-firms/fine-print-index/) |
-| Prop Firm Rule Stress Test | `datasets/prop-stress-test.csv` | 66 | 2026-11-11 | `4f6a5d8a6416` | [Canonical page](https://tradinglookup.com/prop-firms/pass-probability-study/) |
+| US Futures Prop Firm Ledger | `datasets/futures-prop-us.csv` | 208 | 2026-12-08 | `cc328d3c9571` | [Canonical page](https://tradinglookup.com/prop-firms/us-futures/) |
+| Forex Prop Firm Ledger | `datasets/prop-forex.csv` | 412 | 2026-12-08 | `297615cf4f35` | [Canonical page](https://tradinglookup.com/prop-firms/forex/) |
+| Crypto Prop Firm Ledger | `datasets/prop-crypto.csv` | 209 | 2026-12-01 | `2dbd85b479c8` | [Canonical page](https://tradinglookup.com/prop-firms/crypto/) |
+| Stocks Prop Firm Ledger | `datasets/prop-stocks.csv` | 51 | 2026-12-07 | `b492e6919d2c` | [Canonical page](https://tradinglookup.com/prop-firms/stocks/) |
+| Prop Firm Fine Print Index | `datasets/prop-fine-print.csv` | 50 | 2026-12-08 | `77ddeb3cd459` | [Canonical page](https://tradinglookup.com/prop-firms/fine-print-index/) |
+| Prop Firm Rule Stress Test | `datasets/prop-stress-test.csv` | 63 | 2026-12-08 | `d2d267caafde` | [Canonical page](https://tradinglookup.com/prop-firms/pass-probability-study/) |
 | Retail CFD Loss-Rate Series (Live) | `datasets/cfd-loss-rates-live.csv` | 31 | 2026-10-06 | `105e0d59bc77` | [Canonical page](https://tradinglookup.com/brokers/cfd-loss-rates/) |
 | Retail CFD Loss-Rate Series (Quarterly History) | `datasets/cfd-loss-rates-history.csv` | 404 | 2026-10-06 | `b0f95e8a5fd6` | [Canonical page](https://tradinglookup.com/brokers/cfd-loss-rates/) |
-| CFTC COT Crowd Gauge History | `datasets/crowd-gauge-history.csv` | 21,308 | 2026-11-27 | `a0b93513aff6` | [Canonical page](https://tradinglookup.com/data/crowd-gauge/) |
+| CFTC COT Crowd Gauge History | `datasets/crowd-gauge-history.csv` | 21,330 | 2026-12-04 | `a79d0dd8d8c4` | [Canonical page](https://tradinglookup.com/data/crowd-gauge/) |
 | UK FCA Cryptoasset Register Tracker | `datasets/crypto-licence-uk.csv` | 54 | 2026-11-25 | `fb2cacadb626` | [Canonical page](https://tradinglookup.com/crypto-exchanges/uk-licence-tracker/) |
-| Prop Firm Rule & Price Changelog | `datasets/data-changelog.csv` | 8,148 | 2026-12-04 | `ff491267fd3a` | [Canonical page](https://tradinglookup.com/prop-firms/changes/) |
+| Prop Firm Rule & Price Changelog | `datasets/data-changelog.csv` | 9,914 | 2026-12-08 | `920fba6d536a` | [Canonical page](https://tradinglookup.com/prop-firms/changes/) |
 | Prop Firm Pass Probability Study (44,400,000 paths, 148 firms) | `datasets/monte-carlo-pass-rates.json` | 148 firms | 2026-11-25 | `8697e5aa84f7` | [Study page](https://tradinglookup.com/prop-firms/pass-probability-study/) |
 
 ## Key Measured Snapshots
 
 - **Retail CFD Loss Rates:** 31 UK/EU providers read as of 2026-10-06 (median disclosed retail loss rate: 73.46%), paired with archived quarterly Wayback Machine series from 2018-Q3.
-- **Prop Firm Fine Print Index:** 50 futures prop firms scored mechanically across 16 disclosure terms as of 2026-11-11.
-- **CFTC COT Crowd Gauge:** 1,091 weekly composite readings from 2006-01-06 through 2026-11-27.
-- **Prop Firm Rule Stress Test:** 66 evaluation plans tested at 10,000 runs per plan across 3 risk levels (as of 2026-11-11).
+- **Prop Firm Fine Print Index:** 50 futures prop firms scored mechanically across 16 disclosure terms as of 2026-12-08.
+- **CFTC COT Crowd Gauge:** 1,092 weekly composite readings from 2006-01-06 through 2026-12-04.
+- **Prop Firm Rule Stress Test:** 63 evaluation plans tested at 10,000 runs per plan across 3 risk levels (as of 2026-12-08).
 - **Monte Carlo Pass Probability Study:** 44,400,000 simulated paths across 148 prop firms and 3 trader profiles (rules as of 2026-11-25).
 
 ## University Teaching Labs (Jupyter & R)
@@ -77,7 +77,7 @@ Use `CITATION.cff` or the citation formats on https://tradinglookup.com/academic
   author    = {Burnett, Alexander and Stones, Sydney},
   title     = {{TradingLookup Open Financial Datasets}},
   year      = {2026},
-  version   = {2026.12.0},
+  version   = {2026.12.1},
   publisher = {TradingLookup / Zenodo},
   doi       = {10.5281/zenodo.23735499},
   license   = {CC-BY-4.0},

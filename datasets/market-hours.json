@@ -1456,48 +1456,48 @@
      "from": "08:45",
      "to": "08:59",
      "scope": "",
-     "claim": "c324"
+     "claim": "c336"
     },
     {
      "name": "Open auction call",
      "from": "09:00",
      "to": "09:30",
      "scope": "",
-     "claim": "c325"
+     "claim": "c337"
     },
     {
      "name": "Regular trading",
      "from": "09:31",
      "to": "15:00",
      "scope": "",
-     "claim": "c326"
+     "claim": "c338"
     }
    ],
    "facts": [
     {
      "label": "Daily price limit",
      "value": "A share may move no more than 10% from the previous session's average price.",
-     "claim": "c327"
+     "claim": "c339"
     },
     {
      "label": "Price steps",
      "value": "0.01 for prices under 5.00, then 0.02 up to 10.00, 0.05 up to 50.00, 0.25 up to 500.00, 1.00 up to 1,000.00 and 5.00 above that.",
-     "claim": "c328"
+     "claim": "c340"
     },
     {
      "label": "Day orders",
      "value": "Canceled automatically at the end of the trading session.",
-     "claim": "c329"
+     "claim": "c341"
     },
     {
      "label": "Public gallery",
      "value": "Open Monday to Friday, 8:00 AM to 5:00 PM.",
-     "claim": "c330"
+     "claim": "c342"
     },
     {
      "label": "Holidays",
      "value": "Closed on public holidays.",
-     "claim": "c331"
+     "claim": "c343"
     }
    ]
   },
@@ -1616,6 +1616,66 @@
      "date": "2026-12-31",
      "name": "New Year's Eve",
      "claim": "c251"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "claim": "c252"
+    },
+    {
+     "date": "2027-02-08",
+     "name": "Carnival",
+     "claim": "c253"
+    },
+    {
+     "date": "2027-02-09",
+     "name": "Carnival",
+     "claim": "c254"
+    },
+    {
+     "date": "2027-03-26",
+     "name": "Good Friday",
+     "claim": "c255"
+    },
+    {
+     "date": "2027-04-21",
+     "name": "Tiradentes",
+     "claim": "c256"
+    },
+    {
+     "date": "2027-05-27",
+     "name": "Corpus Christi",
+     "claim": "c257"
+    },
+    {
+     "date": "2027-09-07",
+     "name": "Independence Day",
+     "claim": "c258"
+    },
+    {
+     "date": "2027-10-12",
+     "name": "Our Lady of Aparecida",
+     "claim": "c259"
+    },
+    {
+     "date": "2027-11-02",
+     "name": "All Souls",
+     "claim": "c260"
+    },
+    {
+     "date": "2027-11-15",
+     "name": "Republic Day",
+     "claim": "c261"
+    },
+    {
+     "date": "2027-12-24",
+     "name": "Christmas Eve",
+     "claim": "c262"
+    },
+    {
+     "date": "2027-12-31",
+     "name": "New Year's Eve",
+     "claim": "c263"
     }
    ],
    "early_closes": [],
@@ -1626,28 +1686,28 @@
      "from": "09:30",
      "to": "09:45",
      "scope": "",
-     "claim": "c365"
+     "claim": "c377"
     },
     {
      "name": "Pre-opening",
      "from": "09:45",
      "to": "10:00",
      "scope": "",
-     "claim": "c366"
+     "claim": "c378"
     },
     {
      "name": "Closing call",
      "from": "17:55",
      "to": "18:00",
      "scope": "",
-     "claim": "c367"
+     "claim": "c379"
     },
     {
      "name": "After-market trading",
      "from": "18:25",
      "to": "18:45",
      "scope": "",
-     "claim": "c368"
+     "claim": "c380"
     }
    ]
   },
@@ -1703,8 +1763,8 @@
      "name": "Morning session",
      "open": "09:00",
      "claims": [
-      "c252",
-      "c253"
+      "c264",
+      "c265"
      ],
      "close": "11:30"
     },
@@ -1712,8 +1772,8 @@
      "name": "Afternoon session",
      "open": "13:00",
      "claims": [
-      "c254",
-      "c255"
+      "c266",
+      "c267"
      ],
      "close": "14:45"
     }
@@ -1727,81 +1787,81 @@
      "from": "09:00",
      "to": "09:15",
      "scope": "",
-     "claim": "c282"
+     "claim": "c294"
     },
     {
      "name": "Continuous matching I",
      "from": "09:15",
      "to": "11:30",
      "scope": "",
-     "claim": "c283"
+     "claim": "c295"
     },
     {
      "name": "Lunch break",
      "from": "11:30",
      "to": "13:00",
      "scope": "",
-     "claim": "c284"
+     "claim": "c296"
     },
     {
      "name": "Continuous matching II",
      "from": "13:00",
      "to": "14:30",
      "scope": "",
-     "claim": "c285"
+     "claim": "c297"
     },
     {
      "name": "Closing call auction",
      "from": "14:30",
      "to": "14:45",
      "scope": "",
-     "claim": "c286"
+     "claim": "c298"
     },
     {
      "name": "Put-through",
      "from": "09:00",
      "to": "11:30",
      "scope": "morning",
-     "claim": "c287"
+     "claim": "c299"
     },
     {
      "name": "Put-through",
      "from": "13:00",
      "to": "15:00",
      "scope": "afternoon",
-     "claim": "c288"
+     "claim": "c300"
     }
    ],
    "facts": [
     {
      "label": "Order types",
      "value": "Limit (LO), at-the-open (ATO), market-to-limit (MTL) and at-the-close (ATC) orders.",
-     "claim": "c289"
+     "claim": "c301"
     },
     {
      "label": "During the auctions",
      "value": "Orders cannot be changed or canceled in the opening or the closing auction.",
-     "claim": "c290"
+     "claim": "c302"
     },
     {
      "label": "During lunch",
      "value": "Continuous-matching orders cannot be changed or canceled.",
-     "claim": "c291"
+     "claim": "c303"
     },
     {
      "label": "Restricted securities",
      "value": "Trade only by call auction: the opening auction, then 15 periodic auctions of 15 minutes each, then the closing auction.",
-     "claim": "c292"
+     "claim": "c304"
     },
     {
      "label": "Odd lots",
      "value": "Same hours and trading methods as board lots.",
-     "claim": "c293"
+     "claim": "c305"
     },
     {
      "label": "Holidays",
      "value": "Closed on the holidays set by Vietnam's Labor Code.",
-     "claim": "c294"
+     "claim": "c306"
     }
    ]
   },
@@ -1831,8 +1891,8 @@
      "name": "Continuous trading",
      "open": "10:00",
      "claims": [
-      "c257",
-      "c258"
+      "c269",
+      "c270"
      ],
      "close": "15:00"
     }
@@ -1841,47 +1901,47 @@
     {
      "date": "2026-01-01",
      "name": "New Year's Day",
-     "claim": "c259"
+     "claim": "c271"
     },
     {
      "date": "2026-01-07",
      "name": "Constitution Day",
-     "claim": "c260"
+     "claim": "c272"
     },
     {
      "date": "2026-03-06",
      "name": "Independence Day",
-     "claim": "c261"
+     "claim": "c273"
     },
     {
      "date": "2026-04-03",
      "name": "Good Friday",
-     "claim": "c262"
+     "claim": "c274"
     },
     {
      "date": "2026-04-06",
      "name": "Easter Monday",
-     "claim": "c263"
+     "claim": "c275"
     },
     {
      "date": "2026-05-01",
      "name": "Labour Day",
-     "claim": "c264"
+     "claim": "c276"
     },
     {
      "date": "2026-09-21",
      "name": "Founder's Day",
-     "claim": "c265"
+     "claim": "c277"
     },
     {
      "date": "2026-12-04",
      "name": "Farmer's Day",
-     "claim": "c266"
+     "claim": "c278"
     },
     {
      "date": "2026-12-25",
      "name": "Christmas Day",
-     "claim": "c267"
+     "claim": "c279"
     }
    ],
    "early_closes": [],
@@ -1892,29 +1952,29 @@
      "from": "09:30",
      "to": "10:00",
      "scope": "",
-     "claim": "c341"
+     "claim": "c353"
     }
    ],
    "facts": [
     {
      "label": "Trading days",
      "value": "All business days except national public holidays.",
-     "claim": "c342"
+     "claim": "c354"
     },
     {
      "label": "Daily price limit",
      "value": "10% up or down from the previous day's closing price, for shares priced GH¢0.10 or above.",
-     "claim": "c343"
+     "claim": "c355"
     },
     {
      "label": "Change of hours",
      "value": "Needs 20 business days' notice to the market, except after a technical fault.",
-     "claim": "c344"
+     "claim": "c356"
     },
     {
      "label": "Rule book",
      "value": "GSE Trading Rules, May 2020.",
-     "claim": "c345"
+     "claim": "c357"
     }
    ]
   },
@@ -1931,8 +1991,8 @@
      "name": "Trading session",
      "open": "10:00",
      "claims": [
-      "c274",
-      "c275"
+      "c286",
+      "c287"
      ],
      "close": "14:45"
     }
@@ -1946,53 +2006,53 @@
      "from": "09:30",
      "to": "10:00",
      "scope": "",
-     "claim": "c332"
+     "claim": "c344"
     },
     {
      "name": "Pre-closing",
      "from": "14:45",
      "to": "14:55",
      "scope": "",
-     "claim": "c333"
+     "claim": "c345"
     },
     {
      "name": "Trade-at-last",
      "from": "14:55",
      "to": "15:00",
      "scope": "",
-     "claim": "c334"
+     "claim": "c346"
     }
    ],
    "facts": [
     {
      "label": "Pre-opening and pre-closing",
      "value": "Orders can be entered, changed or canceled, but not at market price.",
-     "claim": "c335"
+     "claim": "c347"
     },
     {
      "label": "Trade-at-last",
      "value": "Only new orders, at the closing price or very close to it.",
-     "claim": "c336"
+     "claim": "c348"
     },
     {
      "label": "Debt and fund units",
      "value": "Trade in the continuous period only.",
-     "claim": "c337"
+     "claim": "c349"
     },
     {
      "label": "Price limits",
      "value": "Set by ADX's board as a percentage up or down from the previous closing price.",
-     "claim": "c338"
+     "claim": "c350"
     },
     {
      "label": "Settlement",
      "value": "T+2.",
-     "claim": "c339"
+     "claim": "c351"
     },
     {
      "label": "Rule book",
      "value": "Operational Rules Booklet, issued 3 March 2022.",
-     "claim": "c340"
+     "claim": "c352"
     }
    ]
   },
@@ -2009,8 +2069,8 @@
      "name": "Continuous trading",
      "open": "09:30",
      "claims": [
-      "c268",
-      "c269"
+      "c280",
+      "c281"
      ],
      "close": "13:00"
     }
@@ -2024,73 +2084,73 @@
      "from": "09:00",
      "to": "09:30",
      "scope": "",
-     "claim": "c314"
+     "claim": "c326"
     },
     {
      "name": "Pre-closing period",
      "from": "13:00",
      "to": "13:10",
      "scope": "",
-     "claim": "c315"
+     "claim": "c327"
     },
     {
      "name": "Trading at last period",
      "from": "13:10",
      "to": "13:15",
      "scope": "",
-     "claim": "c316"
+     "claim": "c328"
     }
    ],
    "facts": [
     {
      "label": "Opening and closing auctions",
      "value": "The last minute of the pre-opening (09:29 to 09:30) and of the pre-closing (13:09 to 13:10).",
-     "claim": "c317"
+     "claim": "c329"
     },
     {
      "label": "Trading at last",
      "value": "Trades only at the closing price set by the closing auction.",
-     "claim": "c318"
+     "claim": "c330"
     },
     {
      "label": "Daily price limits",
      "value": "10% above or below the previous day's closing price.",
-     "claim": "c319"
+     "claim": "c331"
     },
     {
      "label": "Settlement",
      "value": "T+2.",
-     "claim": "c320"
+     "claim": "c332"
     },
     {
      "label": "Tick size",
      "value": "Shares: QAR 0.01 at QAR 10 and above, QAR 0.001 below QAR 10. ETFs: QAR 0.001.",
-     "claim": "c321"
+     "claim": "c333"
     },
     {
      "label": "Order types",
      "value": "Limit, market, market-to-limit and stop-loss orders.",
-     "claim": "c322"
+     "claim": "c334"
     },
     {
      "label": "Trading currency",
      "value": "Qatari riyal (QAR).",
-     "claim": "c323"
+     "claim": "c335"
     },
     {
      "label": "Regulator",
      "value": "The Qatar Financial Markets Authority (QFMA).",
-     "claim": "c375"
+     "claim": "c387"
     },
     {
      "label": "Depository",
      "value": "Qatar Central Securities Depository (QCSD), the sole depository in Qatar, handles safekeeping, clearing and settlement.",
-     "claim": "c376"
+     "claim": "c388"
     },
     {
      "label": "Started",
      "value": "In 1995, as the Doha Securities Market (DSM).",
-     "claim": "c377"
+     "claim": "c389"
     }
    ]
   },
@@ -2185,8 +2245,8 @@
      "name": "Trading session",
      "open": "09:00",
      "claims": [
-      "c271",
-      "c272"
+      "c283",
+      "c284"
      ],
      "close": "13:00"
     }
@@ -2198,32 +2258,32 @@
     {
      "label": "How orders are placed",
      "value": "Your stockbroker posts the order on the USE's Automated Trading System (ATS) during trading hours.",
-     "claim": "c369"
+     "claim": "c381"
     },
     {
      "label": "Paying for shares",
      "value": "For local orders, the investor pays upfront into the stockbroker's trust account.",
-     "claim": "c370"
+     "claim": "c382"
     },
     {
      "label": "Order types",
      "value": "Limit orders and market orders. A market order has priority over a limit order at the same price.",
-     "claim": "c371"
+     "claim": "c383"
     },
     {
      "label": "Account needed",
      "value": "A Securities Central Depository (SCD) account, opened through a licensed stockbroker with a valid ID and 3 passport photos.",
-     "claim": "c372"
+     "claim": "c384"
     },
     {
      "label": "Account cost",
      "value": "Opening an account is free, with no monthly or annual charges.",
-     "claim": "c373"
+     "claim": "c385"
     },
     {
      "label": "After a sale",
      "value": "Your stockbroker wires the money to your bank account.",
-     "claim": "c374"
+     "claim": "c386"
     }
    ]
   },
@@ -2253,8 +2313,8 @@
      "name": "Continuous trading",
      "open": "09:30",
      "claims": [
-      "c276",
-      "c277"
+      "c288",
+      "c289"
      ],
      "close": "15:00"
     }
@@ -2263,52 +2323,52 @@
     {
      "date": "2026-01-01",
      "name": "New Year",
-     "claim": "c302"
+     "claim": "c314"
     },
     {
      "date": "2026-01-02",
      "name": "New Year",
-     "claim": "c303"
+     "claim": "c315"
     },
     {
      "date": "2026-02-17",
      "name": "Chinese Spring Festival",
-     "claim": "c304"
+     "claim": "c316"
     },
     {
      "date": "2026-03-12",
      "name": "Independence and Republic Day",
-     "claim": "c305"
+     "claim": "c317"
     },
     {
      "date": "2026-03-19",
      "name": "Ugaadi",
-     "claim": "c306"
+     "claim": "c318"
     },
     {
      "date": "2026-05-01",
      "name": "Labour Day",
-     "claim": "c307"
+     "claim": "c319"
     },
     {
      "date": "2026-09-15",
      "name": "Ganesh Chaturthi",
-     "claim": "c308"
+     "claim": "c320"
     },
     {
      "date": "2026-11-02",
      "name": "Arrival of Indentured Labourers",
-     "claim": "c309"
+     "claim": "c321"
     },
     {
      "date": "2026-11-09",
      "name": "Divali",
-     "claim": "c310"
+     "claim": "c322"
     },
     {
      "date": "2026-12-25",
      "name": "Christmas",
-     "claim": "c311"
+     "claim": "c323"
     }
    ],
    "early_closes": [
@@ -2316,13 +2376,13 @@
      "date": "2026-12-24",
      "close": "12:00",
      "name": "Early close (24 December)",
-     "claim": "c312"
+     "claim": "c324"
     },
     {
      "date": "2026-12-31",
      "close": "12:00",
      "name": "Early close (31 December)",
-     "claim": "c313"
+     "claim": "c325"
     }
    ],
    "special_sessions": [],
@@ -2332,43 +2392,43 @@
      "from": "09:00",
      "to": "09:30",
      "scope": "",
-     "claim": "c295"
+     "claim": "c307"
     },
     {
      "name": "BoM Bills and T-Bills",
      "from": "09:30",
      "to": "11:30",
      "scope": "Debt board",
-     "claim": "c297"
+     "claim": "c309"
     },
     {
      "name": "Weekly closing auction",
      "from": "14:00",
      "to": "15:00",
      "scope": "SEMX Board",
-     "claim": "c296"
+     "claim": "c308"
     }
    ],
    "facts": [
     {
      "label": "In force since",
      "value": "20 April 2026, when the continuous session grew by one hour.",
-     "claim": "c298"
+     "claim": "c310"
     },
     {
      "label": "Hours before that",
      "value": "10:00 to 14:30.",
-     "claim": "c299"
+     "claim": "c311"
     },
     {
      "label": "Markets on these hours",
      "value": "The Official Market (Equity, SEMX and Odd Lot boards), the DEM and the Venture Market.",
-     "claim": "c300"
+     "claim": "c312"
     },
     {
      "label": "Daily Market Information Sheet",
      "value": "Published at 4:15 PM for the Official Market and the DEM.",
-     "claim": "c301"
+     "claim": "c313"
     }
    ]
   },
@@ -2385,8 +2445,8 @@
      "name": "Trading session",
      "open": "09:00",
      "claims": [
-      "c279",
-      "c280"
+      "c291",
+      "c292"
      ],
      "close": "12:00"
     }
@@ -2395,77 +2455,77 @@
     {
      "date": "2026-01-01",
      "name": "New Year's Day",
-     "claim": "c350"
+     "claim": "c362"
     },
     {
      "date": "2026-01-02",
      "name": "Day after New Year's Day",
-     "claim": "c351"
+     "claim": "c363"
     },
     {
      "date": "2026-02-02",
      "name": "National Heroes Day (observed)",
-     "claim": "c352"
+     "claim": "c364"
     },
     {
      "date": "2026-03-20",
      "name": "Eid al-Fitr (tentative on the RSE list)",
-     "claim": "c353"
+     "claim": "c365"
     },
     {
      "date": "2026-04-03",
      "name": "Good Friday",
-     "claim": "c354"
+     "claim": "c366"
     },
     {
      "date": "2026-04-06",
      "name": "Easter Monday",
-     "claim": "c355"
+     "claim": "c367"
     },
     {
      "date": "2026-04-07",
      "name": "Genocide Against the Tutsi Memorial Day",
-     "claim": "c356"
+     "claim": "c368"
     },
     {
      "date": "2026-05-01",
      "name": "Labor Day",
-     "claim": "c357"
+     "claim": "c369"
     },
     {
      "date": "2026-05-27",
      "name": "Eid al-Adha (tentative on the RSE list)",
-     "claim": "c358"
+     "claim": "c370"
     },
     {
      "date": "2026-07-01",
      "name": "Independence Day",
-     "claim": "c359"
+     "claim": "c371"
     },
     {
      "date": "2026-07-06",
      "name": "Liberation Day (observed)",
-     "claim": "c360"
+     "claim": "c372"
     },
     {
      "date": "2026-08-07",
      "name": "Umuganura Day",
-     "claim": "c361"
+     "claim": "c373"
     },
     {
      "date": "2026-08-17",
      "name": "Assumption of Mary (observed)",
-     "claim": "c362"
+     "claim": "c374"
     },
     {
      "date": "2026-12-25",
      "name": "Christmas Day",
-     "claim": "c363"
+     "claim": "c375"
     },
     {
      "date": "2026-12-28",
      "name": "Boxing Day (observed)",
-     "claim": "c364"
+     "claim": "c376"
     }
    ],
    "early_closes": [],
@@ -2474,22 +2534,22 @@
     {
      "label": "Settlement",
      "value": "T+2: two business days after the trade date.",
-     "claim": "c346"
+     "claim": "c358"
     },
     {
      "label": "How trades are made",
      "value": "Through licensed stockbrokers on the RSE's trading platform.",
-     "claim": "c347"
+     "claim": "c359"
     },
     {
      "label": "Who can invest",
      "value": "Local and foreign individuals, institutions and companies.",
-     "claim": "c348"
+     "claim": "c360"
     },
     {
      "label": "Holiday on a weekend",
      "value": "The next working day is a holiday instead, except for 7 April.",
-     "claim": "c349"
+     "claim": "c361"
     }
    ]
   },

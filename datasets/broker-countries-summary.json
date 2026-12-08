@@ -1,20 +1,20 @@
 {
   "title": "Broker country answers",
-  "as_of": "2026-10-23",
+  "as_of": "2026-12-08",
   "release_status": "provisional",
   "method": "Each broker's own pages, read by our reader (honest user-agent, robots.txt first). Each statement is quoted word for word and checked against the saved page. Blocked pages are recorded, never routed around.",
   "brokers": 53,
   "countries": 29,
   "rows": 1537,
-  "statements": 71,
+  "statements": 70,
   "status_counts": {
     "blocked": 261,
-    "licence": 22,
-    "no_list_published": 843,
-    "not_on_partial_list": 214,
+    "licence": 21,
+    "no_list_published": 820,
+    "not_on_partial_list": 238,
     "not_read": 29,
-    "restricted": 149,
-    "served": 19
+    "restricted": 153,
+    "served": 15
   },
   "pages_read": [
     "activtrades-home",
@@ -60,7 +60,7 @@
     "wealthsimple-home",
     "webull-home",
     "webull-uk-home",
-    "xtb-help-first-read"
+    "xtb-help"
   ],
   "pages_not_read": [
     {
@@ -122,13 +122,7 @@
       "url": "https://www.thinkmarkets.com/en/",
       "outcome": "blocked",
       "note": "HTTP 403 to our reader on 2026-10-23; not asked again, not routed around"
-    },
-    {
-      "key": "xtb-help",
-      "url": "https://www.xtb.com/en/help-center/trading-account-2/which-countries-do-you-accept-clients-from",
-      "outcome": "blocked",
-      "note": "HTTP 403; not retried"
     }
   ],
-  "evidence_folder": "data/raw/evidence-archive/broker-countries/2026-10-23/"
+  "evidence_folder": "data/raw/evidence-archive/broker-countries/2026-12-08/"
 }

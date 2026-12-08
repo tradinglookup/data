@@ -1,51 +1,51 @@
 firm_slug,firm_name,read_status,pages_read,evaluation_price,billing,activation_fee,reset_fee,drawdown_type,consistency_rule,profit_split,payout_schedule,payout_minimum,payout_method,platforms,us_access,restricted_countries,corporate_entity,entity_jurisdiction,outcome_stats,score,terms_checked,checked_at
-blueberry-futures,Blueberry Futures,read,42,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,16,16,2026-11-11
-ftmo-futures,FTMO Futures,read,25,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,16,16,2026-11-11
-futures-elite,FuturesElite,read,39,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,16,16,2026-11-11
+blueberry-futures,Blueberry Futures,read,42,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,16,16,2026-12-08
+futures-elite,FuturesElite,read,39,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,16,16,2026-12-08
 lucid,Lucid Trading,read,20,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,16,16,2026-10-19
-mffu,MyFundedFutures,read,18,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,16,16,2026-11-11
-phidias,Phidias,read,8,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,16,16,2026-11-11
-rev-one-trading,Rev One Trading,read,8,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,16,16,2026-11-11
-swiss-firmup,Swiss Firmup,read,11,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,16,16,2026-11-11
-topone,Top One Futures,read,15,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,16,16,2026-11-11
-topstep,Topstep,read,14,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,16,16,2026-11-11
-alpha-futures,Alpha Futures,partly_read,13,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,15,16,2026-11-11
-aqua-futures,Aqua Futures,read,13,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,15,16,2026-11-11
-bulenox,Bulenox,read,10,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,15,16,2026-11-11
-daytraders,DayTraders.com,read,21,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,15,16,2026-11-11
-e8-futures,E8 Futures,read,21,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,15,16,2026-11-11
-elite,Elite Trader Funding,read,13,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,15,16,2026-11-11
-funded-futures-family,Funded Futures Family,read,17,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,stated,15,16,2026-11-11
+mffu,MyFundedFutures,read,18,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,16,16,2026-12-08
+phidias,Phidias,read,8,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,16,16,2026-12-08
+rev-one-trading,Rev One Trading,read,8,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,16,16,2026-12-08
+topone,Top One Futures,read,16,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,16,16,2026-12-08
+topstep,Topstep,read,15,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,16,16,2026-12-08
+alpha-futures,Alpha Futures,partly_read,13,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,15,16,2026-12-08
+bulenox,Bulenox,read,10,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,15,16,2026-12-08
+daytraders,DayTraders.com,read,21,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,15,16,2026-12-08
+e8-futures,E8 Futures,read,21,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,15,16,2026-12-08
+ftmo-futures,FTMO Futures,read,25,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,15,16,2026-12-08
+funded-futures-family,Funded Futures Family,partly_read,5,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,stated,15,16,2026-12-08
 ffn,Funded Futures Network,read,23,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,stated,15,16,2026-10-19
-funderpro-futures,FunderPro Futures,read,37,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,15,16,2026-11-11
-futureify,Futureify (FXIFY Futures),read,27,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,15,16,2026-11-11
+funderpro-futures,FunderPro Futures,read,37,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,15,16,2026-12-08
+futureify,Futureify (FXIFY Futures),read,27,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,15,16,2026-12-08
 hola-prime-futures,Hola Prime Futures,read,16,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,15,16,2026-11-11
-lvlup-futures,Lvlup Futures,read,9,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,15,16,2026-11-11
-phoenix-trader-funding,Phoenix Trader Funding,read,17,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,15,16,2026-11-11
-shark-futures,Shark Futures,read,27,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,15,16,2026-11-11
+lvlup-futures,Lvlup Futures,read,9,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,15,16,2026-12-08
 apex,Apex Trader Funding,partly_read,7,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,not_stated,14,16,2026-10-15
-blue-guardian-futures,Blue Guardian Futures,read,13,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,not_stated,14,16,2026-11-11
-blusky,BluSky Trading,read,14,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,not_stated,stated,stated,stated,stated,14,16,2026-11-11
-earn2trade,Earn2Trade,partly_read,15,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,not_stated,stated,14,16,2026-11-11
-goat-funded-futures,Goat Funded Futures,read,19,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,not_stated,stated,stated,stated,14,16,2026-11-11
-oneup,OneUp Trader,read,8,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,not_stated,14,16,2026-11-11
-proped-capital,PropEd Capital,read,28,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,14,16,2026-11-11
-the5ers-futures,The5ers Futures,read,12,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,stated,14,16,2026-11-11
-tradeday,TradeDay,partly_read,9,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,14,16,2026-10-19
+blue-guardian-futures,Blue Guardian Futures,read,13,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,not_stated,14,16,2026-12-08
+earn2trade,Earn2Trade,partly_read,15,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,not_stated,14,16,2026-12-08
+elite,Elite Trader Funding,read,13,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,not_stated,14,16,2026-12-08
+oneup,OneUp Trader,read,8,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,not_stated,14,16,2026-12-08
 tradeify,Tradeify,read,6,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,not_stated,stated,stated,stated,stated,stated,stated,14,16,2026-10-19
-tx3-futures,TX3 Futures,read,29,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,14,16,2026-11-11
-uprofit,UProfit,partly_read,12,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,not_stated,stated,stated,stated,stated,14,16,2026-11-11
-legacy-funded-futures,Legacy Funded Futures,read,13,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,not_stated,stated,stated,not_stated,13,16,2026-11-11
-winbance,Winbance,read,29,not_stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,not_stated,13,16,2026-11-11
-papaya-funding-futures,Papaya Funding Futures,read,8,stated,stated,not_stated,not_stated,stated,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,not_stated,12,16,2026-11-11
-savius,Savius,read,26,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,not_stated,not_stated,stated,stated,not_stated,12,16,2026-11-11
-tpt,Take Profit Trader,read,11,not_stated,not_stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,not_stated,stated,stated,stated,12,16,2026-11-11
-traders-launch,Traders Launch,read,9,stated,stated,stated,not_stated,stated,not_stated,stated,stated,not_stated,not_stated,stated,stated,stated,stated,stated,stated,12,16,2026-11-11
-fundedhero-futures,FundedHero Futures,read,32,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,not_stated,not_stated,not_stated,not_stated,11,16,2026-11-11
-fundednext-futures,FundedNext Futures,read,12,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,not_stated,not_stated,not_stated,not_stated,11,16,2026-11-11
-nextproptrader,Nextproptrader,read,2,not_stated,not_stated,not_stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,not_stated,stated,stated,stated,11,16,2026-11-11
-purdia,Purdia Capital,read,10,stated,stated,stated,stated,stated,not_stated,stated,stated,not_stated,stated,stated,not_stated,stated,stated,not_stated,not_stated,11,16,2026-11-11
-leeloo,Leeloo Trading,read,5,stated,stated,stated,stated,stated,stated,stated,not_stated,not_stated,not_stated,stated,not_stated,not_stated,stated,stated,not_stated,10,16,2026-11-11
-legends-trading,Legends Trading,partly_read,4,stated,stated,stated,not_stated,stated,stated,stated,stated,not_stated,not_stated,stated,not_stated,not_stated,stated,stated,not_stated,10,16,2026-11-11
-tradingpit,The Trading Pit (futures),read,14,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,not_stated,stated,not_stated,not_stated,stated,not_stated,not_stated,10,16,2026-11-11
-propshoptrader,PropShopTrader,partly_read,3,stated,stated,not_stated,not_stated,stated,stated,stated,stated,not_stated,not_stated,stated,not_stated,not_stated,not_stated,not_stated,not_stated,7,16,2026-11-11
+tx3-futures,TX3 Futures,read,29,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,14,16,2026-12-08
+uprofit,UProfit,read,13,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,not_stated,stated,stated,stated,stated,14,16,2026-12-08
+aqua-futures,Aqua Futures,read,14,not_stated,not_stated,stated,not_stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,13,16,2026-12-08
+legacy-funded-futures,Legacy Funded Futures,read,13,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,not_stated,stated,stated,not_stated,13,16,2026-12-08
+phoenix-trader-funding,Phoenix Trader Funding,read,17,stated,stated,not_stated,stated,stated,not_stated,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,13,16,2026-12-08
+swiss-firmup,Swiss Firmup,read,11,not_stated,not_stated,not_stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,13,16,2026-12-08
+tradeday,TradeDay,partly_read,9,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,not_stated,13,16,2026-10-19
+winbance,Winbance,read,29,not_stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,not_stated,13,16,2026-12-08
+papaya-funding-futures,Papaya Funding Futures,read,8,stated,stated,not_stated,not_stated,stated,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,stated,not_stated,12,16,2026-12-08
+shark-futures,Shark Futures,partly_read,26,stated,stated,stated,stated,stated,not_stated,not_stated,not_stated,stated,stated,stated,stated,stated,not_stated,stated,stated,12,16,2026-12-08
+tpt,Take Profit Trader,read,11,not_stated,not_stated,stated,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,not_stated,stated,stated,stated,12,16,2026-12-08
+traders-launch,Traders Launch,read,9,stated,stated,stated,not_stated,stated,not_stated,stated,stated,not_stated,not_stated,stated,stated,stated,stated,stated,stated,12,16,2026-12-08
+blusky,BluSky Trading,read,14,stated,stated,stated,stated,stated,not_stated,not_stated,stated,not_stated,not_stated,stated,not_stated,stated,stated,stated,stated,11,16,2026-12-08
+fundedhero-futures,FundedHero Futures,read,32,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,not_stated,not_stated,not_stated,not_stated,11,16,2026-12-08
+goat-funded-futures,Goat Funded Futures,read,19,stated,stated,stated,stated,stated,not_stated,not_stated,stated,stated,stated,stated,not_stated,not_stated,stated,stated,not_stated,11,16,2026-12-08
+nextproptrader,Nextproptrader,read,2,not_stated,not_stated,not_stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,not_stated,stated,stated,stated,11,16,2026-12-08
+purdia,Purdia Capital,read,10,stated,stated,stated,stated,stated,not_stated,stated,stated,not_stated,stated,stated,not_stated,stated,stated,not_stated,not_stated,11,16,2026-12-08
+fundednext-futures,FundedNext Futures,read,12,stated,stated,stated,stated,stated,stated,stated,stated,stated,not_stated,stated,not_stated,not_stated,not_stated,not_stated,not_stated,10,16,2026-12-08
+legends-trading,Legends Trading,partly_read,4,stated,stated,stated,not_stated,stated,stated,stated,stated,not_stated,not_stated,stated,not_stated,not_stated,stated,stated,not_stated,10,16,2026-12-08
+savius,Savius,read,26,stated,stated,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,not_stated,not_stated,not_stated,not_stated,not_stated,10,16,2026-12-08
+tradingpit,The Trading Pit (futures),read,14,stated,stated,stated,not_stated,stated,stated,stated,stated,stated,not_stated,stated,not_stated,not_stated,stated,not_stated,not_stated,10,16,2026-12-08
+the5ers-futures,The5ers Futures,read,12,stated,not_stated,not_stated,not_stated,not_stated,not_stated,not_stated,stated,stated,stated,stated,not_stated,stated,stated,stated,stated,9,16,2026-12-08
+proped-capital,PropEd Capital,read,25,stated,not_stated,stated,not_stated,stated,stated,stated,not_stated,not_stated,not_stated,not_stated,not_stated,stated,stated,stated,not_stated,8,16,2026-12-08
+propshoptrader,PropShopTrader,partly_read,3,stated,stated,not_stated,not_stated,stated,stated,stated,stated,not_stated,not_stated,stated,not_stated,not_stated,not_stated,not_stated,not_stated,7,16,2026-12-08
+leeloo,Leeloo Trading,partly_read,3,not_stated,not_stated,not_stated,not_stated,not_stated,not_stated,not_stated,not_stated,not_stated,not_stated,not_stated,not_stated,not_stated,stated,stated,not_stated,2,16,2026-12-08

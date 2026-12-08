@@ -1,14 +1,14 @@
 {
  "title": "Prop firm calculator presets",
- "as_of": "2026-11-11",
+ "as_of": "2026-12-08",
  "basis": "Every number is the firm's own figure (measured), copied from its quote in futures-prop-us.csv, prop-firm-published-rates.csv or (limits) data/processed/forex-prop-limits.csv and futures-prop-limits.csv; the fragment it came from is in receipts, and a dollar amount worked out from the firm's percentage shows that arithmetic in basis.",
  "counts": {
   "drawdown": 20,
-  "consistency": 15,
+  "consistency": 14,
   "payout": 16,
-  "cost": 210,
+  "cost": 192,
   "pass_rates": 9,
-  "limits": 110
+  "limits": 107
  },
  "drawdown": [
   {
@@ -33,7 +33,7 @@
      "source_url": "https://alpha-futures.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "aqua-eod",
@@ -51,7 +51,7 @@
      "source_url": "https://www.aquafunded.com/futures"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "bulenox-eod",
@@ -69,7 +69,7 @@
      "source_url": "https://bulenox.com/accounts-pricing"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "bulenox-trailing",
@@ -87,7 +87,7 @@
      "source_url": "https://bulenox.com/accounts-pricing"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "daytraders-eod",
@@ -105,7 +105,7 @@
      "source_url": "https://daytraders.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "e2t-eval",
@@ -123,7 +123,7 @@
      "source_url": "https://help.earn2trade.com/en/articles/8117088-drawdown-types"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "elite-eod",
@@ -141,7 +141,7 @@
      "source_url": "https://elitetraderfunding.app/help/how-the-end-of-day-plan-works"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fnf-flex",
@@ -165,7 +165,7 @@
      "source_url": "https://fundednext.com/futures"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "lucid-flex",
@@ -207,7 +207,7 @@
      "source_url": "https://myfundedfutures.com/plans/rapid"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "mffu-rapid-eval",
@@ -225,7 +225,7 @@
      "source_url": "https://myfundedfutures.com/plans/rapid"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "mffu-rapid",
@@ -243,7 +243,7 @@
      "source_url": "https://myfundedfutures.com/plans/rapid"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "oneup-trailing",
@@ -261,7 +261,7 @@
      "source_url": "https://www.oneuptrader.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "phidias-express",
@@ -279,7 +279,7 @@
      "source_url": "https://phidiaspropfirm.com/accounts"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "tpt-pro-plus",
@@ -297,7 +297,7 @@
      "source_url": "https://takeprofittrader.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "tradingpit-futures",
@@ -321,7 +321,7 @@
      "source_url": "https://www.thetradingpit.com/futures"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "topone-eod",
@@ -339,7 +339,7 @@
      "source_url": "https://www.toponefutures.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "topstep-xfa",
@@ -363,7 +363,7 @@
      "source_url": "https://www.topstep.com/express-funded-account-rules"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "tradeday-intraday",
@@ -425,7 +425,7 @@
      "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "aqua-flex",
@@ -440,16 +440,16 @@
    "receipts": [
     {
      "param": "max_day_pct",
-     "quote": "50% (challenge only)",
+     "quote": "Consistency rule 40% 50%",
      "source_url": "https://www.aquafunded.com/futures"
     },
     {
      "param": "stage",
-     "quote": "50% (challenge only)",
+     "quote": "EVALUATION RULES",
      "source_url": "https://www.aquafunded.com/futures"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "daytraders-eval",
@@ -473,7 +473,7 @@
      "source_url": "https://daytraders.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "daytraders-pro",
@@ -497,7 +497,7 @@
      "source_url": "https://daytraders.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fnf-flex",
@@ -521,31 +521,7 @@
      "source_url": "https://fundednext.com/futures"
     }
    ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "leeloo-pa",
-   "tool": "consistency",
-   "firm_slug": "leeloo",
-   "firm": "Leeloo Trading",
-   "label": "Performance Account",
-   "params": {
-    "max_day_pct": 30.0,
-    "stage": "funded"
-   },
-   "receipts": [
-    {
-     "param": "max_day_pct",
-     "quote": "should not exceed 30% of the net profit",
-     "source_url": "https://leelootrading.com/"
-    },
-    {
-     "param": "stage",
-     "quote": "Daily profits in a PA",
-     "source_url": "https://leelootrading.com/"
-    }
-   ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "lucid-flex",
@@ -593,7 +569,7 @@
      "source_url": "https://myfundedfutures.com/plans/pro"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "phidias-funded",
@@ -617,7 +593,7 @@
      "source_url": "https://phidiaspropfirm.com/accounts"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "tradingpit-instant",
@@ -641,7 +617,7 @@
      "source_url": "https://www.thetradingpit.com/futures"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "topone-eval",
@@ -665,7 +641,7 @@
      "source_url": "https://www.toponefutures.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "topstep-xfa",
@@ -681,15 +657,15 @@
     {
      "param": "max_day_pct",
      "quote": "cannot exceed 40% of your total net profit",
-     "source_url": "https://www.topstep.com/topstep-prop"
+     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy"
     },
     {
      "param": "stage",
      "quote": "cannot exceed 40% of your total net profit",
-     "source_url": "https://www.topstep.com/topstep-prop"
+     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "tradeday-eval",
@@ -761,7 +737,7 @@
      "source_url": "https://uprofit.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   }
  ],
  "payout": [
@@ -775,31 +751,72 @@
     "split_pct": 90.0,
     "min_payout": 500.0,
     "win_days": 5.0,
-    "win_day_min": 200.0
+    "win_day_min": 200.0,
+    "max_request_pct_balance": 50.0,
+    "pct_base": "profit",
+    "cap_by_size": {
+     "50000": 3000.0,
+     "100000": 4000.0,
+     "150000": 5000.0
+    }
    },
    "receipts": [
     {
      "param": "split_pct",
      "quote": "trader received 90% of this request",
-     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy"
+     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "min_payout",
      "quote": "Standard Accounts is $500",
-     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy"
+     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "win_days",
      "quote": "every 5 winning trading days of $200",
-     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy"
+     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "checked_at": "2026-12-05"
     },
     {
      "param": "win_day_min",
      "quote": "every 5 winning trading days of $200",
-     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy"
+     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "checked_at": "2026-12-05"
+    },
+    {
+     "param": "max_request_pct_balance",
+     "quote": "You may request up to 50% of the profit in your account each withdrawal request",
+     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "checked_at": "2026-12-05"
+    },
+    {
+     "param": "pct_base",
+     "quote": "You may request up to 50% of the profit in your account each withdrawal request",
+     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "checked_at": "2026-12-05"
+    },
+    {
+     "param": "cap_by_size.50000",
+     "quote": "50k Standard Qualified Account maximum withdrawal is $3,000",
+     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "checked_at": "2026-12-05"
+    },
+    {
+     "param": "cap_by_size.100000",
+     "quote": "100k Standard Qualified Account maximum withdrawal is $4,000",
+     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "checked_at": "2026-12-05"
+    },
+    {
+     "param": "cap_by_size.150000",
+     "quote": "150k Standard Qualified Account maximum withdrawal is $5,000",
+     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "checked_at": "2026-12-05"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "alpha-zero",
@@ -811,31 +828,72 @@
     "split_pct": 90.0,
     "min_payout": 200.0,
     "win_days": 5.0,
-    "win_day_min": 200.0
+    "win_day_min": 200.0,
+    "max_request_pct_balance": 50.0,
+    "pct_base": "profit",
+    "cap_by_size": {
+     "25000": 1000.0,
+     "50000": 1500.0,
+     "100000": 2500.0
+    }
    },
    "receipts": [
     {
      "param": "split_pct",
      "quote": "trader received 90% of this request",
-     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy"
+     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "min_payout",
      "quote": "Zero Accounts is $200",
-     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy"
+     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "win_days",
      "quote": "every 5 winning trading days of $200",
-     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy"
+     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "checked_at": "2026-12-05"
     },
     {
      "param": "win_day_min",
      "quote": "every 5 winning trading days of $200",
-     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy"
+     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "checked_at": "2026-12-05"
+    },
+    {
+     "param": "max_request_pct_balance",
+     "quote": "You may request up to 50% of the profit in your account each withdrawal request",
+     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "checked_at": "2026-12-05"
+    },
+    {
+     "param": "pct_base",
+     "quote": "You may request up to 50% of the profit in your account each withdrawal request",
+     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "checked_at": "2026-12-05"
+    },
+    {
+     "param": "cap_by_size.25000",
+     "quote": "25k Zero Qualified Account maximum withdrawal is $1,000",
+     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "checked_at": "2026-12-05"
+    },
+    {
+     "param": "cap_by_size.50000",
+     "quote": "50k Zero Qualified Account maximum withdrawal is $1,500",
+     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "checked_at": "2026-12-05"
+    },
+    {
+     "param": "cap_by_size.100000",
+     "quote": "100k Zero Qualified Account maximum withdrawal is $2,500",
+     "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+     "checked_at": "2026-12-05"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "aqua-flex",
@@ -846,26 +904,82 @@
    "params": {
     "split_pct": 90.0,
     "win_days": 5.0,
-    "win_day_min": 200.0
+    "win_day_min_by_size": {
+     "50000": 200.0,
+     "100000": 250.0,
+     "150000": 300.0
+    },
+    "max_request_pct_balance": 50.0,
+    "pct_base": "profit",
+    "cap_by_size": {
+     "50000": 2000.0,
+     "100000": 2500.0,
+     "150000": 3000.0
+    }
    },
    "receipts": [
     {
      "param": "split_pct",
-     "quote": "Profit split 90%",
-     "source_url": "https://www.aquafunded.com/futures"
+     "quote": "90% Reward Split",
+     "source_url": "https://intercom.help/aquafutures-help-center/en/articles/16941660-payout-policy",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "win_days",
-     "quote": "5 winning days of $200",
-     "source_url": "https://www.aquafunded.com/futures"
+     "quote": "completing 5 Winning Days",
+     "source_url": "https://intercom.help/aquafutures-help-center/en/articles/16941660-payout-policy",
+     "checked_at": "2026-12-06"
     },
     {
-     "param": "win_day_min",
-     "quote": "5 winning days of $200",
-     "source_url": "https://www.aquafunded.com/futures"
+     "param": "win_day_min_by_size.50000",
+     "quote": "Account Size Minimum Profit for a Winning Day $50,000 $200 $100,000 $250 $150,000 $300",
+     "source_url": "https://intercom.help/aquafutures-help-center/en/articles/16941660-payout-policy",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "win_day_min_by_size.100000",
+     "quote": "Account Size Minimum Profit for a Winning Day $50,000 $200 $100,000 $250 $150,000 $300",
+     "source_url": "https://intercom.help/aquafutures-help-center/en/articles/16941660-payout-policy",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "win_day_min_by_size.150000",
+     "quote": "Account Size Minimum Profit for a Winning Day $50,000 $200 $100,000 $250 $150,000 $300",
+     "source_url": "https://intercom.help/aquafutures-help-center/en/articles/16941660-payout-policy",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "max_request_pct_balance",
+     "quote": "Traders may request 50% of their available profits",
+     "source_url": "https://intercom.help/aquafutures-help-center/en/articles/16941660-payout-policy",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "pct_base",
+     "quote": "Traders may request 50% of their available profits",
+     "source_url": "https://intercom.help/aquafutures-help-center/en/articles/16941660-payout-policy",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "cap_by_size.50000",
+     "quote": "Account Size Cap Per Request $50,000 50% of profits, up to $2,000 $100,000 50% of profits, up to $2,500 $150,000 50% of profits, up to $3,000",
+     "source_url": "https://intercom.help/aquafutures-help-center/en/articles/16941660-payout-policy",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "cap_by_size.100000",
+     "quote": "Account Size Cap Per Request $50,000 50% of profits, up to $2,000 $100,000 50% of profits, up to $2,500 $150,000 50% of profits, up to $3,000",
+     "source_url": "https://intercom.help/aquafutures-help-center/en/articles/16941660-payout-policy",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "cap_by_size.150000",
+     "quote": "Account Size Cap Per Request $50,000 50% of profits, up to $2,000 $100,000 50% of profits, up to $2,500 $150,000 50% of profits, up to $3,000",
+     "source_url": "https://intercom.help/aquafutures-help-center/en/articles/16941660-payout-policy",
+     "checked_at": "2026-12-06"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "daytraders-sim",
@@ -880,10 +994,11 @@
     {
      "param": "split_pct",
      "quote": "100% profit split on sim funded accounts",
-     "source_url": "https://daytraders.com/"
+     "source_url": "https://daytraders.com/",
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "e2t-rise-nonus",
@@ -899,15 +1014,17 @@
     {
      "param": "min_payout",
      "quote": "minimum net withdrawal amount is $100",
-     "source_url": "https://help.earn2trade.com/en/articles/5452472-what-is-the-withdrawal-policy"
+     "source_url": "https://help.earn2trade.com/en/articles/5452472-what-is-the-withdrawal-policy-for-the-trader-career-path-gauntlet-mini",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "fee_fixed",
      "quote": "$50 per withdrawal for non-US customers",
-     "source_url": "https://help.earn2trade.com/en/articles/5452472-what-is-the-withdrawal-policy"
+     "source_url": "https://help.earn2trade.com/en/articles/5452472-what-is-the-withdrawal-policy-for-the-trader-career-path-gauntlet-mini",
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fnf-flex",
@@ -916,16 +1033,40 @@
    "firm": "FundedNext Futures",
    "label": "Flex",
    "params": {
-    "split_pct": 95.0
+    "split_pct": 95.0,
+    "cap_by_size": {
+     "50000": 1500.0,
+     "100000": 2500.0,
+     "150000": 4000.0
+    }
    },
    "receipts": [
     {
      "param": "split_pct",
      "quote": "Reward Share 95%",
-     "source_url": "https://fundednext.com/futures/flex"
+     "source_url": "https://fundednext.com/futures/flex",
+     "checked_at": "2026-12-08"
+    },
+    {
+     "param": "cap_by_size.50000",
+     "quote": "Account Sizes Available$50K, $100K, $150KProfit Target$2,500, $5,000, $8,000Maximum Loss Limit$1,500, $2,500, $4,000Daily Loss LimitNoneDrawdown TypeEnd-of-day trailingConsistency Rule40% - Challenge onlyMax Contracts (Challenge)3, 5, 8 mini or 30, 50, 80 microMax Contracts (FundedNext)3 / 5 / 8 minis 30 / 50 / 80 microsReward Share95%Reward Cadence5 daysReward Cap (per Cycle)$1,500, $2,500, $4,000",
+     "source_url": "https://fundednext.com/futures/flex",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "cap_by_size.100000",
+     "quote": "Account Sizes Available$50K, $100K, $150KProfit Target$2,500, $5,000, $8,000Maximum Loss Limit$1,500, $2,500, $4,000Daily Loss LimitNoneDrawdown TypeEnd-of-day trailingConsistency Rule40% - Challenge onlyMax Contracts (Challenge)3, 5, 8 mini or 30, 50, 80 microMax Contracts (FundedNext)3 / 5 / 8 minis 30 / 50 / 80 microsReward Share95%Reward Cadence5 daysReward Cap (per Cycle)$1,500, $2,500, $4,000",
+     "source_url": "https://fundednext.com/futures/flex",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "cap_by_size.150000",
+     "quote": "Account Sizes Available$50K, $100K, $150KProfit Target$2,500, $5,000, $8,000Maximum Loss Limit$1,500, $2,500, $4,000Daily Loss LimitNoneDrawdown TypeEnd-of-day trailingConsistency Rule40% - Challenge onlyMax Contracts (Challenge)3, 5, 8 mini or 30, 50, 80 microMax Contracts (FundedNext)3 / 5 / 8 minis 30 / 50 / 80 microsReward Share95%Reward Cadence5 daysReward Cap (per Cycle)$1,500, $2,500, $4,000",
+     "source_url": "https://fundednext.com/futures/flex",
+     "checked_at": "2026-12-06"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "lucid-flex",
@@ -936,44 +1077,138 @@
    "params": {
     "split_pct": 90.0,
     "min_payout": 500.0,
-    "win_days": 5.0
+    "win_days": 5.0,
+    "max_request_pct_balance": 50.0,
+    "pct_base": "profit",
+    "cap_by_size": {
+     "25000": 1000.0,
+     "50000": 2000.0,
+     "100000": 2500.0,
+     "150000": 3000.0
+    },
+    "win_day_min_by_size": {
+     "25000": 100.0,
+     "50000": 150.0,
+     "100000": 200.0,
+     "150000": 250.0
+    }
    },
    "receipts": [
     {
      "param": "split_pct",
      "quote": "split 90% to the trader",
-     "source_url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts"
+     "source_url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "min_payout",
      "quote": "Minimum payout request: $500",
-     "source_url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts"
+     "source_url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "win_days",
      "quote": "on 5 separate days",
-     "source_url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts"
+     "source_url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "max_request_pct_balance",
+     "quote": "$25,000 50% of Profit up to $1,000",
+     "source_url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "pct_base",
+     "quote": "$25,000 50% of Profit up to $1,000",
+     "source_url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "cap_by_size.25000",
+     "quote": "Account Size Payout Maximum $25,000 50% of Profit up to $1,000 $50,000 50% of Profit up to $2,000 $100,000 50% of Profit up to $2,500 $150,000 50% of Profit up to $3,000",
+     "source_url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "cap_by_size.50000",
+     "quote": "Account Size Payout Maximum $25,000 50% of Profit up to $1,000 $50,000 50% of Profit up to $2,000 $100,000 50% of Profit up to $2,500 $150,000 50% of Profit up to $3,000",
+     "source_url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "cap_by_size.100000",
+     "quote": "Account Size Payout Maximum $25,000 50% of Profit up to $1,000 $50,000 50% of Profit up to $2,000 $100,000 50% of Profit up to $2,500 $150,000 50% of Profit up to $3,000",
+     "source_url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "cap_by_size.150000",
+     "quote": "Account Size Payout Maximum $25,000 50% of Profit up to $1,000 $50,000 50% of Profit up to $2,000 $100,000 50% of Profit up to $2,500 $150,000 50% of Profit up to $3,000",
+     "source_url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "win_day_min_by_size.25000",
+     "quote": "Account Size Minimum Daily Profit $25,000 $100 $50,000 $150 $100,000 $200 $150,000 $250",
+     "source_url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "win_day_min_by_size.50000",
+     "quote": "Account Size Minimum Daily Profit $25,000 $100 $50,000 $150 $100,000 $200 $150,000 $250",
+     "source_url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "win_day_min_by_size.100000",
+     "quote": "Account Size Minimum Daily Profit $25,000 $100 $50,000 $150 $100,000 $200 $150,000 $250",
+     "source_url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "win_day_min_by_size.150000",
+     "quote": "Account Size Minimum Daily Profit $25,000 $100 $50,000 $150 $100,000 $200 $150,000 $250",
+     "source_url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+     "checked_at": "2026-12-06"
     }
    ],
-   "checked_at": "2026-10-19"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "mffu-builder-pro",
    "tool": "payout",
    "firm_slug": "mffu",
    "firm": "MyFundedFutures",
-   "label": "Builder and Pro sim funded",
+   "label": "Builder sim funded (not Pro)",
    "params": {
-    "split_pct": 80.0
+    "split_pct": 80.0,
+    "cap_by_size": {
+     "25000": 1000.0,
+     "50000": 2000.0
+    }
    },
    "receipts": [
     {
      "param": "split_pct",
      "quote": "Earn 80% of all profits.",
-     "source_url": "https://help.myfundedfutures.com/en/articles/13745661-payout-policy-overview-best-and-fastest-prop-firm-payouts"
+     "source_url": "https://help.myfundedfutures.com/en/articles/13745661-payout-policy-overview-best-and-fastest-prop-firm-payouts",
+     "checked_at": "2026-12-08"
+    },
+    {
+     "param": "cap_by_size.25000",
+     "quote": "Maximum request per request: 25k Plan - Up to $1,000 50k Plan - Up to $2,000",
+     "source_url": "https://help.myfundedfutures.com/en/articles/13745661-payout-policy-overview-best-and-fastest-prop-firm-payouts",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "cap_by_size.50000",
+     "quote": "Maximum request per request: 25k Plan - Up to $1,000 50k Plan - Up to $2,000",
+     "source_url": "https://help.myfundedfutures.com/en/articles/13745661-payout-policy-overview-best-and-fastest-prop-firm-payouts",
+     "checked_at": "2026-12-06"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "mffu-rapid",
@@ -989,15 +1224,17 @@
     {
      "param": "split_pct",
      "quote": "Earn 90% for Rapid",
-     "source_url": "https://help.myfundedfutures.com/en/articles/13745661-payout-policy-overview-best-and-fastest-prop-firm-payouts"
+     "source_url": "https://help.myfundedfutures.com/en/articles/13745661-payout-policy-overview-best-and-fastest-prop-firm-payouts",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "min_payout",
      "quote": "Minimum withdrawal after buffer: $500",
-     "source_url": "https://help.myfundedfutures.com/en/articles/13745661-payout-policy-overview-best-and-fastest-prop-firm-payouts"
+     "source_url": "https://help.myfundedfutures.com/en/articles/13745661-payout-policy-overview-best-and-fastest-prop-firm-payouts",
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "oneup-funded",
@@ -1015,25 +1252,29 @@
     {
      "param": "tier_split_pct",
      "quote": "keep 100% of their first $10,000",
-     "source_url": "https://help.oneuptrader.com/article/376-profit-info"
+     "source_url": "https://help.oneuptrader.com/article/376-profit-info",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "tier_threshold",
      "quote": "keep 100% of their first $10,000",
-     "source_url": "https://help.oneuptrader.com/article/376-profit-info"
+     "source_url": "https://help.oneuptrader.com/article/376-profit-info",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "split_pct",
      "quote": "90% of the net profits above",
-     "source_url": "https://help.oneuptrader.com/article/376-profit-info"
+     "source_url": "https://help.oneuptrader.com/article/376-profit-info",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "min_payout",
      "quote": "minimum transfer amount of $1,000",
-     "source_url": "https://help.oneuptrader.com/article/376-profit-info"
+     "source_url": "https://help.oneuptrader.com/article/376-profit-info",
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "phidias-express",
@@ -1048,10 +1289,11 @@
     {
      "param": "split_pct",
      "quote": "(80/20 split)",
-     "source_url": "https://phidiaspropfirm.com/accounts"
+     "source_url": "https://phidiaspropfirm.com/accounts",
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "tradingpit-prime",
@@ -1062,44 +1304,115 @@
    "params": {
     "split_pct": 80.0,
     "win_days": 5.0,
-    "win_day_min": 150.0
+    "win_day_min": 150.0,
+    "max_request_pct_balance": 50.0,
+    "pct_base": "profit",
+    "cap_by_size": {
+     "50000": 2000.0,
+     "100000": 2500.0,
+     "150000": 3000.0
+    }
    },
    "receipts": [
     {
      "param": "split_pct",
      "quote": "Traders receive 80% of profits.",
-     "source_url": "https://www.thetradingpit.com/futures"
+     "source_url": "https://www.thetradingpit.com/futures",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "win_days",
      "quote": "5 profitable trading days with at least $150 profit per day",
-     "source_url": "https://www.thetradingpit.com/futures"
+     "source_url": "https://www.thetradingpit.com/futures",
+     "checked_at": "2026-12-06"
     },
     {
      "param": "win_day_min",
      "quote": "5 profitable trading days with at least $150 profit per day",
-     "source_url": "https://www.thetradingpit.com/futures"
+     "source_url": "https://www.thetradingpit.com/futures",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "max_request_pct_balance",
+     "quote": "You can withdraw up to 50% of your realized profits",
+     "source_url": "https://www.thetradingpit.com/futures",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "pct_base",
+     "quote": "You can withdraw up to 50% of your realized profits",
+     "source_url": "https://www.thetradingpit.com/futures",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "cap_by_size.50000",
+     "quote": "$50,000 account: $2,000 CAP $100,000 account: $2,500 CAP $150,000 account: $3,000 CAP The lower limit applies.",
+     "source_url": "https://www.thetradingpit.com/futures",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "cap_by_size.100000",
+     "quote": "$50,000 account: $2,000 CAP $100,000 account: $2,500 CAP $150,000 account: $3,000 CAP The lower limit applies.",
+     "source_url": "https://www.thetradingpit.com/futures",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "cap_by_size.150000",
+     "quote": "$50,000 account: $2,000 CAP $100,000 account: $2,500 CAP $150,000 account: $3,000 CAP The lower limit applies.",
+     "source_url": "https://www.thetradingpit.com/futures",
+     "checked_at": "2026-12-06"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "topone-sim",
    "tool": "payout",
    "firm_slug": "topone",
    "firm": "Top One Futures",
-   "label": "Sim Funded",
+   "label": "Elite Sim Funded",
    "params": {
-    "split_pct": 90.0
+    "split_pct": 90.0,
+    "cap_by_size": {
+     "25000": 1500.0,
+     "50000": 2500.0,
+     "100000": 3000.0,
+     "150000": 3500.0
+    }
    },
    "receipts": [
     {
      "param": "split_pct",
      "quote": "same 90/10 profit split",
-     "source_url": "https://help.toponefutures.com/en/articles/10907430-understanding-the-profit-split-on-sim-funded-accounts"
+     "source_url": "https://help.toponefutures.com/en/articles/10907430-understanding-the-profit-split-on-sim-funded-accounts",
+     "checked_at": "2026-12-08"
+    },
+    {
+     "param": "cap_by_size.25000",
+     "quote": "Account size Max per withdrawal Elite Sim Funded $25,000 $1,500 $50,000 $2,500 $100,000 $3,000 $150,000 $3,500",
+     "source_url": "https://help.toponefutures.com/en/articles/10907367-maximum-payout-until-live-explained",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "cap_by_size.50000",
+     "quote": "Account size Max per withdrawal Elite Sim Funded $25,000 $1,500 $50,000 $2,500 $100,000 $3,000 $150,000 $3,500",
+     "source_url": "https://help.toponefutures.com/en/articles/10907367-maximum-payout-until-live-explained",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "cap_by_size.100000",
+     "quote": "Account size Max per withdrawal Elite Sim Funded $25,000 $1,500 $50,000 $2,500 $100,000 $3,000 $150,000 $3,500",
+     "source_url": "https://help.toponefutures.com/en/articles/10907367-maximum-payout-until-live-explained",
+     "checked_at": "2026-12-06"
+    },
+    {
+     "param": "cap_by_size.150000",
+     "quote": "Account size Max per withdrawal Elite Sim Funded $25,000 $1,500 $50,000 $2,500 $100,000 $3,000 $150,000 $3,500",
+     "source_url": "https://help.toponefutures.com/en/articles/10907367-maximum-payout-until-live-explained",
+     "checked_at": "2026-12-06"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "topstep-xfa",
@@ -1125,55 +1438,65 @@
     {
      "param": "split_pct",
      "quote": "you keep 90%",
-     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy"
+     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "min_payout",
      "quote": "Minimum Payout: $125",
-     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy"
+     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "win_days",
      "quote": "5 winning days of $150+",
-     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy"
+     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy",
+     "checked_at": "2026-11-14"
     },
     {
      "param": "win_day_min",
      "quote": "5 winning days of $150+",
-     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy"
+     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy",
+     "checked_at": "2026-11-14"
     },
     {
      "param": "max_request_pct_balance",
      "quote": "50% of your account balance",
-     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy"
+     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy",
+     "checked_at": "2026-11-14"
     },
     {
      "param": "fee_fixed",
-     "quote": "$30 (processing fee)",
-     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy"
+     "quote": "Wire International 5-10 business days $30",
+     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "pct_base",
      "quote": "Each Express Funded Account starts with a $0 balance",
-     "source_url": "https://www.topstep.com/express-funded-account-rules"
+     "source_url": "https://www.topstep.com/express-funded-account-rules",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "cap_by_size.50000",
      "quote": "Account Size XFA Standard XFA Consistency $50K $2,000 $3,000 $100K $3,000 $4,000 $150K $5,000 $6,000",
-     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy"
+     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy",
+     "checked_at": "2026-11-14"
     },
     {
      "param": "cap_by_size.100000",
      "quote": "Account Size XFA Standard XFA Consistency $50K $2,000 $3,000 $100K $3,000 $4,000 $150K $5,000 $6,000",
-     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy"
+     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy",
+     "checked_at": "2026-11-14"
     },
     {
      "param": "cap_by_size.150000",
      "quote": "Account Size XFA Standard XFA Consistency $50K $2,000 $3,000 $100K $3,000 $4,000 $150K $5,000 $6,000",
-     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy"
+     "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy",
+     "checked_at": "2026-11-14"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "tradeday-sim",
@@ -1191,25 +1514,29 @@
     {
      "param": "split_pct",
      "quote": "80/20 above $4k net profit",
-     "source_url": "https://www.tradeday.com/"
+     "source_url": "https://www.tradeday.com/",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "tier_split_pct",
      "quote": "50/50 below $4k net profit",
-     "source_url": "https://www.tradeday.com/"
+     "source_url": "https://www.tradeday.com/",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "tier_threshold",
      "quote": "50/50 below $4k net profit",
-     "source_url": "https://www.tradeday.com/"
+     "source_url": "https://www.tradeday.com/",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "min_payout",
      "quote": "Min Payout Request: $250",
-     "source_url": "https://www.tradeday.com/"
+     "source_url": "https://www.tradeday.com/",
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-10-19"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "tradeify-funded",
@@ -1224,10 +1551,11 @@
     {
      "param": "split_pct",
      "quote": "You Keep 90% Profits",
-     "source_url": "https://tradeify.co/select-plan"
+     "source_url": "https://tradeify.co/select-plan",
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-10-19"
+   "checked_at": "2026-12-08"
   }
  ],
  "cost": [
@@ -1249,7 +1577,7 @@
      "param": "price",
      "quote": "25K Zero Eval $89/month",
      "source_url": "https://alpha-futures.com/product/zero",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -1262,7 +1590,7 @@
      "source_url": "https://alpha-futures.com/product/zero"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "alpha-futures-advanced-50k-evaluation",
@@ -1282,7 +1610,7 @@
      "param": "price",
      "quote": "50K Advanced Eval $209/month",
      "source_url": "https://alpha-futures.com/product/advanced",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -1295,7 +1623,7 @@
      "source_url": "https://alpha-futures.com/product/advanced"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "alpha-futures-standard-50k-evaluation",
@@ -1315,7 +1643,7 @@
      "param": "price",
      "quote": "50K Standard Eval $129/month",
      "source_url": "https://alpha-futures.com/product/standard",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -1328,7 +1656,7 @@
      "source_url": "https://alpha-futures.com/product/standard"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "alpha-futures-zero-50k-evaluation",
@@ -1361,7 +1689,7 @@
      "source_url": "https://alpha-futures.com/product/zero"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "alpha-futures-advanced-100k-evaluation",
@@ -1381,7 +1709,7 @@
      "param": "price",
      "quote": "100K Advanced Eval $349/month",
      "source_url": "https://alpha-futures.com/product/advanced",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -1394,7 +1722,7 @@
      "source_url": "https://alpha-futures.com/product/advanced"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "alpha-futures-standard-100k-evaluation",
@@ -1414,7 +1742,7 @@
      "param": "price",
      "quote": "100K Standard Eval $239/month",
      "source_url": "https://alpha-futures.com/product/standard",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -1427,7 +1755,7 @@
      "source_url": "https://alpha-futures.com/product/standard"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "alpha-futures-zero-100k-evaluation",
@@ -1447,7 +1775,7 @@
      "param": "price",
      "quote": "100K Zero Eval $279/month",
      "source_url": "https://alpha-futures.com/product/zero",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -1460,7 +1788,7 @@
      "source_url": "https://alpha-futures.com/product/zero"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "alpha-futures-advanced-150k-evaluation",
@@ -1480,7 +1808,7 @@
      "param": "price",
      "quote": "150K Advanced Eval $489/month",
      "source_url": "https://alpha-futures.com/product/advanced",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -1493,7 +1821,7 @@
      "source_url": "https://alpha-futures.com/product/advanced"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "alpha-futures-standard-150k-evaluation",
@@ -1513,7 +1841,7 @@
      "param": "price",
      "quote": "150K Standard Eval $349/month",
      "source_url": "https://alpha-futures.com/product/standard",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -1526,7 +1854,7 @@
      "source_url": "https://alpha-futures.com/product/standard"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "apex-intraday-trail-25k",
@@ -1538,7 +1866,7 @@
     "price": 167.0,
     "list_price": 167.0,
     "billing": "one-off",
-    "activation": 89.0,
+    "activation": 115.0,
     "reset": null
    },
    "receipts": [
@@ -1550,39 +1878,11 @@
     },
     {
      "param": "activation",
-     "quote": "Performance Account ▼ One-Time Activation Fee $89",
+     "quote": "One-Time Activation Fee $115 Activation Deadline 7 Days From Eval Pass",
      "source_url": "https://apextraderfunding.com/"
     }
    ],
    "checked_at": "2026-10-15"
-  },
-  {
-   "id": "aqua-futures-one-step-dll-50k",
-   "firm_slug": "aqua-futures",
-   "firm": "Aqua Futures",
-   "label": "One Step DLL 50K",
-   "account_size_usd": 50000.0,
-   "params": {
-    "price": 156.0,
-    "list_price": 156.0,
-    "billing": "one-off",
-    "activation": 0.0,
-    "reset": null
-   },
-   "receipts": [
-    {
-     "param": "price",
-     "quote": "One account $117 $156 One-time fee",
-     "source_url": "https://www.aquafunded.com/futures",
-     "checked_at": "2026-11-11"
-    },
-    {
-     "param": "activation",
-     "quote": "View funded & reward rules No Activation Fee",
-     "source_url": "https://www.aquafunded.com/futures"
-    }
-   ],
-   "checked_at": "2026-11-11"
   },
   {
    "id": "blusky-launch-50k",
@@ -1602,7 +1902,7 @@
      "param": "price",
      "quote": "$59 / 30 Days +$99 at Launch || 5 Mini / 50 Micros",
      "source_url": "https://blusky.pro/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -1615,7 +1915,7 @@
      "source_url": "https://help.blusky.pro/en/articles/16300846-launch-plans-phases-rules-and-costs"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "blue-guardian-futures-standard-50k",
@@ -1624,8 +1924,8 @@
    "label": "Standard 50K",
    "account_size_usd": 50000.0,
    "params": {
-    "price": 209.0,
-    "list_price": 209.0,
+    "price": 198.67,
+    "list_price": 198.67,
     "billing": "one-off",
     "activation": 0.0,
     "reset": null
@@ -1633,17 +1933,17 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "Account 50K $157.00 $209.00 || Save 25% with code",
-     "source_url": "https://blueguardian.com/futures",
-     "checked_at": "2026-11-11"
+     "quote": "Account 50K $139.07 $198.67 || Save 30% with code [promo code not published]",
+     "source_url": "https://blueguardian.com/home",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
-     "quote": "Trade up to $750K. No Activation Fees.",
-     "source_url": "https://blueguardian.com/futures"
+     "quote": "no activation fee. Payouts Daily Every business day Trading rules No DLL No consistency rule Profit split 90% Of your profits",
+     "source_url": "https://blueguardian.com/home"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "blue-guardian-futures-standard-100k",
@@ -1652,8 +1952,8 @@
    "label": "Standard 100K",
    "account_size_usd": 100000.0,
    "params": {
-    "price": 330.0,
-    "list_price": 330.0,
+    "price": 292.0,
+    "list_price": 292.0,
     "billing": "one-off",
     "activation": 0.0,
     "reset": null
@@ -1661,17 +1961,17 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "Account 100K $248.00 $330.00 || Save 25% with code",
-     "source_url": "https://blueguardian.com/futures",
-     "checked_at": "2026-11-11"
+     "quote": "Account 100K $204.40 $292.00 || Save 30% with code [promo code not published]",
+     "source_url": "https://blueguardian.com/home",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
-     "quote": "Trade up to $750K. No Activation Fees.",
-     "source_url": "https://blueguardian.com/futures"
+     "quote": "no activation fee. Payouts Daily Every business day Trading rules No DLL No consistency rule Profit split 90% Of your profits",
+     "source_url": "https://blueguardian.com/home"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "blueberry-futures-accelerated",
@@ -1691,7 +1991,7 @@
      "param": "price",
      "quote": "Below are the standard prices before any discounts: || Accelerated Challenge – Trailing Drawdown || $25,000 $129 $51.60",
      "source_url": "https://help.blueberryfutures.com/en/articles/11196037-what-are-your-prices-for-evaluations",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -1704,7 +2004,7 @@
      "source_url": "https://help.blueberryfutures.com/en/articles/12913741-how-much-does-an-account-reset-cost-evaluation-funded"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "blueberry-futures-ascent",
@@ -1724,7 +2024,7 @@
      "param": "price",
      "quote": "Below are the standard prices before any discounts: || Ascent Challenge – EOD Drawdown || $25,000 $139 $55.60",
      "source_url": "https://help.blueberryfutures.com/en/articles/11196037-what-are-your-prices-for-evaluations",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -1737,7 +2037,7 @@
      "source_url": "https://help.blueberryfutures.com/en/articles/12913741-how-much-does-an-account-reset-cost-evaluation-funded"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "blueberry-futures-accelerated",
@@ -1757,7 +2057,7 @@
      "param": "price",
      "quote": "Below are the standard prices before any discounts: || Accelerated Challenge – Trailing Drawdown || $50,000 $184 $73.61",
      "source_url": "https://help.blueberryfutures.com/en/articles/11196037-what-are-your-prices-for-evaluations",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -1770,7 +2070,7 @@
      "source_url": "https://help.blueberryfutures.com/en/articles/12913741-how-much-does-an-account-reset-cost-evaluation-funded"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "blueberry-futures-ascent",
@@ -1790,7 +2090,7 @@
      "param": "price",
      "quote": "Below are the standard prices before any discounts: || Ascent Challenge – EOD Drawdown || $50,000 $245 $98.00",
      "source_url": "https://help.blueberryfutures.com/en/articles/11196037-what-are-your-prices-for-evaluations",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -1803,7 +2103,7 @@
      "source_url": "https://help.blueberryfutures.com/en/articles/12913741-how-much-does-an-account-reset-cost-evaluation-funded"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "blueberry-futures-accelerated",
@@ -1823,7 +2123,7 @@
      "param": "price",
      "quote": "Below are the standard prices before any discounts: || Accelerated Challenge – Trailing Drawdown || $100,000 $276 $110.40",
      "source_url": "https://help.blueberryfutures.com/en/articles/11196037-what-are-your-prices-for-evaluations",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -1836,7 +2136,7 @@
      "source_url": "https://help.blueberryfutures.com/en/articles/12913741-how-much-does-an-account-reset-cost-evaluation-funded"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "blueberry-futures-ascent",
@@ -1856,7 +2156,7 @@
      "param": "price",
      "quote": "Below are the standard prices before any discounts: || Ascent Challenge – EOD Drawdown || $100,000 $368 $147.21",
      "source_url": "https://help.blueberryfutures.com/en/articles/11196037-what-are-your-prices-for-evaluations",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -1869,7 +2169,7 @@
      "source_url": "https://help.blueberryfutures.com/en/articles/12913741-how-much-does-an-account-reset-cost-evaluation-funded"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "blueberry-futures-accelerated",
@@ -1889,7 +2189,7 @@
      "param": "price",
      "quote": "Below are the standard prices before any discounts: || Accelerated Challenge – Trailing Drawdown || $150,000 $454 $181.61",
      "source_url": "https://help.blueberryfutures.com/en/articles/11196037-what-are-your-prices-for-evaluations",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -1902,7 +2202,7 @@
      "source_url": "https://help.blueberryfutures.com/en/articles/12913741-how-much-does-an-account-reset-cost-evaluation-funded"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "blueberry-futures-ascent",
@@ -1922,7 +2222,7 @@
      "param": "price",
      "quote": "Below are the standard prices before any discounts: || Ascent Challenge – EOD Drawdown || $150,000 $607 $242.80",
      "source_url": "https://help.blueberryfutures.com/en/articles/11196037-what-are-your-prices-for-evaluations",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -1935,7 +2235,7 @@
      "source_url": "https://help.blueberryfutures.com/en/articles/12913741-how-much-does-an-account-reset-cost-evaluation-funded"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "bulenox-qualification-25k",
@@ -1955,7 +2255,7 @@
      "param": "price",
      "quote": "Profit target $1,500 Drawdown up to $1,500 Min. trading days None No daily loss limit $145 one-time",
      "source_url": "https://bulenox.com/accounts-pricing",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -1968,7 +2268,7 @@
      "source_url": "https://bulenox.com/help-center/qualification"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "bulenox-qualification-50k",
@@ -1988,7 +2288,7 @@
      "param": "price",
      "quote": "Profit target $3,000 Drawdown up to $2,500 Min. trading days None No daily loss limit $175 one-time",
      "source_url": "https://bulenox.com/accounts-pricing",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -2001,7 +2301,7 @@
      "source_url": "https://bulenox.com/help-center/qualification"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "bulenox-qualification-100k",
@@ -2021,7 +2321,7 @@
      "param": "price",
      "quote": "Profit target $6,000 Drawdown up to $3,000 Min. trading days None No daily loss limit $215 one-time",
      "source_url": "https://bulenox.com/accounts-pricing",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -2034,7 +2334,7 @@
      "source_url": "https://bulenox.com/help-center/qualification"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "bulenox-qualification-150k",
@@ -2054,7 +2354,7 @@
      "param": "price",
      "quote": "Profit target $9,000 Drawdown up to $4,500 Min. trading days None No daily loss limit $325 one-time",
      "source_url": "https://bulenox.com/accounts-pricing",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -2067,7 +2367,7 @@
      "source_url": "https://bulenox.com/help-center/qualification"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "daytraders-25k-eod-evaluation",
@@ -2087,7 +2387,7 @@
      "param": "price",
      "quote": "25K EOD End-of-Day Drawdown $80 /account",
      "source_url": "https://daytraders.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -2095,7 +2395,7 @@
      "source_url": "https://daytraders.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "e8-futures-e8-signature-50k",
@@ -2123,7 +2423,7 @@
      "source_url": "https://e8futures.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "e8-futures-100k-futures-challenge-product-not-named",
@@ -2132,7 +2432,7 @@
    "label": "$100K futures challenge (product not named)",
    "account_size_usd": 100000.0,
    "params": {
-    "price": 353.0,
+    "price": 383.0,
     "list_price": 588.0,
     "billing": "one-off",
     "activation": null,
@@ -2141,12 +2441,12 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "Most popular futures challenge || $100K Challenge 40% off || $353 $588 one-time",
+     "quote": "$100K Challenge 35% off $383 $588 one-time",
      "source_url": "https://e8futures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "earn2trade-gauntlet-mini-50k",
@@ -2156,7 +2456,7 @@
    "account_size_usd": 50000.0,
    "params": {
     "price": 170.0,
-    "list_price": null,
+    "list_price": 170.0,
     "billing": "monthly",
     "activation": null,
     "reset": null
@@ -2164,12 +2464,12 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "Begin your GAU50 evaluation today — starting at $170 /mo",
+     "quote": "The Gauntlet Mini™ 50K $170 $85 /month",
      "source_url": "https://www.earn2trade.com/non-us/gauntlet-mini",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "elite-50k-evaluation-firm-s-cost-calculator-default",
@@ -2189,7 +2489,7 @@
      "param": "price",
      "quote": "$50K account · $3,000 profit target · $2,000 trailing drawdown || the ETF eval is a monthly subscription ($167 / 30 days)",
      "source_url": "https://elitetraderfunding.app/cost-to-get-funded-calculator",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -2197,7 +2497,7 @@
      "source_url": "https://elitetraderfunding.app/cost-to-get-funded-calculator"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "ftmo-futures-growth-50k",
@@ -2217,7 +2517,7 @@
      "param": "price",
      "quote": "Monthly Subscription $119 $169 $229 $139 $199 $269",
      "source_url": "https://ftmo.com/en/futures/comparison-table/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -2230,7 +2530,7 @@
      "source_url": "https://ftmo.com/en/futures/comparison-table/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "ftmo-futures-pro-50k",
@@ -2250,7 +2550,7 @@
      "param": "price",
      "quote": "Monthly Subscription $119 $169 $229 $139 $199 $269",
      "source_url": "https://ftmo.com/en/futures/comparison-table/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -2263,7 +2563,7 @@
      "source_url": "https://ftmo.com/en/futures/comparison-table/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "ftmo-futures-growth-100k",
@@ -2283,7 +2583,7 @@
      "param": "price",
      "quote": "Monthly Subscription $119 $169 $229 $139 $199 $269",
      "source_url": "https://ftmo.com/en/futures/comparison-table/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -2296,7 +2596,7 @@
      "source_url": "https://ftmo.com/en/futures/comparison-table/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "ftmo-futures-pro-100k",
@@ -2316,7 +2616,7 @@
      "param": "price",
      "quote": "Monthly Subscription $119 $169 $229 $139 $199 $269",
      "source_url": "https://ftmo.com/en/futures/comparison-table/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -2329,7 +2629,7 @@
      "source_url": "https://ftmo.com/en/futures/comparison-table/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "funded-futures-family-velocity-50k",
@@ -2357,7 +2657,7 @@
      "source_url": "https://fundedfamilyone.com/#faq"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "funded-futures-family-velocity-100k",
@@ -2385,7 +2685,7 @@
      "source_url": "https://fundedfamilyone.com/#faq"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "ffn-max-standard-25k",
@@ -2394,7 +2694,7 @@
    "label": "MAX Standard 25K",
    "account_size_usd": 25000.0,
    "params": {
-    "price": 148.0,
+    "price": 153.0,
     "list_price": null,
     "billing": "one-off",
     "activation": null,
@@ -2403,9 +2703,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "25K $44.40 $148",
+     "quote": "25K $61.20 $153",
      "source_url": "https://fundedfuturesnetwork.com/",
-     "checked_at": "2026-10-19"
+     "checked_at": "2026-12-06"
     }
    ],
    "checked_at": "2026-10-19"
@@ -2417,7 +2717,7 @@
    "label": "MAX Standard 50K",
    "account_size_usd": 50000.0,
    "params": {
-    "price": 178.0,
+    "price": 183.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -2426,9 +2726,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "50K $53.40 $178",
+     "quote": "50K $73.20 $183",
      "source_url": "https://fundedfuturesnetwork.com/",
-     "checked_at": "2026-10-19"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -2450,7 +2750,7 @@
    "label": "MAX Standard 100K",
    "account_size_usd": 100000.0,
    "params": {
-    "price": 348.0,
+    "price": 353.0,
     "list_price": null,
     "billing": "one-off",
     "activation": null,
@@ -2459,9 +2759,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "100K $104.40 $348",
+     "quote": "100K $141.20 $353",
      "source_url": "https://fundedfuturesnetwork.com/",
-     "checked_at": "2026-10-19"
+     "checked_at": "2026-12-06"
     }
    ],
    "checked_at": "2026-10-19"
@@ -2473,7 +2773,7 @@
    "label": "MAX Standard 150K",
    "account_size_usd": 150000.0,
    "params": {
-    "price": 408.0,
+    "price": 413.0,
     "list_price": null,
     "billing": "one-off",
     "activation": null,
@@ -2482,9 +2782,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "150K $122.40 $408",
+     "quote": "150K $165.20 $413",
      "source_url": "https://fundedfuturesnetwork.com/",
-     "checked_at": "2026-10-19"
+     "checked_at": "2026-12-06"
     }
    ],
    "checked_at": "2026-10-19"
@@ -2496,7 +2796,7 @@
    "label": "MAX Standard 250K",
    "account_size_usd": 250000.0,
    "params": {
-    "price": 658.0,
+    "price": 663.0,
     "list_price": null,
     "billing": "one-off",
     "activation": null,
@@ -2505,9 +2805,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "250K $197.40 $658",
+     "quote": "250K $265.20 $663",
      "source_url": "https://fundedfuturesnetwork.com/",
-     "checked_at": "2026-10-19"
+     "checked_at": "2026-12-06"
     }
    ],
    "checked_at": "2026-10-19"
@@ -2519,7 +2819,7 @@
    "label": "Hero Live (instant funding) 10K",
    "account_size_usd": 10000.0,
    "params": {
-    "price": 350.0,
+    "price": 368.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -2528,9 +2828,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$10K Account $ 350.00 /one-time fee Profit Target No Evaluation",
+     "quote": "$10K Account $ 368.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -2538,7 +2838,7 @@
      "source_url": "https://fundedherofutures.com/rules/hero-live-instant-funded/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-live-instant-funding-25k",
@@ -2547,7 +2847,7 @@
    "label": "Hero Live (instant funding) 25K",
    "account_size_usd": 25000.0,
    "params": {
-    "price": 600.0,
+    "price": 630.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -2556,9 +2856,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$25K Account $ 600.00 /one-time fee Profit Target No Evaluation",
+     "quote": "$25K Account $ 630.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -2566,7 +2866,7 @@
      "source_url": "https://fundedherofutures.com/rules/hero-live-instant-funded/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-one-1-step-25k",
@@ -2575,7 +2875,7 @@
    "label": "Hero ONE 1-Step 25K",
    "account_size_usd": 25000.0,
    "params": {
-    "price": 89.0,
+    "price": 93.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 149.0,
@@ -2584,9 +2884,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$25K Account $ 89.00 /one-time fee",
+     "quote": "$25K Account $ 93.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -2599,7 +2899,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-x-1-step-25k",
@@ -2608,7 +2908,7 @@
    "label": "Hero X 1-Step 25K",
    "account_size_usd": 25000.0,
    "params": {
-    "price": 159.0,
+    "price": 167.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -2617,9 +2917,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$25K Account $ 159.00 /one-time fee",
+     "quote": "$25K Account $ 167.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -2632,7 +2932,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-zero-1-step-25k",
@@ -2641,7 +2941,7 @@
    "label": "Hero ZERO 1-Step 25K",
    "account_size_usd": 25000.0,
    "params": {
-    "price": 199.0,
+    "price": 209.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -2650,9 +2950,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$25K Account $ 199.00 /one-time fee",
+     "quote": "$25K Account $ 209.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -2665,7 +2965,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-live-instant-funding-50k",
@@ -2674,7 +2974,7 @@
    "label": "Hero Live (instant funding) 50K",
    "account_size_usd": 50000.0,
    "params": {
-    "price": 849.0,
+    "price": 891.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -2683,9 +2983,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$50K Account $ 849.00 /one-time fee Profit Target No Evaluation",
+     "quote": "$50K Account $ 891.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -2693,7 +2993,7 @@
      "source_url": "https://fundedherofutures.com/rules/hero-live-instant-funded/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-one-1-step-50k",
@@ -2702,7 +3002,7 @@
    "label": "Hero ONE 1-Step 50K",
    "account_size_usd": 50000.0,
    "params": {
-    "price": 139.0,
+    "price": 146.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 149.0,
@@ -2711,9 +3011,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$50K Account $ 139.00 /one-time fee",
+     "quote": "$50K Account $ 146.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -2726,7 +3026,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-one-2-step-50k",
@@ -2735,7 +3035,7 @@
    "label": "Hero ONE 2-Step 50K",
    "account_size_usd": 50000.0,
    "params": {
-    "price": 89.0,
+    "price": 93.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 99.0,
@@ -2744,9 +3044,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$50K Account $ 89.00 /one-time fee",
+     "quote": "$50K Account $ 93.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -2759,7 +3059,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-x-1-step-50k",
@@ -2768,7 +3068,7 @@
    "label": "Hero X 1-Step 50K",
    "account_size_usd": 50000.0,
    "params": {
-    "price": 279.0,
+    "price": 293.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -2777,9 +3077,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$50K Account $ 279.00 /one-time fee",
+     "quote": "$50K Account $ 293.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -2792,7 +3092,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-zero-1-step-50k",
@@ -2801,7 +3101,7 @@
    "label": "Hero ZERO 1-Step 50K",
    "account_size_usd": 50000.0,
    "params": {
-    "price": 299.0,
+    "price": 314.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -2810,9 +3110,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$50K Account $ 299.00 /one-time fee",
+     "quote": "$50K Account $ 314.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -2825,7 +3125,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-zero-2-step-50k",
@@ -2834,7 +3134,7 @@
    "label": "Hero ZERO 2-Step 50K",
    "account_size_usd": 50000.0,
    "params": {
-    "price": 189.0,
+    "price": 198.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -2843,9 +3143,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$50K Account $ 189.00 /one-time fee",
+     "quote": "$50K Account $ 198.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -2858,7 +3158,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-live-instant-funding-75k",
@@ -2867,7 +3167,7 @@
    "label": "Hero Live (instant funding) 75K",
    "account_size_usd": 75000.0,
    "params": {
-    "price": 998.0,
+    "price": 1048.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -2876,9 +3176,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$75K Account $ 998.00 /one-time fee Profit Target No Evaluation",
+     "quote": "$75K Account $ 1,048.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -2886,7 +3186,7 @@
      "source_url": "https://fundedherofutures.com/rules/hero-live-instant-funded/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-one-1-step-75k",
@@ -2895,7 +3195,7 @@
    "label": "Hero ONE 1-Step 75K",
    "account_size_usd": 75000.0,
    "params": {
-    "price": 249.0,
+    "price": 261.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 149.0,
@@ -2904,9 +3204,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$75K Account $ 249.00 /one-time fee",
+     "quote": "$75K Account $ 261.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -2919,7 +3219,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-one-2-step-75k",
@@ -2928,7 +3228,7 @@
    "label": "Hero ONE 2-Step 75K",
    "account_size_usd": 75000.0,
    "params": {
-    "price": 129.0,
+    "price": 135.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 99.0,
@@ -2937,9 +3237,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$75K Account $ 129.00 /one-time fee",
+     "quote": "$75K Account $ 135.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -2952,7 +3252,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-zero-1-step-75k",
@@ -2961,7 +3261,7 @@
    "label": "Hero ZERO 1-Step 75K",
    "account_size_usd": 75000.0,
    "params": {
-    "price": 379.0,
+    "price": 398.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -2970,9 +3270,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$75K Account $ 379.00 /one-time fee",
+     "quote": "$75K Account $ 398.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -2985,7 +3285,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-zero-2-step-75k",
@@ -2994,7 +3294,7 @@
    "label": "Hero ZERO 2-Step 75K",
    "account_size_usd": 75000.0,
    "params": {
-    "price": 219.0,
+    "price": 230.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -3003,9 +3303,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$75K Account $ 219.00 /one-time fee",
+     "quote": "$75K Account $ 230.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -3018,7 +3318,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-live-instant-funding-100k",
@@ -3027,7 +3327,7 @@
    "label": "Hero Live (instant funding) 100K",
    "account_size_usd": 100000.0,
    "params": {
-    "price": 1300.0,
+    "price": 1365.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -3036,9 +3336,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$100K Account $ 1,300.00 /one-time fee Profit Target No Evaluation",
+     "quote": "$100K Account $ 1,365.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -3046,7 +3346,7 @@
      "source_url": "https://fundedherofutures.com/rules/hero-live-instant-funded/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-one-1-step-100k",
@@ -3055,7 +3355,7 @@
    "label": "Hero ONE 1-Step 100K",
    "account_size_usd": 100000.0,
    "params": {
-    "price": 299.0,
+    "price": 314.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 149.0,
@@ -3064,9 +3364,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$100K Account $ 299.00 /one-time fee",
+     "quote": "$100K Account $ 314.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -3079,7 +3379,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-one-2-step-100k",
@@ -3088,7 +3388,7 @@
    "label": "Hero ONE 2-Step 100K",
    "account_size_usd": 100000.0,
    "params": {
-    "price": 169.0,
+    "price": 177.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 99.0,
@@ -3097,9 +3397,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$100K Account $ 169.00 /one-time fee",
+     "quote": "$100K Account $ 177.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -3112,7 +3412,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-x-1-step-100k",
@@ -3121,7 +3421,7 @@
    "label": "Hero X 1-Step 100K",
    "account_size_usd": 100000.0,
    "params": {
-    "price": 535.0,
+    "price": 562.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -3130,9 +3430,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$100K Account $ 535.00 /one-time fee",
+     "quote": "$100K Account $ 562.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -3145,7 +3445,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-zero-1-step-100k",
@@ -3154,7 +3454,7 @@
    "label": "Hero ZERO 1-Step 100K",
    "account_size_usd": 100000.0,
    "params": {
-    "price": 499.0,
+    "price": 524.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -3163,9 +3463,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$100K Account $ 499.00 /one-time fee",
+     "quote": "$100K Account $ 524.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -3178,7 +3478,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-zero-2-step-100k",
@@ -3187,7 +3487,7 @@
    "label": "Hero ZERO 2-Step 100K",
    "account_size_usd": 100000.0,
    "params": {
-    "price": 269.0,
+    "price": 282.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -3196,9 +3496,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$100K Account $ 269.00 /one-time fee",
+     "quote": "$100K Account $ 282.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -3211,7 +3511,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-live-instant-funding-150k",
@@ -3220,7 +3520,7 @@
    "label": "Hero Live (instant funding) 150K",
    "account_size_usd": 150000.0,
    "params": {
-    "price": 1599.0,
+    "price": 1679.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -3229,9 +3529,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$150K Account $ 1,599.00 /one-time fee Profit Target No Evaluation",
+     "quote": "$150K Account $ 1,679.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -3239,7 +3539,7 @@
      "source_url": "https://fundedherofutures.com/rules/hero-live-instant-funded/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-one-1-step-150k",
@@ -3248,7 +3548,7 @@
    "label": "Hero ONE 1-Step 150K",
    "account_size_usd": 150000.0,
    "params": {
-    "price": 429.0,
+    "price": 450.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 149.0,
@@ -3257,9 +3557,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$150K Account $ 429.00 /one-time fee",
+     "quote": "$150K Account $ 450.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -3272,7 +3572,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-one-2-step-150k",
@@ -3281,7 +3581,7 @@
    "label": "Hero ONE 2-Step 150K",
    "account_size_usd": 150000.0,
    "params": {
-    "price": 269.0,
+    "price": 282.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 99.0,
@@ -3290,9 +3590,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$150K Account $ 269.00 /one-time fee",
+     "quote": "$150K Account $ 282.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -3305,7 +3605,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-x-1-step-150k",
@@ -3314,7 +3614,7 @@
    "label": "Hero X 1-Step 150K",
    "account_size_usd": 150000.0,
    "params": {
-    "price": 799.0,
+    "price": 839.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -3323,9 +3623,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$150K Account $ 799.00 /one-time fee",
+     "quote": "$150K Account $ 839.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -3338,7 +3638,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-zero-1-step-150k",
@@ -3347,7 +3647,7 @@
    "label": "Hero ZERO 1-Step 150K",
    "account_size_usd": 150000.0,
    "params": {
-    "price": 649.0,
+    "price": 681.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -3356,9 +3656,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$150K Account $ 649.00 /one-time fee",
+     "quote": "$150K Account $ 681.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -3371,7 +3671,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-zero-2-step-150k",
@@ -3380,7 +3680,7 @@
    "label": "Hero ZERO 2-Step 150K",
    "account_size_usd": 150000.0,
    "params": {
-    "price": 369.0,
+    "price": 387.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -3389,9 +3689,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$150K Account $ 369.00 /one-time fee",
+     "quote": "$150K Account $ 387.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -3404,7 +3704,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-one-2-step-200k",
@@ -3413,7 +3713,7 @@
    "label": "Hero ONE 2-Step 200K",
    "account_size_usd": 200000.0,
    "params": {
-    "price": 329.0,
+    "price": 345.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 99.0,
@@ -3422,9 +3722,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$200K Account $ 329.00 /one-time fee",
+     "quote": "$200K Account $ 345.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -3437,7 +3737,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundedhero-futures-hero-zero-2-step-200k",
@@ -3446,7 +3746,7 @@
    "label": "Hero ZERO 2-Step 200K",
    "account_size_usd": 200000.0,
    "params": {
-    "price": 429.0,
+    "price": 450.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -3455,9 +3755,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$200K Account $ 429.00 /one-time fee",
+     "quote": "$200K Account $ 450.00 /one-time fee",
      "source_url": "https://fundedherofutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -3470,7 +3770,7 @@
      "source_url": "https://fundedherofutures.com/rules/what-s-an-account-reset-at-fundedhero-futures/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundednext-futures-flex-50k",
@@ -3490,7 +3790,7 @@
      "param": "price",
      "quote": "Flex $50K $74.99 $141.99 SAVE UP TO 47% WITH CODE",
      "source_url": "https://fundednext.com/futures",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -3503,7 +3803,7 @@
      "source_url": "https://fundednext.com/futures"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundednext-futures-flex-100k",
@@ -3523,7 +3823,7 @@
      "param": "price",
      "quote": "47% off account $ 100K $144.99 $273.99 || SAVE UP TO 47% WITH CODE",
      "source_url": "https://fundednext.com/futures",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -3531,7 +3831,7 @@
      "source_url": "https://helpfutures.fundednext.com/en/articles/17225788-fundednext-futures-most-frequently-asked-questions"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "fundednext-futures-flex-150k",
@@ -3551,7 +3851,7 @@
      "param": "price",
      "quote": "47% off account $ 150K $259.99 $490.99 || SAVE UP TO 47% WITH CODE",
      "source_url": "https://fundednext.com/futures",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -3559,7 +3859,7 @@
      "source_url": "https://helpfutures.fundednext.com/en/articles/17225788-fundednext-futures-most-frequently-asked-questions"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "funderpro-futures-beginner",
@@ -3579,7 +3879,7 @@
      "param": "price",
      "quote": "Parameter $50K $100K $150K || Monthly Fee $79 $149 $219",
      "source_url": "https://support.funderprofutures.com/en/articles/709491-everything-you-need-to-know-about-the-beginner-challenge",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -3592,7 +3892,7 @@
      "source_url": "https://support.funderprofutures.com/en/articles/709491-everything-you-need-to-know-about-the-beginner-challenge"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "funderpro-futures-mid-level",
@@ -3612,7 +3912,7 @@
      "param": "price",
      "quote": "Parameter $50K $100K $150K $200K || Monthly Fee $89 $149 $229 $339",
      "source_url": "https://support.funderprofutures.com/en/articles/709492-everything-you-need-to-know-about-the-mid-level-challenge",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -3625,7 +3925,7 @@
      "source_url": "https://support.funderprofutures.com/en/articles/709492-everything-you-need-to-know-about-the-mid-level-challenge"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "funderpro-futures-professional",
@@ -3645,7 +3945,7 @@
      "param": "price",
      "quote": "Parameter $50K $100K $150K $200K || Monthly Fee $219 $329 $449 $559",
      "source_url": "https://support.funderprofutures.com/en/articles/726460-everything-you-need-to-know-about-the-professional-challenge",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -3658,7 +3958,7 @@
      "source_url": "https://support.funderprofutures.com/en/articles/726460-everything-you-need-to-know-about-the-professional-challenge"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "funderpro-futures-beginner",
@@ -3678,7 +3978,7 @@
      "param": "price",
      "quote": "Parameter $50K $100K $150K || Monthly Fee $79 $149 $219",
      "source_url": "https://support.funderprofutures.com/en/articles/709491-everything-you-need-to-know-about-the-beginner-challenge",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -3691,7 +3991,7 @@
      "source_url": "https://support.funderprofutures.com/en/articles/709491-everything-you-need-to-know-about-the-beginner-challenge"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "funderpro-futures-mid-level",
@@ -3711,7 +4011,7 @@
      "param": "price",
      "quote": "Parameter $50K $100K $150K $200K || Monthly Fee $89 $149 $229 $339",
      "source_url": "https://support.funderprofutures.com/en/articles/709492-everything-you-need-to-know-about-the-mid-level-challenge",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -3724,7 +4024,7 @@
      "source_url": "https://support.funderprofutures.com/en/articles/709492-everything-you-need-to-know-about-the-mid-level-challenge"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "funderpro-futures-professional",
@@ -3744,7 +4044,7 @@
      "param": "price",
      "quote": "Parameter $50K $100K $150K $200K || Monthly Fee $219 $329 $449 $559",
      "source_url": "https://support.funderprofutures.com/en/articles/726460-everything-you-need-to-know-about-the-professional-challenge",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -3757,7 +4057,7 @@
      "source_url": "https://support.funderprofutures.com/en/articles/726460-everything-you-need-to-know-about-the-professional-challenge"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "funderpro-futures-beginner",
@@ -3777,7 +4077,7 @@
      "param": "price",
      "quote": "Parameter $50K $100K $150K || Monthly Fee $79 $149 $219",
      "source_url": "https://support.funderprofutures.com/en/articles/709491-everything-you-need-to-know-about-the-beginner-challenge",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -3790,7 +4090,7 @@
      "source_url": "https://support.funderprofutures.com/en/articles/709491-everything-you-need-to-know-about-the-beginner-challenge"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "funderpro-futures-mid-level",
@@ -3810,7 +4110,7 @@
      "param": "price",
      "quote": "Parameter $50K $100K $150K $200K || Monthly Fee $89 $149 $229 $339",
      "source_url": "https://support.funderprofutures.com/en/articles/709492-everything-you-need-to-know-about-the-mid-level-challenge",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -3823,7 +4123,7 @@
      "source_url": "https://support.funderprofutures.com/en/articles/709492-everything-you-need-to-know-about-the-mid-level-challenge"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "funderpro-futures-professional",
@@ -3843,7 +4143,7 @@
      "param": "price",
      "quote": "Parameter $50K $100K $150K $200K || Monthly Fee $219 $329 $449 $559",
      "source_url": "https://support.funderprofutures.com/en/articles/726460-everything-you-need-to-know-about-the-professional-challenge",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -3856,7 +4156,7 @@
      "source_url": "https://support.funderprofutures.com/en/articles/726460-everything-you-need-to-know-about-the-professional-challenge"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "funderpro-futures-mid-level",
@@ -3876,7 +4176,7 @@
      "param": "price",
      "quote": "Parameter $50K $100K $150K $200K || Monthly Fee $89 $149 $229 $339",
      "source_url": "https://support.funderprofutures.com/en/articles/709492-everything-you-need-to-know-about-the-mid-level-challenge",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -3889,7 +4189,7 @@
      "source_url": "https://support.funderprofutures.com/en/articles/709492-everything-you-need-to-know-about-the-mid-level-challenge"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "funderpro-futures-professional",
@@ -3909,7 +4209,7 @@
      "param": "price",
      "quote": "Parameter $50K $100K $150K $200K || Monthly Fee $219 $329 $449 $559",
      "source_url": "https://support.funderprofutures.com/en/articles/726460-everything-you-need-to-know-about-the-professional-challenge",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -3922,7 +4222,7 @@
      "source_url": "https://support.funderprofutures.com/en/articles/726460-everything-you-need-to-know-about-the-professional-challenge"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "futureify-direct-50k",
@@ -3942,10 +4242,10 @@
      "param": "price",
      "quote": "$50,000 Account: $579 one-time fee",
      "source_url": "https://futureify.com/faqs/billing/what-is-futureify-account-payment-structure/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "futureify-flex-50k",
@@ -3965,7 +4265,7 @@
      "param": "price",
      "quote": "$50,000 Account: $179 one-time fee",
      "source_url": "https://futureify.com/faqs/billing/what-is-futureify-account-payment-structure/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -3978,7 +4278,7 @@
      "source_url": "https://futureify.com/faqs/billing/what-is-futureify-account-payment-structure/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "futureify-direct-100k",
@@ -3998,10 +4298,10 @@
      "param": "price",
      "quote": "$100,000 Account: $779 one-time fee",
      "source_url": "https://futureify.com/faqs/billing/what-is-futureify-account-payment-structure/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "futureify-flex-100k",
@@ -4021,7 +4321,7 @@
      "param": "price",
      "quote": "$100,000 Account: $299 one-time fee",
      "source_url": "https://futureify.com/faqs/billing/what-is-futureify-account-payment-structure/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -4034,7 +4334,7 @@
      "source_url": "https://futureify.com/faqs/billing/what-is-futureify-account-payment-structure/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "futures-elite-elite",
@@ -4052,22 +4352,22 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$25K ELITE $99 $69.30 30% off",
+     "quote": "25K No funded consistency Profit Target $1,250 Max loss $1,000 Daily loss None Consistency 40% 50% $99 $69.30",
      "source_url": "https://app.futureselite.com/website/choose-plan?transparent=true&version=v2",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
-     "quote": "Activation fee No fee",
-     "source_url": "https://app.futureselite.com/website/choose-plan?transparent=true&version=v2"
+     "quote": "with no waiting and no activation fee.",
+     "source_url": "https://faq.futureselite.com/en/articles/17584185-elite-rules-at-a-glance"
     },
     {
      "param": "reset",
-     "quote": "Reset Fee $79",
-     "source_url": "https://app.futureselite.com/website/choose-plan?transparent=true&version=v2"
+     "quote": "Evaluation reset Size Elite Prime Nitro 150K $229 $209 $219 100K $159 $159 $149 50K $89 $109 $99 25K $79 $89 $89",
+     "source_url": "https://faq.futureselite.com/en/articles/17585246-reset-fees"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "futures-elite-elite",
@@ -4085,22 +4385,22 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$50K ELITE $160 $112 30% off",
+     "quote": "50K No funded consistency Profit Target $3,000 Max loss $2,000 Daily loss None Consistency 40% 50% $160 $112",
      "source_url": "https://app.futureselite.com/website/choose-plan?transparent=true&version=v2",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
-     "quote": "Activation fee No fee",
-     "source_url": "https://app.futureselite.com/website/choose-plan?transparent=true&version=v2"
+     "quote": "with no waiting and no activation fee.",
+     "source_url": "https://faq.futureselite.com/en/articles/17584185-elite-rules-at-a-glance"
     },
     {
      "param": "reset",
-     "quote": "Reset Fee $89",
-     "source_url": "https://app.futureselite.com/website/choose-plan?transparent=true&version=v2"
+     "quote": "Evaluation reset Size Elite Prime Nitro 150K $229 $209 $219 100K $159 $159 $149 50K $89 $109 $99 25K $79 $89 $89",
+     "source_url": "https://faq.futureselite.com/en/articles/17585246-reset-fees"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "futures-elite-elite",
@@ -4118,22 +4418,22 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$100K ELITE $306 $214.20 30% off",
+     "quote": "100K No funded consistency Profit Target $6,000 Max loss $3,000 Daily loss None Consistency 40% 50% $306 $214.20",
      "source_url": "https://app.futureselite.com/website/choose-plan?transparent=true&version=v2",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
-     "quote": "Activation fee No fee",
-     "source_url": "https://app.futureselite.com/website/choose-plan?transparent=true&version=v2"
+     "quote": "with no waiting and no activation fee.",
+     "source_url": "https://faq.futureselite.com/en/articles/17584185-elite-rules-at-a-glance"
     },
     {
      "param": "reset",
-     "quote": "Reset Fee $159",
-     "source_url": "https://app.futureselite.com/website/choose-plan?transparent=true&version=v2"
+     "quote": "Evaluation reset Size Elite Prime Nitro 150K $229 $209 $219 100K $159 $159 $149 50K $89 $109 $99 25K $79 $89 $89",
+     "source_url": "https://faq.futureselite.com/en/articles/17585246-reset-fees"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "futures-elite-elite",
@@ -4151,22 +4451,22 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "$150K ELITE $368 $257.60 30% off",
+     "quote": "150K No funded consistency Profit Target $9,000 Max loss $4,500 Daily loss None Consistency 40% 50% $368 $257.60",
      "source_url": "https://app.futureselite.com/website/choose-plan?transparent=true&version=v2",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
-     "quote": "Activation fee No fee",
-     "source_url": "https://app.futureselite.com/website/choose-plan?transparent=true&version=v2"
+     "quote": "with no waiting and no activation fee.",
+     "source_url": "https://faq.futureselite.com/en/articles/17584185-elite-rules-at-a-glance"
     },
     {
      "param": "reset",
-     "quote": "Reset Fee $229",
-     "source_url": "https://app.futureselite.com/website/choose-plan?transparent=true&version=v2"
+     "quote": "Evaluation reset Size Elite Prime Nitro 150K $229 $209 $219 100K $159 $159 $149 50K $89 $109 $99 25K $79 $89 $89",
+     "source_url": "https://faq.futureselite.com/en/articles/17585246-reset-fees"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "goat-funded-futures-flex-challenge-50k",
@@ -4177,7 +4477,7 @@
    "params": {
     "price": 119.0,
     "list_price": null,
-    "billing": "one-off",
+    "billing": "not stated",
     "activation": null,
     "reset": null
    },
@@ -4189,7 +4489,7 @@
      "checked_at": "2026-11-13"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "goat-funded-futures-goat-daily-payouts-50k",
@@ -4198,31 +4498,31 @@
    "label": "GOAT Daily Payouts 50K",
    "account_size_usd": 50000.0,
    "params": {
-    "price": 238.0,
-    "list_price": 238.0,
+    "price": 198.0,
+    "list_price": 198.0,
     "billing": "one-off",
     "activation": 0.0,
-    "reset": 109.0
+    "reset": 76.0
    },
    "receipts": [
     {
      "param": "price",
-     "quote": "55% OFF $50K GOAT DAILY $238 $107 one-time fee || a $50K GOAT Daily evaluation is listed at $238, with no activation fee after passing",
+     "quote": "60% OFF $50K GOAT DAILY $198 $80 one-time fee",
      "source_url": "https://goatfundedfutures.com/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
-     "quote": "Max Contracts 4 Mini / 40 Micro Drawdown Type EOD Trailing locks at starting balance + $100 Consistency 40% Activation Fee None Reset Fee $109",
+     "quote": "Max Contracts 4 Mini / 40 Micro Drawdown Type EOD Trailing locks at starting balance + $100 Consistency 40% 50% Activation Fee None Reset Fee $76",
      "source_url": "https://goatfundedfutures.com/"
     },
     {
      "param": "reset",
-     "quote": "Max Contracts 4 Mini / 40 Micro Drawdown Type EOD Trailing locks at starting balance + $100 Consistency 40% Activation Fee None Reset Fee $109",
+     "quote": "Max Contracts 4 Mini / 40 Micro Drawdown Type EOD Trailing locks at starting balance + $100 Consistency 40% 50% Activation Fee None Reset Fee $76",
      "source_url": "https://goatfundedfutures.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "goat-funded-futures-goat-daily-payouts-100k",
@@ -4231,31 +4531,31 @@
    "label": "GOAT Daily Payouts 100K",
    "account_size_usd": 100000.0,
    "params": {
-    "price": 378.0,
-    "list_price": 378.0,
+    "price": 318.0,
+    "list_price": 318.0,
     "billing": "one-off",
     "activation": 0.0,
-    "reset": 179.0
+    "reset": 122.0
    },
    "receipts": [
     {
      "param": "price",
-     "quote": "55% OFF $100K GOAT DAILY $378 $170 one-time fee",
+     "quote": "60% OFF $100K GOAT DAILY $318 $128 one-time fee",
      "source_url": "https://goatfundedfutures.com/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
-     "quote": "Max Contracts 6 Mini / 60 Micro Drawdown Type EOD Trailing locks at starting balance + $100 Consistency 40% Activation Fee None Reset Fee $179",
+     "quote": "Max Contracts 6 Mini / 60 Micro Drawdown Type EOD Trailing locks at starting balance + $100 Consistency 40% 50% Activation Fee None Reset Fee $122",
      "source_url": "https://goatfundedfutures.com/"
     },
     {
      "param": "reset",
-     "quote": "Max Contracts 6 Mini / 60 Micro Drawdown Type EOD Trailing locks at starting balance + $100 Consistency 40% Activation Fee None Reset Fee $179",
+     "quote": "Max Contracts 6 Mini / 60 Micro Drawdown Type EOD Trailing locks at starting balance + $100 Consistency 40% 50% Activation Fee None Reset Fee $122",
      "source_url": "https://goatfundedfutures.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "hola-prime-futures-1-step-prime-50k",
@@ -4314,90 +4614,6 @@
    "checked_at": "2026-11-11"
   },
   {
-   "id": "leeloo-aspire-foundation-ll-practice-account",
-   "firm_slug": "leeloo",
-   "firm": "Leeloo Trading",
-   "label": "Aspire (Foundation LL practice account)",
-   "account_size_usd": 25000.0,
-   "params": {
-    "price": 250.0,
-    "list_price": null,
-    "billing": "monthly",
-    "activation": 250.0,
-    "reset": null
-   },
-   "receipts": [
-    {
-     "param": "price",
-     "quote": "Aspire, $250 per month$25,000",
-     "source_url": "https://leelootrading.com/",
-     "checked_at": "2026-11-11"
-    },
-    {
-     "param": "activation",
-     "quote": "The one-time fee is $250 per Performance Account",
-     "source_url": "https://leelootrading.com/"
-    }
-   ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "leeloo-launch-foundation-ll-practice-account",
-   "firm_slug": "leeloo",
-   "firm": "Leeloo Trading",
-   "label": "Launch (Foundation LL practice account)",
-   "account_size_usd": 50000.0,
-   "params": {
-    "price": 280.0,
-    "list_price": null,
-    "billing": "monthly",
-    "activation": 250.0,
-    "reset": null
-   },
-   "receipts": [
-    {
-     "param": "price",
-     "quote": "Launch, $280 per month$50,000",
-     "source_url": "https://leelootrading.com/",
-     "checked_at": "2026-11-11"
-    },
-    {
-     "param": "activation",
-     "quote": "The one-time fee is $250 per Performance Account",
-     "source_url": "https://leelootrading.com/"
-    }
-   ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "leeloo-climb-foundation-ll-practice-account",
-   "firm_slug": "leeloo",
-   "firm": "Leeloo Trading",
-   "label": "Climb (Foundation LL practice account)",
-   "account_size_usd": 100000.0,
-   "params": {
-    "price": 320.0,
-    "list_price": null,
-    "billing": "monthly",
-    "activation": 250.0,
-    "reset": null
-   },
-   "receipts": [
-    {
-     "param": "price",
-     "quote": "Climb, $320 per month$100,000",
-     "source_url": "https://leelootrading.com/",
-     "checked_at": "2026-11-11"
-    },
-    {
-     "param": "activation",
-     "quote": "The one-time fee is $250 per Performance Account",
-     "source_url": "https://leelootrading.com/"
-    }
-   ],
-   "checked_at": "2026-11-11"
-  },
-  {
    "id": "legacy-funded-futures-elite-50k",
    "firm_slug": "legacy-funded-futures",
    "firm": "Legacy Funded Futures",
@@ -4406,7 +4622,7 @@
    "params": {
     "price": 199.0,
     "list_price": null,
-    "billing": "monthly",
+    "billing": "one-off",
     "activation": 79.0,
     "reset": 179.0
    },
@@ -4415,7 +4631,7 @@
      "param": "price",
      "quote": "Activation fee: $79 ($99) $50K Trading Challenge $199 / one time Choose Plan Profit Target: $3,500 Trailing Drawdown: End of Day (EOD) Loss Limit: $2,000",
      "source_url": "https://legacyfundedfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -4428,7 +4644,7 @@
      "source_url": "https://legacyfundedfutures.com/faqs-taxonomy-category/evaluation-rules-parameters/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "legacy-funded-futures-instant-funded-50k",
@@ -4448,10 +4664,10 @@
      "param": "price",
      "quote": "$50K Instant Funded $449 / one time Choose Plan Trailing Drawdown: End of Day (EOD) Loss Limit: $1,250",
      "source_url": "https://legacyfundedfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "legacy-funded-futures-rise-50k",
@@ -4462,7 +4678,7 @@
    "params": {
     "price": 99.0,
     "list_price": null,
-    "billing": "monthly",
+    "billing": "one-off",
     "activation": 99.0,
     "reset": 99.0
    },
@@ -4471,7 +4687,7 @@
      "param": "price",
      "quote": "Activation fee: $99 ($127) $50K Trading Challenge $99 / one time Choose Plan Profit Target: $3,000 Trailing Drawdown: End of Day (EOD) Loss Limit: $1,500",
      "source_url": "https://legacyfundedfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -4484,7 +4700,7 @@
      "source_url": "https://legacyfundedfutures.com/faqs-taxonomy-category/evaluation-rules-parameters/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "legacy-funded-futures-elite-100k",
@@ -4495,7 +4711,7 @@
    "params": {
     "price": 299.0,
     "list_price": null,
-    "billing": "monthly",
+    "billing": "one-off",
     "activation": 79.0,
     "reset": 299.0
    },
@@ -4504,7 +4720,7 @@
      "param": "price",
      "quote": "$100K Trading Challenge $299 / one time Choose Plan Profit Target: $7,000 Trailing Drawdown: End of Day (EOD) Loss Limit: $3,000",
      "source_url": "https://legacyfundedfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -4517,7 +4733,7 @@
      "source_url": "https://legacyfundedfutures.com/faqs-taxonomy-category/evaluation-rules-parameters/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "legacy-funded-futures-instant-funded-100k",
@@ -4537,10 +4753,10 @@
      "param": "price",
      "quote": "$100K Instant Funded $599 / one time Choose Plan Trailing Drawdown: End of Day (EOD) Loss Limit: $2,000",
      "source_url": "https://legacyfundedfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "legacy-funded-futures-rise-100k",
@@ -4551,7 +4767,7 @@
    "params": {
     "price": 149.0,
     "list_price": null,
-    "billing": "monthly",
+    "billing": "one-off",
     "activation": 99.0,
     "reset": 149.0
    },
@@ -4560,7 +4776,7 @@
      "param": "price",
      "quote": "$100K Trading Challenge $149 / one time Choose Plan Profit Target: $6,000 Trailing Drawdown: End of Day (EOD) Loss Limit: $2,500",
      "source_url": "https://legacyfundedfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -4573,7 +4789,7 @@
      "source_url": "https://legacyfundedfutures.com/faqs-taxonomy-category/evaluation-rules-parameters/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "legacy-funded-futures-elite-150k",
@@ -4584,7 +4800,7 @@
    "params": {
     "price": 429.0,
     "list_price": null,
-    "billing": "monthly",
+    "billing": "one-off",
     "activation": 79.0,
     "reset": 429.0
    },
@@ -4593,7 +4809,7 @@
      "param": "price",
      "quote": "$150K Trading Challenge $429 / one time Choose Plan Profit Target: $10,500 Trailing Drawdown: End of Day (EOD) Loss Limit: $4,500",
      "source_url": "https://legacyfundedfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -4606,7 +4822,7 @@
      "source_url": "https://legacyfundedfutures.com/faqs-taxonomy-category/evaluation-rules-parameters/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "legacy-funded-futures-instant-funded-150k",
@@ -4626,10 +4842,10 @@
      "param": "price",
      "quote": "$150K Instant Funded $779 / one time Choose Plan Trailing Drawdown: End of Day (EOD) Loss Limit: $3,000",
      "source_url": "https://legacyfundedfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "legacy-funded-futures-rise-150k",
@@ -4640,7 +4856,7 @@
    "params": {
     "price": 179.0,
     "list_price": null,
-    "billing": "monthly",
+    "billing": "one-off",
     "activation": 99.0,
     "reset": 179.0
    },
@@ -4649,7 +4865,7 @@
      "param": "price",
      "quote": "$150K Trading Challenge $179 / one time Choose Plan Profit Target: $9,000 Trailing Drawdown: End of Day (EOD) Loss Limit: $3,750",
      "source_url": "https://legacyfundedfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -4662,7 +4878,7 @@
      "source_url": "https://legacyfundedfutures.com/faqs-taxonomy-category/evaluation-rules-parameters/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "legends-trading-apprentice-50k",
@@ -4682,7 +4898,7 @@
      "param": "price",
      "quote": "$185 $37 / per month Save $148 with code",
      "source_url": "https://thelegendstrading.com/plans",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -4690,7 +4906,7 @@
      "source_url": "https://thelegendstrading.com/plans"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "legends-trading-apprentice-100k",
@@ -4710,7 +4926,7 @@
      "param": "price",
      "quote": "$225 $45 / per month Save $180 with code",
      "source_url": "https://thelegendstrading.com/plans",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -4718,7 +4934,7 @@
      "source_url": "https://thelegendstrading.com/plans"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "lucid-lucid-pro-50k",
@@ -4727,8 +4943,8 @@
    "label": "Lucid PRO 50K",
    "account_size_usd": 50000.0,
    "params": {
-    "price": 172.0,
-    "list_price": 172.0,
+    "price": 180.0,
+    "list_price": 180.0,
     "billing": "one-off",
     "activation": 0.0,
     "reset": null
@@ -4736,9 +4952,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "ONE TIME FEE $172 $120.40 W/ COUPON",
+     "quote": "ONE TIME FEE $180 $126 W/ COUPON",
      "source_url": "https://lucidtrading.com/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -4794,7 +5010,7 @@
      "param": "price",
      "quote": "OR Monthly Regular price from $117 /mo",
      "source_url": "https://lvlupfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -4802,7 +5018,7 @@
      "source_url": "https://lvlupfutures.com/evaluation"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "lvlup-futures-lvlup-account-25k-one-time",
@@ -4822,7 +5038,7 @@
      "param": "price",
      "quote": "Lvlup Evaluation $25,000 One-Time Regular price from $194",
      "source_url": "https://lvlupfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -4830,7 +5046,7 @@
      "source_url": "https://lvlupfutures.com/evaluation"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "lvlup-futures-starter-account-25k",
@@ -4850,7 +5066,7 @@
      "param": "price",
      "quote": "Starter Evaluation $25,000 One-Time Regular price from $129",
      "source_url": "https://lvlupfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -4858,7 +5074,7 @@
      "source_url": "https://lvlupfutures.com/evaluation"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "lvlup-futures-lvlup-account-50k-monthly",
@@ -4878,7 +5094,7 @@
      "param": "price",
      "quote": "OR Monthly Regular price from $201 /mo",
      "source_url": "https://lvlupfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -4886,7 +5102,7 @@
      "source_url": "https://lvlupfutures.com/evaluation"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "lvlup-futures-lvlup-account-50k-one-time",
@@ -4906,7 +5122,7 @@
      "param": "price",
      "quote": "Lvlup Evaluation $50,000 One-Time Regular price from $338",
      "source_url": "https://lvlupfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -4914,7 +5130,7 @@
      "source_url": "https://lvlupfutures.com/evaluation"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "lvlup-futures-starter-account-50k",
@@ -4934,7 +5150,7 @@
      "param": "price",
      "quote": "Starter Evaluation $50,000 One-Time Regular price from $194",
      "source_url": "https://lvlupfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -4942,7 +5158,7 @@
      "source_url": "https://lvlupfutures.com/evaluation"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "lvlup-futures-lvlup-account-100k-monthly",
@@ -4962,7 +5178,7 @@
      "param": "price",
      "quote": "OR Monthly Regular price from $345 /mo",
      "source_url": "https://lvlupfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -4970,7 +5186,7 @@
      "source_url": "https://lvlupfutures.com/evaluation"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "lvlup-futures-lvlup-account-100k-one-time",
@@ -4990,7 +5206,7 @@
      "param": "price",
      "quote": "Lvlup Evaluation $100,000 One-Time Regular price from $554",
      "source_url": "https://lvlupfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -4998,7 +5214,7 @@
      "source_url": "https://lvlupfutures.com/evaluation"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "lvlup-futures-starter-account-100k",
@@ -5018,7 +5234,7 @@
      "param": "price",
      "quote": "Starter Evaluation $100,000 One-Time Regular price from $259",
      "source_url": "https://lvlupfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -5026,7 +5242,7 @@
      "source_url": "https://lvlupfutures.com/evaluation"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "lvlup-futures-lvlup-account-150k-monthly",
@@ -5046,7 +5262,7 @@
      "param": "price",
      "quote": "OR Monthly Regular price from $476 /mo",
      "source_url": "https://lvlupfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -5054,7 +5270,7 @@
      "source_url": "https://lvlupfutures.com/evaluation"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "lvlup-futures-lvlup-account-150k-one-time",
@@ -5074,7 +5290,7 @@
      "param": "price",
      "quote": "Lvlup Evaluation $150,000 One-Time Regular price from $714",
      "source_url": "https://lvlupfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -5082,7 +5298,7 @@
      "source_url": "https://lvlupfutures.com/evaluation"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "lvlup-futures-starter-account-150k",
@@ -5102,7 +5318,7 @@
      "param": "price",
      "quote": "Starter Evaluation $150,000 One-Time Regular price from $324",
      "source_url": "https://lvlupfutures.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -5110,7 +5326,7 @@
      "source_url": "https://lvlupfutures.com/evaluation"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "mffu-builder-50k",
@@ -5130,7 +5346,7 @@
      "param": "price",
      "quote": "Save 40% On Any Plan With Code || STARTING AT $92 Based on current promotions $153",
      "source_url": "https://myfundedfutures.com/plans/builder",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -5138,7 +5354,7 @@
      "source_url": "https://myfundedfutures.com/plans/builder"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "mffu-pro-50k",
@@ -5158,7 +5374,7 @@
      "param": "price",
      "quote": "Save 40% On Any Plan With Code || STARTING AT $159 Based on current promotions $265",
      "source_url": "https://myfundedfutures.com/plans/pro",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -5166,7 +5382,7 @@
      "source_url": "https://myfundedfutures.com/plans/pro"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "mffu-rapid-50k",
@@ -5186,7 +5402,7 @@
      "param": "price",
      "quote": "Save 40% On Any Plan With Code || STARTING AT $125 Based on current promotions $209",
      "source_url": "https://myfundedfutures.com/plans/rapid",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -5194,7 +5410,7 @@
      "source_url": "https://myfundedfutures.com/plans/rapid"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "oneup-evaluation-25k",
@@ -5214,10 +5430,10 @@
      "param": "price",
      "quote": "Max 3 Contracts $1,500 Profit Target $1,500 Trailing Drawdown No Daily Loss Limit First $10,000 Profits FREE Unlimited Balance Resets 90% Profit Split FREE NinjaTrader License FREE Market Data/Level 2 24/7 Customer Support Min. 10 Trading Days GET FOR $65/MO",
      "source_url": "https://www.oneuptrader.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "oneup-evaluation-50k",
@@ -5237,10 +5453,10 @@
      "param": "price",
      "quote": "$50,000$50,000 Max 6 Contracts $3,000 Profit Target $2,500 Trailing Drawdown No Daily Loss Limit First $10,000 Profits FREE Unlimited Balance Resets 90% Profit Split FREE NinjaTrader License FREE Market Data/Level 2 24/7 Customer Support Min. 10 Trading Days Get For $75/mo",
      "source_url": "https://www.oneuptrader.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "oneup-evaluation-100k",
@@ -5260,10 +5476,10 @@
      "param": "price",
      "quote": "$100,000$100,000 Max 12 Contracts $6,000 Profit Target $3,500 Trailing Drawdown No Daily Loss Limit First $10,000 Profits FREE Unlimited Balance Resets 90% Profit Split FREE NinjaTrader License FREE Market Data/Level 2 24/7 Customer Support Min. 10 Trading Days Get For $150/mo",
      "source_url": "https://www.oneuptrader.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "oneup-evaluation-150k",
@@ -5283,10 +5499,10 @@
      "param": "price",
      "quote": "$150,000$150,000 Max 15 Contracts $9,000 Profit Target $5,000 Trailing Drawdown No Daily Loss Limit First $10,000 Profits FREE Unlimited Balance Resets 90% Profit Split FREE NinjaTrader License FREE Market Data/Level 2 24/7 Customer Support Min. 10 Trading Days Get For $175/mo",
      "source_url": "https://www.oneuptrader.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "papaya-funding-futures-papaya-signature-25k",
@@ -5306,10 +5522,10 @@
      "param": "price",
      "quote": "Papaya Signature starts at $129/month for the $25,000 account",
      "source_url": "https://papayafunding.com/futures",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "papaya-funding-futures-papaya-signature-50k",
@@ -5332,7 +5548,7 @@
      "checked_at": "2026-11-13"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "phidias-express-to-live-100k-one-time-payment",
@@ -5352,7 +5568,7 @@
      "param": "price",
      "quote": "$180 one-time $900 without code",
      "source_url": "https://phidiaspropfirm.com/accounts",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -5360,7 +5576,7 @@
      "source_url": "https://phidiaspropfirm.com/accounts"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "phoenix-trader-funding-classic-growth-v3-50k",
@@ -5371,21 +5587,16 @@
    "params": {
     "price": 128.0,
     "list_price": 128.0,
-    "billing": "monthly",
-    "activation": 0.0,
+    "billing": "one-off",
+    "activation": null,
     "reset": 128.0
    },
    "receipts": [
     {
      "param": "price",
-     "quote": "$128 $89.60 / month $50.000 starting balance",
+     "quote": "$128 $89.60 / one-time $50.000 starting balance",
      "source_url": "https://phoenixtraderfunding.com/classic-accounts",
-     "checked_at": "2026-11-11"
-    },
-    {
-     "param": "activation",
-     "quote": "No Classic account has any activation fees.",
-     "source_url": "https://phoenixtraderfunding.com/classic-accounts"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "reset",
@@ -5393,7 +5604,7 @@
      "source_url": "https://phoenixtraderfunding.com/classic-accounts"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "phoenix-trader-funding-classic-scale-v3-100k",
@@ -5404,21 +5615,16 @@
    "params": {
     "price": 269.0,
     "list_price": 269.0,
-    "billing": "monthly",
-    "activation": 0.0,
+    "billing": "one-off",
+    "activation": null,
     "reset": 269.0
    },
    "receipts": [
     {
      "param": "price",
-     "quote": "$269 $188.30 / month $100.000 starting balance",
+     "quote": "$269 $188.30 / one-time $100.000 starting balance",
      "source_url": "https://phoenixtraderfunding.com/classic-accounts",
-     "checked_at": "2026-11-11"
-    },
-    {
-     "param": "activation",
-     "quote": "No Classic account has any activation fees.",
-     "source_url": "https://phoenixtraderfunding.com/classic-accounts"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "reset",
@@ -5426,211 +5632,7 @@
      "source_url": "https://phoenixtraderfunding.com/classic-accounts"
     }
    ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "proped-capital-truerisk-eval-1-25k",
-   "firm_slug": "proped-capital",
-   "firm": "PropEd Capital",
-   "label": "TrueRisk Eval 1.25K",
-   "account_size_usd": 1250.0,
-   "params": {
-    "price": 249.0,
-    "list_price": null,
-    "billing": "not stated",
-    "activation": 0.0,
-    "reset": null
-   },
-   "receipts": [
-    {
-     "param": "price",
-     "quote": "TrueRisk Eval - 1.25k $1,250 $249",
-     "source_url": "https://propedcapital.com/plans",
-     "checked_at": "2026-11-11"
-    },
-    {
-     "param": "activation",
-     "quote": "No activation fee. Funded account is created automatically.",
-     "source_url": "https://propedcapital.com/faq/real-time-passing"
-    }
-   ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "proped-capital-truerisk-eval-2-5k",
-   "firm_slug": "proped-capital",
-   "firm": "PropEd Capital",
-   "label": "TrueRisk Eval 2.5K",
-   "account_size_usd": 2500.0,
-   "params": {
-    "price": 449.0,
-    "list_price": null,
-    "billing": "not stated",
-    "activation": 0.0,
-    "reset": null
-   },
-   "receipts": [
-    {
-     "param": "price",
-     "quote": "TrueRisk Eval - 2.5k $2,500 $449",
-     "source_url": "https://propedcapital.com/plans",
-     "checked_at": "2026-11-11"
-    },
-    {
-     "param": "activation",
-     "quote": "No activation fee. Funded account is created automatically.",
-     "source_url": "https://propedcapital.com/faq/real-time-passing"
-    }
-   ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "proped-capital-truerisk-instant-funded-2-5k",
-   "firm_slug": "proped-capital",
-   "firm": "PropEd Capital",
-   "label": "TrueRisk Instant Funded 2.5K",
-   "account_size_usd": 2500.0,
-   "params": {
-    "price": 799.0,
-    "list_price": null,
-    "billing": "not stated",
-    "activation": null,
-    "reset": null
-   },
-   "receipts": [
-    {
-     "param": "price",
-     "quote": "TrueRisk - Instant Funded - 2.5k $2,500 $799",
-     "source_url": "https://propedcapital.com/plans",
-     "checked_at": "2026-11-11"
-    }
-   ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "proped-capital-truerisk-eval-5k",
-   "firm_slug": "proped-capital",
-   "firm": "PropEd Capital",
-   "label": "TrueRisk Eval 5K",
-   "account_size_usd": 5000.0,
-   "params": {
-    "price": 899.0,
-    "list_price": null,
-    "billing": "not stated",
-    "activation": 0.0,
-    "reset": null
-   },
-   "receipts": [
-    {
-     "param": "price",
-     "quote": "TrueRisk Eval - 5k $5,000 $899",
-     "source_url": "https://propedcapital.com/plans",
-     "checked_at": "2026-11-11"
-    },
-    {
-     "param": "activation",
-     "quote": "No activation fee. Funded account is created automatically.",
-     "source_url": "https://propedcapital.com/faq/real-time-passing"
-    }
-   ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "proped-capital-truerisk-instant-funded-5k",
-   "firm_slug": "proped-capital",
-   "firm": "PropEd Capital",
-   "label": "TrueRisk Instant Funded 5K",
-   "account_size_usd": 5000.0,
-   "params": {
-    "price": 1199.0,
-    "list_price": null,
-    "billing": "not stated",
-    "activation": null,
-    "reset": null
-   },
-   "receipts": [
-    {
-     "param": "price",
-     "quote": "TrueRisk - Instant Funded - 5k $5,000 $1,199",
-     "source_url": "https://propedcapital.com/plans",
-     "checked_at": "2026-11-11"
-    }
-   ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "proped-capital-truerisk-instant-funded-7-5k",
-   "firm_slug": "proped-capital",
-   "firm": "PropEd Capital",
-   "label": "TrueRisk Instant Funded 7.5K",
-   "account_size_usd": 7500.0,
-   "params": {
-    "price": 1599.0,
-    "list_price": null,
-    "billing": "not stated",
-    "activation": null,
-    "reset": null
-   },
-   "receipts": [
-    {
-     "param": "price",
-     "quote": "TrueRisk - Instant Funded - 7.5k $7,500 $1,599",
-     "source_url": "https://propedcapital.com/plans",
-     "checked_at": "2026-11-11"
-    }
-   ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "proped-capital-truerisk-eval-10k",
-   "firm_slug": "proped-capital",
-   "firm": "PropEd Capital",
-   "label": "TrueRisk Eval 10K",
-   "account_size_usd": 10000.0,
-   "params": {
-    "price": 1499.0,
-    "list_price": null,
-    "billing": "not stated",
-    "activation": 0.0,
-    "reset": null
-   },
-   "receipts": [
-    {
-     "param": "price",
-     "quote": "TrueRisk Eval - 10k $10,000 $1,499",
-     "source_url": "https://propedcapital.com/plans",
-     "checked_at": "2026-11-11"
-    },
-    {
-     "param": "activation",
-     "quote": "No activation fee. Funded account is created automatically.",
-     "source_url": "https://propedcapital.com/faq/real-time-passing"
-    }
-   ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "proped-capital-truerisk-instant-funded-10k",
-   "firm_slug": "proped-capital",
-   "firm": "PropEd Capital",
-   "label": "TrueRisk Instant Funded 10K",
-   "account_size_usd": 10000.0,
-   "params": {
-    "price": 1999.0,
-    "list_price": null,
-    "billing": "not stated",
-    "activation": null,
-    "reset": null
-   },
-   "receipts": [
-    {
-     "param": "price",
-     "quote": "TrueRisk - Instant Funded - 10k $10,000 $1,999",
-     "source_url": "https://propedcapital.com/plans",
-     "checked_at": "2026-11-11"
-    }
-   ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "proped-capital-standard-eval-25k",
@@ -5650,7 +5652,7 @@
      "param": "price",
      "quote": "Standard Eval - 25k $25,000 $109",
      "source_url": "https://propedcapital.com/plans",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -5658,7 +5660,7 @@
      "source_url": "https://propedcapital.com/faq/real-time-passing"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "proped-capital-instant-funding-50k",
@@ -5678,10 +5680,10 @@
      "param": "price",
      "quote": "Instant Funding - 50k $50,000 $599",
      "source_url": "https://propedcapital.com/plans",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "proped-capital-standard-eval-50k",
@@ -5701,7 +5703,7 @@
      "param": "price",
      "quote": "Standard Eval - 50k $50,000 $175",
      "source_url": "https://propedcapital.com/plans",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -5709,7 +5711,7 @@
      "source_url": "https://propedcapital.com/faq/real-time-passing"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "proped-capital-instant-funding-100k",
@@ -5729,10 +5731,10 @@
      "param": "price",
      "quote": "Instant Funding - 100k $100,000 $949",
      "source_url": "https://propedcapital.com/plans",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "proped-capital-standard-eval-100k",
@@ -5752,7 +5754,7 @@
      "param": "price",
      "quote": "Standard Eval - 100k $100,000 $285",
      "source_url": "https://propedcapital.com/plans",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -5760,7 +5762,7 @@
      "source_url": "https://propedcapital.com/faq/real-time-passing"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "proped-capital-instant-funding-150k",
@@ -5780,10 +5782,10 @@
      "param": "price",
      "quote": "Instant Funding - 150k $150,000 $1,299",
      "source_url": "https://propedcapital.com/plans",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "proped-capital-standard-eval-150k",
@@ -5803,7 +5805,7 @@
      "param": "price",
      "quote": "Standard Eval - 150k $150,000 $365",
      "source_url": "https://propedcapital.com/plans",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -5811,104 +5813,7 @@
      "source_url": "https://propedcapital.com/faq/real-time-passing"
     }
    ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "proped-capital-one-plan-750k",
-   "firm_slug": "proped-capital",
-   "firm": "PropEd Capital",
-   "label": "One Plan 750K",
-   "account_size_usd": 750000.0,
-   "params": {
-    "price": 1095.0,
-    "list_price": null,
-    "billing": "one-off",
-    "activation": 299.0,
-    "reset": null
-   },
-   "receipts": [
-    {
-     "param": "price",
-     "quote": "One Plan - 750k $750,000 $1,095",
-     "source_url": "https://propedcapital.com/plans",
-     "checked_at": "2026-11-11"
-    },
-    {
-     "param": "activation",
-     "quote": "When you pass $299 One activation fee, then the same account continues funded",
-     "source_url": "https://propedcapital.com/one-plan"
-    }
-   ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "propshoptrader-direct-futures-tickblaze",
-   "firm_slug": "propshoptrader",
-   "firm": "PropShopTrader",
-   "label": "Direct Futures (Tickblaze)",
-   "account_size_usd": 25000.0,
-   "params": {
-    "price": 329.0,
-    "list_price": null,
-    "billing": "one-off",
-    "activation": null,
-    "reset": null
-   },
-   "receipts": [
-    {
-     "param": "price",
-     "quote": "Direct 25K No evaluation stage || $329.00 Base one-time fee",
-     "source_url": "https://propshoptrader.com/",
-     "checked_at": "2026-11-11"
-    }
-   ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "propshoptrader-flex-futures-assessment-tickblaze",
-   "firm_slug": "propshoptrader",
-   "firm": "PropShopTrader",
-   "label": "Flex Futures Assessment (Tickblaze)",
-   "account_size_usd": 25000.0,
-   "params": {
-    "price": 79.0,
-    "list_price": null,
-    "billing": "one-off",
-    "activation": null,
-    "reset": null
-   },
-   "receipts": [
-    {
-     "param": "price",
-     "quote": "Flex 25K An assessment with a different balance || $79.00 Base one-time fee",
-     "source_url": "https://propshoptrader.com/",
-     "checked_at": "2026-11-11"
-    }
-   ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "propshoptrader-pro-futures-assessment-tickblaze",
-   "firm_slug": "propshoptrader",
-   "firm": "PropShopTrader",
-   "label": "Pro Futures Assessment (Tickblaze)",
-   "account_size_usd": 25000.0,
-   "params": {
-    "price": 109.0,
-    "list_price": null,
-    "billing": "one-off",
-    "activation": null,
-    "reset": null
-   },
-   "receipts": [
-    {
-     "param": "price",
-     "quote": "Pro 25K The standard assessment route || $109.00 Base one-time fee",
-     "source_url": "https://propshoptrader.com/",
-     "checked_at": "2026-11-11"
-    }
-   ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "propshoptrader-pro-futures-assessment-tickblaze",
@@ -5928,10 +5833,10 @@
      "param": "price",
      "quote": "Prop Shop Trader - Pro Futures Assessment - 50K - TickBlaze $169.00",
      "source_url": "https://propshoptraderdashboard.propaccount.com/en/challenges/purchase?category=37",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "purdia-50k-eod-evaluation",
@@ -5964,7 +5869,7 @@
      "source_url": "https://purdia.com/knowledgebase/general/account-types/eod-evaluations"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "purdia-100k-eod-evaluation",
@@ -5992,7 +5897,7 @@
      "source_url": "https://purdia.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "rev-one-trading-flex-25k",
@@ -6012,7 +5917,7 @@
      "param": "price",
      "quote": "$25K Challenge $90 one-time Profit Target 5% / $1,250 Max Loss 4% / $1,000 Drawdown EOD Trailing",
      "source_url": "https://revonetrading.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -6025,7 +5930,7 @@
      "source_url": "https://revonetrading.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "rev-one-trading-flex-50k",
@@ -6045,7 +5950,7 @@
      "param": "price",
      "quote": "$50K Challenge $125 one-time Profit Target 5% / $2,500 Max Loss 4% / $2,000 Drawdown EOD Trailing",
      "source_url": "https://revonetrading.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -6058,7 +5963,7 @@
      "source_url": "https://revonetrading.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "rev-one-trading-flex-100k",
@@ -6078,7 +5983,7 @@
      "param": "price",
      "quote": "$100K Challenge $205 one-time Profit Target 5% / $5,000 Max Loss 4% / $4,000 Drawdown EOD Trailing",
      "source_url": "https://revonetrading.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -6091,7 +5996,7 @@
      "source_url": "https://revonetrading.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "rev-one-trading-flex-150k",
@@ -6111,7 +6016,7 @@
      "param": "price",
      "quote": "$150K Challenge $390 one-time Profit Target 5% / $7,500 Max Loss 4% / $6,000 Drawdown EOD Trailing",
      "source_url": "https://revonetrading.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -6124,7 +6029,7 @@
      "source_url": "https://revonetrading.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "savius-savius-evaluation-50k-fixed-eod",
@@ -6157,7 +6062,7 @@
      "source_url": "https://docs.savius.com/faq/how-much-does-the-savius-evaluation-cost"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "savius-savius-evaluation-100k-fixed-eod",
@@ -6190,7 +6095,7 @@
      "source_url": "https://docs.savius.com/faq/how-much-does-the-savius-evaluation-cost"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "shark-futures-flash-daily-loss-limit-kept",
@@ -6199,7 +6104,7 @@
    "label": "FLASH (daily loss limit kept)",
    "account_size_usd": 25000.0,
    "params": {
-    "price": 65.6,
+    "price": 94.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -6208,9 +6113,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "With daily loss limit Without daily loss limit || $25K $65.60 $85.60",
-     "source_url": "https://help.sharkfutures.com/en/articles/17326683-flash-account",
-     "checked_at": "2026-11-11"
+     "quote": "Volumetrica Account Size With daily loss limit Without daily loss limit || $25K $94 $122 || FLASH · with daily loss limit $94 $158 $251 $344",
+     "source_url": "https://help.sharkfutures.com/en/articles/17326683-flash-account ; https://help.sharkfutures.com/en/articles/15932041-account-sizes-and-plan-pricing",
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -6218,7 +6123,7 @@
      "source_url": "https://help.sharkfutures.com/en/articles/13934744-activation-fee"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "shark-futures-instant-pro",
@@ -6231,27 +6136,22 @@
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
-    "reset": 341.0
+    "reset": null
    },
    "receipts": [
     {
      "param": "price",
-     "quote": "$25K $341 1 mini (10 micros) $1,250 None",
-     "source_url": "https://help.sharkfutures.com/en/articles/13941001-what-is-instant-pro",
-     "checked_at": "2026-11-11"
+     "quote": "Instant PRO · one-time fee $341 $484 $656 $784",
+     "source_url": "https://help.sharkfutures.com/en/articles/15932041-account-sizes-and-plan-pricing",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
      "quote": "PACE None FLASH None Instant PRO None",
      "source_url": "https://help.sharkfutures.com/en/articles/13934744-activation-fee"
-    },
-    {
-     "param": "reset",
-     "quote": "Instant PRO resets || An Instant PRO reset costs the same as the account itself: || $25K $50K $100K $150K $341 $484 $656 $784",
-     "source_url": "https://help.sharkfutures.com/en/articles/13934687-account-reset-reactivation"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "shark-futures-lite",
@@ -6260,31 +6160,26 @@
    "label": "LITE",
    "account_size_usd": 25000.0,
    "params": {
-    "price": 37.0,
+    "price": 53.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 67.0,
-    "reset": 33.0
+    "reset": null
    },
    "receipts": [
     {
      "param": "price",
-     "quote": "LITE has the lowest entry price: $37 for any account size || $25K $37 $67",
-     "source_url": "https://help.sharkfutures.com/en/articles/17326690-lite-account",
-     "checked_at": "2026-11-11"
+     "quote": "LITE has the lowest entry price: $53 for any account size on Volumetrica || $25K $53 $67 || LITE · entry $53 $53 $53 $53",
+     "source_url": "https://help.sharkfutures.com/en/articles/17326690-lite-account ; https://help.sharkfutures.com/en/articles/15932041-account-sizes-and-plan-pricing",
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
-     "quote": "Entry – Volumetrica Activation fee (only if you pass) || $25K $37 $67",
-     "source_url": "https://help.sharkfutures.com/en/articles/17326690-lite-account"
-    },
-    {
-     "param": "reset",
-     "quote": "Evaluation reset: $33, any size.",
+     "quote": "Entry – Volumetrica Activation fee – Volumetrica || $25K $53 $67",
      "source_url": "https://help.sharkfutures.com/en/articles/17326690-lite-account"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "shark-futures-pace-3-day-pass-daily-loss-limit-kept",
@@ -6302,9 +6197,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "PACE You build your PACE account at checkout. || Daily loss limit on · 3-day pass $25K $69 $50K $107 $100K $159 $150K $317",
+     "quote": "PACE · daily loss limit on · 3-day pass $69 $107 $159 $317",
      "source_url": "https://help.sharkfutures.com/en/articles/15932041-account-sizes-and-plan-pricing",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -6312,7 +6207,7 @@
      "source_url": "https://help.sharkfutures.com/en/articles/13934744-activation-fee"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "shark-futures-flash-daily-loss-limit-kept",
@@ -6321,7 +6216,7 @@
    "label": "FLASH (daily loss limit kept)",
    "account_size_usd": 50000.0,
    "params": {
-    "price": 110.4,
+    "price": 158.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -6330,9 +6225,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "With daily loss limit Without daily loss limit || $50K $110.40 $135.40",
-     "source_url": "https://help.sharkfutures.com/en/articles/17326683-flash-account",
-     "checked_at": "2026-11-11"
+     "quote": "Volumetrica Account Size With daily loss limit Without daily loss limit || $50K $158 $193 || FLASH · with daily loss limit $94 $158 $251 $344",
+     "source_url": "https://help.sharkfutures.com/en/articles/17326683-flash-account ; https://help.sharkfutures.com/en/articles/15932041-account-sizes-and-plan-pricing",
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -6340,7 +6235,7 @@
      "source_url": "https://help.sharkfutures.com/en/articles/13934744-activation-fee"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "shark-futures-instant-pro",
@@ -6353,27 +6248,22 @@
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
-    "reset": 484.0
+    "reset": null
    },
    "receipts": [
     {
      "param": "price",
-     "quote": "$50K $484 2 minis (20 micros) $2,000 $1,500",
-     "source_url": "https://help.sharkfutures.com/en/articles/13941001-what-is-instant-pro",
-     "checked_at": "2026-11-11"
+     "quote": "Instant PRO · one-time fee $341 $484 $656 $784",
+     "source_url": "https://help.sharkfutures.com/en/articles/15932041-account-sizes-and-plan-pricing",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
      "quote": "PACE None FLASH None Instant PRO None",
      "source_url": "https://help.sharkfutures.com/en/articles/13934744-activation-fee"
-    },
-    {
-     "param": "reset",
-     "quote": "Instant PRO resets || An Instant PRO reset costs the same as the account itself: || $25K $50K $100K $150K $341 $484 $656 $784",
-     "source_url": "https://help.sharkfutures.com/en/articles/13934687-account-reset-reactivation"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "shark-futures-lite",
@@ -6382,31 +6272,26 @@
    "label": "LITE",
    "account_size_usd": 50000.0,
    "params": {
-    "price": 37.0,
+    "price": 53.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 92.0,
-    "reset": 33.0
+    "reset": null
    },
    "receipts": [
     {
      "param": "price",
-     "quote": "LITE has the lowest entry price: $37 for any account size || $50K $37 $92",
-     "source_url": "https://help.sharkfutures.com/en/articles/17326690-lite-account",
-     "checked_at": "2026-11-11"
+     "quote": "LITE has the lowest entry price: $53 for any account size on Volumetrica || $50K $53 $92 || LITE · entry $53 $53 $53 $53",
+     "source_url": "https://help.sharkfutures.com/en/articles/17326690-lite-account ; https://help.sharkfutures.com/en/articles/15932041-account-sizes-and-plan-pricing",
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
-     "quote": "Entry – Volumetrica Activation fee (only if you pass) || $50K $37 $92",
-     "source_url": "https://help.sharkfutures.com/en/articles/17326690-lite-account"
-    },
-    {
-     "param": "reset",
-     "quote": "Evaluation reset: $33, any size.",
+     "quote": "Entry – Volumetrica Activation fee – Volumetrica || $50K $53 $92",
      "source_url": "https://help.sharkfutures.com/en/articles/17326690-lite-account"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "shark-futures-pace-3-day-pass-daily-loss-limit-kept",
@@ -6424,9 +6309,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "PACE You build your PACE account at checkout. || Daily loss limit on · 3-day pass $25K $69 $50K $107 $100K $159 $150K $317",
+     "quote": "PACE · daily loss limit on · 3-day pass $69 $107 $159 $317",
      "source_url": "https://help.sharkfutures.com/en/articles/15932041-account-sizes-and-plan-pricing",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -6439,7 +6324,7 @@
      "source_url": "https://help.sharkfutures.com/en/articles/13934687-account-reset-reactivation"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "shark-futures-flash-daily-loss-limit-kept",
@@ -6448,7 +6333,7 @@
    "label": "FLASH (daily loss limit kept)",
    "account_size_usd": 100000.0,
    "params": {
-    "price": 175.4,
+    "price": 251.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -6457,9 +6342,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "With daily loss limit Without daily loss limit || $100K $175.40 $220.40",
-     "source_url": "https://help.sharkfutures.com/en/articles/17326683-flash-account",
-     "checked_at": "2026-11-11"
+     "quote": "Volumetrica Account Size With daily loss limit Without daily loss limit || $100K $251 $315 || FLASH · with daily loss limit $94 $158 $251 $344",
+     "source_url": "https://help.sharkfutures.com/en/articles/17326683-flash-account ; https://help.sharkfutures.com/en/articles/15932041-account-sizes-and-plan-pricing",
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -6467,7 +6352,7 @@
      "source_url": "https://help.sharkfutures.com/en/articles/13934744-activation-fee"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "shark-futures-instant-pro",
@@ -6480,27 +6365,22 @@
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
-    "reset": 656.0
+    "reset": null
    },
    "receipts": [
     {
      "param": "price",
-     "quote": "$100K $656 4 minis (40 micros) $4,000 $3,000",
-     "source_url": "https://help.sharkfutures.com/en/articles/13941001-what-is-instant-pro",
-     "checked_at": "2026-11-11"
+     "quote": "Instant PRO · one-time fee $341 $484 $656 $784",
+     "source_url": "https://help.sharkfutures.com/en/articles/15932041-account-sizes-and-plan-pricing",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
      "quote": "PACE None FLASH None Instant PRO None",
      "source_url": "https://help.sharkfutures.com/en/articles/13934744-activation-fee"
-    },
-    {
-     "param": "reset",
-     "quote": "Instant PRO resets || An Instant PRO reset costs the same as the account itself: || $25K $50K $100K $150K $341 $484 $656 $784",
-     "source_url": "https://help.sharkfutures.com/en/articles/13934687-account-reset-reactivation"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "shark-futures-lite",
@@ -6509,31 +6389,26 @@
    "label": "LITE",
    "account_size_usd": 100000.0,
    "params": {
-    "price": 37.0,
+    "price": 53.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 127.0,
-    "reset": 33.0
+    "reset": null
    },
    "receipts": [
     {
      "param": "price",
-     "quote": "LITE has the lowest entry price: $37 for any account size || $100K $37 $127",
-     "source_url": "https://help.sharkfutures.com/en/articles/17326690-lite-account",
-     "checked_at": "2026-11-11"
+     "quote": "LITE has the lowest entry price: $53 for any account size on Volumetrica || $100K $53 $127 || LITE · entry $53 $53 $53 $53",
+     "source_url": "https://help.sharkfutures.com/en/articles/17326690-lite-account ; https://help.sharkfutures.com/en/articles/15932041-account-sizes-and-plan-pricing",
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
-     "quote": "Entry – Volumetrica Activation fee (only if you pass) || $100K $37 $127",
-     "source_url": "https://help.sharkfutures.com/en/articles/17326690-lite-account"
-    },
-    {
-     "param": "reset",
-     "quote": "Evaluation reset: $33, any size.",
+     "quote": "Entry – Volumetrica Activation fee – Volumetrica || $100K $53 $127",
      "source_url": "https://help.sharkfutures.com/en/articles/17326690-lite-account"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "shark-futures-pace-3-day-pass-daily-loss-limit-kept",
@@ -6551,9 +6426,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "PACE You build your PACE account at checkout. || Daily loss limit on · 3-day pass $25K $69 $50K $107 $100K $159 $150K $317",
+     "quote": "PACE · daily loss limit on · 3-day pass $69 $107 $159 $317",
      "source_url": "https://help.sharkfutures.com/en/articles/15932041-account-sizes-and-plan-pricing",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -6561,7 +6436,7 @@
      "source_url": "https://help.sharkfutures.com/en/articles/13934744-activation-fee"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "shark-futures-flash-daily-loss-limit-kept",
@@ -6570,7 +6445,7 @@
    "label": "FLASH (daily loss limit kept)",
    "account_size_usd": 150000.0,
    "params": {
-    "price": 240.5,
+    "price": 344.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
@@ -6579,9 +6454,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "With daily loss limit Without daily loss limit || $150K $240.50 $295.50",
-     "source_url": "https://help.sharkfutures.com/en/articles/17326683-flash-account",
-     "checked_at": "2026-11-11"
+     "quote": "Volumetrica Account Size With daily loss limit Without daily loss limit || $150K $344 $422 || FLASH · with daily loss limit $94 $158 $251 $344",
+     "source_url": "https://help.sharkfutures.com/en/articles/17326683-flash-account ; https://help.sharkfutures.com/en/articles/15932041-account-sizes-and-plan-pricing",
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
@@ -6589,7 +6464,7 @@
      "source_url": "https://help.sharkfutures.com/en/articles/13934744-activation-fee"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "shark-futures-instant-pro",
@@ -6602,27 +6477,22 @@
     "list_price": null,
     "billing": "one-off",
     "activation": 0.0,
-    "reset": 784.0
+    "reset": null
    },
    "receipts": [
     {
      "param": "price",
-     "quote": "$150K $784 7 minis (70 micros) $6,000 $4,500",
-     "source_url": "https://help.sharkfutures.com/en/articles/13941001-what-is-instant-pro",
-     "checked_at": "2026-11-11"
+     "quote": "Instant PRO · one-time fee $341 $484 $656 $784",
+     "source_url": "https://help.sharkfutures.com/en/articles/15932041-account-sizes-and-plan-pricing",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
      "quote": "PACE None FLASH None Instant PRO None",
      "source_url": "https://help.sharkfutures.com/en/articles/13934744-activation-fee"
-    },
-    {
-     "param": "reset",
-     "quote": "Instant PRO resets || An Instant PRO reset costs the same as the account itself: || $25K $50K $100K $150K $341 $484 $656 $784",
-     "source_url": "https://help.sharkfutures.com/en/articles/13934687-account-reset-reactivation"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "shark-futures-lite",
@@ -6631,31 +6501,26 @@
    "label": "LITE",
    "account_size_usd": 150000.0,
    "params": {
-    "price": 37.0,
+    "price": 53.0,
     "list_price": null,
     "billing": "one-off",
     "activation": 177.0,
-    "reset": 33.0
+    "reset": null
    },
    "receipts": [
     {
      "param": "price",
-     "quote": "LITE has the lowest entry price: $37 for any account size || $150K $37 $177",
-     "source_url": "https://help.sharkfutures.com/en/articles/17326690-lite-account",
-     "checked_at": "2026-11-11"
+     "quote": "LITE has the lowest entry price: $53 for any account size on Volumetrica || $150K $53 $177 || LITE · entry $53 $53 $53 $53",
+     "source_url": "https://help.sharkfutures.com/en/articles/17326690-lite-account ; https://help.sharkfutures.com/en/articles/15932041-account-sizes-and-plan-pricing",
+     "checked_at": "2026-12-06"
     },
     {
      "param": "activation",
-     "quote": "Entry – Volumetrica Activation fee (only if you pass) || $150K $37 $177",
-     "source_url": "https://help.sharkfutures.com/en/articles/17326690-lite-account"
-    },
-    {
-     "param": "reset",
-     "quote": "Evaluation reset: $33, any size.",
+     "quote": "Entry – Volumetrica Activation fee – Volumetrica || $150K $53 $177",
      "source_url": "https://help.sharkfutures.com/en/articles/17326690-lite-account"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "shark-futures-pace-3-day-pass-daily-loss-limit-kept",
@@ -6673,9 +6538,9 @@
    "receipts": [
     {
      "param": "price",
-     "quote": "PACE You build your PACE account at checkout. || Daily loss limit on · 3-day pass $25K $69 $50K $107 $100K $159 $150K $317",
+     "quote": "PACE · daily loss limit on · 3-day pass $69 $107 $159 $317",
      "source_url": "https://help.sharkfutures.com/en/articles/15932041-account-sizes-and-plan-pricing",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -6683,73 +6548,7 @@
      "source_url": "https://help.sharkfutures.com/en/articles/13934744-activation-fee"
     }
    ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "swiss-firmup-pack-pro-50k",
-   "firm_slug": "swiss-firmup",
-   "firm": "Swiss Firmup",
-   "label": "Pack Pro 50K",
-   "account_size_usd": 50000.0,
-   "params": {
-    "price": 119.0,
-    "list_price": null,
-    "billing": "one-off",
-    "activation": 0.0,
-    "reset": 89.0
-   },
-   "receipts": [
-    {
-     "param": "price",
-     "quote": "50K Evaluation 30 days · one-time payment $119 Restart $89",
-     "source_url": "https://swissfirmup.com/",
-     "checked_at": "2026-11-11"
-    },
-    {
-     "param": "activation",
-     "quote": "The Pack Pro bundles the evaluation and the activation fee into a single discounted payment: the funded account is included ($0).",
-     "source_url": "https://swissfirmup.com/"
-    },
-    {
-     "param": "reset",
-     "quote": "$119 Restart $89",
-     "source_url": "https://swissfirmup.com/"
-    }
-   ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "swiss-firmup-pack-pro-100k",
-   "firm_slug": "swiss-firmup",
-   "firm": "Swiss Firmup",
-   "label": "Pack Pro 100K",
-   "account_size_usd": 100000.0,
-   "params": {
-    "price": 159.0,
-    "list_price": null,
-    "billing": "one-off",
-    "activation": 0.0,
-    "reset": 119.0
-   },
-   "receipts": [
-    {
-     "param": "price",
-     "quote": "100K Evaluation 30 days · one-time payment $159 Restart $119",
-     "source_url": "https://swissfirmup.com/",
-     "checked_at": "2026-11-11"
-    },
-    {
-     "param": "activation",
-     "quote": "The Pack Pro bundles the evaluation and the activation fee into a single discounted payment: the funded account is included ($0).",
-     "source_url": "https://swissfirmup.com/"
-    },
-    {
-     "param": "reset",
-     "quote": "$159 Restart $119",
-     "source_url": "https://swissfirmup.com/"
-    }
-   ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "tx3-futures-core-50k",
@@ -6777,7 +6576,7 @@
      "source_url": "https://www.tx3futures.com/en/tx3-core"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "tx3-futures-core-100k",
@@ -6805,7 +6604,7 @@
      "source_url": "https://www.tx3futures.com/en/tx3-core"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "tradingpit-futures-prime-50k",
@@ -6833,7 +6632,7 @@
      "source_url": "https://www.thetradingpit.com/futures"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "tradingpit-futures-prime-100k",
@@ -6861,7 +6660,7 @@
      "source_url": "https://www.thetradingpit.com/futures"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "tradingpit-futures-prime-150k",
@@ -6889,7 +6688,7 @@
      "source_url": "https://www.thetradingpit.com/futures"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "the5ers-futures-day-trade-25k",
@@ -6898,26 +6697,21 @@
    "label": "Day Trade 25K",
    "account_size_usd": 25000.0,
    "params": {
-    "price": 59.0,
+    "price": 57.0,
     "list_price": null,
-    "billing": "one-off",
-    "activation": 0.0,
+    "billing": "not stated",
+    "activation": null,
     "reset": null
    },
    "receipts": [
     {
      "param": "price",
-     "quote": "Price $59 Refunded on 3rd payout.",
+     "quote": "DayTrade $25K Evaluation Phase Pro Stage || 5 $57 One-Time Refunded on your 3rd payout",
      "source_url": "https://the5ers.com/futures/",
-     "checked_at": "2026-11-11"
-    },
-    {
-     "param": "activation",
-     "quote": "Activation fee (Upon Passing) None None",
-     "source_url": "https://the5ers.com/futures/"
+     "checked_at": "2026-12-06"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "topone-elite-daily-25k-evaluation",
@@ -6930,7 +6724,7 @@
     "list_price": 178.0,
     "billing": "one-off",
     "activation": 0.0,
-    "reset": 75.0
+    "reset": 93.0
    },
    "receipts": [
     {
@@ -6946,11 +6740,11 @@
     },
     {
      "param": "reset",
-     "quote": "Reset Fee$75Consistency on Eval40%",
+     "quote": "Reset Fee$93Consistency on Eval40%",
      "source_url": "https://www.toponefutures.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "topone-elite-daily-50k-evaluation",
@@ -6963,7 +6757,7 @@
     "list_price": 218.0,
     "billing": "one-off",
     "activation": 0.0,
-    "reset": 93.0
+    "reset": 115.0
    },
    "receipts": [
     {
@@ -6979,11 +6773,11 @@
     },
     {
      "param": "reset",
-     "quote": "Reset Fee$93Consistency on Eval40%",
+     "quote": "Reset Fee$115Consistency on Eval40%",
      "source_url": "https://www.toponefutures.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "topone-elite-access-100k-evaluation",
@@ -7011,7 +6805,7 @@
      "source_url": "https://help.toponefutures.com/en/articles/16150794-elite-access-activation-fees-explained"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "topone-elite-daily-100k-evaluation",
@@ -7039,7 +6833,7 @@
      "source_url": "https://www.toponefutures.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "topone-elite-daily-150k-evaluation",
@@ -7052,7 +6846,7 @@
     "list_price": 549.0,
     "billing": "one-off",
     "activation": 0.0,
-    "reset": 242.0
+    "reset": 297.0
    },
    "receipts": [
     {
@@ -7068,11 +6862,11 @@
     },
     {
      "param": "reset",
-     "quote": "Reset Fee$242Consistency on Eval40%",
+     "quote": "Reset Fee$297Consistency on Eval40%",
      "source_url": "https://www.toponefutures.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "topstep-trading-combine-50k-no-activation-fee-path-rta-on",
@@ -7081,31 +6875,31 @@
    "label": "Trading Combine 50K (No Activation Fee path, RTA on)",
    "account_size_usd": 50000.0,
    "params": {
-    "price": 85.0,
-    "list_price": 95.0,
+    "price": 95.0,
+    "list_price": null,
     "billing": "monthly",
     "activation": 0.0,
-    "reset": 85.0
+    "reset": 95.0
    },
    "receipts": [
     {
      "param": "price",
-     "quote": "$50K Buying Power Sales price: $85 Original price: $95 /month",
-     "source_url": "https://www.topstep.com/topstep-prop",
-     "checked_at": "2026-11-11"
+     "quote": "50K $49/month $95/month",
+     "source_url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
-     "quote": "Reset Fee: $85 Monthly Reset Credit on Rebill: Included Express Funded Activation Fee: Free",
-     "source_url": "https://www.topstep.com/topstep-prop"
+     "quote": "No Activation Fee Path — $0",
+     "source_url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions"
     },
     {
      "param": "reset",
-     "quote": "Reset Fee: $85 Monthly Reset Credit on Rebill: Included Express Funded Activation Fee: Free",
-     "source_url": "https://www.topstep.com/topstep-prop"
+     "quote": "Reset Pricing Account Size Standard Path No Activation Fee Path 50K $49 $95",
+     "source_url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "topstep-trading-combine-100k-no-activation-fee-path-rta-on",
@@ -7114,31 +6908,31 @@
    "label": "Trading Combine 100K (No Activation Fee path, RTA on)",
    "account_size_usd": 100000.0,
    "params": {
-    "price": 129.0,
-    "list_price": 149.0,
+    "price": 149.0,
+    "list_price": null,
     "billing": "monthly",
     "activation": 0.0,
-    "reset": 129.0
+    "reset": 149.0
    },
    "receipts": [
     {
      "param": "price",
-     "quote": "$100K Buying Power Sales price: $129 Original price: $149 /month",
-     "source_url": "https://www.topstep.com/topstep-prop",
-     "checked_at": "2026-11-11"
+     "quote": "100K $99/month $149/month",
+     "source_url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
-     "quote": "Reset Fee: $129 Monthly Reset Credit on Rebill: Included Express Funded Activation Fee: Free",
-     "source_url": "https://www.topstep.com/topstep-prop"
+     "quote": "No Activation Fee Path — $0",
+     "source_url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions"
     },
     {
      "param": "reset",
-     "quote": "Reset Fee: $129 Monthly Reset Credit on Rebill: Included Express Funded Activation Fee: Free",
-     "source_url": "https://www.topstep.com/topstep-prop"
+     "quote": "Reset Pricing Account Size Standard Path No Activation Fee Path 50K $49 $95 100K $99 $149",
+     "source_url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "topstep-trading-combine-150k-no-activation-fee-path-rta-on",
@@ -7147,31 +6941,31 @@
    "label": "Trading Combine 150K (No Activation Fee path, RTA on)",
    "account_size_usd": 150000.0,
    "params": {
-    "price": 199.0,
-    "list_price": 229.0,
+    "price": 229.0,
+    "list_price": null,
     "billing": "monthly",
     "activation": 0.0,
-    "reset": 199.0
+    "reset": 229.0
    },
    "receipts": [
     {
      "param": "price",
-     "quote": "$150K Buying Power Sales price: $199 Original price: $229 /month",
-     "source_url": "https://www.topstep.com/topstep-prop",
-     "checked_at": "2026-11-11"
+     "quote": "150K $199/month $229/month",
+     "source_url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions",
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
-     "quote": "Reset Fee: $199 Monthly Reset Credit on Rebill: Included Express Funded Activation Fee: Free",
-     "source_url": "https://www.topstep.com/topstep-prop"
+     "quote": "No Activation Fee Path — $0",
+     "source_url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions"
     },
     {
      "param": "reset",
-     "quote": "Reset Fee: $199 Monthly Reset Credit on Rebill: Included Express Funded Activation Fee: Free",
-     "source_url": "https://www.topstep.com/topstep-prop"
+     "quote": "150K $199 $229",
+     "source_url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "tradeday-daily-payouts-intraday-25k",
@@ -7296,14 +7090,14 @@
     "list_price": 109.0,
     "billing": "one-off",
     "activation": 0.0,
-    "reset": 65.0
+    "reset": 75.0
    },
    "receipts": [
     {
      "param": "price",
      "quote": "25K Evaluation $109 $76 one time payment",
      "source_url": "https://tradeify.co/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -7325,18 +7119,23 @@
    "label": "Select 50K",
    "account_size_usd": 50000.0,
    "params": {
-    "price": 165.0,
-    "list_price": 165.0,
+    "price": 174.0,
+    "list_price": 174.0,
     "billing": "one-off",
     "activation": null,
-    "reset": null
+    "reset": 119.0
    },
    "receipts": [
     {
      "param": "price",
-     "quote": "50K Evaluation $165 $116 one time payment",
+     "quote": "50K Evaluation $174 $122 one time payment",
      "source_url": "https://tradeify.co/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
+    },
+    {
+     "param": "reset",
+     "quote": "50K Evaluation $174 $122 one time payment Profit Target $3,000 Trailing Max Drawdown (EOD) $2,000 Daily Loss Limit None Reset Fee $119",
+     "source_url": "https://tradeify.co/"
     }
    ],
    "checked_at": "2026-10-19"
@@ -7359,7 +7158,7 @@
      "param": "price",
      "quote": "100K Evaluation $265 $186 one time payment",
      "source_url": "https://tradeify.co/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     }
    ],
    "checked_at": "2026-10-19"
@@ -7382,7 +7181,7 @@
      "param": "price",
      "quote": "150K Evaluation $369 $258 one time payment",
      "source_url": "https://tradeify.co/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     }
    ],
    "checked_at": "2026-10-19"
@@ -7405,7 +7204,7 @@
      "param": "price",
      "quote": "Futures 100K 80% Profit Split $100,000 starting capital $159 One-Time Fee",
      "source_url": "https://traderslaunch.com/pricing",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -7413,7 +7212,7 @@
      "source_url": "https://traderslaunch.com/pricing"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "uprofit-day-soft-50k",
@@ -7433,7 +7232,7 @@
      "param": "price",
      "quote": "50K $130 $78/ MONTH TRADE WITH Get started $3,000 PROFIT TARGET",
      "source_url": "https://uprofit.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -7446,7 +7245,7 @@
      "source_url": "https://uprofit.com/help/uprofit-soft-50k-52063403210132"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "uprofit-day-soft-100k",
@@ -7466,7 +7265,7 @@
      "param": "price",
      "quote": "100K $193 $116/ MONTH",
      "source_url": "https://uprofit.com/",
-     "checked_at": "2026-11-11"
+     "checked_at": "2026-12-08"
     },
     {
      "param": "activation",
@@ -7479,7 +7278,7 @@
      "source_url": "https://uprofit.com/help/uprofit-soft-100k-52063415195668"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   }
  ],
  "pass_rates": [
@@ -8738,7 +8537,7 @@
      "source_url": "https://bulenox.com/accounts-pricing"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "bulenox-qual-50k",
@@ -8763,7 +8562,7 @@
      "source_url": "https://bulenox.com/accounts-pricing"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "bulenox-qual-100k",
@@ -8788,7 +8587,7 @@
      "source_url": "https://bulenox.com/accounts-pricing"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "bulenox-qual-150k",
@@ -8813,7 +8612,7 @@
      "source_url": "https://bulenox.com/accounts-pricing"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "e8-signature-25k",
@@ -8991,21 +8790,21 @@
    "label": "E8 Signature 150K (daily pause, Performance stage)",
    "account_size_usd": 150000.0,
    "params": {
-    "max_loss_usd": 4500.0,
+    "max_loss_usd": 4000.0,
     "mode": "eod",
     "daily_loss_usd": 3000.0
    },
    "receipts": [
     {
      "param": "max_loss_usd",
-     "quote": "$4,500 EOD - $150,000 account",
+     "quote": "$4,000 EOD - $150,000 account",
      "source_url": "https://help.e8markets.com/en/articles/11755943-e8-signature"
     },
     {
      "param": "mode",
      "quote": "EOD Dynamic drawdown",
      "source_url": "https://help.e8markets.com/en/articles/11755943-e8-signature",
-     "checked_at": "2026-10-27"
+     "checked_at": "2026-12-06"
     },
     {
      "param": "daily_loss_usd",
@@ -9013,7 +8812,7 @@
      "source_url": "https://help.e8markets.com/en/articles/11755943-e8-signature"
     }
    ],
-   "checked_at": "2026-10-27"
+   "checked_at": "2026-12-06"
   },
   {
    "id": "e8-signature-futures-150k",
@@ -9114,7 +8913,7 @@
      "source_url": "https://elitetraderfunding.app/cost-to-get-funded-calculator"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "ftmo-1-step-10k",
@@ -10842,7 +10641,7 @@
      "source_url": "https://myfundedfutures.com/plans/builder"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "oneup-eval-25k",
@@ -10867,7 +10666,7 @@
      "source_url": "https://www.oneuptrader.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "oneup-eval-50k",
@@ -10892,7 +10691,7 @@
      "source_url": "https://www.oneuptrader.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "oneup-eval-100k",
@@ -10917,7 +10716,7 @@
      "source_url": "https://www.oneuptrader.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "oneup-eval-150k",
@@ -10942,7 +10741,7 @@
      "source_url": "https://www.oneuptrader.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "purdia-50k-eod",
@@ -10967,7 +10766,7 @@
      "source_url": "https://purdia.com/"
     }
    ],
-   "checked_at": "2026-11-11"
+   "checked_at": "2026-12-08"
   },
   {
    "id": "the5ers-high-stakes-2-5k",
@@ -11237,81 +11036,6 @@
    "checked_at": "2026-10-27"
   },
   {
-   "id": "topstep-tc-50k",
-   "tool": "limits",
-   "firm_slug": "topstep",
-   "firm": "Topstep",
-   "label": "Trading Combine 50K (RTA on)",
-   "account_size_usd": 50000.0,
-   "params": {
-    "max_loss_usd": 2000.0,
-    "daily_loss_usd": 1000.0
-   },
-   "receipts": [
-    {
-     "param": "max_loss_usd",
-     "quote": "Max Loss Limit (One Rule): $2,000",
-     "source_url": "https://www.topstep.com/topstep-prop"
-    },
-    {
-     "param": "daily_loss_usd",
-     "quote": "Daily Loss Limit: $1,000",
-     "source_url": "https://www.topstep.com/topstep-prop"
-    }
-   ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "topstep-tc-100k",
-   "tool": "limits",
-   "firm_slug": "topstep",
-   "firm": "Topstep",
-   "label": "Trading Combine 100K (RTA on)",
-   "account_size_usd": 100000.0,
-   "params": {
-    "max_loss_usd": 3000.0,
-    "daily_loss_usd": 2000.0
-   },
-   "receipts": [
-    {
-     "param": "max_loss_usd",
-     "quote": "Max Loss Limit (One Rule): $3,000",
-     "source_url": "https://www.topstep.com/topstep-prop"
-    },
-    {
-     "param": "daily_loss_usd",
-     "quote": "Daily Loss Limit: $2,000",
-     "source_url": "https://www.topstep.com/topstep-prop"
-    }
-   ],
-   "checked_at": "2026-11-11"
-  },
-  {
-   "id": "topstep-tc-150k",
-   "tool": "limits",
-   "firm_slug": "topstep",
-   "firm": "Topstep",
-   "label": "Trading Combine 150K (RTA on)",
-   "account_size_usd": 150000.0,
-   "params": {
-    "max_loss_usd": 4500.0,
-    "daily_loss_usd": 3000.0
-   },
-   "receipts": [
-    {
-     "param": "max_loss_usd",
-     "quote": "Max Loss Limit (One Rule): $4,500",
-     "source_url": "https://www.topstep.com/topstep-prop"
-    },
-    {
-     "param": "daily_loss_usd",
-     "quote": "Daily Loss Limit: $3,000",
-     "source_url": "https://www.topstep.com/topstep-prop"
-    }
-   ],
-   "checked_at": "2026-11-11"
-  },
-  {
    "id": "tradeday-intraday-25k",
    "tool": "limits",
    "firm_slug": "tradeday",
@@ -11438,5 +11162,96 @@
   }
  ],
  "rejected": [],
- "dropped": []
+ "dropped": [
+  {
+   "firm_slug": "leeloo",
+   "preset_id": "leeloo-pa",
+   "label": "Performance Account",
+   "tool": "consistency",
+   "param": "max_day_pct",
+   "value": "30",
+   "ledger_field": "consistency_rule",
+   "quote_fragment": "should not exceed 30% of the net profit",
+   "read_on": null,
+   "why": "the firm's consistency_rule is no longer measured (no quote in the ledger)"
+  },
+  {
+   "firm_slug": "leeloo",
+   "preset_id": "leeloo-pa",
+   "label": "Performance Account",
+   "tool": "consistency",
+   "param": "stage",
+   "value": "funded",
+   "ledger_field": "consistency_rule",
+   "quote_fragment": "Daily profits in a PA",
+   "read_on": null,
+   "why": "the firm's consistency_rule is no longer measured (no quote in the ledger)"
+  },
+  {
+   "firm_slug": "topstep",
+   "plan": "Trading Combine 50K (No Activation Fee path, RTA on)",
+   "preset_id": "topstep-tc-50k",
+   "label": "Trading Combine 50K (RTA on)",
+   "param": "max_loss_usd",
+   "value": "2000",
+   "ledger_field": "plan_drawdown_type",
+   "quote_fragment": "Max Loss Limit (One Rule): $2,000",
+   "why": "the plan's plan_drawdown_type is no longer measured (no quote in the ledger)"
+  },
+  {
+   "firm_slug": "topstep",
+   "plan": "Trading Combine 50K (No Activation Fee path, RTA on)",
+   "preset_id": "topstep-tc-50k",
+   "label": "Trading Combine 50K (RTA on)",
+   "param": "daily_loss_usd",
+   "value": "1000",
+   "ledger_field": "plan_drawdown_type",
+   "quote_fragment": "Daily Loss Limit: $1,000",
+   "why": "the plan's plan_drawdown_type is no longer measured (no quote in the ledger)"
+  },
+  {
+   "firm_slug": "topstep",
+   "plan": "Trading Combine 100K (No Activation Fee path, RTA on)",
+   "preset_id": "topstep-tc-100k",
+   "label": "Trading Combine 100K (RTA on)",
+   "param": "max_loss_usd",
+   "value": "3000",
+   "ledger_field": "plan_drawdown_type",
+   "quote_fragment": "Max Loss Limit (One Rule): $3,000",
+   "why": "the plan's plan_drawdown_type is no longer measured (no quote in the ledger)"
+  },
+  {
+   "firm_slug": "topstep",
+   "plan": "Trading Combine 100K (No Activation Fee path, RTA on)",
+   "preset_id": "topstep-tc-100k",
+   "label": "Trading Combine 100K (RTA on)",
+   "param": "daily_loss_usd",
+   "value": "2000",
+   "ledger_field": "plan_drawdown_type",
+   "quote_fragment": "Daily Loss Limit: $2,000",
+   "why": "the plan's plan_drawdown_type is no longer measured (no quote in the ledger)"
+  },
+  {
+   "firm_slug": "topstep",
+   "plan": "Trading Combine 150K (No Activation Fee path, RTA on)",
+   "preset_id": "topstep-tc-150k",
+   "label": "Trading Combine 150K (RTA on)",
+   "param": "max_loss_usd",
+   "value": "4500",
+   "ledger_field": "plan_drawdown_type",
+   "quote_fragment": "Max Loss Limit (One Rule): $4,500",
+   "why": "the plan's plan_drawdown_type is no longer measured (no quote in the ledger)"
+  },
+  {
+   "firm_slug": "topstep",
+   "plan": "Trading Combine 150K (No Activation Fee path, RTA on)",
+   "preset_id": "topstep-tc-150k",
+   "label": "Trading Combine 150K (RTA on)",
+   "param": "daily_loss_usd",
+   "value": "3000",
+   "ledger_field": "plan_drawdown_type",
+   "quote_fragment": "Daily Loss Limit: $3,000",
+   "why": "the plan's plan_drawdown_type is no longer measured (no quote in the ledger)"
+  }
+ ]
 }

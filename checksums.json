@@ -5,16 +5,17 @@
     "Alexander Burnett",
     "Sydney Stones"
   ],
-  "release_version": "2026.12.0",
-  "release_date": "2026-12-04",
+  "release_version": "2026.12.1",
+  "release_date": "2026-12-08",
   "license": "CC-BY-4.0",
   "canonical_url": "https://tradinglookup.com/data/",
   "mcp_endpoint": "https://tradinglookup.com/mcp",
-  "file_count": 122,
-  "csv_file_count": 70,
-  "json_file_count": 52,
-  "total_csv_rows": 134750,
-  "total_bytes": 31511708,
+  "file_count": 124,
+  "csv_file_count": 71,
+  "json_file_count": 53,
+  "total_csv_rows": 136668,
+  "total_bytes": 31272518,
+  "teaching_lab_file_count": 37,
   "disclaimer": "Data only, not financial advice. Verified by TradingLookup.",
   "files": [
     {
@@ -48,27 +49,42 @@
       "rows": 124
     },
     {
+      "file": "datasets/black-friday-2026-scorecard.csv",
+      "name": "black-friday-2026-scorecard.csv",
+      "format": "csv",
+      "bytes": 1393,
+      "sha256": "fe87df32703f5c259543650ab2d28fc007613f9fa918219a20302270fdc13ac0",
+      "rows": 40
+    },
+    {
+      "file": "datasets/black-friday-2026-scorecard.json",
+      "name": "black-friday-2026-scorecard.json",
+      "format": "json",
+      "bytes": 873,
+      "sha256": "48ddfeafec8a7cf75756a8379a553be11dbb86509e31e7e1232444e2093363f3"
+    },
+    {
       "file": "datasets/broker-countries-claims.csv",
       "name": "broker-countries-claims.csv",
       "format": "csv",
-      "bytes": 26168,
-      "sha256": "83c970a80218a911b7c7ee6c1e696fa98b0d2c57a49ebc3a6a5b6a13446b9f8f",
-      "rows": 71
+      "bytes": 26805,
+      "sha256": "053f1d7b0329d34ef469a675e1016c2f2f3a1727bf2940e5a5ad09eb0f235ce0",
+      "rows": 70
     },
     {
       "file": "datasets/broker-countries-summary.json",
       "name": "broker-countries-summary.json",
       "format": "json",
-      "bytes": 3919,
-      "sha256": "39ef84531d9069cf6f008f49752c596e67c0d80eae67f299287619d0a3b2014e",
-      "as_of": "2026-10-23"
+      "bytes": 3692,
+      "sha256": "71f5611b72180bb8d87f49ac65ca1292bdd6bcfcaa7331c28e2514e720505576",
+      "as_of": "2026-12-08"
     },
     {
       "file": "datasets/broker-countries.csv",
       "name": "broker-countries.csv",
       "format": "csv",
-      "bytes": 554657,
-      "sha256": "78e3c72e853cf215ed3c5b2f91ee6dcbdafd6c98eb068542e350ce7bbf28b6ab",
+      "bytes": 578450,
+      "sha256": "68253f76d498cfcad8b5ea011de6dc8685861f67ccfea624f1787b21c1ed5e67",
       "rows": 1537
     },
     {
@@ -146,49 +162,49 @@
       "file": "datasets/crowd-fear-greed-history.csv",
       "name": "crowd-fear-greed-history.csv",
       "format": "csv",
-      "bytes": 77593,
-      "sha256": "780d5f4504958996e56cd1bcc4d20b3507cf12d3f3499c4fa3f0626d497599d9",
-      "rows": 1883
+      "bytes": 77724,
+      "sha256": "aa65c18903882411f28845df2050b50580a68523e8ac0ca71895ae06b2c62925",
+      "rows": 1886
     },
     {
       "file": "datasets/crowd-fear-greed-monthly.csv",
       "name": "crowd-fear-greed-monthly.csv",
       "format": "csv",
-      "bytes": 28990,
-      "sha256": "8560c3e6ba10c25afee5c206180f1b150dd2b4e7bab036d55cf820bb560bc464",
-      "rows": 433
+      "bytes": 29199,
+      "sha256": "596ceda25db907b5d9f3de4b39f65ab86649624d2135975ed37d2dab83f9194c",
+      "rows": 436
     },
     {
       "file": "datasets/crowd-gauge-backtest.json",
       "name": "crowd-gauge-backtest.json",
       "format": "json",
-      "bytes": 70773,
-      "sha256": "23ab88803006e141592c804ad19242589b466fe86c483fcdf11274122088c56e",
-      "as_of": "2026-12-03"
+      "bytes": 70775,
+      "sha256": "9915b97c6c0fe43cf5ee9ad4c3262342b67e935e2b20aefe2bbe4fdec146badd",
+      "as_of": "2026-12-05"
     },
     {
       "file": "datasets/crowd-gauge-history.csv",
       "name": "crowd-gauge-history.csv",
       "format": "csv",
-      "bytes": 973087,
-      "sha256": "a0b93513aff6014f1c1a9ed803c769c9777aac3a6b9b1ddc70bb69ae003a7b35",
-      "rows": 21308
+      "bytes": 974096,
+      "sha256": "a79d0dd8d8c405beabcfcf2bf78f42718549386c783c7b19c71774940ea82f86",
+      "rows": 21330
     },
     {
       "file": "datasets/crowd-gauge-latest.json",
       "name": "crowd-gauge-latest.json",
       "format": "json",
-      "bytes": 24610,
-      "sha256": "7156b4315081476fc8218c2ad348c09c39e6f5c5182499581f30f0e7f2e361ef",
-      "as_of": "2026-11-27"
+      "bytes": 24630,
+      "sha256": "9fa4b687b6989a4c0530e92d48ddfca0dc57cb8d61dea718942756f6f7fd02d2",
+      "as_of": "2026-12-04"
     },
     {
       "file": "datasets/crowd-gauge-observations.csv",
       "name": "crowd-gauge-observations.csv",
       "format": "csv",
-      "bytes": 1422644,
-      "sha256": "00aa73477121ce3745ea2efc965217fbd93187adc223f750e39baa3434892908",
-      "rows": 19376
+      "bytes": 1424165,
+      "sha256": "06e930e4d3e0f5ca3cf480733da4003a4e9e9ea974fec180faed41ad483383d2",
+      "rows": 19397
     },
     {
       "file": "datasets/crowd-poll-daily.csv",
@@ -202,24 +218,24 @@
       "file": "datasets/crypto-exchange-countries-claims.csv",
       "name": "crypto-exchange-countries-claims.csv",
       "format": "csv",
-      "bytes": 68461,
-      "sha256": "17c6ce08dcc2f844776addb07dbd4db2e0b6fdede6921102722ed7389c6b12f6",
+      "bytes": 65263,
+      "sha256": "aa7518b94e63b7e716d01f09022f02e45c29d867ccce1dc8c8d1709659dee5f8",
       "rows": 65
     },
     {
       "file": "datasets/crypto-exchange-countries-summary.json",
       "name": "crypto-exchange-countries-summary.json",
       "format": "json",
-      "bytes": 2064,
-      "sha256": "2d42f98caaec5797ec802a314b25bb66d155541506a2aa88a42fcf43daec5553",
-      "as_of": "2026-10-22"
+      "bytes": 2065,
+      "sha256": "0e2033d160e48829d051c5a69532c611bc7159ef78f910381d4df0306cde1911",
+      "as_of": "2026-12-07"
     },
     {
       "file": "datasets/crypto-exchange-countries.csv",
       "name": "crypto-exchange-countries.csv",
       "format": "csv",
-      "bytes": 5914795,
-      "sha256": "f48427fbe56341d8b64cda98018e9e328b47e875fff7063622103af06250a03c",
+      "bytes": 5830446,
+      "sha256": "02251937068c8c2933798e70bf408c44071933fb176e900eaeace76375254e16",
       "rows": 14823
     },
     {
@@ -243,7 +259,7 @@
       "name": "crypto-exchange-us-licences.csv",
       "format": "csv",
       "bytes": 45099,
-      "sha256": "3d5fd0fb378d7f0db215d6192c40213235a3dae24c1bb01117296bc14cc299fb",
+      "sha256": "f7ecf9e712c7c699d1273edd9a90db991a151bc0cabc77edc040aa3dd18a8742",
       "rows": 138
     },
     {
@@ -266,16 +282,16 @@
       "file": "datasets/crypto-perps-summary.json",
       "name": "crypto-perps-summary.json",
       "format": "json",
-      "bytes": 3793,
-      "sha256": "d19ccf9728a445d088da2bead804bfbe25112ac94d9098b67616f7d9e021dcd3",
+      "bytes": 3997,
+      "sha256": "298882f5403569c3e9bec24c4bba705c741ea8baaa559521ddf0c51aa16d7826",
       "as_of": "2026-12-01"
     },
     {
       "file": "datasets/crypto-perps.csv",
       "name": "crypto-perps.csv",
       "format": "csv",
-      "bytes": 119109,
-      "sha256": "8cc96f62f8a82814defed611452e6dca1781b82aae310e6f5559a0b1d0401ee5",
+      "bytes": 120182,
+      "sha256": "1cc0bb09f692da8ea975e7318079c53a2749331f9055a0a7e6d6ee591016d5f7",
       "rows": 53
     },
     {
@@ -306,9 +322,9 @@
       "file": "datasets/data-changelog.csv",
       "name": "data-changelog.csv",
       "format": "csv",
-      "bytes": 2177258,
-      "sha256": "ff491267fd3a6632dbaf765003fec2d924ce48e83231611a8d2d241b03a83fc1",
-      "rows": 8148
+      "bytes": 2596178,
+      "sha256": "920fba6d536a4c332b4a6d55d8d84eecc2c2213c41da04a96e3fb8ccd6979d9a",
+      "rows": 9914
     },
     {
       "file": "datasets/datapackage.json",
@@ -321,25 +337,25 @@
       "file": "datasets/economic-calendar-claims.csv",
       "name": "economic-calendar-claims.csv",
       "format": "csv",
-      "bytes": 167279,
-      "sha256": "487d278885bbcbed48b7cc96b7d62eca238f46d31bdc664ac22b97083a246f77",
-      "rows": 287
+      "bytes": 176063,
+      "sha256": "94bf9642b27e0a53a4a20fbd94327f671e298a3f52cbee7da4e9fe433e6e1746",
+      "rows": 299
     },
     {
       "file": "datasets/economic-calendar-summary.json",
       "name": "economic-calendar-summary.json",
       "format": "json",
-      "bytes": 58862,
-      "sha256": "5583c06d7d396aecf0592773107aef538156dd36b12d8566b47b82225f53ab8f",
-      "as_of": "2026-12-01"
+      "bytes": 60594,
+      "sha256": "172b19cfea52b69ff853dc5045b41d373806381fe8fb84c3663e195eff9cb077",
+      "as_of": "2026-12-08"
     },
     {
       "file": "datasets/economic-calendar.csv",
       "name": "economic-calendar.csv",
       "format": "csv",
-      "bytes": 56231,
-      "sha256": "7792c2c1b9e385f728dd83e2bcaff572e1d19a75452ce8ffa3c8a1769c0bbae8",
-      "rows": 222
+      "bytes": 61168,
+      "sha256": "4b42a9b71562f71387a975745637000ca3a7bc13d81552f31c35762bdbde42af",
+      "rows": 242
     },
     {
       "file": "datasets/fed-rate-history.csv",
@@ -360,17 +376,17 @@
       "file": "datasets/futures-prop-us-summary.json",
       "name": "futures-prop-us-summary.json",
       "format": "json",
-      "bytes": 22322,
-      "sha256": "cf7163035d5356823547fc14991c6c1db512182ec753482ad3715c27a5e47605",
-      "as_of": "2026-11-11"
+      "bytes": 21446,
+      "sha256": "48d8b3d8b2a2c01ef8d8a56714206b227a63ffe02e210bf56ad71d48e480ab1e",
+      "as_of": "2026-12-08"
     },
     {
       "file": "datasets/futures-prop-us.csv",
       "name": "futures-prop-us.csv",
       "format": "csv",
-      "bytes": 2137332,
-      "sha256": "b25f53a2320a31dfc655c8d8ea6efdf9cd724b2eaf23ec7f4d2f875fdbed8181",
-      "rows": 220
+      "bytes": 1947239,
+      "sha256": "cc328d3c95718c37115897181b66aeda934e290d0d5aba2e8eeac38f0618d549",
+      "rows": 208
     },
     {
       "file": "datasets/fx-brokers-summary.json",
@@ -495,24 +511,24 @@
       "file": "datasets/market-hours-claims.csv",
       "name": "market-hours-claims.csv",
       "format": "csv",
-      "bytes": 260139,
-      "sha256": "f10ad969a23c5e10d89e89b14f34883f55d5c0fc4fecb511c2ea8c07c11f95d7",
-      "rows": 377
+      "bytes": 268407,
+      "sha256": "f807820461d3268a4f740d43171d2f1770bcb93100d34dc7169658ec631798ec",
+      "rows": 389
     },
     {
       "file": "datasets/market-hours-summary.json",
       "name": "market-hours-summary.json",
       "format": "json",
-      "bytes": 44123,
-      "sha256": "d031f7d3f0b2b124fdea59ee11b25468da9c9e3e47b4934ef152162690db16ce",
+      "bytes": 44581,
+      "sha256": "2d7cc1ae99540d5d1f66422b4bed0509b33b6d0644c97899c841fd49a8faa2ad",
       "as_of": "2026-12-01"
     },
     {
       "file": "datasets/market-hours.json",
       "name": "market-hours.json",
       "format": "json",
-      "bytes": 51953,
-      "sha256": "43f3c04254663278f082e566cab9c3a3c028a6a94f9426772a4c64b66fc069fb",
+      "bytes": 53039,
+      "sha256": "1fe10fad7fbb5064caac2aa3238459b88cb6326c17737cec64c10420ce6d4fca",
       "as_of": "2026-12-01"
     },
     {
@@ -559,24 +575,24 @@
       "file": "datasets/payout-tracker-daily.csv",
       "name": "payout-tracker-daily.csv",
       "format": "csv",
-      "bytes": 15522,
-      "sha256": "b062d8c80caa99ea1c989d39b7cd1f5da2aeab98c7677de69c9c1e3eca201f03",
-      "rows": 424
+      "bytes": 15831,
+      "sha256": "16f7a7a4dd36c1876af5e2aa266c579875721598246c48e61bf5109bd3794040",
+      "rows": 432
     },
     {
       "file": "datasets/payout-tracker-summary.json",
       "name": "payout-tracker-summary.json",
       "format": "json",
       "bytes": 5357,
-      "sha256": "597789505c4d96caabfdb2dae62d7c3f38d24f535360dc463c328649b1c129a4",
-      "as_of": "2026-12-03"
+      "sha256": "1462250b841918e71625aae1e4fc288ea6add14c5cf3efc17320c34044ad90a6",
+      "as_of": "2026-12-07"
     },
     {
       "file": "datasets/payout-tracker.csv",
       "name": "payout-tracker.csv",
       "format": "csv",
-      "bytes": 2210,
-      "sha256": "ed8156f8ff66f77a18ad49bb62b4f0ae944356469cbcd9b6fb92369faf10716e",
+      "bytes": 2207,
+      "sha256": "ba87701d179f36b53e0172b4a513d08b32d43229f8757709e1d7c0f819aeea87",
       "rows": 10
     },
     {
@@ -607,9 +623,9 @@
       "file": "datasets/prop-calculator-presets.json",
       "name": "prop-calculator-presets.json",
       "format": "json",
-      "bytes": 319922,
-      "sha256": "8f8d316c6bfa67431a3c05aa1cfd43a48b51abcfff003b28e2f6eafe82c77c79",
-      "as_of": "2026-11-11"
+      "bytes": 323674,
+      "sha256": "a453515041c0118cf5842fd2e822ce9480950417a8c84e02042d0a5a3636d8e5",
+      "as_of": "2026-12-08"
     },
     {
       "file": "datasets/prop-country-access-forex.csv",
@@ -631,32 +647,32 @@
       "file": "datasets/prop-crypto-summary.json",
       "name": "prop-crypto-summary.json",
       "format": "json",
-      "bytes": 10116,
-      "sha256": "b5e612d68ad56d0f3e87088cb41a17391ec9afeefd447afac98e2c03d9c8a2f2",
+      "bytes": 10913,
+      "sha256": "e0f2e312c68cf21883bd385cd33e8c902d181136179363fc8d57f180ad706af5",
       "as_of": "2026-12-01"
     },
     {
       "file": "datasets/prop-crypto.csv",
       "name": "prop-crypto.csv",
       "format": "csv",
-      "bytes": 1706738,
-      "sha256": "9fc10c7b99d2c1f074f4da44bc141e3db436823cc41cf14f0bfecaa85fa5cd1c",
-      "rows": 207
+      "bytes": 1725126,
+      "sha256": "2dbd85b479c8ced0cfe1aecae28b8ba912a3f2e88bc33bfcc131c702c9048eff",
+      "rows": 209
     },
     {
       "file": "datasets/prop-fine-print-summary.json",
       "name": "prop-fine-print-summary.json",
       "format": "json",
-      "bytes": 2839,
-      "sha256": "e01e6278342eea84a950fff65f2a9eee3bb04242d56db5ae50bd4e8b4bbd6423",
-      "as_of": "2026-11-11"
+      "bytes": 2892,
+      "sha256": "c5a93fb72f84dde17c07a58203c0869b215cd704c571906da3e04855647b9e44",
+      "as_of": "2026-12-08"
     },
     {
       "file": "datasets/prop-fine-print.csv",
       "name": "prop-fine-print.csv",
       "format": "csv",
-      "bytes": 9074,
-      "sha256": "f1c99d74c9ab336c254fac600f9af8673655db76bee2e8e66b8b5a54a4e71302",
+      "bytes": 9248,
+      "sha256": "77ddeb3cd459629989260c253ed1857b6f8ff28ef90cbbd39c17a1aebb0f1e0b",
       "rows": 50
     },
     {
@@ -679,72 +695,72 @@
       "file": "datasets/prop-forex-summary.json",
       "name": "prop-forex-summary.json",
       "format": "json",
-      "bytes": 27669,
-      "sha256": "edfebae8c178032b4f5d2edddad11d3db6fd21737036914c6d14bf4b368154ea",
-      "as_of": "2026-11-11"
+      "bytes": 22666,
+      "sha256": "dc548e9ac801bc2fd59b450ee926a3b54b9c78d49eafb6d30b29a936ac7aa850",
+      "as_of": "2026-12-08"
     },
     {
       "file": "datasets/prop-forex.csv",
       "name": "prop-forex.csv",
       "format": "csv",
-      "bytes": 4218287,
-      "sha256": "2f79c162b87652e7d99969ab589499bc4aab4eb34d1da758cfcf5ca6dc2fce13",
-      "rows": 434
+      "bytes": 3768807,
+      "sha256": "297615cf4f35336fbbe9f1b257321ea33d2e81ae9b68dc53960ae6a12b2bdb5e",
+      "rows": 412
     },
     {
       "file": "datasets/prop-gap-test-summary.json",
       "name": "prop-gap-test-summary.json",
       "format": "json",
-      "bytes": 12629,
-      "sha256": "8e6b3b7659e10ae09a7ff3b269c9a16abcfac818e4e1a852099890c3085cadc6",
-      "as_of": "2026-11-11"
+      "bytes": 13066,
+      "sha256": "4b647c5bce1ae7c1b4c025e4f6e16f59469f5811dba4cd4b5e2db999034ddef7",
+      "as_of": "2026-12-08"
     },
     {
       "file": "datasets/prop-gap-test.csv",
       "name": "prop-gap-test.csv",
       "format": "csv",
-      "bytes": 14904,
-      "sha256": "bff6103f3c131d2023aabfd17b54bbe28276c765f1b74a1582761ddc6159d9e2",
-      "rows": 30
+      "bytes": 11924,
+      "sha256": "5578ca862bd170f0ea70f5c69292445271bbcb100d24732583694be9f95ba679",
+      "rows": 24
     },
     {
       "file": "datasets/prop-news-rules-claims.csv",
       "name": "prop-news-rules-claims.csv",
       "format": "csv",
-      "bytes": 16628,
-      "sha256": "1bf519925bfdedcc29c0cb814ad8d0edaa067f21b179e7bee6b2447632e2100d",
+      "bytes": 16870,
+      "sha256": "4856ec78cb046140a005ab6d91cefc5ae8c972bec110e5f858bd1b0bf7c2b561",
       "rows": 28
     },
     {
       "file": "datasets/prop-news-rules-summary.json",
       "name": "prop-news-rules-summary.json",
       "format": "json",
-      "bytes": 52632,
-      "sha256": "29f9852d7bc81b3d0bdb7aa495fd2758b6f12f0f408a69096f1eb2b487fca1a1",
-      "as_of": "2026-11-10"
+      "bytes": 48768,
+      "sha256": "184700c390c63d1a306f00d04729af9044b99fd1b05dab6c559029480711dd36",
+      "as_of": "2026-12-08"
     },
     {
       "file": "datasets/prop-news-rules.csv",
       "name": "prop-news-rules.csv",
       "format": "csv",
-      "bytes": 13305,
-      "sha256": "a176e6a9053afa75797fdba6970d411338986122a1942fe92ba5ff3cf3036eb7",
+      "bytes": 13474,
+      "sha256": "815301bd438f25035978e97be2da114e6d55de91e2b1973f4fc50dc1a002c0eb",
       "rows": 47
     },
     {
       "file": "datasets/prop-stocks-summary.json",
       "name": "prop-stocks-summary.json",
       "format": "json",
-      "bytes": 5158,
-      "sha256": "00424ec8dd9235f042c39c8236d1568a40c857ae12adf67513b02f73f62bf1f1",
-      "as_of": "2026-10-27"
+      "bytes": 4669,
+      "sha256": "8c225da8e8b32db3fdb0e65ef00f2f4e4da310ddca435a3221ae192c11cf49e7",
+      "as_of": "2026-12-07"
     },
     {
       "file": "datasets/prop-stocks.csv",
       "name": "prop-stocks.csv",
       "format": "csv",
-      "bytes": 678716,
-      "sha256": "dcba75a3e86def525b88e08a4a5f3d69c73ab071c76c7a035670ded45763cc14",
+      "bytes": 675661,
+      "sha256": "b492e6919d2c7d9137ffccf6561ccd369feecd8f43d55ff06f1435cfc3604e4d",
       "rows": 51
     },
     {
@@ -759,33 +775,33 @@
       "file": "datasets/prop-stress-test-summary.json",
       "name": "prop-stress-test-summary.json",
       "format": "json",
-      "bytes": 8894,
-      "sha256": "5fdd3393a40bdc5d2af6564ec2b5e462a8c83e34cf256dbfdaaead73e1818235",
-      "as_of": "2026-11-11"
+      "bytes": 8999,
+      "sha256": "05f7e65144e45eb9e150dcfb1235941361dd8dca0fc4828b4261554f911c8afb",
+      "as_of": "2026-12-08"
     },
     {
       "file": "datasets/prop-stress-test.csv",
       "name": "prop-stress-test.csv",
       "format": "csv",
-      "bytes": 7686,
-      "sha256": "4f6a5d8a6416887ce8585b19fc30a8d38aa7a83119ca7555966f02d3437adcd5",
-      "rows": 66
+      "bytes": 7344,
+      "sha256": "d2d267caafde848a452c1899f154682c3e0afb6012875dba07272345d30c7272",
+      "rows": 63
     },
     {
       "file": "datasets/prop-terms-clauses-summary.json",
       "name": "prop-terms-clauses-summary.json",
       "format": "json",
       "bytes": 1471,
-      "sha256": "39668e5de78bb207d2a1d897bb0bedfab29d22b630b33536b1f449283feeb1c6",
-      "as_of": "2026-11-22"
+      "sha256": "4f32f55b2fcbaee1a9e63af5fd04a841a13d4200c943f2ae285cf859c1ef89f0",
+      "as_of": "2026-12-08"
     },
     {
       "file": "datasets/prop-terms-clauses.csv",
       "name": "prop-terms-clauses.csv",
       "format": "csv",
-      "bytes": 308379,
-      "sha256": "521eb04e42a8fbdb58f047fc2e6d57f8d8ce547d00181703dc23dca33f7eef2c",
-      "rows": 1310
+      "bytes": 307749,
+      "sha256": "6fc626ed4821187a4b592749b555fb543b38bdcb4c64cc73627f38edcf1775b7",
+      "rows": 1300
     },
     {
       "file": "datasets/prop-universe-additions.csv",
@@ -869,16 +885,16 @@
       "file": "datasets/stock-brokers-summary.json",
       "name": "stock-brokers-summary.json",
       "format": "json",
-      "bytes": 3592,
-      "sha256": "1a126041b4b08bfbfac226c3599339a29b590600dc0b2748a9630edc0f91257d",
-      "as_of": "2026-10-22"
+      "bytes": 3470,
+      "sha256": "39af6e511f475a6ed8fa796d5ce7778a4822eca71534ee615185d267e60dc661",
+      "as_of": "2026-12-07"
     },
     {
       "file": "datasets/stock-brokers.csv",
       "name": "stock-brokers.csv",
       "format": "csv",
-      "bytes": 140189,
-      "sha256": "6a1512e75a66855d47d41980592362a926a3fde2dc06a5d33909c3b330a44c84",
+      "bytes": 130949,
+      "sha256": "fcb13890e6801620073954cdb15ad5121f153a436b41db0092436de56dadcbd3",
       "rows": 29
     },
     {
@@ -956,16 +972,16 @@
       "file": "datasets/wayback-archive.csv",
       "name": "wayback-archive.csv",
       "format": "csv",
-      "bytes": 134308,
-      "sha256": "297ef18da8e8f921e4705eecd7c323062ae101add57b70821ea2487a14abceb8",
-      "rows": 738
+      "bytes": 149592,
+      "sha256": "a46663dc11272cf9b3ceccb2efdd192696c03a5f79d73368e95ab13f0e8d4fa4",
+      "rows": 801
     },
     {
       "file": "datasets/wording-ledger.json",
       "name": "wording-ledger.json",
       "format": "json",
       "bytes": 40663,
-      "sha256": "9becc0f601b5522954e6e5d8cd07e538141b71484b658975c95cf0d7fcc45da9"
+      "sha256": "09e9ef94c517df1ba9c8d40cf937419da9f4ed73cbb8277ec1bb452db83703f0"
     },
     {
       "file": "datasets/yield-curve-daily.csv",
@@ -981,6 +997,193 @@
       "format": "json",
       "bytes": 3830,
       "sha256": "d9cb291845bb16ce661dd38780bcd30dd5f499a2ad095713a1870c9faecc464e"
+    }
+  ],
+  "teaching_labs": [
+    {
+      "file": "teaching-labs/lab-01-cfd-loss-persistence/CITATION.cff",
+      "bytes": 1454,
+      "sha256": "9a402d747a5a21f66f9473ee77743e620201140503871533f6f9a83453fb357d"
+    },
+    {
+      "file": "teaching-labs/lab-01-cfd-loss-persistence/citations/citation-apa.txt",
+      "bytes": 228,
+      "sha256": "541d14c28f584b74416c96b3df822c21628546005312df68184df5d0d085475d"
+    },
+    {
+      "file": "teaching-labs/lab-01-cfd-loss-persistence/citations/citation.bib",
+      "bytes": 606,
+      "sha256": "45d657062989f26e88e6a2d837958b9794e1fbf0c348035e5da10f8103b9e427"
+    },
+    {
+      "file": "teaching-labs/lab-01-cfd-loss-persistence/citations/citation.ris",
+      "bytes": 528,
+      "sha256": "45afbee827a0dba28d9c6b5da68c10a4de273f419524f0e173c8d3817aa26301"
+    },
+    {
+      "file": "teaching-labs/lab-01-cfd-loss-persistence/data/cfd-loss-rates-history.csv",
+      "bytes": 84991,
+      "sha256": "b0f95e8a5fd66689db0bc214ead7460b61bad432eb62aed0669f3e48f341f0c3"
+    },
+    {
+      "file": "teaching-labs/lab-01-cfd-loss-persistence/data/cfd-loss-rates-live.csv",
+      "bytes": 20457,
+      "sha256": "105e0d59bc7768d37a5815ecb41fd2b0bcc983278ee91ba951337b98b9eac634"
+    },
+    {
+      "file": "teaching-labs/lab-01-cfd-loss-persistence/data/LICENSE-CC-BY-4.0.txt",
+      "bytes": 1828,
+      "sha256": "eec04347103556e99405f82196ad16fdd9225d19c2c6f06ec0dda8d9153d50a2"
+    },
+    {
+      "file": "teaching-labs/lab-01-cfd-loss-persistence/instructor-solution-key.md",
+      "bytes": 8906,
+      "sha256": "8f1cb05bd6a58cf6cae963870cd1c1e36f54ad6f63a32c7d6946ab1196a4f6f1"
+    },
+    {
+      "file": "teaching-labs/lab-01-cfd-loss-persistence/lab_01_cfd_loss_persistence.ipynb",
+      "bytes": 19002,
+      "sha256": "8135c2531565de351c76ed548ed513228dc80a63a9fe1dda78435a5f83eff51b"
+    },
+    {
+      "file": "teaching-labs/lab-01-cfd-loss-persistence/lab_01_cfd_loss_persistence.Rmd",
+      "bytes": 6170,
+      "sha256": "bb1661db91d0002a88fb4f7fd2d584210bda619e36a290047e0a5e4b3fa6e2c2"
+    },
+    {
+      "file": "teaching-labs/lab-01-cfd-loss-persistence/problem-set.md",
+      "bytes": 5350,
+      "sha256": "16797ae2d98a30aae12ac066cf7ce404b8202ec8141ca95eff0c37b23f2d1571"
+    },
+    {
+      "file": "teaching-labs/lab-01-cfd-loss-persistence/README.md",
+      "bytes": 4550,
+      "sha256": "c0064d9eb3fa3e05139d0115ad5244fab89008c92515d7bd86e424269324970b"
+    },
+    {
+      "file": "teaching-labs/lab-02-prop-ruin-drawdown/CITATION.cff",
+      "bytes": 1676,
+      "sha256": "12f193d01fa58f648d494bdeaa45c6532e6c033cce360b2fae447fc838c8716b"
+    },
+    {
+      "file": "teaching-labs/lab-02-prop-ruin-drawdown/citations/citation-apa.txt",
+      "bytes": 244,
+      "sha256": "dcf7310c9030ef000fea11645d2f2d068ccf0ba1d127f5e6bf54e28ad0858b2c"
+    },
+    {
+      "file": "teaching-labs/lab-02-prop-ruin-drawdown/citations/citation.bib",
+      "bytes": 657,
+      "sha256": "d4d24244e82d709d74608590ee0aaeb111bb363aa5191f49aa393b84b765a9b3"
+    },
+    {
+      "file": "teaching-labs/lab-02-prop-ruin-drawdown/citations/citation.ris",
+      "bytes": 604,
+      "sha256": "2e11b1ae2aa7239fe35d0dc35e3247f89197914e9b0529e724bff8d7f8a14252"
+    },
+    {
+      "file": "teaching-labs/lab-02-prop-ruin-drawdown/data/LICENSE-CC-BY-4.0.txt",
+      "bytes": 2291,
+      "sha256": "79dd925de219ee869c124a648272823884876dc38f845d1d8d41aa9eaf8f75ad"
+    },
+    {
+      "file": "teaching-labs/lab-02-prop-ruin-drawdown/data/monte-carlo-pass-rates.csv",
+      "bytes": 38527,
+      "sha256": "b8e3b373537ce8dd7833c35fb717b6401ca98f173bb43bade2b6219bc8ee7d81"
+    },
+    {
+      "file": "teaching-labs/lab-02-prop-ruin-drawdown/instructor-solution-key.md",
+      "bytes": 9522,
+      "sha256": "1589ee7b9a938ea900fdcb3793de525d71316e9fa77758ee5f4043f34e8fb9e3"
+    },
+    {
+      "file": "teaching-labs/lab-02-prop-ruin-drawdown/lab_02_prop_ruin_drawdown.ipynb",
+      "bytes": 19662,
+      "sha256": "7bbdf08643de6600834170540af838c0b7b394c9b47401fd2aee9cbf4af502dc"
+    },
+    {
+      "file": "teaching-labs/lab-02-prop-ruin-drawdown/lab_02_prop_ruin_drawdown.Rmd",
+      "bytes": 6284,
+      "sha256": "9adae997f6967c658996b3206a9f10ac3fc711c6ec0ff16edb503f8a9aad577e"
+    },
+    {
+      "file": "teaching-labs/lab-02-prop-ruin-drawdown/problem-set.md",
+      "bytes": 5524,
+      "sha256": "a2090147d65783b240c5ad7eee978bdeb7bf9ed91427ca8b939db4d558c8ff9b"
+    },
+    {
+      "file": "teaching-labs/lab-02-prop-ruin-drawdown/README.md",
+      "bytes": 5219,
+      "sha256": "928c5bd355ace367d95d177594db3dbb445fb176621058eb9157f4b5e7304e76"
+    },
+    {
+      "file": "teaching-labs/lab-03-cot-macro-volatility/CITATION.cff",
+      "bytes": 1561,
+      "sha256": "d342deda8c07c3bfe5c4e476ab9ede012ca9e9cec20b9014fa0ba7a4c89e27b9"
+    },
+    {
+      "file": "teaching-labs/lab-03-cot-macro-volatility/citations/citation-apa.txt",
+      "bytes": 210,
+      "sha256": "48314dade1f1100ba7abea7319d1b96ce63bed276d398789365356dec9cbf036"
+    },
+    {
+      "file": "teaching-labs/lab-03-cot-macro-volatility/citations/citation.bib",
+      "bytes": 659,
+      "sha256": "000ef2ec3bad6dc18bb63f037a5425aa31ef98ce392155b55c523c501247da23"
+    },
+    {
+      "file": "teaching-labs/lab-03-cot-macro-volatility/citations/citation.ris",
+      "bytes": 609,
+      "sha256": "2ab455003708aa1dd161f7a458f548ff75c3bb4bfe215a42b9ef8fcd59de99a4"
+    },
+    {
+      "file": "teaching-labs/lab-03-cot-macro-volatility/data/crowd-gauge-history.csv",
+      "bytes": 973087,
+      "sha256": "a0b93513aff6014f1c1a9ed803c769c9777aac3a6b9b1ddc70bb69ae003a7b35"
+    },
+    {
+      "file": "teaching-labs/lab-03-cot-macro-volatility/data/economic-calendar.csv",
+      "bytes": 56231,
+      "sha256": "7792c2c1b9e385f728dd83e2bcaff572e1d19a75452ce8ffa3c8a1769c0bbae8"
+    },
+    {
+      "file": "teaching-labs/lab-03-cot-macro-volatility/data/fed-rate-history.csv",
+      "bytes": 3351,
+      "sha256": "42d07006ed8ff4eb11ec22a16c1f22337497046cec227f0a60a3245c0f3f1e22"
+    },
+    {
+      "file": "teaching-labs/lab-03-cot-macro-volatility/data/LICENSE-CC-BY-4.0.txt",
+      "bytes": 1965,
+      "sha256": "e730364200ecb42429565664a24a5418d4692b9689dbdc122c3f4972c080ff9c"
+    },
+    {
+      "file": "teaching-labs/lab-03-cot-macro-volatility/instructor-solution-key.md",
+      "bytes": 9067,
+      "sha256": "28ad92c67b0aef5cca05b241fd6304730ac5c021b9a65ea4479a2b38f214ef14"
+    },
+    {
+      "file": "teaching-labs/lab-03-cot-macro-volatility/lab_03_cot_macro_volatility.ipynb",
+      "bytes": 16782,
+      "sha256": "40ab3ab5ef83ae07cc3902d3de99e7c28a491a8ee7ae83222e9e1184d695d58b"
+    },
+    {
+      "file": "teaching-labs/lab-03-cot-macro-volatility/lab_03_cot_macro_volatility.Rmd",
+      "bytes": 6129,
+      "sha256": "4d2a0dc9493a009e4123dc8896fba0828a58a0dd73149f193c50eec24a0993bc"
+    },
+    {
+      "file": "teaching-labs/lab-03-cot-macro-volatility/problem-set.md",
+      "bytes": 5564,
+      "sha256": "b6710f86999ea871da777ee9e62466536e9e228f8f22e18736ea1c0942287a40"
+    },
+    {
+      "file": "teaching-labs/lab-03-cot-macro-volatility/README.md",
+      "bytes": 5462,
+      "sha256": "5ebba926e58eab03bb886132e5be9c32b9eea28d0f762e5e3eb5e9f86458a6a1"
+    },
+    {
+      "file": "teaching-labs/README.md",
+      "bytes": 6799,
+      "sha256": "5ddbda785e235c8519fb68dfc29ad8bdbdf696f95161c8c05350c0125e9ca0e6"
     }
   ]
 }
