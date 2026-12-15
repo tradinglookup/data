@@ -1,305 +1,120 @@
-# TradingLookup Open Financial Datasets (2026-12-14)
+# TradingLookup Open Financial Datasets
 
-Public CC BY 4.0 data mirror for [TradingLookup](https://tradinglookup.com/data/) (https://github.com/tradinglookup/data), an independent read-only financial data directory. Release `v2026.12.3` (December 2026, deposit date `2026-12-14`, ledger date `2026-12-04`, Zenodo DOI minting `2026-12-14`).
+Public CC BY 4.0 data mirror for [TradingLookup](https://tradinglookup.com/data/), an independent read-only financial data directory maintained by Alexander Burnett and Sydney Stones. Release `v2026.12.4` (December 2026, snapshot generated 2026-12-15).
 
-Every measured figure is read from public firm disclosures, official regulatory registers, or primary exchange and central-bank releases, with verification dates and canonical URLs preserved in each published ledger.
+Every figure is read from each firm's own public pages, an official regulatory register, or a primary exchange or CFTC release, with verification dates and source links preserved in the published tables.
 
-## Release & Deposit Metadata
+## Release Summary
 
-- **Release Version:** `v2026.12.3`
-- **Deposit Date:** 2026-12-14
-- **Registry Ledger Date:** 2026-12-04
-- **Zenodo Mint Date:** 2026-12-14
-- **Harvard Dataverse Collection DOI:** [10.7910/DVN/MN9PYC](https://doi.org/10.7910/DVN/MN9PYC)
-- **Canonical Data Hub:** https://tradinglookup.com/data/
-- **Read-Only MCP Endpoint:** https://tradinglookup.com/mcp/directory
-- **License:** CC BY 4.0
+- **Release Version:** `v2026.12.4` (2026-12-15)
+- **Published Files:** 124 files (71 CSV tables, 53 JSON metadata and summary files)
+- **Total CSV Rows:** 136,668
+- **Integrity Manifest:** `checksums.json` (SHA-256 hashes for every staged dataset file)
+- **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+- **Paid Placements:** 0 (data and methodology are never for sale)
 
-## Verified Primary-Source Series Citations
+## Featured Ledgers and Verification Dates
 
-- **UK/EU Retail CFD Loss-Rate Series:** `data/published/cfd-loss-rates-summary.json` (primary-source `as_of: 2026-10-06`, 31 UK/EU providers, median 73.46%, Zenodo DOI `10.5281/zenodo.25016974`, concept DOI `10.5281/zenodo.25016973`, canonical URL https://tradinglookup.com/brokers/cfd-loss-rates/).
-- **FCA COBS 22.5 Risk Warning:** CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage.
-
-## Synchronized Newsroom Canonical Hubs (2026-12-14)
-
-| Beat / Trigger | Canonical Deep URL | Verified Zenodo DOIs | Data-As-Of |
-|---|---|---|---|
-| Central-Bank Policy Rate vs. Broker Cash-Sweep Gap (2026-12-14) | https://tradinglookup.com/brokers/stocks/ | 10.5281/zenodo.24399934, 10.5281/zenodo.24399975, 10.5281/zenodo.25016989, 10.5281/zenodo.24827771 | `2026-12-14` |
-| Macro Volatility & Platform Outage Readiness Ledger (2026-12-14) | https://tradinglookup.com/economic-calendar/ | 10.5281/zenodo.25016989, 10.5281/zenodo.24399973, 10.5281/zenodo.24827771 | `2026-12-08` |
-| Prop-Firm Rule-Shock & On-Chain Payout Monitor (2026-12-14) | https://tradinglookup.com/prop-firms/changes/ | 10.5281/zenodo.25016965, 10.5281/zenodo.25016959, 10.5281/zenodo.24827851, 10.5281/zenodo.24828999, 10.5281/zenodo.24827831 | `2026-12-13` |
-| Broker Hidden FX and Cash-Interest Gaps | https://tradinglookup.com/brokers/stocks/ | 10.5281/zenodo.24399934, 10.5281/zenodo.24399975, 10.5281/zenodo.25016989, 10.5281/zenodo.24827771 | `2026-12-14` |
-| Crypto Retail Spread Penalty and FCA Readiness | https://tradinglookup.com/crypto-exchanges/uk-licence-tracker/ | 10.5281/zenodo.25016980, 10.5281/zenodo.24399958, 10.5281/zenodo.25016993, 10.5281/zenodo.24827761, 10.5281/zenodo.24827875, 10.5281/zenodo.24827755 | `2026-12-08` |
-| Platform Outages and Macro Event Volatility | https://tradinglookup.com/economic-calendar/ | 10.5281/zenodo.25016989, 10.5281/zenodo.24399973, 10.5281/zenodo.25016987, 10.5281/zenodo.24827771, 10.5281/zenodo.24484299 | `2026-12-14` |
-| Prediction Market Calibration and US State Regulatory Actions | https://tradinglookup.com/prediction-markets/ | 10.5281/zenodo.25169870, 10.5281/zenodo.25016982, 10.5281/zenodo.24828940 | `2026-12-13` |
-| Prop-Firm True Costs, On-Chain Payouts, and Closures | https://tradinglookup.com/prop-firms/payout-proof/ | 10.5281/zenodo.25016959, 10.5281/zenodo.25016956, 10.5281/zenodo.24827851, 10.5281/zenodo.24827831, 10.5281/zenodo.24827837 | `2026-12-13` |
-| Retail CFD Loss Rates (UK and EU Regulated Brokers) | https://tradinglookup.com/brokers/cfd-loss-rates/ | 10.5281/zenodo.25016974, 10.5281/zenodo.24400045, 10.5281/zenodo.23735499 | `2026-12-14` |
-
-## Minted Zenodo Micro-Dataset DOIs (16 Bundles, Version 2026.12)
-
-| Dataset Bundle | Version DOI | Concept DOI | Version | Minted At | Canonical Deep URL |
+| Dataset | File | Rows / Scope | Verified As Of | SHA-256 (prefix) | Source Hub |
 |---|---|---|---|---|---|
-| US Futures Prop Firm Drawdown and Activation Fees | [10.5281/zenodo.25016956](https://doi.org/10.5281/zenodo.25016956) | 10.5281/zenodo.25016955 | `2026.12` | 2026-12-09 | https://tradinglookup.com/prop-firms/us-futures/ |
-| Retail Prop Firm Payout Rules and Consistency Buffers | [10.5281/zenodo.25016959](https://doi.org/10.5281/zenodo.25016959) | 10.5281/zenodo.25016958 | `2026.12` | 2026-12-09 | https://tradinglookup.com/prop-firms/payout-rules/ |
-| Prop Firm Fine Print Disclosure Index (2026) | [10.5281/zenodo.25016961](https://doi.org/10.5281/zenodo.25016961) | 10.5281/zenodo.25016960 | `2026.12` | 2026-12-09 | https://tradinglookup.com/prop-firms/fine-print-index/ |
-| Prop Firm Monte Carlo Pass Probability and Ruin Math | [10.5281/zenodo.25016963](https://doi.org/10.5281/zenodo.25016963) | 10.5281/zenodo.25016962 | `2026.12` | 2026-12-09 | https://tradinglookup.com/prop-firms/pass-probability-study/ |
-| Prop Firm Historical Fee and Rule Changes Ledger | [10.5281/zenodo.25016965](https://doi.org/10.5281/zenodo.25016965) | 10.5281/zenodo.25016964 | `2026.12` | 2026-12-09 | https://tradinglookup.com/prop-firms/changes/ |
-| EU/UK CFD Broker Retail Loss Rates (2018-2026) | [10.5281/zenodo.25016974](https://doi.org/10.5281/zenodo.25016974) | 10.5281/zenodo.25016973 | `2026.12` | 2026-12-09 | https://tradinglookup.com/brokers/cfd-loss-rates/ |
-| UK FCA Crypto Exchange License Register Tracker | [10.5281/zenodo.25016980](https://doi.org/10.5281/zenodo.25016980) | 10.5281/zenodo.25016979 | `2026.12` | 2026-12-09 | https://tradinglookup.com/crypto-exchanges/uk-licence-tracker/ |
-| US State Prediction Market Regulatory Actions (2026) | [10.5281/zenodo.25016982](https://doi.org/10.5281/zenodo.25016982) | 10.5281/zenodo.25016981 | `2026.12` | 2026-12-09 | https://tradinglookup.com/prediction-markets/ |
-| Global Exchange Market Hours and Holiday Schedules | [10.5281/zenodo.25016987](https://doi.org/10.5281/zenodo.25016987) | 10.5281/zenodo.25016986 | `2026.12` | 2026-12-09 | https://tradinglookup.com/markets/ |
-| High-Impact Macro Economic Release Calendar (2026-2027) | [10.5281/zenodo.25016989](https://doi.org/10.5281/zenodo.25016989) | 10.5281/zenodo.25016988 | `2026.12` | 2026-12-09 | https://tradinglookup.com/economic-calendar/ |
-| CFTC COT Retail Positioning Crowd Gauge Series | [10.5281/zenodo.25016991](https://doi.org/10.5281/zenodo.25016991) | 10.5281/zenodo.25016990 | `2026.12` | 2026-12-09 | https://tradinglookup.com/trading-tools/ |
-| Perps DEX and Prediction Market Fee Curves (2026) | [10.5281/zenodo.25016993](https://doi.org/10.5281/zenodo.25016993) | 10.5281/zenodo.25016992 | `2026.12` | 2026-12-09 | https://tradinglookup.com/trading-tools/fee-curve-calculator/ |
-| prediction market macro calibration panel | [10.5281/zenodo.25169870](https://doi.org/10.5281/zenodo.25169870) | 10.5281/zenodo.25169869 | `1.0.0` | 2026-12-14 | https://tradinglookup.com/data/ |
-| retail vs institutional positioning panel | [10.5281/zenodo.25169883](https://doi.org/10.5281/zenodo.25169883) | 10.5281/zenodo.25169882 | `1.0.0` | 2026-12-14 | https://tradinglookup.com/data/ |
-| cross venue retail execution drag benchmark | [10.5281/zenodo.25169885](https://doi.org/10.5281/zenodo.25169885) | 10.5281/zenodo.25169884 | `1.0.0` | 2026-12-14 | https://tradinglookup.com/data/ |
-| global financial regulatory enforcement panel | [10.5281/zenodo.25169887](https://doi.org/10.5281/zenodo.25169887) | 10.5281/zenodo.25169886 | `2026.12.0` | 2026-12-14 | https://tradinglookup.com/data/ |
+| US Futures Prop Firm Ledger | `datasets/futures-prop-us.csv` | 208 | 2026-12-08 | `cc328d3c9571` | [Canonical page](https://tradinglookup.com/prop-firms/us-futures/) |
+| Forex Prop Firm Ledger | `datasets/prop-forex.csv` | 412 | 2026-12-08 | `297615cf4f35` | [Canonical page](https://tradinglookup.com/prop-firms/forex/) |
+| Crypto Prop Firm Ledger | `datasets/prop-crypto.csv` | 209 | 2026-12-01 | `2dbd85b479c8` | [Canonical page](https://tradinglookup.com/prop-firms/crypto/) |
+| Stocks Prop Firm Ledger | `datasets/prop-stocks.csv` | 51 | 2026-12-07 | `b492e6919d2c` | [Canonical page](https://tradinglookup.com/prop-firms/stocks/) |
+| Prop Firm Fine Print Index | `datasets/prop-fine-print.csv` | 50 | 2026-12-08 | `77ddeb3cd459` | [Canonical page](https://tradinglookup.com/prop-firms/fine-print-index/) |
+| Prop Firm Rule Stress Test | `datasets/prop-stress-test.csv` | 63 | 2026-12-08 | `d2d267caafde` | [Canonical page](https://tradinglookup.com/prop-firms/pass-probability-study/) |
+| Retail CFD Loss-Rate Series (Live) | `datasets/cfd-loss-rates-live.csv` | 31 | Oct 2026 primary read | `105e0d59bc77` | [Canonical page](https://tradinglookup.com/brokers/cfd-loss-rates/) |
+| Retail CFD Loss-Rate Series (Quarterly History) | `datasets/cfd-loss-rates-history.csv` | 404 | Oct 2026 primary read | `b0f95e8a5fd6` | [Canonical page](https://tradinglookup.com/data/state-of-retail-cfd-losses/) |
+| Prop Firm Payout Proof Ledger | `datasets/payout-proof.csv` | 50 | 2026-11-25 | `a5fb5d352f30` | [Canonical page](https://tradinglookup.com/prop-firms/payout-proof/) |
+| Prop Firm Published Pass and Payout Rates | `datasets/prop-firm-published-rates.csv` | 24 | 2026-12-15 | `ac00fb6235a0` | [Canonical page](https://tradinglookup.com/prop-firms/pass-and-payout-rates/) |
+| UK FCA Cryptoasset Register Tracker | `datasets/crypto-licence-uk.csv` | 54 | 2026-11-25 | `fb2cacadb626` | [Canonical page](https://tradinglookup.com/crypto-exchanges/uk-licence-tracker/) |
+| US Crypto Exchange State Availability | `datasets/us-crypto-state-access.csv` | 1,176 | 2026-12-01 | `f0a8db8e3fdb` | [Canonical page](https://tradinglookup.com/crypto-exchanges/availability/) |
+| Crypto Exchange Spot Fee Schedules | `datasets/crypto-exchange-fees.csv` | 55 | 2026-12-15 | `98f303b0272a` | [Canonical page](https://tradinglookup.com/crypto-exchanges/fees/) |
+| Crypto Perpetual Futures Fees and Funding | `datasets/crypto-perps.csv` | 53 | 2026-12-01 | `1cc0bb09f692` | [Canonical page](https://tradinglookup.com/crypto-exchanges/perps/) |
+| Economic Calendar Releases | `datasets/economic-calendar.csv` | 242 | 2026-12-08 | `4b42a9b71562` | [Canonical page](https://tradinglookup.com/economic-calendar/) |
+| Prop Firm Rule & Price Changelog | `datasets/data-changelog.csv` | 9,914 | 2026-12-15 | `920fba6d536a` | [Canonical page](https://tradinglookup.com/prop-firms/changes/) |
 
-## Embedded 30-Second Newsroom Fact Blocks
+## Key Measured Snapshots
 
-[//]: # (TL_NEWSROOM_FACT_BLOCK_START)
-### Central-Bank Policy Rate vs. Broker Cash-Sweep Gap (2026-12-14)
-- **Trigger ID:** `2026-12-14-central-bank-cash-sweep-gap`
-- **Canonical Deep URL:** https://tradinglookup.com/brokers/stocks/
-- **Related Canonical URLs:** https://tradinglookup.com/data/fed-rate-history/ | https://tradinglookup.com/economic-calendar/boe/ | https://tradinglookup.com/economic-calendar/ecb/
-- **Zenodo DOIs:** 10.5281/zenodo.24399934 | 10.5281/zenodo.24399975 | 10.5281/zenodo.25016989 | 10.5281/zenodo.24827771
-- **Harvard Dataverse Collection DOI:** 10.7910/DVN/MN9PYC
-- **Hugging Face Slugs:** `TradingLookup/brokers-stocks` | `TradingLookup/fed-rate-history` | `TradingLookup/economic-calendar`
-- **Kaggle Slugs:** `tradinglookup/brokers-stocks` | `tradinglookup/fed-rate-history` | `tradinglookup/economic-calendar`
-- **Data-As-Of:** 2026-12-14
-## 30-Second Newsroom Fact Block (2026-12-14)
+- **Retail CFD Loss Rates:** 31 UK/EU providers from the October 2026 UK/EU primary read (median disclosed retail loss rate: 73.46%), paired with archived quarterly Wayback Machine series from 2018-Q3.
+- **Prop Firm Fine Print Index:** 50 futures prop firms scored mechanically across 16 disclosure terms as of 2026-12-08.
+- **CFTC COT Crowd Gauge:** 1,092 weekly composite readings from 2006-01-06 through 2026-12-04.
+- **Prop Firm Rule Stress Test:** 63 evaluation plans tested at 10,000 runs per plan across 3 risk levels (as of 2026-12-08).
 
-1. FOMC target range: 4.00%-4.25% (midpoint 4.125%, latest statement 2026-10-28; nearest FOMC calendar meeting 2026-12-09).
-2. Bank of England Bank Rate: 4.00% (decision 2026-11-05; next scheduled BoE MPC 2026-12-17).
-3. ECB policy rate: 2.50% deposit facility (2.65% MRO), effective 2026-09-16 (Interactive Brokers +88 bps, TradeStation -235 bps vs ECB deposit facility) (next ECB Governing Council meeting 2026-12-17).
-4. Across 29 audited stock brokers in stock-brokers.csv (as of 2026-12-07), 12 publish numeric cash interest rates, 6 are explicitly not stated, 10 omit numeric rates on read pages (16 total not stated on read pages), and 1 pays 0.00% (none).
-5. Robinhood pays 3.6% APY ($5/mo Gold, -53 bps vs Fed midpoint); moomoo pays 3.6% APY (promo rate, -53 bps); Interactive Brokers pays up to USD 3.38% (tiered, -75 bps); Public pays 3.30% APY (-83 bps); Fidelity FCASH pays 1.94% (-219 bps); TradeStation pays 0.15% (>$100k non-IRA, -398 bps).
+<!-- TL_RAG_CONSENSUS_START -->
+## Verified Prop Firm Consensus Snapshot (2026-12-15)
 
-| Broker | Cash-Sweep Rate | Qualifier / Condition | Fed Midpoint | Gap vs. Fed Midpoint |
-|---|---|---|---|---|
-| eToro | up to 3.80% | up to 3.80% USD by Club tier | 4.125% | -33 bps |
-| Robinhood | 3.6% APY | 3.6% APY with $5/mo Gold, no cap | 4.125% | -53 bps |
-| moomoo | 3.6% APY | 3.6% APY promo rate (qualifying deposit) | 4.125% | -53 bps |
-| Interactive Brokers | up to USD 3.38% | up to USD 3.38% tiered balance | 4.125% | -75 bps |
-| Public | 3.30% APY | 3.30% APY no fees (3.75% Reserve $20/mo) | 4.125% | -83 bps |
-| Fidelity | 1.94% | FCASH core sweep (1.94% as of 2026-09-18) | 4.125% | -219 bps |
-| TradeStation | 0.15% | 0.15% on cash >$100k non-IRA | 4.125% | -398 bps |
-| Stake | 0.00% (none) | none (firm retains cash interest) | 4.125% | -413 bps |
+Deterministic benchmark generated directly from TradingLookup primary ledgers and the 44,400,000-path Monte Carlo Pass Probability Study across 148 prop firms (balanced 50% win-rate profile: $607.68 median expected cost to first payout vs $300.12 median headline fee, 1.83x; rules snapshot 2026-11-25).
 
-- **Sources:** [Federal Reserve FOMC](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm) | [Bank of England](https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate) | [European Central Bank](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) | [TradingLookup Stock Brokers](https://tradinglookup.com/brokers/stocks/)
-- **Disclaimer:** Data only, not financial advice. Verified by TradingLookup.
+### 15 Highest-Transparency Futures Prop Firms (Fine Print Index)
 
-### Macro Volatility & Platform Outage Readiness Ledger (2026-12-14)
-- **Trigger ID:** `2026-12-14-macro-volatility-outage-ledger`
-- **Canonical Deep URL:** https://tradinglookup.com/economic-calendar/
-- **Related Canonical URLs:** https://tradinglookup.com/economic-calendar/prop-firm-news-rules/
-- **Zenodo DOIs:** 10.5281/zenodo.25016989 | 10.5281/zenodo.24399973 | 10.5281/zenodo.24827771
-- **Harvard Dataverse Collection DOI:** 10.7910/DVN/MN9PYC
-- **Hugging Face Slugs:** `TradingLookup/economic-calendar` | `TradingLookup/economic-calendar-prop-firm-news-rules`
-- **Kaggle Slugs:** `tradinglookup/economic-calendar` | `tradinglookup/economic-calendar-prop-firm-news-rules`
-- **Data-As-Of:** 2026-12-08
-## 30-Second Newsroom Fact Block (2026-12-14)
+Ordered deterministically by Fine Print Index disclosure score (16-term audit), verified pages read, and firm slug:
 
-1. Status-page monitor tracks 45 enabled targets in scripts/collectors/watch/status_sources.csv (18 exchanges, 11 brokers, 11 platforms, 2 prop firms, 3 payment rails).
-2. Detected 87 status-page outage incident(s) overlapping a +-24h CPI/FOMC/BoE/ECB/NFP window across 61 JSONL log file(s), led by Kraken (Kraken Custody - Withdrawal and Deposit Processing Issues, us-cpi-2026-12-10, 22.24h from release).
-3. Dedicated prop-news-rules-summary.json records 13 of 32 firms with a stated news rule (as of 2026-12-08).
-4. Broader 08-news-blackout-trap-index ledger records 130 of 163 firms stating a news-trading rule, including 51 firms with explicit minute-window blackouts.
-5. Active macro volatility window around 2026-12-14: UK-CPI 2026-12-16, BOE 2026-12-17, ECB 2026-12-17, US-CPI 2026-12-10.
+| Firm | Plan | Advertised Fee | Activation Fee | Drawdown Type | Consistency Rule | Simulated Pass Cost | Verification Date |
+|---|---|---|---|---|---|---|---|
+| [Blueberry Futures](https://tradinglookup.com/prop-firms/blueberry-futures/) | Accelerated | $184 | $0 | Intraday Trailing | None eval / 20% funded | $487.06 | 2026-12-08 |
+| [FuturesElite](https://tradinglookup.com/prop-firms/futures-elite/) | Elite | $160 | $0 | EOD Trailing | 40% eval / 50% funded | $368.99 | 2026-12-08 |
+| [Lucid Trading](https://tradinglookup.com/prop-firms/lucid/) | Lucid PRO 50K | $180 | $0 | EOD Trailing | 40% eval / None funded | $475.15 | 2026-11-13 |
+| [MyFundedFutures](https://tradinglookup.com/prop-firms/mffu/) | Builder 50K | $153 | $0 | EOD Trailing | 50% eval / 50% funded | $416.18 | 2026-12-08 |
+| [TopOne Futures](https://tradinglookup.com/prop-firms/topone/) | Elite Daily 50K Evaluation | $218 | $0 | EOD Trailing | 40% eval / 40% funded | $637.19 | 2026-12-08 |
+| [Topstep](https://tradinglookup.com/prop-firms/topstep/) | Trading Combine 50K (No Activation Fee path, RTA on) | $95 | $0 | EOD Trailing | 55% eval / 40% funded | $255.40 | 2026-12-08 |
+| [Swiss Firmup](https://tradinglookup.com/prop-firms/swiss-firmup/) | Pack Pro 50K | $119 | $0 | EOD Trailing | 50% eval / 40% funded | $300.90 | 2026-12-08 |
+| [Phidias](https://tradinglookup.com/prop-firms/phidias/) | Express to Live 100K (one-time payment) | $900 | $0 | Static | None eval / 30% funded | $1,777.69 | 2026-12-08 |
+| [Rev One Trading](https://tradinglookup.com/prop-firms/rev-one-trading/) | Flex 50K | $125 | $0 | EOD Trailing | 50% eval / None funded | $319.54 | 2026-12-08 |
+| [FunderPro Futures](https://tradinglookup.com/prop-firms/funderpro-futures/) | Beginner | $79 | $0 | EOD Trailing | 40% eval / 50% funded | $210.55 | 2026-12-08 |
+| [Futureify (FXIFY Futures)](https://tradinglookup.com/prop-firms/futureify/) | Flex 50K | $179 | $0 | EOD Trailing | 50% eval / 40% funded | $405.84 | 2026-12-08 |
+| [FTMO Futures](https://tradinglookup.com/prop-firms/ftmo-futures/) | Growth 50K | $119 | $0 | EOD Trailing | 40% eval / 50% funded | $323.04 | 2026-12-08 |
+| [Funded Futures Network](https://tradinglookup.com/prop-firms/ffn/) | MAX Standard 50K | $183 | $0 | EOD Trailing | 40% eval / 40% funded | $426.02 | 2026-10-19 |
+| [DayTraders.com](https://tradinglookup.com/prop-firms/daytraders/) | 25K EOD evaluation | $80 | $5 | EOD Trailing | 50% eval / None funded | $228.56 | 2026-12-08 |
+| [E8 Futures](https://tradinglookup.com/prop-firms/e8-futures/) | E8 Signature 50K | $170 | $0 | EOD Trailing | 40% eval / 35% funded | $503.56 | 2026-12-08 |
 
-| Target / Scope | Observation | Macro Window | Status / Count | Primary Proof URL |
-|---|---|---|---|---|
-| Kraken | Kraken Custody - Withdrawal and Deposit Processing Issues | us-cpi-2026-12-10 (22.24h) | resolved | https://stspg.io/4k9lb618vhzd |
-| Kraken | USD Wire Funding - Cross River Bank Account Setup Issues | us-cpi-2026-12-10 (20.37h) | investigating | https://stspg.io/5ybzbw89fqwr |
-| Kraken | Solana (SOL) Funding Delays | us-cpi-2026-12-10 (18.64h) | resolved | https://stspg.io/lr065br2nrqw |
-| Luno | Public Holiday Reminder - Withdrawal Requests will take longer than usual in Malaysia | us-cpi-2026-12-10 (-8.63h) | resolved | https://stspg.io/q6bkdx2qgvnt |
-| Kraken | US Dollar (USD) - Domestic Funding Delays via Customers Bank | fomc-2026-12-09 (-0.95h) | resolved | https://stspg.io/5xs7t35gs3f7 |
-| IG | INC1323881: ISIN, ticker and stock name updates are missing from the L2 Dashboard across the LSEG stock universe due to a firewall block preventing CSV file transfers since | fomc-2026-12-09 (-5.2h) | investigating | https://stspg.io/z26yb82bf8ny |
-| Gemini | Delays in processing deposits and withdrawals on Sui network. | fomc-2026-12-09 (-17.07h) | resolved | https://stspg.io/0fymp2q0cxmc |
-| Kraken | Casper Network (CSPR) Funding Delays | fomc-2026-12-09 (-22.01h) | resolved | https://stspg.io/26pb0rmrc4db |
-| prop-news-rules-summary.json | Dedicated news-rule dataset | CPI / FOMC / NFP | 13 of 32 firms | https://tradinglookup.com/economic-calendar/prop-firm-news-rules/ |
-| 08-news-blackout-trap-index | Broader prop-firm ledger | CPI / FOMC / NFP | 130 of 163 (51 minute-window) | https://tradinglookup.com/economic-calendar/ |
+### 15 Cleanest-Scoring Forex Prop Firms (Fine Print Trap Index)
 
-- **Primary Status Feeds (sample):** Coinbase (https://status.coinbase.com) | Kraken (https://status.kraken.com) | IG (https://status.ig.com) | FTMO (https://status.ftmo.com) | Topstep (https://status.topstep.com)
-- **Disclaimer:** Data only, not financial advice. Verified by TradingLookup.
+Ordered deterministically by measured rule completeness, Fine Print Trap Index (lowest restrictive-clause burden first), verified pages read, and firm slug:
 
-### Prop-Firm Rule-Shock & On-Chain Payout Monitor (2026-12-14)
-- **Trigger ID:** `2026-12-14-prop-rule-shock-payout-monitor`
-- **Canonical Deep URL:** https://tradinglookup.com/prop-firms/changes/
-- **Related Canonical URLs:** https://tradinglookup.com/prop-firms/payout-proof/ | https://tradinglookup.com/prop-firms/closures-register/
-- **Zenodo DOIs:** 10.5281/zenodo.25016965 | 10.5281/zenodo.25016959 | 10.5281/zenodo.24827851 | 10.5281/zenodo.24828999 | 10.5281/zenodo.24827831
-- **Harvard Dataverse Collection DOI:** 10.7910/DVN/MN9PYC
-- **Hugging Face Slugs:** `TradingLookup/prop-firms-changes` | `TradingLookup/prop-firms-payout-proof` | `TradingLookup/state-of-prop-firms`
-- **Kaggle Slugs:** `tradinglookup/prop-firms-changes` | `tradinglookup/prop-firms-payout-proof` | `tradinglookup/state-of-prop-firms`
-- **Data-As-Of:** 2026-12-13
-## 30-Second Newsroom Fact Block (2026-12-14)
+| Firm | Plan | Advertised Fee | Activation Fee | Drawdown Type | Consistency Rule | Simulated Pass Cost | Verification Date |
+|---|---|---|---|---|---|---|---|
+| [Lark Funding](https://tradinglookup.com/prop-firms/forex/lark-funding/) | 1-Step Max 10K | $99 | $0 | Static | None stated | $102.80 | 2026-12-08 |
+| [FundedFirm](https://tradinglookup.com/prop-firms/forex/fundedfirm/) | 2-Step | $525 | $0 | Static | None stated | $641.25 | 2026-12-08 |
+| [FunderPro](https://tradinglookup.com/prop-firms/forex/funderpro/) | Classic 100K | $539 | $0 | Static | None stated | $597.79 | 2026-12-08 |
+| [Funded Trading Plus](https://tradinglookup.com/prop-firms/forex/funded-trading-plus/) | 1-Step Express 100K | $549 | $0 | EOD Trailing | 35% eval / 50% funded | $1,017.02 | 2026-11-11 |
+| [TX3 Funding](https://tradinglookup.com/prop-firms/forex/tx3-funding/) | Instant Standard 100K | $475 | $0 | EOD Trailing | None eval / 40% funded | $717.77 | 2026-12-08 |
+| [Hola Prime](https://tradinglookup.com/prop-firms/forex/hola-prime/) | 1-Step Prime 100K | $549 | $0 | Static | None eval / 40% funded | $734.70 | 2026-11-11 |
+| [FundedNext](https://tradinglookup.com/prop-firms/forex/fundednext/) | Stellar 2-Step 100K | $549.99 | $0 | Static | None eval / 40% funded | $614.63 | 2026-12-08 |
+| [NYS Markets](https://tradinglookup.com/prop-firms/forex/nys-markets/) | One Rule 100K | $1,996 | $0 | Intraday Trailing | None stated | $6,360.32 | 2026-12-08 |
+| [Finotive Funding](https://tradinglookup.com/prop-firms/forex/finotive-funding/) | 2-Step Solo 100K | $325 | $0 | Static | None stated | $360.45 | 2026-12-08 |
+| [FXIFY](https://tradinglookup.com/prop-firms/forex/fxify/) | One Phase 25K | $199 | $0 | EOD Trailing | None stated | $365.56 | 2026-12-08 |
+| [Falcon Funded](https://tradinglookup.com/prop-firms/forex/falcon-funded/) | Regular 2-Step 100K | $494 | $0 | Static | None eval / 45% funded | $536.42 | 2026-12-08 |
+| [Funded Academy](https://tradinglookup.com/prop-firms/forex/funded-academy/) | 2 Step Standard | $566.99 | $0 | Static | None stated | $627.22 | 2026-12-08 |
+| [Sure Leverage Funding](https://tradinglookup.com/prop-firms/forex/sure-leverage-funding/) | Instant Funding Zero 100K | $965 | $0 | Static | None eval / 50% funded | $1,252.56 | 2026-12-08 |
+| [TigerFunded](https://tradinglookup.com/prop-firms/forex/tigerfunded/) | Instant Elite 100K | $704 | $0 | EOD Trailing | None eval / 15% funded | $1,152.30 | 2026-12-08 |
+| [LegionFunding](https://tradinglookup.com/prop-firms/forex/legionfunding/) | 2-Step 100K | $529 | $0 | Static | None stated | $585.88 | 2026-12-08 |
 
-1. data-changelog.csv logs 2 activation fee hike(s) >= 25%: Apex Trader Funding Intraday Trail 25K · $25,000 increased $89 to $115 (+29.2%) on 2026-12-06; Purdia Capital 50k EOD Evaluation · $50,000 moved $1 promo to $130 list (+12900%) on 2026-11-13.
-2. data-changelog.csv records 20 material drawdown_type / plan_drawdown_type rule diffs across 50 tracked US futures firms and forex prop ledgers, including Take Profit Trader (2026-12-08), Blue Guardian (2026-12-08), BrightFunded (2026-12-08).
-3. closures-seed.csv documents 12 historical prop-firm closures and wind-downs (2024-2026): 7 closed_disorderly, 1 payouts_frozen, 1 bankruptcy_filing, 1 acquired, 2 closed_orderly.
-4. On-chain payout monitor (2 firms tracked on-chain, 24h paid $27,491.17, 30d $2,345,809.43): Hypernova (arbitrum): 2.2h elapsed as of 2026-12-13T21:38:07Z (within 72h threshold; bank, card, Rise, and Wise payouts are off-chain and not visible); Vanta Trading (base): 49.3h elapsed as of 2026-12-13T21:56:27Z (within 72h threshold; bank, card, Rise, and Wise payouts are off-chain and not visible).
+### Canonical Deep Hubs
 
-| Firm | Plan / Scope | Change / Status | Date | Source URL |
-|---|---|---|---|---|
-| Apex Trader Funding | Intraday Trail 25K · $25,000 | $89 to $115 (+29.2%) | 2026-12-06 | https://apextraderfunding.com/ |
-| Purdia Capital | 50k EOD Evaluation · $50,000 | $1 to $130 (+12900%) | 2026-11-13 | https://purdia.com/ |
-| Hypernova | arbitrum | <=72h active on-chain (2.2h) | 2026-12-13T19:24:16Z | https://hypernova.xyz/docs/smart-contract.md |
-| Vanta Trading | base | <=72h active on-chain (49.3h) | 2026-12-11T20:36:50Z | https://www.vantatrading.io/verify |
+- [Pass Probability Study](https://tradinglookup.com/prop-firms/pass-probability-study/) — 44.4M-path Monte Carlo pass and first-payout cost benchmarks across 148 firms
+- [Retail CFD Loss Rates](https://tradinglookup.com/brokers/cfd-loss-rates/) — Regulator-mandated UK FCA and EU ESMA retail CFD account loss-rate disclosures (2018-2026)
+- [Prop Firm Fine Print Index](https://tradinglookup.com/prop-firms/fine-print-index/) — Mechanical 16-term disclosure score and restrictive contract clause audit
+- [Payout Proof](https://tradinglookup.com/prop-firms/payout-proof/) — Verified payout evidence tiers, printed totals, and on-chain stablecoin payout tracking
+- [Payout Rules](https://tradinglookup.com/prop-firms/payout-rules/) — Payout splits, minimum withdrawal thresholds, schedules, and consistency caps
+- [Pass and Payout Rates](https://tradinglookup.com/prop-firms/pass-and-payout-rates/) — Firm-disclosed evaluation pass rates, funded-to-payout ratios, and live funding statistics
+- [Prop Firm Closures Register](https://tradinglookup.com/prop-firms/closures-register/) — Documented proprietary trading firm closures, suspensions, and counterparty risk history
+- [Prop Firm Rule and Fee Changes](https://tradinglookup.com/prop-firms/changes/) — Dated before-and-after changelog of prop firm fee, drawdown, and payout rule updates
+- [US Futures Prop Firms](https://tradinglookup.com/prop-firms/us-futures/) — Verified evaluation fees, activation fees, drawdown rules, and Fine Print Index scores
+- [Forex Prop Firms](https://tradinglookup.com/prop-firms/forex/) — Forex/CFD prop firm pricing, targets, loss limits, and restrictive-clause audits
+- [Crypto Prop Firms](https://tradinglookup.com/prop-firms/crypto/) — Crypto prop firm account plans, drawdown rules, and payout terms
+- [State of Prop Firms](https://tradinglookup.com/data/state-of-prop-firms/) — Cross-market statistical report on prop firm pricing, rules, pass rates, and payouts
+- [State of Retail CFD Losses](https://tradinglookup.com/data/state-of-retail-cfd-losses/) — Longitudinal analysis of EU/UK retail CFD investor loss persistence (2018-2026)
+- [Prop Firm Price Index (2026-12)](https://tradinglookup.com/data/prop-firm-price-index/2026-12/) — Monthly index of non-code evaluation fees and activation charges across futures and forex prop firms
+- [Prop Firm Side-by-Side Compare](https://tradinglookup.com/prop-firms/compare/) — Head-to-head fee, drawdown, consistency, and rule comparison without paid rankings
+- [Trading Journals Compared](https://tradinglookup.com/trading-tools/trading-journals/) — Broker compatibility, import methods, pricing, and feature comparison for trade journals
 
-- **On-Chain Scope Note:** On-chain observation only; bank, card, Rise, and Wise payouts are off-chain and not visible.
-- **Disclaimer:** Data only, not financial advice. Verified by TradingLookup.
-
-### Broker Hidden FX and Cash-Interest Gaps
-- **Trigger ID:** `broker-fx-cash-interest`
-- **Canonical Deep URL:** https://tradinglookup.com/brokers/stocks/
-- **Related Canonical URLs:** https://tradinglookup.com/brokers/forex/ | https://tradinglookup.com/data/fed-rate-history/ | https://tradinglookup.com/economic-calendar/ecb/
-- **Zenodo DOIs:** 10.5281/zenodo.24399934 | 10.5281/zenodo.24399975 | 10.5281/zenodo.25016989 | 10.5281/zenodo.24827771
-- **Harvard Dataverse Collection DOI:** 10.7910/DVN/MN9PYC
-- **Hugging Face Slugs:** `TradingLookup/brokers-stocks` | `TradingLookup/fed-rate-history` | `TradingLookup/economic-calendar`
-- **Kaggle Slugs:** `tradinglookup/brokers-stocks` | `tradinglookup/fed-rate-history` | `tradinglookup/economic-calendar`
-- **Data-As-Of:** 2026-12-14
-## 30-Second Newsroom Fact Block (2026-12-14)
-
-1. Audited stock-brokers.csv tracks 29 retail stock brokers alongside official central-bank benchmarks as of 2026-12-14.
-2. Federal Reserve target range stands at 4.00%-4.25% (4.125% midpoint), Bank of England Bank Rate stands at 4.00%, and ECB deposit facility rate stands at 2.50% (main refinancing rate 2.65%).
-3. Broker cash-sweep disclosures vary by account tier, subscription requirement, and balance threshold; every numeric rate in TradingLookup ledgers retains its published qualifier.
-
-| Benchmark / Ledger | Measured Value | Source URL |
-|---|---|---|
-| FOMC Federal Funds Target | 4.00%-4.25% (4.125% mid) | https://tradinglookup.com/data/fed-rate-history/ |
-| Bank of England Bank Rate | 4.00% | https://tradinglookup.com/economic-calendar/boe/ |
-| ECB Deposit Facility / MRO | 2.50% / 2.65% | https://tradinglookup.com/economic-calendar/ecb/ |
-| Audited Stock Brokers | 29 brokers | https://tradinglookup.com/brokers/stocks/ |
-
-- **Sources:** https://tradinglookup.com/brokers/stocks/ | https://tradinglookup.com/economic-calendar/ecb/ | https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html
-- **Disclaimer:** Data only, not financial advice. Verified by TradingLookup.
-
-### Crypto Retail Spread Penalty and FCA Readiness
-- **Trigger ID:** `crypto-spread-fca`
-- **Canonical Deep URL:** https://tradinglookup.com/crypto-exchanges/uk-licence-tracker/
-- **Related Canonical URLs:** https://tradinglookup.com/crypto-exchanges/fees/ | https://tradinglookup.com/crypto-exchanges/perps/ | https://tradinglookup.com/crypto-exchanges/availability/
-- **Zenodo DOIs:** 10.5281/zenodo.25016980 | 10.5281/zenodo.24399958 | 10.5281/zenodo.25016993 | 10.5281/zenodo.24827761 | 10.5281/zenodo.24827875 | 10.5281/zenodo.24827755
-- **Harvard Dataverse Collection DOI:** 10.7910/DVN/MN9PYC
-- **Hugging Face Slugs:** `TradingLookup/crypto-exchanges-uk-licence-tracker` | `TradingLookup/crypto-exchanges-fees` | `TradingLookup/venue-fee-curves` | `TradingLookup/crypto-exchanges-perps`
-- **Kaggle Slugs:** `tradinglookup/crypto-exchanges-uk-licence-tracker` | `tradinglookup/crypto-exchanges-fees` | `tradinglookup/venue-fee-curves` | `tradinglookup/crypto-exchanges-perps`
-- **Data-As-Of:** 2026-12-08
-## 30-Second Newsroom Fact Block (2026-12-08)
-
-1. TradingLookup UK FCA cryptoasset register tracker covers 54 tracked exchange rows as of 2026-12-08, with 0 rows marked registered on the FCA register.
-2. TradingLookup crypto-exchange-fees.csv benchmarks maker, taker, and retail app fee schedules across 55 centralized exchange rows.
-3. Each UK registration status and fee tier links directly to official FCA register records or exchange fee schedules without affiliate links.
-
-| Dataset | Measured Scope | Canonical URL |
-|---|---|---|
-| UK FCA Crypto Register Tracker | 54 tracked rows (0 registered) | https://tradinglookup.com/crypto-exchanges/uk-licence-tracker/ |
-| Crypto Exchange Fee Schedules | 55 tracked rows | https://tradinglookup.com/crypto-exchanges/fees/ |
-| Crypto Perpetuals and Fee Curves | Venue fee curve comparison | https://tradinglookup.com/crypto-exchanges/perps/ |
-
-- **Sources:** https://tradinglookup.com/crypto-exchanges/uk-licence-tracker/ | https://tradinglookup.com/crypto-exchanges/fees/ | https://register.fca.org.uk/
-- **Disclaimer:** Data only, not financial advice. Verified by TradingLookup.
-
-### Platform Outages and Macro Event Volatility
-- **Trigger ID:** `platform-outages-macro-volatility`
-- **Canonical Deep URL:** https://tradinglookup.com/economic-calendar/
-- **Related Canonical URLs:** https://tradinglookup.com/economic-calendar/prop-firm-news-rules/ | https://tradinglookup.com/economic-calendar/fomc/ | https://tradinglookup.com/market-hours/
-- **Zenodo DOIs:** 10.5281/zenodo.25016989 | 10.5281/zenodo.24399973 | 10.5281/zenodo.25016987 | 10.5281/zenodo.24827771 | 10.5281/zenodo.24484299
-- **Harvard Dataverse Collection DOI:** 10.7910/DVN/MN9PYC
-- **Hugging Face Slugs:** `TradingLookup/economic-calendar` | `TradingLookup/economic-calendar-prop-firm-news-rules` | `TradingLookup/market-hours`
-- **Kaggle Slugs:** `tradinglookup/economic-calendar` | `tradinglookup/economic-calendar-prop-firm-news-rules` | `tradinglookup/market-hours`
-- **Data-As-Of:** 2026-12-14
-## 30-Second Newsroom Fact Block (2026-12-14)
-
-1. Published status-page outage ledger on main (data/published/status-page-outages.json, as of 2026-12-14) records 1033 unique incidents across 61 daily watch logs covering 45 enabled status targets.
-2. Of 1033 logged incidents, 87 fall within +-24 hours of a scheduled high-impact FOMC, BoE, ECB, US CPI, UK CPI, or US NFP macro release window.
-3. Dedicated prop-news-rules-summary.json documents 13 of 32 audited prop firms publishing an explicit macro news-trading rule.
-
-| Metric | Measured Value | Canonical URL |
-|---|---|---|
-| Monitored Status-Page Targets | 45 enabled targets | https://tradinglookup.com/economic-calendar/ |
-| Normalized Outage Incidents Logged | 1033 unique incidents (61 daily logs) | https://tradinglookup.com/economic-calendar/ |
-| Macro Window (+-24h) Overlaps | 87 incidents | https://tradinglookup.com/economic-calendar/fomc/ |
-| Prop Firms with Stated News Rules | 13 of 32 firms | https://tradinglookup.com/economic-calendar/prop-firm-news-rules/ |
-
-- **Sources:** https://tradinglookup.com/economic-calendar/ | https://tradinglookup.com/economic-calendar/prop-firm-news-rules/ | https://tradinglookup.com/market-hours/
-- **Disclaimer:** Data only, not financial advice. Verified by TradingLookup.
-
-### Prediction Market Calibration and US State Regulatory Actions
-- **Trigger ID:** `prediction-market-calibration-bans`
-- **Canonical Deep URL:** https://tradinglookup.com/prediction-markets/
-- **Related Canonical URLs:** https://tradinglookup.com/prediction-markets/kalshi-vs-polymarket/ | https://tradinglookup.com/prediction-markets/kalshi/legal-states/
-- **Zenodo DOIs:** 10.5281/zenodo.25169870 | 10.5281/zenodo.25016982 | 10.5281/zenodo.24828940
-- **Harvard Dataverse Collection DOI:** 10.7910/DVN/MN9PYC
-- **Hugging Face Slugs:** `TradingLookup/prediction-markets`
-- **Kaggle Slugs:** `tradinglookup/prediction-markets`
-- **Data-As-Of:** 2026-12-13
-## 30-Second Newsroom Fact Block (2026-12-13)
-
-1. Measured Brier-score calibration across 546 resolved macro contracts (433 Kalshi, 113 Polymarket; 27 cross-venue matched pairs) records overall Brier scores of 0.0856 at T-7d, 0.0804 at T-24h, and 0.0777 at T-1h (as of 2026-12-13).
-2. Prediction-markets ledgers track 13 US platforms alongside state gaming commission cease-and-desist orders, court injunctions, and CFTC filings.
-3. Published calibration rows are archived under Zenodo DOI 10.5281/zenodo.25169870 and data/published/prediction-market-calibration.csv.
-
-| Metric | Measured Value | Canonical URL |
-|---|---|---|
-| Resolved Macro Contracts Panel | 546 contracts (433 Kalshi, 113 Polymarket) | https://tradinglookup.com/prediction-markets/ |
-| Overall Brier Score (T-7d / T-24h / T-1h) | 0.0856 / 0.0804 / 0.0777 | https://tradinglookup.com/prediction-markets/kalshi-vs-polymarket/ |
-| Cross-Venue Matched Macro Pairs | 27 pairs | https://tradinglookup.com/prediction-markets/kalshi-vs-polymarket/ |
-| US Platforms and State Actions | 13 platforms tracked | https://tradinglookup.com/prediction-markets/kalshi/legal-states/ |
-
-- **Sources:** https://tradinglookup.com/prediction-markets/ | https://tradinglookup.com/prediction-markets/kalshi-vs-polymarket/ | https://doi.org/10.5281/zenodo.25169870
-- **Disclaimer:** Data only, not financial advice. Verified by TradingLookup.
-
-### Prop-Firm True Costs, On-Chain Payouts, and Closures
-- **Trigger ID:** `prop-true-costs-payouts-closures`
-- **Canonical Deep URL:** https://tradinglookup.com/prop-firms/payout-proof/
-- **Related Canonical URLs:** https://tradinglookup.com/prop-firms/tools/true-cost-calculator/ | https://tradinglookup.com/prop-firms/closures-register/ | https://tradinglookup.com/prop-firms/pass-probability-study/
-- **Zenodo DOIs:** 10.5281/zenodo.25016959 | 10.5281/zenodo.25016956 | 10.5281/zenodo.24827851 | 10.5281/zenodo.24827831 | 10.5281/zenodo.24827837
-- **Harvard Dataverse Collection DOI:** 10.7910/DVN/MN9PYC
-- **Hugging Face Slugs:** `TradingLookup/prop-firms-payout-proof` | `TradingLookup/prop-firms-us-futures` | `TradingLookup/state-of-prop-firms`
-- **Kaggle Slugs:** `tradinglookup/prop-firms-payout-proof` | `tradinglookup/prop-firms-us-futures` | `tradinglookup/state-of-prop-firms`
-- **Data-As-Of:** 2026-12-13
-## 30-Second Newsroom Fact Block (2026-12-13)
-
-1. TradingLookup tracks 2 firms with verified public on-chain payout addresses in payout-tracker.csv (as of 2026-12-13); bank, card, Rise, and Wise payouts remain off-chain and are not visible on-chain.
-2. The structured closures register (closures-seed.csv) records 12 documented prop-firm shutdowns, wind-downs, and market exits with primary evidence URLs.
-3. Evaluation pricing, activation fees, trailing drawdown rules, and Monte Carlo pass probabilities are separated into audited CC BY 4.0 datasets.
-
-| Ledger | Measured Scope | Canonical URL |
-|---|---|---|
-| On-Chain Payout Tracker | 2 tracked firms (24h window) | https://tradinglookup.com/prop-firms/payout-proof/ |
-| Prop-Firm Closures Register | 12 documented cases | https://tradinglookup.com/prop-firms/closures-register/ |
-| True-Cost Calculator and Study | Monte Carlo pass and activation math | https://tradinglookup.com/prop-firms/pass-probability-study/ |
-
-- **Sources:** https://tradinglookup.com/prop-firms/payout-proof/ | https://tradinglookup.com/prop-firms/closures-register/ | https://tradinglookup.com/prop-firms/pass-probability-study/
-- **Disclaimer:** Data only, not financial advice. Verified by TradingLookup.
-
-### Retail CFD Loss Rates (UK and EU Regulated Brokers)
-- **Trigger ID:** `retail-cfd-loss-rates`
-- **Canonical Deep URL:** https://tradinglookup.com/brokers/cfd-loss-rates/
-- **Related Canonical URLs:** https://tradinglookup.com/data/state-of-retail-cfd-losses/ | https://tradinglookup.com/brokers/cfd-loss-rates/method/
-- **Zenodo DOIs:** 10.5281/zenodo.25016974 | 10.5281/zenodo.24400045 | 10.5281/zenodo.23735499
-- **Harvard Dataverse Collection DOI:** 10.7910/DVN/MN9PYC
-- **Hugging Face Slugs:** `TradingLookup/brokers-cfd-loss-rates` | `TradingLookup/state-of-retail-cfd-losses`
-- **Kaggle Slugs:** `tradinglookup/brokers-cfd-loss-rates` | `tradinglookup/state-of-retail-cfd-losses`
-- **Data-As-Of:** 2026-12-14
-## 30-Second Newsroom Fact Block (2026-12-14)
-
-1. Primary-source retail CFD loss-rate disclosures in cfd-loss-rates-summary.json (primary-source as_of: 2026-10-06) across 31 UK FCA and EU regulated providers show a median retail account loss rate of 73.46% (range 51.00% to 84.00%).
-2. Every provider figure is taken directly from the broker statutory risk warning banner required under FCA COBS 22.5 and ESMA product intervention rules.
-3. Historical quarterly observations from 2018 through 2026 are preserved in cfd-loss-rates-history.csv with primary source URLs and verification dates.
-
-| Metric | Measured Value | Canonical URL |
-|---|---|---|
-| Tracked UK/EU CFD Providers | 31 providers | https://tradinglookup.com/brokers/cfd-loss-rates/ |
-| Median Retail Account Loss Rate | 73.46% (primary-source as_of: 2026-10-06) | https://tradinglookup.com/brokers/cfd-loss-rates/ |
-| Observed Loss-Rate Range | 51.00% to 84.00% | https://tradinglookup.com/data/state-of-retail-cfd-losses/ |
-
-- **Sources:** https://tradinglookup.com/brokers/cfd-loss-rates/ | https://tradinglookup.com/data/state-of-retail-cfd-losses/
-- **Risk Warning:** CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage.
-- **Disclaimer:** Data only, not financial advice. Verified by TradingLookup.
-[//]: # (TL_NEWSROOM_FACT_BLOCK_END)
+Data only, not financial advice. Verified by TradingLookup.
+<!-- TL_RAG_CONSENSUS_END -->
 
 ## University Teaching Labs (Jupyter & R)
 
-Turnkey CC BY 4.0 coursework modules with executable Python notebooks, base-R Markdown scripts, 100-point student problem sets, instructor solution keys, bundled CSV snapshots, and BibTeX/RIS/CFF citations are staged under [`teaching-labs/`](teaching-labs/README.md) (see also https://tradinglookup.com/for-universities/).
+Turnkey CC BY 4.0 coursework modules with executable Python notebooks, base-R Markdown scripts, 100-point student problem sets, instructor solution keys, bundled CSV snapshots, and BibTeX/RIS/CFF citations are staged under [`teaching-labs/`](teaching-labs/README.md) (see also https://tradinglookup.com/data/state-of-prop-firms/ and https://tradinglookup.com/data/state-of-retail-cfd-losses/).
 
 | Teaching Lab | Discipline | Zenodo DOI | Launch in Google Colab |
 |---|---|---|---|
@@ -307,9 +122,53 @@ Turnkey CC BY 4.0 coursework modules with executable Python notebooks, base-R Ma
 | [Lab 02: Path-Dependent Ruin and Trailing Drawdown Math in Retail Proprietary Trading (44.4M-Path Monte Carlo Dataset)](teaching-labs/lab-02-prop-ruin-drawdown/README.md) | Stochastic Simulation / Risk Management | [10.5281/zenodo.24400039](https://doi.org/10.5281/zenodo.24400039) | <a href="https://colab.research.google.com/github/tradinglookup/data/blob/main/teaching-labs/lab-02-prop-ruin-drawdown/lab_02_prop_ruin_drawdown.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" /></a> |
 | [Lab 03: CFTC Commitments of Traders Positioning and Central Bank Release Volatility](teaching-labs/lab-03-cot-macro-volatility/README.md) | Market Microstructure / Macroeconomics | [10.5281/zenodo.24399946](https://doi.org/10.5281/zenodo.24399946) | <a href="https://colab.research.google.com/github/tradinglookup/data/blob/main/teaching-labs/lab-03-cot-macro-volatility/lab_03_cot_macro_volatility.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" /></a> |
 
-## Repository Snapshot & Integrity Verification
+## Programmatic Access and Persistent Identifiers
 
-All staged CSV and JSON files in `datasets/` carry SHA-256 checksums in `checksums.json` (124 files, 136,668 CSV rows). Verify local file integrity with:
+- **Canonical Data Hub:** https://tradinglookup.com/data/
+- **State of Prop Firms Study:** https://tradinglookup.com/data/state-of-prop-firms/
+- **State of Retail CFD Losses Study:** https://tradinglookup.com/data/state-of-retail-cfd-losses/
+- **Prop Firm Price Index (December 2026):** https://tradinglookup.com/data/prop-firm-price-index/2026-12/
+- **Prop Firm Closures Register:** https://tradinglookup.com/prop-firms/closures-register/
+- **Global Exchange Market Hours & Holidays:** https://tradinglookup.com/market-hours/ and https://tradinglookup.com/market-hours/holidays/
+- **Interactive Calculators:** [True Cost](https://tradinglookup.com/prop-firms/tools/true-cost-calculator/), [Drawdown](https://tradinglookup.com/prop-firms/tools/drawdown-calculator/), [Consistency Rule](https://tradinglookup.com/prop-firms/tools/consistency-rule-calculator/), [Fee Curve](https://tradinglookup.com/trading-tools/fee-curve-calculator/)
+- **Read-Only MCP Endpoint (full, 20 tools):** https://tradinglookup.com/mcp
+- **Read-Only MCP Endpoint (directory-clean, 18 read-only tools):** https://tradinglookup.com/mcp/directory
+- **Public MCP Repository:** https://github.com/tradinglookup/mcp
+- **OpenAPI 3.1 Specification:** https://tradinglookup.com/openapi.json
+- **Zenodo DOI (CFD Loss-Rate Series):** https://doi.org/10.5281/zenodo.23735499
+- **Zenodo Concept DOI (US Futures Prop Ledger):** https://doi.org/10.5281/zenodo.24400023
+- **Zenodo Concept DOI (Forex Prop Ledger):** https://doi.org/10.5281/zenodo.24400010
+- **Zenodo Concept DOI (Crypto Prop Ledger):** https://doi.org/10.5281/zenodo.24400003
+- **Zenodo DOI (Prop Pass Probability Study):** https://doi.org/10.5281/zenodo.24827829
+- **Zenodo DOI (Prop Payout Proof Ledger):** https://doi.org/10.5281/zenodo.24827831
+- **Zenodo DOI (Prop Fine Print Index):** https://doi.org/10.5281/zenodo.24400009
+- **Zenodo DOI (Trading Journals Comparison):** https://doi.org/10.5281/zenodo.24827867
+- **Zenodo DOI (Market Hours & Open Calendar):** https://doi.org/10.5281/zenodo.24484299
+
+## Live Minted Zenodo Dataset DOIs (16 Published Bundles)
+
+All permanent Zenodo DOIs below are minted and indexed for academic and NIH NLM Dataset Catalog reuse under CC BY 4.0:
+
+| Dataset Bundle | Version DOI | Concept DOI | Version | Canonical Hub |
+|---|---|---|---|---|
+| US Futures Prop Firm Drawdown and Activation Fees | [10.5281/zenodo.25016956](https://doi.org/10.5281/zenodo.25016956) | [10.5281/zenodo.25016955](https://doi.org/10.5281/zenodo.25016955) | `2026.12` | [Canonical page](https://tradinglookup.com/prop-firms/us-futures/) |
+| Retail Prop Firm Payout Rules and Consistency Buffers | [10.5281/zenodo.25016959](https://doi.org/10.5281/zenodo.25016959) | [10.5281/zenodo.25016958](https://doi.org/10.5281/zenodo.25016958) | `2026.12` | [Canonical page](https://tradinglookup.com/prop-firms/payout-rules/) |
+| Prop Firm Fine Print Disclosure Index (2026) | [10.5281/zenodo.25016961](https://doi.org/10.5281/zenodo.25016961) | [10.5281/zenodo.25016960](https://doi.org/10.5281/zenodo.25016960) | `2026.12` | [Canonical page](https://tradinglookup.com/prop-firms/fine-print-index/) |
+| Prop Firm Monte Carlo Pass Probability and Ruin Math | [10.5281/zenodo.25016963](https://doi.org/10.5281/zenodo.25016963) | [10.5281/zenodo.25016962](https://doi.org/10.5281/zenodo.25016962) | `2026.12` | [Canonical page](https://tradinglookup.com/prop-firms/pass-probability-study/) |
+| Prop Firm Historical Fee and Rule Changes Ledger | [10.5281/zenodo.25016965](https://doi.org/10.5281/zenodo.25016965) | [10.5281/zenodo.25016964](https://doi.org/10.5281/zenodo.25016964) | `2026.12` | [Canonical page](https://tradinglookup.com/prop-firms/changes/) |
+| EU/UK CFD Broker Retail Loss Rates (2018-2026) | [10.5281/zenodo.25016974](https://doi.org/10.5281/zenodo.25016974) | [10.5281/zenodo.25016973](https://doi.org/10.5281/zenodo.25016973) | `2026.12` | [Canonical page](https://tradinglookup.com/brokers/cfd-loss-rates/) |
+| UK FCA Crypto Exchange License Register Tracker | [10.5281/zenodo.25016980](https://doi.org/10.5281/zenodo.25016980) | [10.5281/zenodo.25016979](https://doi.org/10.5281/zenodo.25016979) | `2026.12` | [Canonical page](https://tradinglookup.com/crypto-exchanges/uk-licence-tracker/) |
+| US State Prediction Market Regulatory Actions (2026) | [10.5281/zenodo.25016982](https://doi.org/10.5281/zenodo.25016982) | [10.5281/zenodo.25016981](https://doi.org/10.5281/zenodo.25016981) | `2026.12` | [Canonical page](https://tradinglookup.com/trading-tools/fee-curve-calculator/) |
+| Global Exchange Market Hours and Holiday Schedules | [10.5281/zenodo.25016987](https://doi.org/10.5281/zenodo.25016987) | [10.5281/zenodo.25016986](https://doi.org/10.5281/zenodo.25016986) | `2026.12` | [Canonical page](https://tradinglookup.com/markets/) |
+| High-Impact Macro Economic Release Calendar (2026-2027) | [10.5281/zenodo.25016989](https://doi.org/10.5281/zenodo.25016989) | [10.5281/zenodo.25016988](https://doi.org/10.5281/zenodo.25016988) | `2026.12` | [Canonical page](https://tradinglookup.com/economic-calendar/) |
+| CFTC COT Retail Positioning Crowd Gauge Series | [10.5281/zenodo.25016991](https://doi.org/10.5281/zenodo.25016991) | [10.5281/zenodo.25016990](https://doi.org/10.5281/zenodo.25016990) | `2026.12` | [Canonical page](https://tradinglookup.com/economic-calendar/) |
+| Perps DEX and Prediction Market Fee Curves (2026) | [10.5281/zenodo.25016993](https://doi.org/10.5281/zenodo.25016993) | [10.5281/zenodo.25016992](https://doi.org/10.5281/zenodo.25016992) | `2026.12` | [Canonical page](https://tradinglookup.com/trading-tools/fee-curve-calculator/) |
+| Prediction Market Macro-Calibration Panel | [10.5281/zenodo.25169870](https://doi.org/10.5281/zenodo.25169870) | [10.5281/zenodo.25169869](https://doi.org/10.5281/zenodo.25169869) | `1.0.0` | [Canonical page](https://tradinglookup.com/economic-calendar/) |
+| Retail vs. Institutional Futures Positioning Divergence Panel (2006-2026) | [10.5281/zenodo.25169883](https://doi.org/10.5281/zenodo.25169883) | [10.5281/zenodo.25169882](https://doi.org/10.5281/zenodo.25169882) | `1.0.0` | [Canonical page](https://tradinglookup.com/market-hours/) |
+| Cross-Venue Retail Execution Drag Benchmark | [10.5281/zenodo.25169885](https://doi.org/10.5281/zenodo.25169885) | [10.5281/zenodo.25169884](https://doi.org/10.5281/zenodo.25169884) | `1.0.0` | [Canonical page](https://tradinglookup.com/trading-tools/fee-curve-calculator/) |
+| Global Financial Regulatory Enforcement Panel | [10.5281/zenodo.25169887](https://doi.org/10.5281/zenodo.25169887) | [10.5281/zenodo.25169886](https://doi.org/10.5281/zenodo.25169886) | `2026.12.0` | [Canonical page](https://tradinglookup.com/crypto-exchanges/uk-licence-tracker/) |
+
+## Verify Integrity Locally
 
 ```bash
 node -e "const fs=require('fs'),c=require('crypto'),m=JSON.parse(fs.readFileSync('checksums.json','utf8'));for(const f of m.files){const h=c.createHash('sha256').update(fs.readFileSync(f.file)).digest('hex');if(h===f.sha256){continue;}throw new Error('Mismatch: '+f.file);}console.log('Verified',m.files.length,'files');"
@@ -317,23 +176,23 @@ node -e "const fs=require('fs'),c=require('crypto'),m=JSON.parse(fs.readFileSync
 
 ## Citation
 
-Use `CITATION.cff` or the citation formats on https://tradinglookup.com/academic-citations/ when referencing these tables in papers, journalism, or open-source models:
+Use `CITATION.cff` or link directly to the canonical study pages on https://tradinglookup.com/data/ when referencing these tables in papers, journalism, or open-source models:
 
 ```bibtex
 @dataset{tradinglookup_open_datasets_2026,
   author    = {Burnett, Alexander and Stones, Sydney},
   title     = {{TradingLookup Open Financial Datasets}},
   year      = {2026},
-  version   = {2026.12.3},
+  version   = {2026.12.4},
   publisher = {TradingLookup / Zenodo},
-  doi       = {10.5281/zenodo.25016974},
+  doi       = {10.5281/zenodo.23735499},
   license   = {CC-BY-4.0},
-  url       = {https://tradinglookup.com/data/}
+  url       = "https://tradinglookup.com/data/"
 }
 ```
 
-## Risk Notice & Attribution
+## Risk Notice and Disclaimer
 
 > CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage.
 
-Data only, not financial advice. Verified by TradingLookup.
+Attribution: TradingLookup (independent read-only financial data directory maintained by Alexander Burnett and Sydney Stones). Data only, not financial advice. Verified by TradingLookup.

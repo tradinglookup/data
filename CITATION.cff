@@ -3,8 +3,8 @@ cff-version: 1.2.0
 message: "If you use these datasets, please cite TradingLookup and link to https://tradinglookup.com/data/."
 type: dataset
 title: "TradingLookup Open Financial Datasets"
-version: "2026.12.1"
-date-released: "2026-12-08"
+version: "2026.12.4"
+date-released: "2026-12-15"
 authors:
   - family-names: "Burnett"
     given-names: "Alexander"
@@ -33,15 +33,99 @@ identifiers:
     value: "10.5281/zenodo.24400003"
     description: "Zenodo Concept DOI for the Crypto Prop Firm Ledger"
   - type: doi
-    value: "10.7910/DVN/MN9PYC"
-    description: "Harvard Dataverse DOI for TradingLookup Open Financial Datasets"
+    value: "10.5281/zenodo.24827829"
+    description: "Zenodo DOI for the Prop Firm Pass Probability Study"
+  - type: doi
+    value: "10.5281/zenodo.24827831"
+    description: "Zenodo DOI for the Prop Firm Payout Proof Ledger"
+  - type: doi
+    value: "10.5281/zenodo.24400009"
+    description: "Zenodo DOI for the Prop Firm Fine Print Index"
+  - type: url
+    value: "https://tradinglookup.com/prop-firms/pass-probability-study/"
+    description: "Prop Firm Pass Probability Study (44.4M-Path Monte Carlo)"
+  - type: url
+    value: "https://tradinglookup.com/brokers/cfd-loss-rates/"
+    description: "Retail CFD Broker Loss-Rate Disclosures (2018-2026)"
+  - type: url
+    value: "https://tradinglookup.com/prop-firms/fine-print-index/"
+    description: "Prop Firm Fine Print Index (16-Term Disclosure Audit)"
+  - type: url
+    value: "https://tradinglookup.com/prop-firms/payout-proof/"
+    description: "Prop Firm Payout Proof Ledger"
+  - type: url
+    value: "https://tradinglookup.com/prop-firms/payout-rules/"
+    description: "Prop Firm Payout Rules and Consistency Buffers"
+  - type: url
+    value: "https://tradinglookup.com/prop-firms/pass-and-payout-rates/"
+    description: "Prop Firm Disclosed Pass and Payout Rates"
+  - type: url
+    value: "https://tradinglookup.com/prop-firms/closures-register/"
+    description: "Prop Firm Closures Register"
+  - type: url
+    value: "https://tradinglookup.com/prop-firms/changes/"
+    description: "Prop Firm Rule and Fee Changelog"
+  - type: url
+    value: "https://tradinglookup.com/prop-firms/us-futures/"
+    description: "US Futures Prop Firm Ledger"
+  - type: url
+    value: "https://tradinglookup.com/prop-firms/forex/"
+    description: "Forex Prop Firm Ledger"
+  - type: url
+    value: "https://tradinglookup.com/prop-firms/crypto/"
+    description: "Crypto Prop Firm Ledger"
+  - type: url
+    value: "https://tradinglookup.com/data/state-of-prop-firms/"
+    description: "State of Prop Firms Report"
+  - type: url
+    value: "https://tradinglookup.com/data/state-of-retail-cfd-losses/"
+    description: "State of Retail CFD Losses Report"
+  - type: url
+    value: "https://tradinglookup.com/data/prop-firm-price-index/2026-12/"
+    description: "Prop Firm Price Index (December 2026)"
+  - type: url
+    value: "https://tradinglookup.com/crypto-exchanges/uk-licence-tracker/"
+    description: "UK FCA Crypto Exchange License Tracker"
+  - type: url
+    value: "https://tradinglookup.com/crypto-exchanges/availability/"
+    description: "Crypto Exchange Availability Matrix"
+  - type: url
+    value: "https://tradinglookup.com/crypto-exchanges/fees/"
+    description: "Crypto Exchange Spot Fee Schedules"
+  - type: url
+    value: "https://tradinglookup.com/crypto-exchanges/perps/"
+    description: "Crypto Perpetual Futures Fees and Funding"
+  - type: url
+    value: "https://tradinglookup.com/economic-calendar/"
+    description: "Official Central Bank and Macro Economic Calendar"
+  - type: url
+    value: "https://tradinglookup.com/market-hours/"
+    description: "Global Stock and Derivatives Exchange Market Hours"
+  - type: url
+    value: "https://tradinglookup.com/market-hours/holidays/"
+    description: "Global Exchange Holiday Schedules"
+  - type: url
+    value: "https://tradinglookup.com/trading-tools/fee-curve-calculator/"
+    description: "Perps and Event-Contract Fee Curve Calculator"
+  - type: url
+    value: "https://tradinglookup.com/trading-tools/trading-journals/"
+    description: "Trading Journals Comparison"
+  - type: url
+    value: "https://tradinglookup.com/prop-firms/tools/true-cost-calculator/"
+    description: "Prop Firm True Cost-to-Funded Calculator"
+  - type: url
+    value: "https://tradinglookup.com/prop-firms/tools/drawdown-calculator/"
+    description: "Prop Firm Drawdown Calculator"
+  - type: url
+    value: "https://tradinglookup.com/prop-firms/tools/consistency-rule-calculator/"
+    description: "Prop Firm Consistency Rule Calculator"
 abstract: >-
   CC BY 4.0 open financial datasets maintained by TradingLookup (independent read-only
   financial data directory maintained by Alexander Burnett and Sydney Stones), comprising
   124 published CSV and JSON files (136,668 CSV rows)
   covering proprietary trading firm pricing and rules, Fine Print Index scores, retail CFD
   loss-rate disclosures (live and archived quarterly series from 2018-Q3), CFTC COT Crowd
-  Gauge weekly positioning history and 44,400,000-path Monte Carlo pass probability study. Every figure is dated and linked to its
+  Gauge weekly positioning history. Every figure is dated and linked to its
   primary source. Data only, not financial advice. Verified by TradingLookup.
 keywords:
   - proprietary trading
