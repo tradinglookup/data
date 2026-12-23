@@ -9,11 +9,11 @@
   "statements": 70,
   "status_counts": {
     "blocked": 261,
-    "licence": 21,
-    "no_list_published": 820,
+    "licence": 25,
+    "no_list_published": 818,
     "not_on_partial_list": 238,
     "not_read": 29,
-    "restricted": 153,
+    "restricted": 151,
     "served": 15
   },
   "pages_read": [

@@ -1,30 +1,30 @@
 {
  "dataset": "prop-gap-test",
  "title": "Prop firm gap test: largest single stock position a one-day jump can take",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-22",
  "account_size_usd": 100000,
  "moves_pct": [
   10,
   20,
   30
  ],
- "plans": 24,
- "firms": 14,
- "median_budget_pct": 3.5,
+ "plans": 46,
+ "firms": 21,
+ "median_budget_pct": 3,
  "median_largest_position_usd": {
-  "10": 35000,
-  "20": 17500,
-  "30": 11666
+  "10": 30000,
+  "20": 15000,
+  "30": 10000
  },
  "budget_pct_range": [
   0.5,
-  5
+  8
  ],
  "holds_overnight": {
-  "yes": 8,
-  "with limits": 3,
+  "yes": 28,
+  "with limits": 4,
   "no": 4,
-  "not stated": 9
+  "not stated": 10
  },
  "hook": {
   "what": "Nvidia (NVDA) shares rose more than 30% in one session after Jensen Huang was reinstated as CEO",
@@ -35,7 +35,17 @@
  "left_out": [
   {
    "firm_slug": "fundednext",
+   "plan": "Stellar 1-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "fundednext",
    "plan": "Stellar 2-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "fundednext",
+   "plan": "Stellar Lite 100K",
    "why": "no single stocks listed"
   },
   {
@@ -46,6 +56,16 @@
   {
    "firm_slug": "fundingpips",
    "plan": "2-Step Standard 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "the5ers",
+   "plan": "1-Step 100K",
+   "why": "no stated daily or max loss"
+  },
+  {
+   "firm_slug": "alpha-capital-group",
+   "plan": "Alpha Direct 100K",
    "why": "no single stocks listed"
   },
   {
@@ -62,6 +82,11 @@
    "firm_slug": "e8-markets",
    "plan": "$100K Challenge",
    "why": "no stated daily or max loss"
+  },
+  {
+   "firm_slug": "maven-trading",
+   "plan": "Standard 1-Step 100K",
+   "why": "no single stocks listed"
   },
   {
    "firm_slug": "maven-trading",
@@ -109,18 +134,48 @@
    "why": "no single stocks listed"
   },
   {
-   "firm_slug": "goat-funded-trader",
-   "plan": "1-Step 100K",
-   "why": "daily loss not stated"
+   "firm_slug": "aquafunded",
+   "plan": "1-Step Flex 100K",
+   "why": "no single stocks listed"
   },
   {
-   "firm_slug": "goat-funded-trader",
-   "plan": "Pay Later 100K",
-   "why": "daily loss not stated"
+   "firm_slug": "aquafunded",
+   "plan": "1-Step Standard 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "aquafunded",
+   "plan": "1-Step Turbo 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "aquafunded",
+   "plan": "2-Step Elite 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "aquafunded",
+   "plan": "2-Step Pro 100K",
+   "why": "no single stocks listed"
   },
   {
    "firm_slug": "aquafunded",
    "plan": "2-Step Standard 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "aquafunded",
+   "plan": "Instant Flex 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "aquafunded",
+   "plan": "Instant Pro 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "aquafunded",
+   "plan": "Instant Standard 100K",
    "why": "no single stocks listed"
   },
   {
@@ -135,7 +190,22 @@
   },
   {
    "firm_slug": "blueberry-funded",
+   "plan": "1-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "blueberry-funded",
    "plan": "Classic 1-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "blueberry-funded",
+   "plan": "Flex 1 Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "blueberry-funded",
+   "plan": "Instant Lite 100K",
    "why": "no single stocks listed"
   },
   {
@@ -156,6 +226,16 @@
   {
    "firm_slug": "ftuk",
    "plan": "Flex Challenge 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "ftuk",
+   "plan": "Instant 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "ftuk",
+   "plan": "Instant Pro 100K",
    "why": "no single stocks listed"
   },
   {
@@ -184,23 +264,58 @@
    "why": "no single stocks listed"
   },
   {
+   "firm_slug": "lark-funding",
+   "plan": "1-Step 100K",
+   "why": "no stated daily or max loss"
+  },
+  {
    "firm_slug": "lux-trading-firm",
    "plan": "1-Step Evaluation 100K",
    "why": "daily loss not stated"
   },
   {
    "firm_slug": "pipfarm",
-   "plan": "Classic 100K",
+   "plan": "Instant 100K",
    "why": "no single stocks listed"
   },
   {
    "firm_slug": "pipfarm",
-   "plan": "Consistency 100K",
+   "plan": "One-Stage 100K",
    "why": "no single stocks listed"
   },
   {
    "firm_slug": "pipfarm",
-   "plan": "Endurance 100K",
+   "plan": "Pay With Profits 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "pipfarm",
+   "plan": "Two-Stage 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "think-capital",
+   "plan": "Bolt 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "think-capital",
+   "plan": "Dual Step Intraday 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "think-capital",
+   "plan": "Dual Step Swing 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "think-capital",
+   "plan": "Lightning 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "think-capital",
+   "plan": "Nexus 100K",
    "why": "no single stocks listed"
   },
   {
@@ -294,13 +409,8 @@
    "why": "no single stocks listed"
   },
   {
-   "firm_slug": "leveraged",
-   "plan": "ONE 1-Step 100K",
-   "why": "no stated daily or max loss"
-  },
-  {
-   "firm_slug": "atmos-funded",
-   "plan": "2-Step 100K",
+   "firm_slug": "elites-funding",
+   "plan": "Express 100K",
    "why": "no single stocks listed"
   },
   {
@@ -325,7 +435,17 @@
   },
   {
    "firm_slug": "everfunded",
-   "plan": "2-Step 100K",
+   "plan": "1-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "everfunded",
+   "plan": "Flash 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "funded-trader-network",
+   "plan": "Instant Funding 100K",
    "why": "no single stocks listed"
   },
   {
@@ -336,11 +456,6 @@
   {
    "firm_slug": "funded-trader-network",
    "plan": "Two Step 100K",
-   "why": "no single stocks listed"
-  },
-  {
-   "firm_slug": "wall-street-funded",
-   "plan": "Classic 100K",
    "why": "no single stocks listed"
   },
   {
@@ -359,9 +474,19 @@
    "why": "stocks not on this plan"
   },
   {
-   "firm_slug": "orion-funded",
-   "plan": "2-Step Standard 100K",
-   "why": "no stated daily or max loss"
+   "firm_slug": "top-one-trader",
+   "plan": "Instant Prime 100K",
+   "why": "stocks not on this plan"
+  },
+  {
+   "firm_slug": "top-one-trader",
+   "plan": "Nova 100K",
+   "why": "stocks not on this plan"
+  },
+  {
+   "firm_slug": "top-one-trader",
+   "plan": "One-Step Flash 100K",
+   "why": "stocks not on this plan"
   },
   {
    "firm_slug": "the-trading-pit",
@@ -369,23 +494,18 @@
    "why": "no stated daily or max loss"
   },
   {
-   "firm_slug": "sway-funded",
-   "plan": "Rapid Challenge 100K",
-   "why": "no stated daily or max loss"
-  },
-  {
-   "firm_slug": "neom-funded",
-   "plan": "NEO DUO 100K",
-   "why": "no single stocks listed"
-  },
-  {
-   "firm_slug": "neom-funded",
-   "plan": "NEO NOVA 100K",
+   "firm_slug": "pipstone-capital",
+   "plan": "1-Step 100K",
    "why": "no single stocks listed"
   },
   {
    "firm_slug": "pipstone-capital",
    "plan": "2-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "pipstone-capital",
+   "plan": "Instant 100K",
    "why": "no single stocks listed"
   },
   {
@@ -400,12 +520,12 @@
   },
   {
    "firm_slug": "the-concept-trading",
-   "plan": "XTREME GOAT 100K",
+   "plan": "EMPIRE INCA 100K",
    "why": "no single stocks listed"
   },
   {
-   "firm_slug": "takecap-ft",
-   "plan": "2-Phase Consistency 100K",
+   "firm_slug": "the-concept-trading",
+   "plan": "XTREME GOAT 100K",
    "why": "no single stocks listed"
   },
   {
@@ -441,6 +561,21 @@
   {
    "firm_slug": "next-level-funded",
    "plan": "Instant Flex",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "sure-leverage-funding",
+   "plan": "1-Step Evaluation 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "sure-leverage-funding",
+   "plan": "2-Step Evaluation 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "sure-leverage-funding",
+   "plan": "Instant Funding Static 100K",
    "why": "no single stocks listed"
   },
   {
@@ -505,7 +640,22 @@
   },
   {
    "firm_slug": "sharkfunded",
+   "plan": "Lite 1-Step 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "sharkfunded",
    "plan": "Lite 2-Step",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "sharkfunded",
+   "plan": "Lite Instant 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "sharkfunded",
+   "plan": "Prime Instant 100K",
    "why": "no single stocks listed"
   },
   {
@@ -562,11 +712,6 @@
    "firm_slug": "dpfunded",
    "plan": "1-Stage Master 100K",
    "why": "no single stocks listed"
-  },
-  {
-   "firm_slug": "trade-the-pool",
-   "plan": "MAX Day 100K",
-   "why": "no stated daily or max loss"
   },
   {
    "firm_slug": "vanquish-trader",

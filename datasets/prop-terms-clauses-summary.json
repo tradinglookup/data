@@ -1,13 +1,13 @@
 {
   "dataset": "Prop Firm Terms Tracker",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-22",
   "firms": 130,
   "pages_read": 205,
   "clauses": [
     {
       "clause": "payout_denial",
       "label": "Payouts can be denied or profits voided",
-      "firms_found": 58
+      "firms_found": 59
     },
     {
       "clause": "refunds",
@@ -17,37 +17,37 @@
     {
       "clause": "inactivity",
       "label": "Inactivity",
-      "firms_found": 42
+      "firms_found": 45
     },
     {
       "clause": "kyc",
       "label": "Identity checks (KYC)",
-      "firms_found": 79
+      "firms_found": 81
     },
     {
       "clause": "vpn_ip",
       "label": "VPN, VPS and IP address",
-      "firms_found": 43
+      "firms_found": 47
     },
     {
       "clause": "account_termination",
       "label": "Account closure or termination",
-      "firms_found": 101
+      "firms_found": 105
     },
     {
       "clause": "prohibited_strategies",
       "label": "Prohibited trading practices",
-      "firms_found": 83
+      "firms_found": 82
     },
     {
       "clause": "rule_changes",
       "label": "The firm can change its terms",
-      "firms_found": 71
+      "firms_found": 70
     },
     {
       "clause": "governing_law",
       "label": "Governing law",
-      "firms_found": 73
+      "firms_found": 75
     },
     {
       "clause": "arbitration",
@@ -55,6 +55,6 @@
       "firms_found": 60
     }
   ],
-  "changed_since_previous_read": 38,
+  "changed_since_previous_read": 47,
   "method": "Newest saved copy of each firm's own terms pages; first sentence matching each clause pattern, quoted verbatim. not_found = the pages we read did not match, never 'the firm has no such rule'."
 }

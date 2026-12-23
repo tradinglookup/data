@@ -1,7 +1,7 @@
 {
  "dataset": "economic-calendar",
  "title": "Economic calendar from official release schedules",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-21",
  "version": "0.1.0",
  "entities": [
   {
@@ -22,8 +22,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "68f14b0382619c0273e4b212f8fda7b614f0d172959fe9bdc626203735ad0849"
+     "checked_at": "2026-12-21",
+     "sha256": "9adb69833f69b5d231218c7c095c27af3c05c2d4ea0a5f6d2fb45fccff7a2a80"
     },
     {
      "key": "fed-openmarket",
@@ -32,18 +32,28 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "42199bac1272075667603c4c221f62d73227e49b08835de74c9ae7451fa8c896"
+     "checked_at": "2026-12-21",
+     "sha256": "68fac65f28ce56186f4ce36cbbe42cc7f308f66bb38ad37e958cfa91100b561d"
     },
     {
      "key": "fomc-statement",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
      "purpose": "FOMC statement for the latest meeting (policy rate block; rate_refresh.py)",
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "817085b4a8dcf3db9386932649f403ce1bee5d76722ffe2a29c52e5df8cc176a"
+     "checked_at": "2026-12-21",
+     "sha256": "7fa76295fa798f848af2b617bf67513b7d90f70ecd51195fb1e5fc38a5c6cbf1"
+    },
+    {
+     "key": "fed-2027-schedule",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250905a.htm",
+     "purpose": "FOMC 2027 tentative meeting schedule announcement (standing 2 p.m. ET release time)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-21",
+     "sha256": "137645ce24b18fc484ab3bdf5918f9d76fe6ff4757f00e32855d9ad665dbc3a9"
     }
    ]
   },
@@ -65,7 +75,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "55afb71ce8a87b9951a7533664eebd55f319ea88bade0b95bb64430e9ababa6e"
     },
     {
@@ -75,7 +85,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "1c366b81eac08da57bb97d17502a6d6bb1c406497d75eb903f6a8df248242392"
     },
     {
@@ -85,7 +95,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "b8e4ca68fac6fe0122563ed9c9f057d99f25c191016eaafac8ceeda84ce21a3a"
     },
     {
@@ -95,7 +105,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "6a0c55a3b7a21a6484af92598bce3af3bae94df3114af70d4cc008b6055f9e5d"
     }
    ]
@@ -118,7 +128,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "a62a7b8079fd9665fd5d2753c2a9ede5aeafec2602b72ef75b4c34ffb2b0ac6a"
     }
    ]
@@ -141,7 +151,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "9a558fcdd84eea2db0769ca14c6ee05729aec5c5ab6a623c03fd69261a06172b"
     }
    ]
@@ -164,7 +174,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "4a0b6d0143c90caf0100bc5c37152c390f7940da67bce3fff88fcf85edd4dc00"
     }
    ]
@@ -187,8 +197,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "ad2b99cb69fa5cdc71350bb48ce8e6a57dbd3c71482a7736795d9605706bf93a"
+     "checked_at": "2026-12-21",
+     "sha256": "d02f9b9d41000d23f8036570ef0b9b78b95400d8c7f77e52bd57ac7ca00a033e"
     },
     {
      "key": "bea-schedule-full",
@@ -197,8 +207,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "1994ac2f539c2de813559fdbf2975e9e710bebf7621fe47ea52fef9d5e84246c"
+     "checked_at": "2026-12-21",
+     "sha256": "849dd1ef9503d7b72455580b7c56678ffa1c6fcaef3e97dc18353b3dbce2afca"
     },
     {
      "key": "bea-next-year",
@@ -207,8 +217,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "550e9c0ade12dfdddc01f2d8b4f7babe53324b4a5a18f993d19db80a131209ad"
+     "checked_at": "2026-12-21",
+     "sha256": "8c9226679afea7f1f013b1e269a9bd1003448a45e5421df1ce683ae708a23ca9"
     }
    ]
   },
@@ -242,7 +252,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "aacc1b606c63922c05a4619663d8b40549ccd60bf38b203ed0d880cd25d50af3"
     },
     {
@@ -252,7 +262,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "d0d3603756d39fa2286f1b5dd81aa1640419a89d075d92d1eb5cca25845ba66c"
     }
    ]
@@ -275,8 +285,28 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "c51e7dd947b814a562a27f995530c6997b692a577da67d32fedf0d152f7703f5"
+     "checked_at": "2026-12-21",
+     "sha256": "fc4c283479a4bd5afa668509f73fd8e46d630be425a6bcda31cb041f732eec8d"
+    },
+    {
+     "key": "ecb-mopo-decisions",
+     "url": "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html",
+     "purpose": "ECB monetary policy decisions page (standing 14:15 CET/CEST release time)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-21",
+     "sha256": "6a357ce0bfcd68e88f22b51c523536e87827dafbd6bbaa75f0eeadd830142572"
+    },
+    {
+     "key": "ecb-key-rates",
+     "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+     "purpose": "ECB key interest rates table (policy rate block: deposit facility and main refinancing rate)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-21",
+     "sha256": "5788527605e2d0e0b3a849a32554819ad699fbb24c7aa0947c135c2944f1048a"
     }
    ]
   },
@@ -298,8 +328,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "f765e2a266b6ca3f01a2d066e67be768bd018548ac7ca44bd1b2e25f15d48cbd"
+     "checked_at": "2026-12-21",
+     "sha256": "5e7b94a2cba9ff617650d652da83fae2a8ab22d106835a35669af668715c50ea"
     },
     {
      "key": "boe-2026",
@@ -308,7 +338,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "c79614ebc14d9327c546beaf7d8496753f9a6ed8a16b35e51beeee533748a08d"
     },
     {
@@ -318,7 +348,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "5a1265b5267fd19bade81ff11b4712dd257f45b99202b44aa571312e198167dc"
     },
     {
@@ -328,8 +358,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "b73929cdbb2311f2d3b4faa827a143fe9e7e23748f67a34dd8b3ff92607d4a87"
+     "checked_at": "2026-12-21",
+     "sha256": "92d8e5f9a779e630e8bdb8027776761a798f5d80c41ec83a47041a7a6c1c0014"
     },
     {
      "key": "boe-rates-explainer",
@@ -338,8 +368,18 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "e33b7313fa911d446070b262f5228f068d0992650f24e1ff3111db0299992938"
+     "checked_at": "2026-12-21",
+     "sha256": "2483e6ee7c5f21c87925dcd1cf6923dc1601a02eba5b61761604d3c2965bd732"
+    },
+    {
+     "key": "boe-monetary-policy",
+     "url": "https://www.bankofengland.co.uk/monetary-policy",
+     "purpose": "Bank of England monetary policy page (standing 12 noon UK MPC release time)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-21",
+     "sha256": "0764d7e67d11d50a18a8016cb0b521cf40682bfee0aa7935a76d0edf9decad2b"
     }
    ]
   },
@@ -361,8 +401,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "344e7c54e83e865f87d96c5aab94252bae537d4f948d42d722f9611482545c75"
+     "checked_at": "2026-12-21",
+     "sha256": "59889bb5a52417080a4d8ad5de74760db892f438b753aa682eb8be744fdf316f"
     },
     {
      "key": "ons-cpi-sep",
@@ -371,7 +411,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "761bd2ffc91e2d95120d82bcad0b91767f3ae17dedc2c9d0e2315eba22071a6c"
     },
     {
@@ -381,7 +421,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "287faed5a1e1755db55e1b81a2560611089a958118ab29abdeb30139d15a0ebf"
     },
     {
@@ -391,8 +431,48 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "f086ef476211936416a6e78a199bcf18653f257d389145e64e6f578daeb9cb64"
+     "checked_at": "2026-12-21",
+     "sha256": "27a6ef0eb4d6173c9fba27493aa6cb09f7300e70ff1157e72717cc6735a2d27c"
+    },
+    {
+     "key": "ons-cpi-dec",
+     "url": "https://www.ons.gov.uk/releases/consumerpriceinflationukdecember2026",
+     "purpose": "ONS CPI release page (Jan 2027 release)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-21",
+     "sha256": "7b5468a34e1e6f941afaf07c880b839085caa41a00c488a074a655ca8633c230"
+    },
+    {
+     "key": "ons-cpi-jan27",
+     "url": "https://www.ons.gov.uk/releases/consumerpriceinflationukjanuary2027",
+     "purpose": "ONS CPI release page (Feb 2027 release)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-21",
+     "sha256": "00aebdb5e00d65cf29262c29b0bf313df59d4bd59ab4a8ac841150c6e6f06f6c"
+    },
+    {
+     "key": "ons-cpi-feb27",
+     "url": "https://www.ons.gov.uk/releases/consumerpriceinflationukfebruary2027",
+     "purpose": "ONS CPI release page (Mar 2027 release)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-21",
+     "sha256": "f801c8de5e7e58404cfe26ad69cae6dca96f58cba23c985a77a2c6acbf13f230"
+    },
+    {
+     "key": "ons-cpi-mar27",
+     "url": "https://www.ons.gov.uk/releases/consumerpriceinflationukmarch2027",
+     "purpose": "ONS CPI release page (Apr 2027 release)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-21",
+     "sha256": "dd2d56cf5bcacc6dbff48b6915333bd825702f1441a9c06488ac9c128f8d210d"
     }
    ]
   },
@@ -414,7 +494,7 @@
      "outcome": "http_error",
      "http_status": "404",
      "note": "HTTP 404; not retried",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": ""
     },
     {
@@ -424,7 +504,7 @@
      "outcome": "http_error",
      "http_status": "404",
      "note": "HTTP 404; not retried",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": ""
     }
    ]
@@ -447,7 +527,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "c3769799f524e19c427298d8915a8375cd2d3bb745a0775bc853bc8d09a3d8c8"
     },
     {
@@ -457,8 +537,48 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "3a7094eb81910c1669cb924f951d62c691b7a37f8be466689e4d91629f9fcde5"
+     "checked_at": "2026-12-21",
+     "sha256": "044df12293047324e3c649e768dd7b006493fae1d85c81dfd1ff5e1fb3efeaa7"
+    },
+    {
+     "key": "ons-gdp-nov",
+     "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateuknovember2026",
+     "purpose": "ONS GDP release page (Jan 2027 release)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-21",
+     "sha256": "09f86fe02619704a5a6343f699edb4a1ab04d9b8bc362bd283406ff4a3fe0ffb"
+    },
+    {
+     "key": "ons-gdp-dec",
+     "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukdecember2026",
+     "purpose": "ONS GDP release page (Feb 2027 release)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-21",
+     "sha256": "d10c32cd9a0ceaaaa741d9136ffd55bdc05cd8f30bc0956754f0ae23ed3207c3"
+    },
+    {
+     "key": "ons-gdp-jan27",
+     "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukjanuary2027",
+     "purpose": "ONS GDP release page (Mar 2027 release)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-21",
+     "sha256": "fdafd61cc47f73502609638d74de76f4fa91909660e329f1c5b772dcf0901951"
+    },
+    {
+     "key": "ons-gdp-feb27",
+     "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukfebruary2027",
+     "purpose": "ONS GDP release page (Apr 2027 release)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-21",
+     "sha256": "7dd718c641bc275982e484256bd3787317a1d6b9cc8393827a4a068074d3ddca"
     }
    ]
   },
@@ -480,8 +600,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "35be69b32f12a58b2f2b8634407769d767d4f793c8136f4e189a95619357260f"
+     "checked_at": "2026-12-21",
+     "sha256": "65d0e4047ac7a4aa4242f92cbd71ce65fa5e7d70d4ad2c9957d9a25fe56e9d62"
     },
     {
      "key": "boj-2027",
@@ -490,7 +610,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 dd626e55bee21a6b…",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "3a5fe207ae88d61d0a330dc85892e8e6421994b1ee395aadb9af80cbe570f08d"
     }
    ]
@@ -513,8 +633,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "5ff0fdb882ff5f22a5ff08accd0fc529e6da4e67ea35bf14c3751ef180a4732d"
+     "checked_at": "2026-12-21",
+     "sha256": "49b630b72efcd62b15b279576a2fa4dd88b4979f1c8d99aba01135f20eb1a8be"
     },
     {
      "key": "boc-schedule",
@@ -523,8 +643,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "03dd52d639116b83bbfc06ac9a544694ac55ccafb537284a36146018f46901e4"
+     "checked_at": "2026-12-21",
+     "sha256": "64e141262f1977cdbe9388c12a72b67251a07b83d4a86967011c81ec163968c6"
     }
    ]
   },
@@ -546,7 +666,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "a5b8e7ac3eaef667d5d246874e491624e5eacae1ef00323e6083c0abb9d6fe19"
     },
     {
@@ -556,8 +676,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "1c63672b42ccce94032a4e0de3e922cccfb785ec0e5c393317524fe87ac317c9"
+     "checked_at": "2026-12-21",
+     "sha256": "15bbdf5eea3b10824d78915968f07ba8b818a7d2e1fd34d1904db712d7a2a849"
     },
     {
      "key": "rba-cash-rate",
@@ -566,8 +686,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "8ae3cd01a7e7748dd362f5feedda5cbd51e385c2b4c7043b6bf3827658adcd42"
+     "checked_at": "2026-12-21",
+     "sha256": "aa26c7e60dd783af428bed1faf2d9889ae4fc90995062b92f9af124e16091e1e"
     }
    ]
   },
@@ -589,8 +709,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "5e28d2f658cb68421b7ba6a121ffa7ac96db7b25196f5fdc062c5fc75ebc6c9b"
+     "checked_at": "2026-12-21",
+     "sha256": "97a15c60d812000885ec019043b117fe763996675720b17549d1b3d08b85bd3e"
     }
    ]
   },
@@ -612,8 +732,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "f95b957415ad7b670a9a5db5a64e6765ed6067a51b0186a0507a16257c285b89"
+     "checked_at": "2026-12-21",
+     "sha256": "24599bb3f068f05d693f6efdeb6ff43216a277dd09595a2fc949cc6e551ecfcc"
     },
     {
      "key": "rbi-annual",
@@ -622,8 +742,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "32b8dd6ad60541f2ecfdc2fc3c58e51a6497851f5950655ea9a08cc80d0b5e93"
+     "checked_at": "2026-12-21",
+     "sha256": "49902bdf275eacbe711003e35fa5e0447fd95c713ff1ca2dad3db29f4ac2e5db"
     },
     {
      "key": "rbi-home",
@@ -632,8 +752,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "3b9766ba524c5ada2e2935b191289841683b1a47e57bc7b3ea18c850de97769c"
+     "checked_at": "2026-12-21",
+     "sha256": "d3a6017ccf81e64c019f7aac6e49716f31707e5af229641f74275e66de8f157f"
     },
     {
      "key": "rbi-mpc-resolution",
@@ -642,8 +762,18 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "33aaa75cb5b5b512acf9756469e6cda48287c4acf6b0fad660bfd1080af818ac"
+     "checked_at": "2026-12-21",
+     "sha256": "17406316cf9f6063e4d16aee0f2241a9ebb0cd217b88e6521b52afe968397de0"
+    },
+    {
+     "key": "rbi-bulletin-23128",
+     "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23128",
+     "purpose": "RBI Bulletin Jan 2025 (10:00 a.m. IST Governor monetary policy statement telecast time)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-21",
+     "sha256": "a1409ffe08ff99b66a8c5ee2308c4bbe502302f8db0549e15c4027f3c1f6530e"
     }
    ]
   },
@@ -665,8 +795,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "e59f4515af9202cb38c15dd492bce1edbb4b972f56695fd5b592aaefc835df5d"
+     "checked_at": "2026-12-21",
+     "sha256": "cb7e59abfccb7b0d2b2f941369a5fbd5ca0b7a17191ad654334a66fa9954125b"
     },
     {
      "key": "sbp-calendar-archive",
@@ -675,7 +805,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "0487383d4473446d69c3d221c431fdb556186ade14ed6ad94452187ed2f01f56"
     },
     {
@@ -685,8 +815,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "518ab24ca8723945c16a4891807bf4b8aab3eec73c5965c09d88c8c8490280e3"
+     "checked_at": "2026-12-21",
+     "sha256": "034b166f0007fee74f08b364fd97142f0c3987c07e506b7cbe525ebbaae9012d"
     }
    ]
   },
@@ -708,7 +838,7 @@
      "outcome": "robots",
      "http_status": "0",
      "note": "robots.txt disallows this path for our user-agent",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": ""
     }
    ]
@@ -731,8 +861,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "d75cd206d451fc8e2bda32f4e5c9562c766c80cb32513f935fa43b9b98ceb8d5"
+     "checked_at": "2026-12-21",
+     "sha256": "d96f27371e0305de219d6c8a7e5715f493239f2619d04999f42dde387cf25eec"
     },
     {
      "key": "bi-rate",
@@ -741,8 +871,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "2bf92794e4c1f96a7642b9d59edf01191484737e9af6a602f2450271b739cd02"
+     "checked_at": "2026-12-21",
+     "sha256": "95636121831ab3c6277978934520ff7819832365aa2cd9fd4b90e79e7eaa35e0"
     }
    ]
   },
@@ -764,8 +894,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "7b29e0500608ed57dc499bd31ebb62a12c5fad2ab887496db473f14fc7bc7ad4"
+     "checked_at": "2026-12-21",
+     "sha256": "6653d40291133bd0ec7a91fd0fda0dc64c0e2b91f7cedbb873f6c83067462607"
     },
     {
      "key": "sarb-mpc-statement",
@@ -774,7 +904,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "b15242194ad840c43674c78071a5440d28f386f66af6958ccb409c9499395432"
     },
     {
@@ -784,8 +914,18 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "fa7717ddb14c050a07abc022b26c9ef5983849e2594a0602f066f5ac1151509e"
+    },
+    {
+     "key": "sarb-webcasts",
+     "url": "https://www.resbank.co.za/en/home/what-we-do/monetary-policy/MPC-announcement-webcasts",
+     "purpose": "SARB MPC Announcement Webcasts schedule (standing 15:00 SAST announcement time)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-21",
+     "sha256": "001619344a23662505e6c4ddb5bd8ad347805d8d332e9ddd4b7f1903abf4b873"
     }
    ]
   },
@@ -807,7 +947,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "a32f19c69ce0974dcb83bf57752bdc4bd595cad4017cc643f241879d45b78874"
     },
     {
@@ -817,8 +957,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "3770ae1d4934556c738aa678a4365c798160411bcfbbf28e4a9d66974f7d57ef"
+     "checked_at": "2026-12-21",
+     "sha256": "e996f6d2f09532e1ee0299e6c91c6a56ca8d1682cc4b062ac9c844d2e100d8ad"
     }
    ]
   },
@@ -840,8 +980,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "28ccf71b8da5bf37cd4e9a2ba2f76d6d6778783ab474ae596e07a22808c1f752"
+     "checked_at": "2026-12-21",
+     "sha256": "3efe332fa511157181fd095bb3c66c3eeec7c82e05e47e42d3b4fe8a5e8d4a6f"
     },
     {
      "key": "tcmb-rate-release",
@@ -850,7 +990,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "74dee4d3d6ec6cd06d3b47a0162ea4e91fc0f5c5c3db940669a97127366dcbd7"
     },
     {
@@ -860,8 +1000,18 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "e1979ae461bb56e546b8eda3bc3749c28c106ed86f507234ca1035a453653792"
+     "checked_at": "2026-12-21",
+     "sha256": "71c49be3489482815c90c5b2a7e7a0ca1dca2034bf6f6ca706b485c94c639ee3"
+    },
+    {
+     "key": "tcmb-mp-framework",
+     "url": "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Core+Functions/Monetary+Policy/Central+Bank+Monetary+Policy+Framework",
+     "purpose": "CBRT Monetary Policy Framework (standing 2:00 p.m. TRT MPC announcement time)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-21",
+     "sha256": "736b56df13a124eda952e866073a56c6240ddb1ac003502fd221a41acfbdf185"
     }
    ]
   },
@@ -883,7 +1033,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "2217db36c214d4415729b495bcbff7c71461fa3c20df6fbf0962565e269291a8"
     },
     {
@@ -893,7 +1043,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "94ecc200ceba836744ed507a9a8eeeb4bd3bb990ac7aec487c1cf8c619ad6c88"
     },
     {
@@ -902,7 +1052,7 @@
      "purpose": "BNM Monetary Policy Statement 5 Nov 2026 (2027 MPC schedule)",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-12-08",
      "checked_at": "2026-12-08",
      "sha256": "650360d77ae3f2d05275bd8c1ea6c1fb0eafdc1f6ca4e19290bc4f15d0e586c3"
     },
@@ -912,9 +1062,19 @@
      "purpose": "BNM Monetary Policy Statement, latest meeting (policy rate block; rate_refresh.py)",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-12-08",
      "checked_at": "2026-12-08",
      "sha256": "650360d77ae3f2d05275bd8c1ea6c1fb0eafdc1f6ca4e19290bc4f15d0e586c3"
+    },
+    {
+     "key": "bnm-mps-2025-11",
+     "url": "https://www.bnm.gov.my/news-publications/all-news/monetary-policy-statement-45/",
+     "purpose": "BNM Monetary Policy Statement 6 Nov 2025 (standing 3:00 p.m. MYT release time)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-12-08",
+     "checked_at": "2026-12-08",
+     "sha256": "3696800b7b112820d68a7cd9128daf487050e7030d1cc9215951c5a2950f1c36"
     }
    ]
   },
@@ -1009,7 +1169,7 @@
      "outcome": "robots",
      "http_status": "0",
      "note": "robots.txt disallows this path for our user-agent",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": ""
     }
    ]
@@ -1032,7 +1192,7 @@
      "outcome": "blocked",
      "http_status": "200",
      "note": "bot wall text on page; stopped",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": ""
     },
     {
@@ -1042,7 +1202,7 @@
      "outcome": "blocked",
      "http_status": "200",
      "note": "bot wall text on page; stopped",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": ""
     }
    ]
@@ -1064,9 +1224,19 @@
      "purpose": "Banco de México calendar of monetary policy announcements 2026 (PDF)",
      "outcome": "ok",
      "http_status": "200",
-     "note": "pdf sha256 db3cc7725f46a5c1…",
-     "checked_at": "2026-12-08",
-     "sha256": "3b54ae43b7cabfa2713289c178c3ce52c0f15af1095ef987323ab443ec8da900"
+     "note": "pdf sha256 b78f3038d77ca807…",
+     "checked_at": "2026-12-21",
+     "sha256": "acd5c9fd736dde249904074579c2cca088a1beb7d4b79d5ee258e6e3e873ac4c"
+    },
+    {
+     "key": "banxico-calendar-2027",
+     "url": "https://www.banxico.org.mx/politica-monetaria/d/%7B3B4BDA5B-E7E8-E414-2066-DA0CB3F7C36F%7D.pdf",
+     "purpose": "Banco de México calendar of monetary policy announcements 2027 (PDF)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 99d5ba86bb02abc9…",
+     "checked_at": "2026-12-21",
+     "sha256": "9ba866e9c6e129597f83d478a612227322978409ff3ad1fed234d828d64d2b06"
     },
     {
      "key": "banxico-home",
@@ -1075,8 +1245,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "4143394a8092a5fd65ef9f77aea0d8ecaf009e022e1475144468db0a5a137aab"
+     "checked_at": "2026-12-21",
+     "sha256": "6083d8100628851c4b4fb7de45e751a1f7c32ce68fa96eec567d0a037a6d2eb2"
     }
    ]
   },
@@ -1098,8 +1268,18 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "e2dd9d674385ea7446bcac044ed7c9ff32d0e919ea3ee604d23dd683daf1983d"
+     "checked_at": "2026-12-21",
+     "sha256": "b1441524b179a7609696741e311b4e67aa241d19655abcd890971e51663e0cbb"
+    },
+    {
+     "key": "bot-mpc-publication",
+     "url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-publication.html",
+     "purpose": "Bank of Thailand MPC publications page (standing 2:00 PM ICT release time)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-21",
+     "sha256": "aaebf54d533a071818d84632246b0ab5b5d4b00e16e4f8862978a0b0046389ac"
     }
    ]
   },
@@ -1121,8 +1301,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "4a22150a690c4a2480d1e9a38519294aab0c0c3801d69250f55aefec7767f952"
+     "checked_at": "2026-12-21",
+     "sha256": "e41b6a0ba6ba93d83229ebcf91d780d8075b8f1ccdedd00e77bf7c7a173370e7"
     },
     {
      "key": "bog-notice-132",
@@ -1131,8 +1311,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "60c72913da6af39f525895a9845f4db9bcfd55a9a2a956a4f81372b33d0315f5"
+     "checked_at": "2026-12-21",
+     "sha256": "e1a57821c9365486cbd0a09512123089aa95cc2dd01cd592e5d37047c4e3ef64"
     },
     {
      "key": "bog-monetary-policy",
@@ -1141,7 +1321,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "b9223c029b93f01d76ba109d543c8086610565c929bfe63299988ec959bda57d"
     }
    ]
@@ -1164,8 +1344,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "d7bb78835feb8869cd7343453573abf2134293b6b07d2183f37a713582f8806c"
+     "checked_at": "2026-12-21",
+     "sha256": "d3738d67e8710bae68a73bdc9c2bc7066f43b0896f516d1691546c3f6805179e"
     }
    ]
   },
@@ -1187,7 +1367,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "fecbef599221e7ce5eea9da64586461eccb4d38a0219e2fa3627e26982c187bc"
     },
     {
@@ -1197,7 +1377,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "d13646501a2c05400c1b5ff93e3b79ab0f95da6485c76948faee22c3f1203088"
     }
    ]
@@ -1219,8 +1399,8 @@
      "purpose": "Bank of Tanzania MPC meetings calendar 2026/27 (PDF)",
      "outcome": "ok",
      "http_status": "200",
-     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-12-01",
-     "checked_at": "2026-12-01",
+     "note": "pdf sha256 d023e0af6c1cbba1…",
+     "checked_at": "2026-12-21",
      "sha256": "1112ce9ef91c54a7f681da07fc80390b94bfa9ac2c1cca81f19ceae8e5507677"
     },
     {
@@ -1230,8 +1410,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "e333e98a2e4835180150b01851d15545e23bc9885e9317a92bab5c6be530a430"
+     "checked_at": "2026-12-21",
+     "sha256": "515b85a23ee77c7fdb2c596ef23b91ea3a532532f115aeaa5ac76dfe02c01df0"
     }
    ]
   },
@@ -1253,8 +1433,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "a3b275789e3dbd6f8bb87a994d3f00ba404ce59c38737b25313daf555ae04d7c"
+     "checked_at": "2026-12-21",
+     "sha256": "c1b933ebd6e6675b155aa7fb6b46f823c039ebc06692191617d7ea74c0c4971c"
     }
    ]
   },
@@ -1275,8 +1455,8 @@
      "purpose": "CBSL advance release calendar 2026",
      "outcome": "ok",
      "http_status": "200",
-     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-12-01",
-     "checked_at": "2026-12-01",
+     "note": "",
+     "checked_at": "2026-12-21",
      "sha256": "b8475ca2d51d85412d4d28917d8e55f9a8dc1a7fc8abb523a93ccd66d7d4e2bc"
     },
     {
@@ -1285,8 +1465,8 @@
      "purpose": "CBSL Monetary Policy Board meetings and advance release calendar",
      "outcome": "ok",
      "http_status": "200",
-     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-12-01",
-     "checked_at": "2026-12-01",
+     "note": "",
+     "checked_at": "2026-12-21",
      "sha256": "6715023eb2668a8ae98bdb0adba53337a28230f14d36379adc5f32e75ca09b97"
     }
    ]
@@ -1309,7 +1489,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
+     "checked_at": "2026-12-21",
      "sha256": "e4e8d4deaca2106bc1795abec788bed4508f1f19e081bd1cda80f0d7163336b1"
     }
    ]
@@ -1331,9 +1511,9 @@
      "purpose": "BCRP informative notes on the monetary program",
      "outcome": "ok",
      "http_status": "200",
-     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-12-01",
-     "checked_at": "2026-12-01",
-     "sha256": "0d7af0e2148331ff2ae9f4555d60806c51920705d010d19d0c5ed5d944640b08"
+     "note": "",
+     "checked_at": "2026-12-21",
+     "sha256": "1df35b78c71fa47ccdb3502ede8c4586bce6f7dbc8fccd790fb6387bdcae3dbb"
     }
    ]
   }
@@ -1343,14 +1523,14 @@
   "network_note": "Fetched from a GitHub-hosted runner (US); official agency and central-bank pages only"
  },
  "counts": {
-  "claims": 299,
-  "measured": 290,
-  "unverified": 9,
-  "pages_ok": 78,
-  "pages_total": 84
+  "claims": 328,
+  "measured": 305,
+  "unverified": 23,
+  "pages_ok": 96,
+  "pages_total": 102
  },
- "events": 242,
- "first": "2026-02-05",
+ "events": 245,
+ "first": "2026-02-10",
  "last": "2027-12-22",
  "event_types": [
   "bank-indonesia",
@@ -1385,24 +1565,24 @@
  "policy_rates": {
   "fomc": {
    "rate": {
-    "value": "3.75-4.00",
+    "value": "4.00-4.25",
     "status": "measured",
     "claim_id": "c192",
-    "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-    "checked_at": "2026-12-08",
-    "quote": "October 28, 2026 Federal Reserve issues FOMC statement … The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent",
+    "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "checked_at": "2026-12-21",
+    "quote": "December 09, 2026 Federal Reserve issues FOMC statement … The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent",
     "name": "Target range for the federal funds rate",
     "unit": "%"
    },
    "decision": {
-    "value": "2026-10-28",
+    "value": "2026-12-09",
     "status": "measured",
     "claim_id": "c193",
-    "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-    "checked_at": "2026-12-08",
-    "quote": "October 28, 2026 Federal Reserve issues FOMC statement … The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent",
+    "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "checked_at": "2026-12-21",
+    "quote": "December 09, 2026 Federal Reserve issues FOMC statement … The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent",
     "kind": "decided",
-    "change_pp": "0.00"
+    "change_pp": "+0.25"
    }
   },
   "boe": {
@@ -1411,50 +1591,50 @@
     "status": "measured",
     "claim_id": "c194",
     "source_url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-21",
     "quote": "Current Bank Rate 4%",
     "name": "Bank Rate",
     "unit": "%"
    },
    "decision": {
-    "value": "2026-11-05",
+    "value": "2026-12-17",
     "status": "measured",
     "claim_id": "c195",
     "source_url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
-    "checked_at": "2026-12-08",
-    "quote": "Our latest decision: Bank Rate raised to 4% … raised Bank Rate by 0.25 percentage points … Published on 5 November 2026",
+    "checked_at": "2026-12-21",
+    "quote": "Our latest decision: Bank Rate held at 4% … Published on 17 December 2026",
     "kind": "decided",
-    "change_pp": "+0.25"
+    "change_pp": "0.00"
    },
    "official_name": {
     "value": "Bank Rate",
     "status": "measured",
     "claim_id": "c206",
     "source_url": "https://www.bankofengland.co.uk/explainers/current-interest-rate",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-21",
     "quote": "The Bank of England sets Bank Rate."
    }
   },
   "rba": {
    "rate": {
-    "value": "",
-    "status": "unverified",
+    "value": "4.85",
+    "status": "measured",
     "claim_id": "c196",
     "source_url": "https://www.rba.gov.au/statistics/cash-rate/",
-    "checked_at": "2026-12-08",
-    "quote": "Effective Date Change % points Cash rate target % Related Documents 30 Sep 2026 +0.25 4.60",
+    "checked_at": "2026-12-21",
+    "quote": "Effective Date Change % points Cash rate target % Related Documents 9 Dec 2026 0.00 4.85",
     "name": "Cash rate target",
     "unit": "%"
    },
    "decision": {
-    "value": "",
-    "status": "unverified",
+    "value": "2026-12-09",
+    "status": "measured",
     "claim_id": "c197",
     "source_url": "https://www.rba.gov.au/statistics/cash-rate/",
-    "checked_at": "2026-12-08",
-    "quote": "Effective Date Change % points Cash rate target % Related Documents 30 Sep 2026 +0.25 4.60",
+    "checked_at": "2026-12-21",
+    "quote": "Effective Date Change % points Cash rate target % Related Documents 9 Dec 2026 0.00 4.85",
     "kind": "effective",
-    "change_pp": ""
+    "change_pp": "0.00"
    }
   },
   "rbi": {
@@ -1463,7 +1643,7 @@
     "status": "measured",
     "claim_id": "c198",
     "source_url": "https://www.rbi.org.in/",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-21",
     "quote": "Policy Repo Rate : 6.00%",
     "name": "Policy repo rate",
     "unit": "%"
@@ -1473,7 +1653,7 @@
     "status": "measured",
     "claim_id": "c199",
     "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-21",
     "quote": "Date : Dec 04, 2026 … Resolution of the Monetary Policy Committee December 2 to 4, 2026 … voted to increase the policy repo rate under the liquidity adjustment facility (LAF) by 50 bps to 6.00 per cent",
     "kind": "decided",
     "change_pp": "+0.50"
@@ -1485,20 +1665,20 @@
     "status": "measured",
     "claim_id": "c200",
     "source_url": "https://www.sbp.org.pk/",
-    "checked_at": "2026-12-08",
-    "quote": "MPC has decided to increase the policy rate by 50 bps to 12% w.e.f. October 27, 2026",
+    "checked_at": "2026-12-21",
+    "quote": "The Monetary Policy Committee has decided to keep the policy rate unchanged at 12% at its meeting held on December 14, 2026.",
     "name": "Policy rate",
     "unit": "%"
    },
    "decision": {
-    "value": "2026-10-27",
+    "value": "2026-12-14",
     "status": "measured",
     "claim_id": "c201",
     "source_url": "https://www.sbp.org.pk/",
-    "checked_at": "2026-12-08",
-    "quote": "MPC has decided to increase the policy rate by 50 bps to 12% w.e.f. October 27, 2026",
-    "kind": "effective",
-    "change_pp": "+0.50"
+    "checked_at": "2026-12-21",
+    "quote": "The Monetary Policy Committee has decided to keep the policy rate unchanged at 12% at its meeting held on December 14, 2026.",
+    "kind": "decided",
+    "change_pp": "0.00"
    }
   },
   "sarb": {
@@ -1507,7 +1687,7 @@
     "status": "measured",
     "claim_id": "c202",
     "source_url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/september",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-21",
     "quote": "Current SARB Policy Rate (SPR) 7.25%",
     "name": "SARB policy rate (SPR)",
     "unit": "%"
@@ -1517,7 +1697,7 @@
     "status": "measured",
     "claim_id": "c203",
     "source_url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/september",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-21",
     "quote": "Statement of the Monetary Policy Committee September 2026 … the committee decided to raise the policy rate by 25 basis points, to 7.25%, effective from 25 September",
     "kind": "effective",
     "change_pp": "+0.25"
@@ -1527,28 +1707,28 @@
     "status": "measured",
     "claim_id": "c207",
     "source_url": "https://www.resbank.co.za/en/home/what-we-do/monetary-policy",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-21",
     "quote": "Monetary policy is implemented by setting the SPR … This instrument was previously known as the 'repo rate'"
    }
   },
   "bank-indonesia": {
    "rate": {
-    "value": "6.00",
+    "value": "6.25",
     "status": "measured",
     "claim_id": "c204",
     "source_url": "https://www.bi.go.id/en/statistik/indikator/bi-rate.aspx",
-    "checked_at": "2026-12-08",
-    "quote": "1 18 November 2026 6.00 % View 2 21 October 2026 5.75 %",
+    "checked_at": "2026-12-21",
+    "quote": "1 16 December 2026 6.25 % View 2 18 November 2026 6.00 %",
     "name": "BI-Rate",
     "unit": "%"
    },
    "decision": {
-    "value": "2026-11-18",
+    "value": "2026-12-16",
     "status": "measured",
     "claim_id": "c205",
     "source_url": "https://www.bi.go.id/en/statistik/indikator/bi-rate.aspx",
-    "checked_at": "2026-12-08",
-    "quote": "1 18 November 2026 6.00 % View 2 21 October 2026 5.75 %",
+    "checked_at": "2026-12-21",
+    "quote": "1 16 December 2026 6.25 % View 2 18 November 2026 6.00 %",
     "kind": "decided",
     "change_pp": "+0.25"
    }
@@ -1559,18 +1739,18 @@
     "status": "measured",
     "claim_id": "c233",
     "source_url": "https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados?quantidade=2",
-    "checked_at": "2026-12-08",
-    "quote": "\"dataReferencia\":\"2026-11-04\",\"titulo\":\"282ª reunião - Copom mantém a taxa Selic em 13,75% a.a.\"",
+    "checked_at": "2026-12-21",
+    "quote": "\"dataReferencia\":\"2026-12-09\",\"titulo\":\"283ª reunião - Copom mantém a taxa Selic em 13,75% a.a.\"",
     "name": "Selic rate target",
     "unit": "%"
    },
    "decision": {
-    "value": "2026-11-04",
+    "value": "2026-12-09",
     "status": "measured",
     "claim_id": "c234",
     "source_url": "https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados?quantidade=2",
-    "checked_at": "2026-12-08",
-    "quote": "\"dataReferencia\":\"2026-11-04\",\"titulo\":\"282ª reunião - Copom mantém a taxa Selic em 13,75% a.a.\" … \"dataReferencia\":\"2026-09-16\",\"titulo\":\"281ª reunião - Copom reduz a taxa Selic para 13,75% a.a.\"",
+    "checked_at": "2026-12-21",
+    "quote": "\"dataReferencia\":\"2026-12-09\",\"titulo\":\"283ª reunião - Copom mantém a taxa Selic em 13,75% a.a.\" … \"dataReferencia\":\"2026-11-04\",\"titulo\":\"282ª reunião - Copom mantém a taxa Selic em 13,75% a.a.\"",
     "kind": "decided",
     "change_pp": "0.00"
    }
@@ -1581,7 +1761,7 @@
     "status": "measured",
     "claim_id": "c235",
     "source_url": "https://evds3.tcmb.gov.tr/igmevdsms-dis/series=TP.BISPOLFAIZ.TUR&startDate=01-01-2025&endDate=31-12-2030&type=json",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-21",
     "quote": "\"Tarih\":\"2026-10\",\"TP_BISPOLFAIZ_TUR\":\"36.00000000\"",
     "name": "One-week repo auction rate (policy rate)",
     "unit": "%"
@@ -1591,7 +1771,7 @@
     "status": "measured",
     "claim_id": "c236",
     "source_url": "https://evds3.tcmb.gov.tr/igmevdsms-dis/series=TP.BISPOLFAIZ.TUR&startDate=01-01-2025&endDate=31-12-2030&type=json",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-21",
     "quote": "\"Tarih\":\"2026-9\",\"TP_BISPOLFAIZ_TUR\":\"37.00000000\" … \"Tarih\":\"2026-10\",\"TP_BISPOLFAIZ_TUR\":\"36.00000000\"",
     "kind": "decided",
     "change_pp": "-1.00"
@@ -1621,24 +1801,24 @@
   },
   "banrep": {
    "rate": {
-    "value": "12.25",
+    "value": "12.5",
     "status": "measured",
     "claim_id": "c267",
     "source_url": "https://www.banrep.gov.co/en/board-of-directors-calendar",
-    "checked_at": "2026-12-08",
-    "quote": "Effective rate 12.25% … As of November 3, 2026",
+    "checked_at": "2026-12-21",
+    "quote": "Friday, 18 de December 2026 … The Board of Directors of Banco de la República decided by majority vote to increase the monetary policy interest rate by 25 basis points (bps) to 12.5%",
     "name": "Monetary policy interest rate",
     "unit": "%"
    },
    "decision": {
-    "value": "2026-10-30",
+    "value": "2026-12-18",
     "status": "measured",
     "claim_id": "c268",
     "source_url": "https://www.banrep.gov.co/en/board-of-directors-calendar",
-    "checked_at": "2026-12-08",
-    "quote": "The Board decided by majority vote to keep the monetary policy interest rate unchanged at 12.25% Published: October 30, 2026.",
+    "checked_at": "2026-12-21",
+    "quote": "Friday, 18 de December 2026 … The Board of Directors of Banco de la República decided by majority vote to increase the monetary policy interest rate by 25 basis points (bps) to 12.5%",
     "kind": "decided",
-    "change_pp": "0.00"
+    "change_pp": "+0.25"
    }
   },
   "cbk": {
@@ -1669,20 +1849,20 @@
     "status": "measured",
     "claim_id": "c275",
     "source_url": "https://www.banxico.org.mx/indexen.html",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-21",
     "quote": "Target rate indicator value 6.25",
     "name": "Target for the overnight interbank rate",
     "unit": "%"
    },
    "decision": {
-    "value": "2026-11-05",
+    "value": "2026-12-17",
     "status": "measured",
     "claim_id": "c276",
     "source_url": "https://www.banxico.org.mx/indexen.html",
-    "checked_at": "2026-12-08",
-    "quote": "11/05/2026 The target for the overnight interbank funding rate is decreased by 25 basis points",
+    "checked_at": "2026-12-21",
+    "quote": "12/17/2026 The target for the overnight interbank funding rate is kept unchanged at 6.25 per cent",
     "kind": "decided",
-    "change_pp": "-0.25"
+    "change_pp": "0.00"
    }
   },
   "bot-tanzania": {
@@ -1691,142 +1871,153 @@
     "status": "measured",
     "claim_id": "c295",
     "source_url": "https://www.bot.go.tz/?lang=en",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-21",
     "quote": "CENTRAL BANK RATE 6.25% 4th Quarter 2026",
     "name": "Central Bank Rate, 4th Quarter 2026",
     "unit": "%"
+   }
+  },
+  "ecb": {
+   "rate": {
+    "value": "2.75",
+    "status": "measured",
+    "claim_id": "c309",
+    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+    "checked_at": "2026-12-21",
+    "quote": "2026 23 Dec. 2.75 2.90 - 3.15",
+    "name": "Deposit facility rate",
+    "unit": "%"
+   },
+   "main_refinancing_rate": {
+    "value": "2.90",
+    "status": "measured",
+    "claim_id": "c310",
+    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+    "checked_at": "2026-12-21",
+    "quote": "2026 23 Dec. 2.75 2.90 - 3.15",
+    "name": "Main refinancing operations (fixed rate)",
+    "unit": "%"
+   },
+   "decision": {
+    "value": "2026-12-23",
+    "status": "measured",
+    "claim_id": "c311",
+    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+    "checked_at": "2026-12-21",
+    "quote": "2026 23 Dec. 2.75 2.90 - 3.15 2026 16 Sep. 2.50 2.65 - 2.90",
+    "kind": "effective",
+    "change_pp": "+0.25"
    }
   }
  },
  "also_dates": {
   "banxico": [
    {
-    "date": "2026-11-26",
-    "name": "Quarterly Report for the third quarter of 2026",
-    "claim_id": "c277",
-    "source_url": "https://www.banxico.org.mx/monetary-policy/d/%7B0C35369C-BF8F-E5A8-7710-FD5A6716474F%7D.pdf",
-    "checked_at": "2026-12-08"
-   },
-   {
-    "date": "2026-12-09",
-    "name": "Financial stability report",
-    "claim_id": "c278",
-    "source_url": "https://www.banxico.org.mx/monetary-policy/d/%7B0C35369C-BF8F-E5A8-7710-FD5A6716474F%7D.pdf",
-    "checked_at": "2026-12-08"
-   },
-   {
     "date": "2027-01-07",
     "name": "Minutes of the December 2026 decision",
     "claim_id": "c279",
     "source_url": "https://www.banxico.org.mx/monetary-policy/d/%7B0C35369C-BF8F-E5A8-7710-FD5A6716474F%7D.pdf",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-21"
    }
   ],
   "bot": [
-   {
-    "date": "2026-12-09",
-    "name": "Monetary Policy Report, October 2026 meeting",
-    "claim_id": "c280",
-    "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
-    "checked_at": "2026-12-08"
-   },
    {
     "date": "2027-01-06",
     "name": "MPC minutes, December 2026 meeting",
     "claim_id": "c281",
     "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-21"
    },
    {
     "date": "2027-01-13",
     "name": "Monetary Policy Forum slides, December 2026 meeting",
     "claim_id": "c282",
     "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-21"
    },
    {
     "date": "2027-02-03",
     "name": "Monetary Policy Report, December 2026 meeting",
     "claim_id": "c283",
     "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-21"
    },
    {
     "date": "2027-03-17",
     "name": "MPC minutes, March 2027 meeting",
     "claim_id": "c284",
     "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-21"
    },
    {
     "date": "2027-05-12",
     "name": "MPC minutes, April 2027 meeting",
     "claim_id": "c285",
     "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-21"
    },
    {
     "date": "2027-05-19",
     "name": "Monetary Policy Forum slides, April 2027 meeting",
     "claim_id": "c286",
     "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-21"
    },
    {
     "date": "2027-06-09",
     "name": "Monetary Policy Report, April 2027 meeting",
     "claim_id": "c287",
     "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-21"
    },
    {
     "date": "2027-07-07",
     "name": "MPC minutes, June 2027 meeting",
     "claim_id": "c288",
     "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-21"
    },
    {
     "date": "2027-07-14",
     "name": "Monetary Policy Forum slides, June 2027 meeting",
     "claim_id": "c289",
     "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-21"
    },
    {
     "date": "2027-08-04",
     "name": "Monetary Policy Report, June 2027 meeting",
     "claim_id": "c290",
     "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-21"
    },
    {
     "date": "2027-09-08",
     "name": "MPC minutes, August 2027 meeting",
     "claim_id": "c291",
     "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-21"
    },
    {
     "date": "2027-11-10",
     "name": "MPC minutes, October 2027 meeting",
     "claim_id": "c292",
     "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-21"
    },
    {
     "date": "2027-11-17",
     "name": "Monetary Policy Forum slides, October 2027 meeting",
     "claim_id": "c293",
     "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-21"
    },
    {
     "date": "2027-12-08",
     "name": "Monetary Policy Report, October 2027 meeting",
     "claim_id": "c294",
     "source_url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-21"
    }
   ],
   "bot-tanzania": [
@@ -1835,23 +2026,30 @@
     "name": "MPC statement and media briefing",
     "claim_id": "c296",
     "source_url": "https://www.bot.go.tz/webdocs/Other/MPC_Calendar.pdf",
-    "checked_at": "2026-12-01"
+    "checked_at": "2026-12-21"
    },
    {
     "date": "2027-04-01",
     "name": "MPC statement and media briefing",
     "claim_id": "c297",
     "source_url": "https://www.bot.go.tz/webdocs/Other/MPC_Calendar.pdf",
-    "checked_at": "2026-12-01"
+    "checked_at": "2026-12-21"
    }
   ],
   "banrep": [
    {
-    "date": "2026-12-12",
-    "name": "Media blackout period starts, before the December meeting",
+    "date": "2026-12-23",
+    "name": "Minutes of the December 2026 decision",
+    "claim_id": "c298",
+    "source_url": "https://www.banrep.gov.co/en/board-of-directors-calendar",
+    "checked_at": "2026-12-21"
+   },
+   {
+    "date": "2027-01-23",
+    "name": "Media blackout period starts, before the next meeting",
     "claim_id": "c299",
     "source_url": "https://www.banrep.gov.co/en/board-of-directors-calendar",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-21"
    }
   ]
  }

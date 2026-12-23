@@ -1,7 +1,7 @@
 {
  "dataset": "trading-journals",
  "title": "Trading journal software",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-19",
  "version": "0.1.0",
  "entities": [
   {
@@ -18,7 +18,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "6fa9dc06a7a695268e5a28d3972910bc831be4ed12253a641edb69609ee768d1"
     },
     {
@@ -28,8 +28,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "3bc734a5d10c58f5a555961f700e771b211a9e5431ee0b32a400a2b07494b883"
+     "checked_at": "2026-12-19",
+     "sha256": "3a14f66d7e4d948b3d3e332044e1b94e67bc7db101ce41b5c305eb10a365faf9"
     }
    ]
   },
@@ -47,8 +47,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "735f74affe1e73002b0a7647a01762485273a7c1ced64cd776216687bc03c180"
+     "checked_at": "2026-12-19",
+     "sha256": "f9cf153b91c7c42b88930067e313006934ed01255d2855d75d49e563560b72e5"
     },
     {
      "key": "edgewonk-integrations",
@@ -57,8 +57,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "ee7abce14000c33d78d7e23583f1b86c7cd3c5fa73e14b782b22ffc0a34cc6da"
+     "checked_at": "2026-12-19",
+     "sha256": "41317932db9a25664df566f2bf9b2445c90be529b73ee764a3fbd84f28b51942"
     },
     {
      "key": "edgewonk-affiliate",
@@ -67,8 +67,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "7a57077732c2ab7864d1d0e9b331de87b587817ac5bd73cc6482f9832d361e15"
+     "checked_at": "2026-12-19",
+     "sha256": "13169674f92c610b70d9e65026ba20ab566ca7795bb9db828700ee7bf2abb103"
     }
    ]
   },
@@ -86,8 +86,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "0aa492ffe8917d1e7b8e174bef599a6903eacae6154e61c29ae220f7728aae79"
+     "checked_at": "2026-12-19",
+     "sha256": "076bb8e67349eaa76e3b9c5873f2deab3d0d176f59360981f478e06ddd450548"
     },
     {
      "key": "kinfo-integrations",
@@ -96,7 +96,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "4ad6528b637695963dab0021e6b1ead5ab9ec8f250fca44e6e8bdcf93a9d8de8"
     }
    ]
@@ -115,8 +115,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "575524cb3778c88c8e496ebfe6a0ab53996a7915afcd2c7c7b7a51c2388fcb68"
+     "checked_at": "2026-12-19",
+     "sha256": "ccf8bd7e7c94312c143fd475baeb9fe939c88ac52bac16d91e0640a90504ae35"
     },
     {
      "key": "tanto-integrations",
@@ -125,8 +125,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "f69f838eb05070fb8ddff1cbe2066f617aa107622c3e24ebaded2b4a8da848e4"
+     "checked_at": "2026-12-19",
+     "sha256": "c2d37a67194d5ee75b932af53098869036a900548b51bacd4ba4421f1d84978e"
     }
    ]
   },
@@ -144,7 +144,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "3ca955a54df0f0dd497e0344e7dafa34a91f96647032faf9bf804d650174a3d3"
     },
     {
@@ -153,7 +153,7 @@
      "purpose": "integrations",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (http_error HTTP 500: HTTP 500; not retried); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "245491b0dc374da17868580bc3d703aa5b6d4749a9a1fe027577deb7ee0fb0d4"
     },
@@ -164,7 +164,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "acab0a980c9437709a79b0ccfb320952e89df1e9958b32501ec61b6566ba38e9"
     }
    ]
@@ -183,7 +183,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "9f98251520dd6bf3da21926efa94338b0b0825f622ba5c185ecde3b9216fe6ac"
     },
     {
@@ -193,7 +193,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "08d59bab4f87f2517d9a90832734112b29df89ba7e9124b3cf791ef85b2b13d2"
     }
    ]
@@ -212,8 +212,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "5126d5d499df6e7baee151486ed7ee3ac723a607b02e69ea360fd609f72a37d2"
+     "checked_at": "2026-12-19",
+     "sha256": "27e2aa05ff0ee87f3e3e440b6f0f520479c74b8bf391b64f1e0e94e42a5d21da"
     },
     {
      "key": "tradersync-integrations",
@@ -222,8 +222,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "1654f79ceef021a3fb0e2ac357eb4451c7b132bab9283accaa91031def8cc992"
+     "checked_at": "2026-12-19",
+     "sha256": "850c5f3fa88fcca189f14d4b852e63a1e23fb88217aa30cad766580d1680fcbf"
     },
     {
      "key": "tradersync-affiliate",
@@ -232,8 +232,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "0167d5050233875a5fe87e6dcedb3d974fca67306228e5c58d03a3f9cd50b915"
+     "checked_at": "2026-12-19",
+     "sha256": "703a9459f61770bb6d2e797b82ed057e5a0bbd58fdd94b34f0d1cc70557a428e"
     }
    ]
   },
@@ -251,8 +251,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "d297a23a0ab0305b999a2068498ae92d3c626c5034aa9a8ebfff310cc388bdc6"
+     "checked_at": "2026-12-19",
+     "sha256": "2c65e5e180e23453caa6c09c67322e4e0671d7ebc3c70f8828b9cde16ab26573"
     },
     {
      "key": "tradervue-integrations",
@@ -261,8 +261,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "227e1cf8de50ee698840f41552350efd1c03a3619c857228092bc654abd59a65"
+     "checked_at": "2026-12-19",
+     "sha256": "16be6546f19dba9a78147ef2dd7d46116913f3c6a96d233d97a0429f24615f6c"
     },
     {
      "key": "tradervue-affiliate",
@@ -271,8 +271,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "063942828fab64d43934efb944fcb717e5717f420f5b19a1d2c331f4dfa534de"
+     "checked_at": "2026-12-19",
+     "sha256": "3210e3023c661e22120ef97d06b16055f5817d975ec41b36dc728f4eb0d2e82d"
     }
    ]
   },
@@ -290,8 +290,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "9b26f3d88a49aa6758d292c0d06966c2f8331be0985f92e3708e486f7c8a726d"
+     "checked_at": "2026-12-19",
+     "sha256": "72cf79d58870ca5e666088a66b3944bad8b01217ed193f2b53f65a9664b8d6a2"
     },
     {
      "key": "tradesviz-integrations",
@@ -300,8 +300,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "576d66e2d82a1f580d1ab74105d4d8fde89821384d352860d8fb979254adfda5"
+     "checked_at": "2026-12-19",
+     "sha256": "9fe9dc2ed949c48df59edc88c24cb43ef596cecfcbb8c1f31c728b9787369ff6"
     },
     {
      "key": "tradesviz-affiliate",
@@ -310,8 +310,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "3216da578cdf2db546456b10c5551cc3247302b398161e54ce1c6d128ec98932"
+     "checked_at": "2026-12-19",
+     "sha256": "a885a24720958545ffd50ca39e629975170c94ce4528ad0e994903d6574c13b8"
     }
    ]
   },
@@ -329,8 +329,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "3d32d673db65fe87a81a07675c8efc988125c2c90e9bcf0fbb6d35680bef5b01"
+     "checked_at": "2026-12-19",
+     "sha256": "8947d995f66992717a7e5ee1f0515483c4fc8d305a2631b85ead51a1a6aa59dc"
     },
     {
      "key": "tradezella-integrations",
@@ -339,8 +339,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "ebc79896a8a8c8229e8651ea13038034757c85364f3d0e41d2d19b2e8d7758be"
+     "checked_at": "2026-12-19",
+     "sha256": "c7353c28925605eb0937045711e14521022c5eacbcf405a0cb1bdd19b579dcf9"
     },
     {
      "key": "tradezella-affiliate",
@@ -349,8 +349,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "cb1450ff7c511d790505354ad709e4d41c55dbd06e06f51a66c0f07fb0bef599"
+     "checked_at": "2026-12-19",
+     "sha256": "7ead445f57c857928c7d6c27672b77fe97285143665dfa67353a6a306e0ddf13"
     }
    ]
   }
@@ -361,8 +361,8 @@
  },
  "counts": {
   "claims": 97,
-  "measured": 77,
-  "unverified": 20,
+  "measured": 78,
+  "unverified": 19,
   "pages_ok": 26,
   "pages_total": 26
  }

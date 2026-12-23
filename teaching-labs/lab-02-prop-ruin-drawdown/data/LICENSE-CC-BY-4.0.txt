@@ -1,8 +1,8 @@
 Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-Dataset Package: Path-Dependent Ruin and Trailing Drawdown Math in Retail Proprietary Trading (44.4M-Path Monte Carlo Dataset)
+Dataset Package: Path-Dependent Ruin and Trailing Drawdown Math in Retail Proprietary Trading (Monte Carlo Dataset, Version 1.2.1)
 Files Included:
-- monte-carlo-pass-rates.csv (148 proprietary trading firm plans across 4 markets; 44,400,000 simulated paths = 148 firms x 3 trader profiles x 100,000 paths; rules as of 2026-11-25)
+- monte-carlo-pass-rates.csv (154 proprietary trading firm plans across 4 markets; 61,600,000 simulated paths = 154 firms x 4 trader profiles x 100,000 paths; rules as of 2026-12-22)
 
 Publisher: TradingLookup (Alexander Burnett and Sydney Stones)
 Canonical URLs:
@@ -11,6 +11,7 @@ Canonical URLs:
 - https://tradinglookup.com/academic-citations/
 
 Archival Zenodo DOIs:
+- https://doi.org/10.5281/zenodo.24827828 (this study, all versions)
 - https://doi.org/10.5281/zenodo.24400039 (state-of-prop-firms)
 - https://doi.org/10.5281/zenodo.24400015 (prop-firms-pass-and-payout-rates)
 - https://doi.org/10.5281/zenodo.24400002 (prop-firms-cost-per-payout)
@@ -31,7 +32,7 @@ Under the following terms:
 - Attribution: You must give appropriate credit to TradingLookup, provide a link to the license, cite the relevant Zenodo DOI, and indicate if changes were made.
 
 Methodology Note:
-Simulation outputs reflect deterministic fixed-seed Monte Carlo evaluation (seed 20261130) of standardized trader profiles across 52 fully measured firm rulebooks and 96 partially modeled rulebooks (where missing firm parameters use transparent market-standard fallbacks flagged in the rule_completeness and modeled_fields columns).
+Simulation outputs reflect deterministic fixed-seed Monte Carlo evaluation (seed 20261130) of standardized trader profiles across 80 plans whose main rules the firm states and 74 with at least one input assumed or converted, named in the modeled_fields column.
 
 Disclaimer:
 Educational and empirical research material only. Not investment advice or a commercial recommendation of any firm.

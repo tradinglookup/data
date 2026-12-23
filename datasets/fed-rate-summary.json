@@ -1,26 +1,26 @@
 {
  "method_version": "0.1",
- "built": "2026-12-01T16:38Z",
+ "built": "2026-12-14T12:36Z",
  "current": {
-  "date": "2026-12-01",
-  "low": 3.75,
-  "high": 4.0
+  "date": "2026-12-13",
+  "low": 4.0,
+  "high": 4.25
  },
  "last_change": {
-  "date": "2026-09-17",
-  "low": 3.75,
-  "high": 4.0,
+  "date": "2026-12-10",
+  "low": 4.0,
+  "high": 4.25,
   "range": true,
   "change_bp": 25
  },
- "moves_since_1994": 92,
- "hikes_since_1994": 52,
+ "moves_since_1994": 93,
+ "hikes_since_1994": 53,
  "cuts_since_1994": 40,
  "cycle_peak": {
   "from": "2023-07-27",
   "high": 5.5,
-  "moves_since": 7,
-  "bp_since": -150
+  "moves_since": 8,
+  "bp_since": -125
  },
  "by_year": [
   {
@@ -175,9 +175,9 @@
   },
   {
    "year": "2026",
-   "hikes": 1,
+   "hikes": 2,
    "cuts": 0,
-   "net_bp": 25
+   "net_bp": 50
   }
  ],
  "coverage_start": "1994-01-01",

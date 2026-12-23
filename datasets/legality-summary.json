@@ -1,7 +1,7 @@
 {
  "dataset": "legality",
  "title": "Licence & Legality Checker: regulators' own words, by country",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-18",
  "version": "0.1.0",
  "entities": [
   {
@@ -19,7 +19,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "32f879386acea9d49a84917ca68460f5683ba0099320495a61634569aaf9568f"
     },
     {
@@ -29,8 +29,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "558f1e3baf6241304ba012976ade21716d0d60cee10f12caf04732ec43d692e9"
+     "checked_at": "2026-12-19",
+     "sha256": "171a6d9a197db37e09d6b65ccd325d2e5a78e62da339e4b3e0a5cf7922f85278"
     },
     {
      "key": "in-rbi-alert-list",
@@ -39,8 +39,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "7de9e18bc953f5450257239f9d119c646eba3901606e2d7373a185c7e06ea88b"
+     "checked_at": "2026-12-19",
+     "sha256": "8a952b8148301a3b57a24b7fd6309d0ed3b21118129ce1b041d3674ef36ec5e4"
     },
     {
      "key": "in-rbi-authorised-etps",
@@ -49,8 +49,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "343574a0b11b72b226a34582bd02731cdf5407c19d18f628808ff6a411f83f73"
+     "checked_at": "2026-12-19",
+     "sha256": "a401eeaf294bb594461c99bf5ee1acc178ca01f0ae91b324ee60d13700b30f0b"
     },
     {
      "key": "in-fiu-bybit-order",
@@ -58,7 +58,7 @@
      "purpose": "FIU-IND penalty order against Bybit (31 Jan 2025) treating crypto platforms as PMLA reporting entities",
      "outcome": "ok",
      "http_status": "200",
-     "note": "pdf sha256 5146d1d7ef03af69…",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "74a35024d2f7b8eb7816307641cc45f987102141503b7f3f2f53de2bad3dab2d"
     }
@@ -79,8 +79,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "eafaa801d5c41a89bbd940fcde3ffc59ab88b87f60b7c95da410b820bef6208a"
+     "checked_at": "2026-12-19",
+     "sha256": "37638594d107309f44da4c06631955e13fcc8b09a06f773224888abbd57648e5"
     },
     {
      "key": "pk-pvara-licensing",
@@ -89,7 +89,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "1bc19fec5623cea54152f81fcafc954c0bbe336a78be85e2bcd178b4bfaa3734"
     }
    ]
@@ -109,7 +109,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 f88145cd6358c849…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "adf369bf7af5963518fe9b0a869fa3b9459f78363187763c612575f0b1d1c0c8"
     },
     {
@@ -119,7 +119,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 69a25a18b34a1a31…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "da04ed324001c2947cdaa424f24a99e04e6b31a677e9e98984fa95ab83fe58ca"
     },
     {
@@ -128,7 +128,7 @@
      "purpose": "BSEC list of TREC holders / stock brokers and stock dealers",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "3ed402ea223ba75cda739d61fe39999c20d4da20563288f2c7e7629d37006ba7"
     }
@@ -149,7 +149,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 74c6a3ba75a3a283…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "f5afd79e763de10d5cd24d50b6ee7f43dd85c24959d87018e5506cee4b4c2ea3"
     },
     {
@@ -159,7 +159,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "c6ad66c60a75b3207a2f34b086893b149a64c0a0b14edd529d33a83fb1b43a1c"
     },
     {
@@ -169,7 +169,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "3813903f863b6531238a16253ae2ac7e684628d9a35ea42676e1490c0b8daa09"
     },
     {
@@ -179,8 +179,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "70736108f105f2950152e39eeef88916a1f0b953e4617c478fb8ec95da961067"
+     "checked_at": "2026-12-19",
+     "sha256": "6b7f26f546a3fea8576392c3d25027985eeb81ae2e18f7707a1f0c959cd422e7"
     },
     {
      "key": "ng-sec-known-scams",
@@ -189,8 +189,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "cb766375a5bb49ee897374df414097b2532ac2269ff4a0730cba2cd59a6a6f7c"
+     "checked_at": "2026-12-19",
+     "sha256": "fe4797693649ed819c3ab7a16c80c56112ef6dcb592da08c8293adc8752347b8"
     }
    ]
   },
@@ -206,21 +206,21 @@
      "key": "ke-cbk-vasp-notice",
      "url": "https://www.centralbank.go.ke/uploads/press_releases/665231223_Public%20Notice%20on%20the%20Virtual%20Assets%20Service%20Providers%20Act%202025.pdf",
      "purpose": "CBK and CMA joint public notice on commencement of the VASP Act 2025 (18 Nov 2025)",
-     "outcome": "ok",
-     "http_status": "200",
-     "note": "pdf sha256 41a31c2a23545c24…",
-     "checked_at": "2026-12-01",
-     "sha256": "61fff6f9413d57dd959ee6f6536b66af73c99c6dda2300fdb2e69323b464abc9"
+     "outcome": "http_error",
+     "http_status": "404",
+     "note": "HTTP 404; not retried",
+     "checked_at": "2026-12-19",
+     "sha256": ""
     },
     {
      "key": "ke-cbk-cma-joint-notice-2020",
      "url": "https://www.centralbank.go.ke/uploads/press_releases/1843446732_Joint%20Press%20Release%20-%20Public%20Notice%20on%20Fraudulent%20and%20Unlicensed%20Financial%20Schemes.pdf",
      "purpose": "Joint regulators' public notice on unlicensed financial schemes incl. online forex (25 Aug 2020)",
-     "outcome": "ok",
-     "http_status": "200",
-     "note": "pdf sha256 41aeab2cf4e11734…",
-     "checked_at": "2026-12-01",
-     "sha256": "e32245c6211c566136cd6fa987b010710ad04a08ebfa8179070890b42724c998"
+     "outcome": "http_error",
+     "http_status": "404",
+     "note": "HTTP 404; not retried",
+     "checked_at": "2026-12-19",
+     "sha256": ""
     },
     {
      "key": "ke-cma-forex-regs-2017",
@@ -229,7 +229,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 07ff701fc264bb31…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "44164dfc6e23222f62aec84f98c48787671074919e249ef05bf4f61b97a61547"
     },
     {
@@ -239,8 +239,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "61e40cb308b6dc7d804e46c766fba0a7462dd5795841d6f299bceaf7dd35641f"
+     "checked_at": "2026-12-19",
+     "sha256": "4825972a4a8b51de0b4f0623da3bdcfb283aa33205106c798e33fdd3ee6110ce"
     },
     {
      "key": "ke-cma-caution-2026",
@@ -249,8 +249,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "3379b414641aef82a0cb0b450797ccca8f8d24eb12f7d94aa08cce8cb848b582"
+     "checked_at": "2026-12-19",
+     "sha256": "a6e2e3114dd9a377e67f592192bfceb479ed717a1712feb62234191854951467"
     }
    ]
   },
@@ -269,8 +269,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "96a0d5655887ea3d7fd5035a395a39a0cbc939e8017dfa7d29dfae6c3aa23ec5"
+     "checked_at": "2026-12-19",
+     "sha256": "679dd669a9f782bf1622174fa402e9f03050e6c8564ddee26f5b235fa84e3c74"
     },
     {
      "key": "za-fsca-regulated-entities",
@@ -279,8 +279,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "96d9644d8abe47fae80cfb0140afcbf3030d4c7d641a2b6adc1be4a94e5e37c0"
+     "checked_at": "2026-12-19",
+     "sha256": "db2066da8f023441f3ffabdcf02c5c33559c19343c03bf9bb7556e49eace6efc"
     },
     {
      "key": "za-fsca-fsp-search",
@@ -289,7 +289,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "6b67b2e56ab2cabb20cabd90e5ac48a3139f9f6b2552bdd18fefa9e8eb94a3d8"
     },
     {
@@ -298,7 +298,7 @@
      "purpose": "Financial Markets Act Regulations 2018 (Gazette 41433, 9 Feb 2018), hosted by National Treasury: ODP authorisation",
      "outcome": "ok",
      "http_status": "200",
-     "note": "pdf sha256 35f01727944b4808…",
+     "note": "blocked this week (http_error: HTTP 0; not retried); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "734b2fd94aa5b5c9fc53730fc2489653ab8a65e1a7779317bdb8ff85064d3cb5"
     },
@@ -309,7 +309,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 da2af571b6950fa5…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "9d4f984ee40bc9161b4d7b0265b383d79b170cd478a7481723c9735aa6120e5c"
     }
    ]
@@ -329,7 +329,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "707f301b9abd894155ab8c5bbc563b8b247049c3a2278dc1570c9e84e37c7db6"
     },
     {
@@ -339,7 +339,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 5bad5547584a50af…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "34884467b2878753c96411aa7cf939dfd4d9ba57226f7ebcc45c186d848aa2d5"
     },
     {
@@ -349,8 +349,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "0d1b67fa78c80febf1c6f1e7c048007d25d32294363b1189ad936635c028686c"
+     "checked_at": "2026-12-19",
+     "sha256": "102a97a10aec37a3d29971579ca902ac820b0c97b71d2dea9fea13be375e7842"
     },
     {
      "key": "gb-fca-gateway-2026",
@@ -359,8 +359,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "fe76c9637e0802f37437aaf9028e2a0634844b6e361d06aebd9a33673c80af64"
+     "checked_at": "2026-12-19",
+     "sha256": "8f5ba4160fe7a9a40af2c2245c18e93700cca5535fbc6e7f65218c40ae0e086e"
     }
    ]
   },
@@ -379,7 +379,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "b9dd1a09fe8583feb1339234af6524630bbca453941737877ce99b02ca736a18"
     },
     {
@@ -389,7 +389,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "4f2abf39ce0233ebe18357a6236f3ce7d7d8dbea4da296cacbb7b1d4cf9f890d"
     },
     {
@@ -399,7 +399,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "e00805292ccafdfad63d018109dc9c2cc93b60cc3764dbeb6a4154238ce7b819"
     },
     {
@@ -409,7 +409,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "54f9d7c3641edff7dd8c9810eb7572d38ea568ce11b7c9d64c88334d03b63523"
     }
    ]
@@ -428,7 +428,7 @@
      "purpose": "CMA page on Federal Decree-Laws 32 and 33 of 2025 renaming SCA as the Capital Market Authority",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "9e929e1cd421af03e71c5f26e7e0f6d5cd9aa90cde643eeeeefc36f179adc773"
     },
@@ -438,7 +438,7 @@
      "purpose": "CMA (ex-SCA) licensed companies register, incl. Spot FX and derivatives brokerage licence notice",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "2e2548dd347efcbfcc049f9eb922b42ab2e6843593a8ff1c622038d187c497f6"
     },
@@ -448,7 +448,7 @@
      "purpose": "CMA (ex-SCA) warnings against unlicensed entities",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "43c1c3236ada3472caef1c4fd733f9c5c252d9f83b599392cfb1c0646641fe52"
     },
@@ -459,8 +459,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "cd14fb6ea775bd34511a2b008ba72a4b435e0005aba1ef408f845b4904093332"
+     "checked_at": "2026-12-19",
+     "sha256": "2cbc7aeca7a32ee1868df67c991a77e4157c4cd8224b9162d31043884da9f85a"
     },
     {
      "key": "ae-dfsa-alerts",
@@ -469,8 +469,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "ab60ed716bca1d2bb562555896de070a4ae63c13dc7e7eab1a6df927d2935455"
+     "checked_at": "2026-12-19",
+     "sha256": "fa16f19e7be70c01eb17ea5a9c3961434ea9961200fa2403d048381dba479a11"
     },
     {
      "key": "ae-fsra-about",
@@ -479,8 +479,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "affb3ae5f55b9898ffd4064079bbf53d9bf316131a6067781bc989691e3d4fe8"
+     "checked_at": "2026-12-19",
+     "sha256": "4c052c743aa4e920e2e6eaa2cc237535ae8532e232b2da7079c509d60e06e3d4"
     },
     {
      "key": "ae-vara-home",
@@ -489,7 +489,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "5418733990758a040e7d147b5ef031e1d9da66b8b23c7f48bf43dd9d357758ee"
     },
     {
@@ -499,8 +499,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "9d9c4d07c269ccfaaecb7748648c58f7b531e49316afaecd7b48898935a585ac"
+     "checked_at": "2026-12-19",
+     "sha256": "3f9664cc9eb39b8bca27f38d20bb169d0acd3417366cd4cf4f99f676183e49c9"
     }
    ]
   },
@@ -519,7 +519,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 df4972fbb2da3386…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "063082984992409660eab2765eccad503f26645d1d9031f2eaef683dc367f195"
     },
     {
@@ -528,7 +528,7 @@
      "purpose": "Bank Indonesia PADG 26/2025 on forex and money-market derivatives (PUVA)",
      "outcome": "ok",
      "http_status": "200",
-     "note": "pdf sha256 c4346f962223f4e4…",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "19a007b957f2ed61152d5e425d26677d52185d4f743bcdf8828de313e3cc2db5"
     },
@@ -539,7 +539,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 24f1fc3c509a40e6…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "cbaf12f5a5ce028076329890184c267e8eb08bcfb4b145a3d2106c7a8d29e2cf"
     },
     {
@@ -549,7 +549,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "790379f3478a78e819225efd611494a1be871633d9002c2b25ed868146e20630"
     },
     {
@@ -559,8 +559,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "2a6681e14cb05f7f7e45f3764f9844ff4ae3909cb75cac52d651dd6c7260d760"
+     "checked_at": "2026-12-19",
+     "sha256": "283c820268ab12affd07234d4e7adc2d00dae4db8304bc30f2bd9cb0d65d2167"
     },
     {
      "key": "id-ojk-akd-register",
@@ -569,8 +569,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "3eee132aaf8927c86bcf5cac17f4b74f1d3f81980d02716f629da07671d6332d"
+     "checked_at": "2026-12-19",
+     "sha256": "b5930143d4060986247dae905d50368499fb8993d81904720663aec8fce587d9"
     }
    ]
   },
@@ -609,7 +609,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "5eb997641d39b2fcd78a60136fd07a11769d8df7bf0a4db3e8b5100e15782b48"
     },
     {
@@ -619,7 +619,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "66ec2ce8a81e4aebab29963cd6b6b18fc42f6cc819b5d687d0a9f03624aff5e6"
     },
     {
@@ -629,7 +629,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "a410930b50f5098f8cb0aa96e8bd48ab8792619792d54b2520eff50a8462f9ce"
     },
     {
@@ -639,7 +639,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "dd421af4196a5a311f3f736c341f75214d01dcd271a31d518daa45019a8a2470"
     },
     {
@@ -649,7 +649,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 ed32b86b0c86f3c4…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "fa885581c492ff22117ee8901db8571b30fca3970fb02de44f4e6219cd9f92bf"
     }
    ]
@@ -719,8 +719,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "27a8c5f894a8d07a0fc119b15e03562eba0d728a138a1b77e098c9d883818215"
+     "checked_at": "2026-12-19",
+     "sha256": "0e6179560920d339a4be0cf158346047108f1d6d2b3c15b2bc5744c691e1a952"
     },
     {
      "key": "au-asic-cfd-pio",
@@ -729,7 +729,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "08f0388ffdd57987d567ccbf100d92b3f84951de5b475955a7e3d196b3f14c0e"
     },
     {
@@ -739,7 +739,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "63a6c9b5086379765abf56a3e5644f16f828227730677e45ed9c4302a31904a9"
     },
     {
@@ -749,8 +749,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "5a387123c03715aaeb458f4e843ea938cab9c3548839e6ac41dcc90df7228def"
+     "checked_at": "2026-12-19",
+     "sha256": "28213358db3148ddbe0ae872f7d67fa799edb02b4b58ad519d6b7d4523d969a0"
     },
     {
      "key": "au-asic-pro-registers",
@@ -759,8 +759,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "d620851e46e8ed649c2780df489a27f289408584790e501bf7b1f337bd41dea3"
+     "checked_at": "2026-12-19",
+     "sha256": "80e081cf8dd057b828a1333a2c6cab46023d46d1843a6576d22f795ba4887931"
     }
    ]
   },
@@ -779,7 +779,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "b903aa24bf2553ff115b2318b04fe57ce87546c7febd0febde5e3e79dbc7e713"
     },
     {
@@ -789,7 +789,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 35aab395f9b2ce71…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "4ecf7dd0af20a82ef9a78415890bed643ba647f7f6e5c8ff5b5c1f919b3a8c36"
     },
     {
@@ -799,8 +799,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "7a5eb71f2aca1458b59f257cd494af2dd1986b70a9621c1aaaa24e77336cd059"
+     "checked_at": "2026-12-19",
+     "sha256": "0aa7fd52871dd1acbe94518f9e18303607e721e0fd1e0a5b93b1aa705f95e3fb"
     },
     {
      "key": "sg-mas-ial",
@@ -809,7 +809,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "2480daa465b7de69062f972d0c0da8fde2f4868113565e48153206328e031689"
     }
    ]
@@ -828,7 +828,7 @@
      "purpose": "SSC Crypto Asset Market Supervision Department: functions (Decision 979/QD-UBCK, 9 Dec 2025)",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "4ee74dcc4b4c01bfa081a389be9209d747ce53240211f063d6318413354bffae"
     },
@@ -838,7 +838,7 @@
      "purpose": "SSC notice: Government Resolution 05/2025/NQ-CP piloting the crypto asset market (9 Sep 2025)",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "e1aa2e1ef11477bc559277eb74d913150db5cc40620f2b6cbbf7e9fc1baebb52"
     }
@@ -859,7 +859,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "b9d78dbe2c890cac3d136d30eb498310334d19896db83f446dfb6c4727645289"
     },
     {
@@ -869,7 +869,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "85e70d393c0071a710cc3bbfbb04d25202a9fca64ae29329aad84dd4a3d5440d"
     }
    ]
@@ -889,7 +889,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 b57c750bef3a6661…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "5013a8697e4ef292e181366c2940518d17dba093da53de6089a239d3de1469b5"
     },
     {
@@ -899,8 +899,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "7c5410bbccfdce630bd44129485e6f03e9c0319257de79520504027a4361ad4c"
+     "checked_at": "2026-12-19",
+     "sha256": "8edac73a93d90b0c3d4cf86583ef4fefbf024d5e82f843ad7b57cff49adf4a74"
     },
     {
      "key": "br-cvm-irregular-offers",
@@ -909,8 +909,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "037a5c32d69838023c1a5f2c53f18a3e88ec79288fb12adcb16d9471ba21be15"
+     "checked_at": "2026-12-19",
+     "sha256": "9b45627fa1b3eed438ef77c62d3a5622fb9a0bc74e57d69d5cb85c8deda3ff20"
     }
    ]
   },
@@ -928,7 +928,7 @@
      "purpose": "FRA news 8 May 2026 warning against unlicensed platforms; points to its Negative List",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "1ee7180bfe7da3f28ff29aec5e92565ab46927e932cbd6d538440b66a6cce40c"
     }
@@ -949,7 +949,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 b065e319d90217ec…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "dbf1486e0acfb8fd073f96dd6e74a5ad8fd8424d10170a230e4eb369ffca1c9f"
     },
     {
@@ -959,7 +959,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "b8a4ea8d4008a32ca2f192f764d1e780fdcfda439e56e3de655fe916f4dc919e"
     },
     {
@@ -969,7 +969,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 eee4252e756ce672…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "3e27f4256e769717dad11cd97908785d4f65ff961f81eba43376055483e5407e"
     },
     {
@@ -979,8 +979,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "ee8920cf9718361b6fe89f4385e8ef9ed1797e8ff40a0c194c1a91a66d62818c"
+     "checked_at": "2026-12-19",
+     "sha256": "99a74cc4498721b48e35f2c8481239f897da2e15a5d7dcc8009e36c94057a308"
     }
    ]
   },
@@ -1018,7 +1018,7 @@
      "purpose": "CSA Are They Registered? page and National Registration Search",
      "outcome": "ok",
      "http_status": "200",
-     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-09",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-11-09",
      "checked_at": "2026-11-09",
      "sha256": "f46b966ffb48356499ae7fe784896c5ab2da48afa40ca6b3f2ea139ae429f0ab"
     },
@@ -1029,7 +1029,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "1c3b5df3f333158956c00a5465e2523fe99d9f15eb0c82d6a3a8ae83ab275270"
     },
     {
@@ -1079,7 +1079,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "7b4d4fcfcaa6bc90c11614239b2a191e11bf571ef1ce2c64ba5082edb298043d"
     },
     {
@@ -1089,7 +1089,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "a9ab7eeb0bbd9e8e26f3e50a6a93442e53a305c1d65f8277af40e991341d563b"
     },
     {
@@ -1099,8 +1099,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "4d8a4ba9de5354db77a992776fccf9f147b71de4a06bb8fd904147d5f2ba9b02"
+     "checked_at": "2026-12-19",
+     "sha256": "3303ac3926851b303406a37490e22e30db5c378352ca9f2cda1b347b677b813b"
     },
     {
      "key": "jp-fsa-unregistered",
@@ -1109,7 +1109,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "72398a7b825635765a5029d1316224db3f2c58dc55c93cd6ff79d8ac106b46e6"
     }
    ]
@@ -1129,8 +1129,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "6003af0436a1a0f4e7b7a8a8e0db92ed78a64ce7b3fb003bc1c4a7b0de827b82"
+     "checked_at": "2026-12-19",
+     "sha256": "ca536bc2e807cc782e8cacd18ea7be2912c81fdfc09f5e1616eea79137a854e4"
     },
     {
      "key": "de-esma-cfd-2018",
@@ -1139,8 +1139,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "2dad25f6b39ada28d7177200a8cdbcf38ff5111d69f06377640338175a164f50"
+     "checked_at": "2026-12-19",
+     "sha256": "8fc580f778f52dc5f8ea5722a648eaeb5a98fd65d11f2ec181415cc58cc90607"
     },
     {
      "key": "de-esma-casps-csv",
@@ -1149,8 +1149,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "eebc0260cf32955703db62840610683107763b67ba2bd24acd63d53d88c09bab"
+     "checked_at": "2026-12-19",
+     "sha256": "1884de4a09eb12dca78e827b37614469602793937f50093cb5e189a23b6119cc"
     },
     {
      "key": "de-bafin-unauthorised",
@@ -1159,7 +1159,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "6dec8aec9fc0e946e023f859a255cd66fe6db393b59f6f81ec4b6f34f9886278"
     },
     {
@@ -1169,7 +1169,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "c023ad277ba07099110fa07fc5a9b3fc8621f389646e6f0d617de76bfb583e7d"
     },
     {
@@ -1179,7 +1179,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 af060059af358b66…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "04f9f8126a937151f72e271f58957bc1aa6a4358ce3003581601e54ac52eaaf6"
     },
     {
@@ -1189,7 +1189,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "cf1060206b12c2ec43804d9fff17018163d6375fcb8b6e8f1c3f8c19ad04eb8c"
     },
     {
@@ -1199,7 +1199,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "4860d25d64399f44efce004e90a73de8d2de08d5555f4f1d97f1efd64594c894"
     }
    ]
@@ -1219,8 +1219,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "6003af0436a1a0f4e7b7a8a8e0db92ed78a64ce7b3fb003bc1c4a7b0de827b82"
+     "checked_at": "2026-12-19",
+     "sha256": "ca536bc2e807cc782e8cacd18ea7be2912c81fdfc09f5e1616eea79137a854e4"
     },
     {
      "key": "fr-esma-firm-regulated",
@@ -1229,8 +1229,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "73236ea084d298d9365bc36c6ae90a0dd28405a1e9b04aaa7091e8911e50d78b"
+     "checked_at": "2026-12-19",
+     "sha256": "582acd75905421c1d98aae5f949ac4bee31858b5d6b66f7a2e31a1d008696ab5"
     },
     {
      "key": "fr-amf-cfd-decision",
@@ -1239,7 +1239,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 d6760119f27c1e7e…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "7590bbad4307b3f904e450651f2f71e8655061d902edb1a8211554ecafb91b15"
     },
     {
@@ -1249,7 +1249,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "0006df6c6a506d44862e5f3cb05f0331f4491d4ebb558cd7014c9545d912dca5"
     },
     {
@@ -1259,8 +1259,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "62c6919e0b2cdbfa1d3fab0ae36e1b595156a06f820a884684d34078226a7fad"
+     "checked_at": "2026-12-19",
+     "sha256": "399336dff5bbfd307d4193b0d000103bbfd0897a6564f41d8081dd46d6cc1eb7"
     },
     {
      "key": "fr-amf-blacklists",
@@ -1269,8 +1269,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "57760277b8bf2fefb3028d179fab7622ee95048977dd11b919f6c2fa6a0b7859"
+     "checked_at": "2026-12-19",
+     "sha256": "1a524789720a10389b76e4ea1a451b6866a233e21e3960deab802f12f0cd4ab3"
     }
    ]
   },
@@ -1289,8 +1289,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "6003af0436a1a0f4e7b7a8a8e0db92ed78a64ce7b3fb003bc1c4a7b0de827b82"
+     "checked_at": "2026-12-19",
+     "sha256": "ca536bc2e807cc782e8cacd18ea7be2912c81fdfc09f5e1616eea79137a854e4"
     },
     {
      "key": "it-esma-firm-regulated",
@@ -1299,8 +1299,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "73236ea084d298d9365bc36c6ae90a0dd28405a1e9b04aaa7091e8911e50d78b"
+     "checked_at": "2026-12-19",
+     "sha256": "582acd75905421c1d98aae5f949ac4bee31858b5d6b66f7a2e31a1d008696ab5"
     },
     {
      "key": "it-esma-cfd-2018",
@@ -1309,8 +1309,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "2dad25f6b39ada28d7177200a8cdbcf38ff5111d69f06377640338175a164f50"
+     "checked_at": "2026-12-19",
+     "sha256": "8fc580f778f52dc5f8ea5722a648eaeb5a98fd65d11f2ec181415cc58cc90607"
     },
     {
      "key": "it-esma-casps-csv",
@@ -1319,8 +1319,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "eebc0260cf32955703db62840610683107763b67ba2bd24acd63d53d88c09bab"
+     "checked_at": "2026-12-19",
+     "sha256": "1884de4a09eb12dca78e827b37614469602793937f50093cb5e189a23b6119cc"
     },
     {
      "key": "it-esma-opinion-cfd",
@@ -1329,7 +1329,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 ef778984759b6958…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "1898a9ac47aca2378a9c25744c0bcaf2cb2d2062e873525a84ee5a048dadafb7"
     },
     {
@@ -1339,8 +1339,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "f747bdd34674f3f379880d87b655a1ccf856fc31a6e716420a759e73067df588"
+     "checked_at": "2026-12-19",
+     "sha256": "82ef4467a091021a7b41472858f4d715de164417c48cf71656f46f18525f15fb"
     }
    ]
   },
@@ -1359,8 +1359,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "6003af0436a1a0f4e7b7a8a8e0db92ed78a64ce7b3fb003bc1c4a7b0de827b82"
+     "checked_at": "2026-12-19",
+     "sha256": "ca536bc2e807cc782e8cacd18ea7be2912c81fdfc09f5e1616eea79137a854e4"
     },
     {
      "key": "es-esma-firm-regulated",
@@ -1369,8 +1369,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "73236ea084d298d9365bc36c6ae90a0dd28405a1e9b04aaa7091e8911e50d78b"
+     "checked_at": "2026-12-19",
+     "sha256": "582acd75905421c1d98aae5f949ac4bee31858b5d6b66f7a2e31a1d008696ab5"
     },
     {
      "key": "es-cnmv-cfd-2023",
@@ -1379,7 +1379,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 1942b4b387ff75c5…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "ac4f850aebb05ee9d75fd9340136ebac4a7b81642d9b71b6dc9f667f1d5bb354"
     },
     {
@@ -1389,8 +1389,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "b3058bd537dc6ff6c520edd2882ed4095b5d7f4c2c6e1a8d6d9c514291075c06"
+     "checked_at": "2026-12-19",
+     "sha256": "42ca27b3b5c1f322b6582d51d1caba51a7c019f240888ff6dc402b6417063b5e"
     },
     {
      "key": "es-cnmv-casp-list",
@@ -1399,8 +1399,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "4ddfeca3fab67427a20685d4c47a9fcb6eb502f376ac9383f4e602e0a98835fe"
+     "checked_at": "2026-12-19",
+     "sha256": "4c400d0d948bfd6116439c5e7ad8a333315f4f56916e4f3d219c640b7bb9c1d0"
     },
     {
      "key": "es-cnmv-firms",
@@ -1409,7 +1409,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "b839c378e185d7064315694fc4a62c256c18e3284574837c778484383e9cd986"
     },
     {
@@ -1419,7 +1419,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "7a5176186eb4a6e76d3f6f894b1db14ae4610b41723be1dbdf22fbb9ca80f350"
     }
    ]
@@ -1439,8 +1439,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "6003af0436a1a0f4e7b7a8a8e0db92ed78a64ce7b3fb003bc1c4a7b0de827b82"
+     "checked_at": "2026-12-19",
+     "sha256": "ca536bc2e807cc782e8cacd18ea7be2912c81fdfc09f5e1616eea79137a854e4"
     },
     {
      "key": "nl-esma-firm-regulated",
@@ -1449,8 +1449,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "73236ea084d298d9365bc36c6ae90a0dd28405a1e9b04aaa7091e8911e50d78b"
+     "checked_at": "2026-12-19",
+     "sha256": "582acd75905421c1d98aae5f949ac4bee31858b5d6b66f7a2e31a1d008696ab5"
     },
     {
      "key": "nl-afm-cfd-decree",
@@ -1458,7 +1458,7 @@
      "purpose": "AFM decision of 18 Apr 2019 restricting CFDs to retail clients (English translation)",
      "outcome": "ok",
      "http_status": "200",
-     "note": "pdf sha256 12b59661a0388c93…",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "885047fde92439f87ff1a8c103f1d62552722680d3f9f80aa5ad665301f3cdd6"
     },
@@ -1468,7 +1468,7 @@
      "purpose": "AFM page on supervision of crypto-asset service providers under MiCAR",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "679211af4f7d693d1cf22abb3789e5daa8a9835cfa556251d63c5ee99d837565"
     },
@@ -1478,7 +1478,7 @@
      "purpose": "AFM licence registers",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "a434c0817f1f891973800b0e9bf79471fa6f34854c4aea059bb7a38bcf3eec01"
     },
@@ -1488,7 +1488,7 @@
      "purpose": "AFM consumer warnings page and search (Dutch)",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "1c48de6f5f152aac5115c9e06a99b60f1992c4d12e3afe0124ac7ca5d3ff9b1d"
     }
@@ -1509,8 +1509,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "6003af0436a1a0f4e7b7a8a8e0db92ed78a64ce7b3fb003bc1c4a7b0de827b82"
+     "checked_at": "2026-12-19",
+     "sha256": "ca536bc2e807cc782e8cacd18ea7be2912c81fdfc09f5e1616eea79137a854e4"
     },
     {
      "key": "pl-knf-cfd-2019",
@@ -1518,7 +1518,7 @@
      "purpose": "KNF Board communication of 1 Aug 2019 on additional requirements for offering CFDs to retail clients",
      "outcome": "ok",
      "http_status": "200",
-     "note": "pdf sha256 fa58923275f149aa…",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "9abd3b45075fc1a693e98ffab33b40452dcac1bb3101071da098824c36729f61"
     },
@@ -1528,7 +1528,7 @@
      "purpose": "KNF page on who may provide brokerage services in Poland",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "bd46b8774d7e446a2cd95da0d0d52a7f51ffe4bd18ba9843d0155e80f866294b"
     },
@@ -1538,7 +1538,7 @@
      "purpose": "KNF page on its public register of investment firms",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "2a1c35398af9c940d9cbc4180745cba6f08b402eaaba1becee8bf534a9078000"
     },
@@ -1548,7 +1548,7 @@
      "purpose": "UKNF statement on the lack of a designated MiCA competent authority in Poland",
      "outcome": "ok",
      "http_status": "200",
-     "note": "pdf sha256 c888c206082475be…",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "c6536e484d7d252eaf1f9ac6d0991ce7aeb05ad160218b66e6d59d18f308f728"
     },
@@ -1558,7 +1558,7 @@
      "purpose": "KNF List of Public Warnings",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "73cdedef719903b02c0b540bc8c6bffb958c80ccf80e01c20204a9c801ed5255"
     }
@@ -1579,8 +1579,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "6003af0436a1a0f4e7b7a8a8e0db92ed78a64ce7b3fb003bc1c4a7b0de827b82"
+     "checked_at": "2026-12-19",
+     "sha256": "ca536bc2e807cc782e8cacd18ea7be2912c81fdfc09f5e1616eea79137a854e4"
     },
     {
      "key": "cy-esma-firm-regulated",
@@ -1589,8 +1589,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "73236ea084d298d9365bc36c6ae90a0dd28405a1e9b04aaa7091e8911e50d78b"
+     "checked_at": "2026-12-19",
+     "sha256": "582acd75905421c1d98aae5f949ac4bee31858b5d6b66f7a2e31a1d008696ab5"
     },
     {
      "key": "cy-esma-cfd-2018",
@@ -1599,8 +1599,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "2dad25f6b39ada28d7177200a8cdbcf38ff5111d69f06377640338175a164f50"
+     "checked_at": "2026-12-19",
+     "sha256": "8fc580f778f52dc5f8ea5722a648eaeb5a98fd65d11f2ec181415cc58cc90607"
     },
     {
      "key": "cy-esma-casps-csv",
@@ -1609,8 +1609,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "eebc0260cf32955703db62840610683107763b67ba2bd24acd63d53d88c09bab"
+     "checked_at": "2026-12-19",
+     "sha256": "1884de4a09eb12dca78e827b37614469602793937f50093cb5e189a23b6119cc"
     },
     {
      "key": "cy-esma-opinion-cfd",
@@ -1619,7 +1619,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 76a8f9e9abfdcb88…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "6398dbd69e9c4731afdc7779487bc611290844ee98f18334d3f957f0a306bdb9"
     }
    ]
@@ -1631,9 +1631,9 @@
  },
  "counts": {
   "claims": 188,
-  "measured": 187,
-  "unverified": 1,
-  "pages_ok": 133,
+  "measured": 183,
+  "unverified": 5,
+  "pages_ok": 131,
   "pages_total": 133
  }
 }

@@ -1,7 +1,7 @@
 {
  "dataset": "us-crypto-state-access",
  "title": "US crypto platform access by state",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-18",
  "version": "0.1.0",
  "entities": [
   {
@@ -17,8 +17,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "374e602a5923e08addac7a367d9fe9c6dc586ae72ddab76a113d3fc28dd05a98"
+     "checked_at": "2026-12-19",
+     "sha256": "43a24abe3321ab3a00c725baadbf8136492ccb1aae431b1e881df07f818cdc5e"
     },
     {
      "key": "binance-us-licences",
@@ -27,8 +27,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "578e62f9fea8a3f28708599b467c22c3c502657ca438aabce4f83d73f1e07de0"
+     "checked_at": "2026-12-19",
+     "sha256": "00ceb224c96fd03da41a15a4f0617294d5cf6df2b4f209854e534ea00b448a9f"
     }
    ]
   },
@@ -45,7 +45,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "021aae78d1c15e9726890b5c69f0a4c6434cafb28396f9ac5055829c8ed6d113"
     },
     {
@@ -55,7 +55,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "2d3684982991521e9f29311bbb2d9aec4ff0ccfd5fa4d61162e81c9d7a2d95c1"
     }
    ]
@@ -73,8 +73,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "696d79f489c8cb74345ade296e3959eec1ddd7b291fc1a86dc89980daaff70d2"
+     "checked_at": "2026-12-19",
+     "sha256": "3613aa072859e3b5c439bead13c44d1811619849c17249f4393c50e795e05c0a"
     },
     {
      "key": "cash-app-tos",
@@ -83,8 +83,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "4ea70c39df2bb5c449359eecc906f35d8928d107a19c2fe800975b6077be0f30"
+     "checked_at": "2026-12-19",
+     "sha256": "f195eb01dcaf408128159e40f023cc9d412f4d13fbac7b9b54856cb26dc00116"
     }
    ]
   },
@@ -101,8 +101,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "b043d97a856b0d82d804604373522d0b7b49b3a0b25c7a725fa44b199de4ae37"
+     "checked_at": "2026-12-19",
+     "sha256": "866ef14681cc6b1b43fce2b8fc93ffa9d71a859030d8e7f5d327eb09abdce7fb"
     },
     {
      "key": "coinbase-staking",
@@ -111,8 +111,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "37dcfe42a9c14d30a3b369335e2627f53a187f2942cd5a60bd1c9079353cb42a"
+     "checked_at": "2026-12-19",
+     "sha256": "b0f91304b7eac58ecd99a0dec6e074bb7a7a9decb1e38515beb4a1352fa81fb4"
     },
     {
      "key": "coinbase-locations",
@@ -121,7 +121,7 @@
      "outcome": "missing",
      "http_status": "0",
      "note": "no hand-saved copy yet; run add-manual",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": ""
     }
    ]
@@ -139,8 +139,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "b15fdcbb4e383fe4debaa7bbb75fe42f90fc7a28f062c056bea82eff0ab86bd0"
+     "checked_at": "2026-12-19",
+     "sha256": "4dec86d48ef9cbd65513e70d8be389574b2933063ef3792b32ac037487bce95d"
     }
    ]
   },
@@ -157,8 +157,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "76d03404924c3c2c1df5765f47856a06c00e32b404b8138ade649873d9099887"
+     "checked_at": "2026-12-19",
+     "sha256": "b71af43c2ff24dc1af92a7f2378f66d2d5bbb7bdc81885e698c9cfcbc925afab"
     }
    ]
   },
@@ -193,7 +193,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "56ec2ba218c369faa7a6e1bb63c80b2fd154e543b60758b7624143d8286d9366"
     },
     {
@@ -203,8 +203,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "b2bbf91cb95a202d1e1f58a4d22fb9713322aedf5b2c7f1df70f0131e87c4341"
+     "checked_at": "2026-12-19",
+     "sha256": "b513d4cf074a25c86e3005f4b270b42060f6b2354962ab76d5687104b065d582"
     }
    ]
   },
@@ -221,8 +221,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "cbb79c29c2ff87d2cec19578f07cecb618a9dd387b7926d323e7564c9e63338f"
+     "checked_at": "2026-12-19",
+     "sha256": "ca7234f32fb0b7d95b4697f297a62fb4a145a277081eb3842d0efe0907d201c0"
     }
    ]
   },
@@ -259,7 +259,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": ""
     }
    ]
@@ -277,8 +277,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "ab7aa170beda458505fd7944f0e5c520e61c282eca4bb32ebaabdb07d144bb82"
+     "checked_at": "2026-12-19",
+     "sha256": "a39b99a458a8617eb8d3323f06172b6b27756c585ffb97d77d69b965fe42f32d"
     },
     {
      "key": "river-licences",
@@ -287,8 +287,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "3e6889d7155650561f269330bb3c0a6626332c6923819c678241ec43347e2ee5"
+     "checked_at": "2026-12-19",
+     "sha256": "8222a84773c2d01735b4686637adf99b257a8e549af44146b850cface0a41933"
     }
    ]
   },
@@ -305,8 +305,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "16817ec367ecc7707bb05c5af0b0ea8e3298b93e801865a4a83113627e7d9bf6"
+     "checked_at": "2026-12-19",
+     "sha256": "f82d737bdf77aa9c28b5bff392355806d12ef9c675788dd07fb732456182c746"
     },
     {
      "key": "robinhood-coins",
@@ -315,8 +315,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "d70a28bf592551303c798a5fceb0df7ca9b781448d41c7f41a44462bb2b64382"
+     "checked_at": "2026-12-19",
+     "sha256": "234cb6145cbdb7c6dac7aa0ba65ab1323ce74e151d26af6eeb76193d492d7e6f"
     }
    ]
   },
@@ -333,8 +333,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "2f6ccea368fef98ac074b6ddffacd0b07628e8f0e5e9c978c70e2e86d17e0af8"
+     "checked_at": "2026-12-19",
+     "sha256": "33166dfb14da736611f45b1f09b44c99e60f0804ad03161662d77aa494ddbe13"
     },
     {
      "key": "strike-where",
@@ -343,8 +343,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "0d89f6da4bcc0d45b50ee1ee4238a15d33e8c2bfa12e53e9c873cf209cc28bf9"
+     "checked_at": "2026-12-19",
+     "sha256": "1c6a9ac34fb3eaf879f9d5383c0312f5f988e898073714d535ea476fab158b98"
     }
    ]
   },
@@ -361,7 +361,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "5792525eda51df8eeb8715bb4c19efa850cb280cd41eab0780fcc1b9de36ac6b"
     },
     {
@@ -381,7 +381,7 @@
      "outcome": "missing",
      "http_status": "0",
      "note": "no hand-saved copy yet; run add-manual",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": ""
     }
    ]
@@ -399,7 +399,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "9e3991d48ecbfe1b73b4cae9e63d6ebd776f4c127f4c108e5cc8261ce56511db"
     },
     {
@@ -409,8 +409,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "2121727eea2a2cac7264afd5a3e8360612b85ce549f879609569caa4feb0ee1b"
+     "checked_at": "2026-12-19",
+     "sha256": "b458676847c9d7a0ce6895d8db0215e75ca4c62888672a5797fd240241ba3fd2"
     }
    ]
   },
@@ -427,8 +427,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "9fb0d1dfdd87d12d92d177e103c426a65e1235e198a9230966f0ef515a971ca0"
+     "checked_at": "2026-12-19",
+     "sha256": "42b87b31e565a72b6541dc11045a6bec39fd4ad8b13dbcae034f0b39b998a5b5"
     },
     {
      "key": "fidelity-crypto-about",
@@ -437,8 +437,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "108d2a89852a32a73a695b02e81edf9d41192ecc73a668fdf0e693f1a7b00e82"
+     "checked_at": "2026-12-19",
+     "sha256": "8e1f5bce5e7e45c478ce67fffd1629a55330acca2f7ba0a4ab4f47634450a4ad"
     }
    ]
   },
@@ -455,7 +455,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "d43bbf7dadb6354ffcb4d1d46abb8eb116bfd8229d4d5a7291407c1b924c41d4"
     }
    ]
@@ -472,9 +472,9 @@
      "purpose": "supported countries page (US states listed)",
      "outcome": "ok",
      "http_status": "200",
-     "note": "blocked this week (blocked HTTP 403: bot wall / HTTP block; stopped, not retried); kept read of 2026-10-22",
-     "checked_at": "2026-10-22",
-     "sha256": "e628a8eaf68dd8f957504c569eb8004aeedfbfd0008cb6a3f694526115ae2dd5"
+     "note": "",
+     "checked_at": "2026-12-19",
+     "sha256": "cd2e289ad0cd80c05f25f44628a12a7fccc53d5f25e249273957183f3e7a4974"
     }
    ]
   },
@@ -491,8 +491,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "97294254818441284205adeecc13ec69e429548f7d9358bc672e1152b2583acf"
+     "checked_at": "2026-12-19",
+     "sha256": "d48765f59a553960f4ba86a12191f54aaf2dc4208796afe49fac3ba62feb8b4d"
     }
    ]
   },
@@ -509,8 +509,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "8c72b839b767e2daebdd623e19b342cff3796e881d4f912c87cf29c6613aa2a2"
+     "checked_at": "2026-12-19",
+     "sha256": "5dc3a710078c17274e42bb075577b87808bc4f644d45af0c3cb55b3a2445e53b"
     },
     {
      "key": "wadfi-coinme",
@@ -519,8 +519,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "02dbd20bf2a01372becdc464013fc04d9b28078b353963ba6e093a4a518bfd0d"
+     "checked_at": "2026-12-19",
+     "sha256": "c46dbdf0127e9b8a6684b69144371d96bf1acdd65b0d9fc2ae4c0e3d6d5caf0d"
     },
     {
      "key": "idfpr-coinme",
@@ -529,7 +529,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "f3aaeaf63c56c1a84c2ffd5ebb768f7b2bec1d02547f36b4cd0cd8ce4523d7da"
     }
    ]
@@ -559,8 +559,8 @@
  },
  "counts": {
   "claims": 331,
-  "measured": 322,
-  "unverified": 9,
+  "measured": 316,
+  "unverified": 15,
   "pages_ok": 37,
   "pages_total": 41
  },
@@ -623,12 +623,12 @@
   {
    "slug": "etoro-us",
    "name": "eToro US",
-   "basis": "crypto_exclusion_list",
+   "basis": "no_statement",
    "counts_50_dc": {
-    "available": 49,
-    "not_available": 2,
+    "available": 0,
+    "not_available": 0,
     "limited": 0,
-    "not_stated": 0
+    "not_stated": 51
    }
   },
   {
@@ -912,36 +912,36 @@
   "cells": 1176,
   "cells_50_dc": 1071,
   "by_rung": {
-   "own": 804,
-   "other": 68,
+   "own": 751,
+   "other": 105,
    "regulator": 0,
    "judged": 89,
-   "none": 215
+   "none": 231
   },
   "by_verdict": {
-   "Yes": 836,
-   "Partly": 28,
-   "No": 97,
-   "Unclear": 215,
+   "Yes": 825,
+   "Partly": 27,
+   "No": 93,
+   "Unclear": 231,
    "Not read yet": 0
   },
   "by_evidence": {
-   "measured": 808,
-   "judged": 153,
-   "none": 215
+   "measured": 755,
+   "judged": 190,
+   "none": 231
   },
   "by_rung_50_dc": {
-   "own": 765,
-   "other": 63,
+   "own": 714,
+   "other": 100,
    "regulator": 0,
    "judged": 89,
-   "none": 154
+   "none": 168
   },
   "by_verdict_50_dc": {
-   "Yes": 817,
-   "Partly": 19,
-   "No": 81,
-   "Unclear": 154,
+   "Yes": 806,
+   "Partly": 18,
+   "No": 79,
+   "Unclear": 168,
    "Not read yet": 0
   }
  }
