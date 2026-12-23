@@ -1012,6 +1012,16 @@
      "note": "",
      "checked_at": "2026-12-21",
      "sha256": "736b56df13a124eda952e866073a56c6240ddb1ac003502fd221a41acfbdf185"
+    },
+    {
+     "key": "tcmb-rate-release-2026-12",
+     "url": "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Announcements/Press+Releases/2026/ANO2026-53",
+     "purpose": "CBRT press release on interest rates 10 December 2026 (policy rate block)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-23",
+     "sha256": "a3cab5fb569b04d69629831e7588802d249c3b58a62f4bd4d35059bd103fe1f4"
     }
    ]
   },
@@ -1523,13 +1533,13 @@
   "network_note": "Fetched from a GitHub-hosted runner (US); official agency and central-bank pages only"
  },
  "counts": {
-  "claims": 328,
-  "measured": 305,
-  "unverified": 23,
-  "pages_ok": 96,
-  "pages_total": 102
+  "claims": 329,
+  "measured": 309,
+  "unverified": 20,
+  "pages_ok": 97,
+  "pages_total": 103
  },
- "events": 245,
+ "events": 249,
  "first": "2026-02-10",
  "last": "2027-12-22",
  "event_types": [
@@ -1709,7 +1719,8 @@
     "source_url": "https://www.resbank.co.za/en/home/what-we-do/monetary-policy",
     "checked_at": "2026-12-21",
     "quote": "Monetary policy is implemented by setting the SPR … This instrument was previously known as the 'repo rate'"
-   }
+   },
+   "meeting_since": "2026-11-19"
   },
   "bank-indonesia": {
    "rate": {
@@ -1760,21 +1771,21 @@
     "value": "36",
     "status": "measured",
     "claim_id": "c235",
-    "source_url": "https://evds3.tcmb.gov.tr/igmevdsms-dis/series=TP.BISPOLFAIZ.TUR&startDate=01-01-2025&endDate=31-12-2030&type=json",
-    "checked_at": "2026-12-21",
-    "quote": "\"Tarih\":\"2026-10\",\"TP_BISPOLFAIZ_TUR\":\"36.00000000\"",
+    "source_url": "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Announcements/Press+Releases/2026/ANO2026-53",
+    "checked_at": "2026-12-23",
+    "quote": "The Monetary Policy Committee (the Committee) has decided to keep the policy rate (the one-week repo auction rate) at 36 percent.",
     "name": "One-week repo auction rate (policy rate)",
     "unit": "%"
    },
    "decision": {
-    "value": "2026-10-22",
+    "value": "2026-12-10",
     "status": "measured",
     "claim_id": "c236",
-    "source_url": "https://evds3.tcmb.gov.tr/igmevdsms-dis/series=TP.BISPOLFAIZ.TUR&startDate=01-01-2025&endDate=31-12-2030&type=json",
-    "checked_at": "2026-12-21",
-    "quote": "\"Tarih\":\"2026-9\",\"TP_BISPOLFAIZ_TUR\":\"37.00000000\" … \"Tarih\":\"2026-10\",\"TP_BISPOLFAIZ_TUR\":\"36.00000000\"",
+    "source_url": "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Announcements/Press+Releases/2026/ANO2026-53",
+    "checked_at": "2026-12-23",
+    "quote": "No: 2026-53 … December 10, 2026 … has decided to keep the policy rate (the one-week repo auction rate) at 36 percent",
     "kind": "decided",
-    "change_pp": "-1.00"
+    "change_pp": "0.00"
    }
   },
   "bnm": {
@@ -1841,7 +1852,8 @@
     "quote": "Key Rates Central Bank Rate 8.75% 07/10/2026",
     "kind": "decided",
     "change_pp": "0.00"
-   }
+   },
+   "meeting_since": "2026-12-09"
   },
   "banxico": {
    "rate": {
