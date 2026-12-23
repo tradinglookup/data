@@ -196,7 +196,7 @@ coinbase,Coinbase,MO,Missouri,not_stated,,,,,Yes,other,judged,licensed,Coinbase 
 coinbase,Coinbase,MT,Montana,not_stated,,,,,Unclear,none,none,no_licence_listed,Coinbase's licence page doesn't list Montana. Some states license no one. Another of its pages refused our reader.,
 coinbase,Coinbase,NE,Nebraska,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Nebraska licence. A licence is not a promise of service.,c082
 coinbase,Coinbase,NV,Nevada,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a Nevada licence. A licence is not a promise of service.,c086
-coinbase,Coinbase,NH,New Hampshire,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a New Hampshire licence. A licence is not a promise of service.,c083
+coinbase,Coinbase,NH,New Hampshire,not_stated,,,,,Unclear,none,none,no_licence_listed,Coinbase's licence page doesn't list New Hampshire. Some states license no one. Another of its pages refused our reader.,
 coinbase,Coinbase,NJ,New Jersey,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a New Jersey licence. A licence is not a promise of service.,c084
 coinbase,Coinbase,NM,New Mexico,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a New Mexico licence. A licence is not a promise of service.,c085
 coinbase,Coinbase,NY,New York,not_stated,,,,,Yes,other,judged,licensed,Coinbase lists a New York licence. A licence is not a promise of service.,c087
@@ -279,62 +279,62 @@ crypto-com,Crypto.com (app),VI,U.S. Virgin Islands,available,inclusion_list,,c01
 crypto-com,Crypto.com (app),GU,Guam,available,inclusion_list,,c010,c012,Partly,own,measured,inclusion_list,On Crypto.com's own list of states it serves. It names a product limit here.,c010;c012
 crypto-com,Crypto.com (app),AS,American Samoa,available,inclusion_list,,c010,c012,Partly,own,measured,inclusion_list,On Crypto.com's own list of states it serves. It names a product limit here.,c010;c012
 crypto-com,Crypto.com (app),MP,Northern Mariana Islands,available,inclusion_list,,c010,c012,Partly,own,measured,inclusion_list,On Crypto.com's own list of states it serves. It names a product limit here.,c010;c012
-etoro-us,eToro US,AL,Alabama,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,AK,Alaska,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,AZ,Arizona,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,AR,Arkansas,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,CA,California,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,CO,Colorado,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,CT,Connecticut,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,DE,Delaware,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,DC,District of Columbia,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,FL,Florida,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,GA,Georgia,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,HI,Hawaii,not_available,stated,,c018,,No,own,measured,stated,eToro US's own page says it does not serve Hawaii.,c018
-etoro-us,eToro US,ID,Idaho,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,IL,Illinois,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,IN,Indiana,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,IA,Iowa,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,KS,Kansas,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,KY,Kentucky,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,LA,Louisiana,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,ME,Maine,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,MD,Maryland,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,MA,Massachusetts,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,MI,Michigan,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,MN,Minnesota,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,MS,Mississippi,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,MO,Missouri,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,MT,Montana,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,NE,Nebraska,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,NV,Nevada,not_available,stated,,c018,,No,own,measured,stated,eToro US's own page says it does not serve Nevada.,c018
-etoro-us,eToro US,NH,New Hampshire,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,NJ,New Jersey,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,NM,New Mexico,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,NY,New York,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,NC,North Carolina,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,ND,North Dakota,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,OH,Ohio,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,OK,Oklahoma,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,OR,Oregon,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,PA,Pennsylvania,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,RI,Rhode Island,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,SC,South Carolina,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,SD,South Dakota,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,TN,Tennessee,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,TX,Texas,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,UT,Utah,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,VT,Vermont,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,VA,Virginia,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,WA,Washington,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,WV,West Virginia,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,WI,Wisconsin,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,WY,Wyoming,available,crypto_exclusion_list,,c018,,Yes,own,measured,crypto_exclusion_list,Not on eToro US's own list of states without crypto.,c018
-etoro-us,eToro US,PR,Puerto Rico,not_available,stated,,c018,,No,own,measured,stated,eToro US's own page says it does not serve Puerto Rico.,c018
-etoro-us,eToro US,VI,U.S. Virgin Islands,not_available,stated,,c018,,No,own,measured,stated,eToro US's own page says it does not serve U.S. Virgin Islands.,c018
-etoro-us,eToro US,GU,Guam,not_stated,,,,,Unclear,none,none,not_named,eToro US's state list doesn't name Guam. Not stated is not no.,
-etoro-us,eToro US,AS,American Samoa,not_stated,,,,,Unclear,none,none,not_named,eToro US's state list doesn't name American Samoa. Not stated is not no.,
-etoro-us,eToro US,MP,Northern Mariana Islands,not_stated,,,,,Unclear,none,none,not_named,eToro US's state list doesn't name Northern Mariana Islands. Not stated is not no.,
+etoro-us,eToro US,AL,Alabama,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Alabama licence. A licence is not a promise of service.,c196
+etoro-us,eToro US,AK,Alaska,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Alaska licence. A licence is not a promise of service.,c197
+etoro-us,eToro US,AZ,Arizona,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Arizona licence. A licence is not a promise of service.,c198
+etoro-us,eToro US,AR,Arkansas,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Arkansas licence. A licence is not a promise of service.,c199
+etoro-us,eToro US,CA,California,not_stated,,,,,Unclear,none,none,no_licence_listed,eToro US's licence page doesn't list California. Some states license no one.,
+etoro-us,eToro US,CO,Colorado,not_stated,,,,,Unclear,none,none,no_licence_listed,eToro US's licence page doesn't list Colorado. Some states license no one.,
+etoro-us,eToro US,CT,Connecticut,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Connecticut licence. A licence is not a promise of service.,c200
+etoro-us,eToro US,DE,Delaware,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Delaware licence. A licence is not a promise of service.,c201
+etoro-us,eToro US,DC,District of Columbia,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a District of Columbia licence. A licence is not a promise of service.,c202
+etoro-us,eToro US,FL,Florida,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Florida licence. A licence is not a promise of service.,c203
+etoro-us,eToro US,GA,Georgia,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Georgia licence. A licence is not a promise of service.,c204
+etoro-us,eToro US,HI,Hawaii,not_stated,,,,,Unclear,none,none,no_licence_listed,eToro US's licence page doesn't list Hawaii. Some states license no one.,
+etoro-us,eToro US,ID,Idaho,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Idaho licence. A licence is not a promise of service.,c205
+etoro-us,eToro US,IL,Illinois,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Illinois licence. A licence is not a promise of service.,c206
+etoro-us,eToro US,IN,Indiana,not_stated,,,,,Unclear,none,none,no_licence_listed,eToro US's licence page doesn't list Indiana. Some states license no one.,
+etoro-us,eToro US,IA,Iowa,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Iowa licence. A licence is not a promise of service.,c207
+etoro-us,eToro US,KS,Kansas,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Kansas licence. A licence is not a promise of service.,c208
+etoro-us,eToro US,KY,Kentucky,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Kentucky licence. A licence is not a promise of service.,c209
+etoro-us,eToro US,LA,Louisiana,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Louisiana licence. A licence is not a promise of service.,c210
+etoro-us,eToro US,ME,Maine,not_stated,,,,,Unclear,none,none,no_licence_listed,eToro US's licence page doesn't list Maine. Some states license no one.,
+etoro-us,eToro US,MD,Maryland,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Maryland licence. A licence is not a promise of service.,c211
+etoro-us,eToro US,MA,Massachusetts,not_stated,,,,,Unclear,none,none,no_licence_listed,eToro US's licence page doesn't list Massachusetts. Some states license no one.,
+etoro-us,eToro US,MI,Michigan,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Michigan licence. A licence is not a promise of service.,c212
+etoro-us,eToro US,MN,Minnesota,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Minnesota licence. A licence is not a promise of service.,c213
+etoro-us,eToro US,MS,Mississippi,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Mississippi licence. A licence is not a promise of service.,c214
+etoro-us,eToro US,MO,Missouri,not_stated,,,,,Unclear,none,none,no_licence_listed,eToro US's licence page doesn't list Missouri. Some states license no one.,
+etoro-us,eToro US,MT,Montana,not_stated,,,,,Unclear,none,none,no_licence_listed,eToro US's licence page doesn't list Montana. Some states license no one.,
+etoro-us,eToro US,NE,Nebraska,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Nebraska licence. A licence is not a promise of service.,c215
+etoro-us,eToro US,NV,Nevada,not_stated,,,,,Unclear,none,none,no_licence_listed,eToro US's licence page doesn't list Nevada. Some states license no one.,
+etoro-us,eToro US,NH,New Hampshire,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a New Hampshire licence. A licence is not a promise of service.,c216
+etoro-us,eToro US,NJ,New Jersey,not_stated,,,,,Unclear,none,none,no_licence_listed,eToro US's licence page doesn't list New Jersey. Some states license no one.,
+etoro-us,eToro US,NM,New Mexico,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a New Mexico licence. A licence is not a promise of service.,c218
+etoro-us,eToro US,NY,New York,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a New York licence. A licence is not a promise of service.,c217
+etoro-us,eToro US,NC,North Carolina,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a North Carolina licence. A licence is not a promise of service.,c219
+etoro-us,eToro US,ND,North Dakota,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a North Dakota licence. A licence is not a promise of service.,c220
+etoro-us,eToro US,OH,Ohio,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Ohio licence. A licence is not a promise of service.,c221
+etoro-us,eToro US,OK,Oklahoma,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Oklahoma licence. A licence is not a promise of service.,c222
+etoro-us,eToro US,OR,Oregon,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Oregon licence. A licence is not a promise of service.,c223
+etoro-us,eToro US,PA,Pennsylvania,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Pennsylvania licence. A licence is not a promise of service.,c233
+etoro-us,eToro US,RI,Rhode Island,not_stated,,,,,Unclear,none,none,no_licence_listed,eToro US's licence page doesn't list Rhode Island. Some states license no one.,
+etoro-us,eToro US,SC,South Carolina,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a South Carolina licence. A licence is not a promise of service.,c224
+etoro-us,eToro US,SD,South Dakota,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a South Dakota licence. A licence is not a promise of service.,c225
+etoro-us,eToro US,TN,Tennessee,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Tennessee licence. A licence is not a promise of service.,c226
+etoro-us,eToro US,TX,Texas,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Texas licence. A licence is not a promise of service.,c227
+etoro-us,eToro US,UT,Utah,not_stated,,,,,Unclear,none,none,no_licence_listed,eToro US's licence page doesn't list Utah. Some states license no one.,
+etoro-us,eToro US,VT,Vermont,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Vermont licence. A licence is not a promise of service.,c228
+etoro-us,eToro US,VA,Virginia,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Virginia licence. A licence is not a promise of service.,c229
+etoro-us,eToro US,WA,Washington,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Washington licence. A licence is not a promise of service.,c230
+etoro-us,eToro US,WV,West Virginia,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a West Virginia licence. A licence is not a promise of service.,c231
+etoro-us,eToro US,WI,Wisconsin,not_stated,,,,,Unclear,none,none,no_licence_listed,eToro US's licence page doesn't list Wisconsin. Some states license no one.,
+etoro-us,eToro US,WY,Wyoming,not_stated,,,,,Yes,other,judged,licensed,eToro US lists a Wyoming licence. A licence is not a promise of service.,c232
+etoro-us,eToro US,PR,Puerto Rico,not_stated,,,,,Unclear,none,none,no_licence_listed,eToro US's licence page doesn't list Puerto Rico. Some states license no one.,
+etoro-us,eToro US,VI,U.S. Virgin Islands,not_stated,,,,,Unclear,none,none,no_licence_listed,eToro US's licence page doesn't list U.S. Virgin Islands. Some states license no one.,
+etoro-us,eToro US,GU,Guam,not_stated,,,,,Unclear,none,none,no_licence_listed,eToro US's licence page doesn't list Guam. Some states license no one.,
+etoro-us,eToro US,AS,American Samoa,not_stated,,,,,Unclear,none,none,no_licence_listed,eToro US's licence page doesn't list American Samoa. Some states license no one.,
+etoro-us,eToro US,MP,Northern Mariana Islands,not_stated,,,,,Unclear,none,none,no_licence_listed,eToro US's licence page doesn't list Northern Mariana Islands. Some states license no one.,
 gemini,Gemini,AL,Alabama,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
 gemini,Gemini,AK,Alaska,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
 gemini,Gemini,AZ,Arizona,available,inclusion_list,,c150,,Yes,own,measured,inclusion_list,On Gemini's own list of states it serves.,c150
@@ -658,7 +658,7 @@ robinhood,Robinhood Crypto,RI,Rhode Island,available,all_states_statement,,c013,
 robinhood,Robinhood Crypto,SC,South Carolina,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
 robinhood,Robinhood Crypto,SD,South Dakota,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
 robinhood,Robinhood Crypto,TN,Tennessee,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
-robinhood,Robinhood Crypto,TX,Texas,available,all_states_statement,,c013,c016,Partly,own,measured,all_states_statement,Robinhood Crypto says it serves every US state. It names a product limit here.,c013;c016
+robinhood,Robinhood Crypto,TX,Texas,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
 robinhood,Robinhood Crypto,UT,Utah,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
 robinhood,Robinhood Crypto,VT,Vermont,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013
 robinhood,Robinhood Crypto,VA,Virginia,available,all_states_statement,,c013,,Yes,own,measured,all_states_statement,Robinhood Crypto says it serves every US state.,c013

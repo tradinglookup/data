@@ -3,8 +3,8 @@ cff-version: 1.2.0
 message: "If you use these datasets, please cite TradingLookup and link to https://tradinglookup.com/data/."
 type: dataset
 title: "TradingLookup Open Financial Datasets"
-version: "2026.12.4"
-date-released: "2026-12-15"
+version: "2026.12.5"
+date-released: "2026-12-23"
 authors:
   - family-names: "Burnett"
     given-names: "Alexander"
@@ -33,7 +33,7 @@ identifiers:
     value: "10.5281/zenodo.24400003"
     description: "Zenodo Concept DOI for the Crypto Prop Firm Ledger"
   - type: doi
-    value: "10.5281/zenodo.24827829"
+    value: "10.5281/zenodo.24827828"
     description: "Zenodo DOI for the Prop Firm Pass Probability Study"
   - type: doi
     value: "10.5281/zenodo.24827831"
@@ -43,7 +43,7 @@ identifiers:
     description: "Zenodo DOI for the Prop Firm Fine Print Index"
   - type: url
     value: "https://tradinglookup.com/prop-firms/pass-probability-study/"
-    description: "Prop Firm Pass Probability Study (44.4M-Path Monte Carlo)"
+    description: "Prop Firm Pass Probability Study (Monte Carlo)"
   - type: url
     value: "https://tradinglookup.com/brokers/cfd-loss-rates/"
     description: "Retail CFD Broker Loss-Rate Disclosures (2018-2026)"
@@ -122,10 +122,10 @@ identifiers:
 abstract: >-
   CC BY 4.0 open financial datasets maintained by TradingLookup (independent read-only
   financial data directory maintained by Alexander Burnett and Sydney Stones), comprising
-  124 published CSV and JSON files (136,668 CSV rows)
+  131 published CSV and JSON files (145,856 CSV rows)
   covering proprietary trading firm pricing and rules, Fine Print Index scores, retail CFD
   loss-rate disclosures (live and archived quarterly series from 2018-Q3), CFTC COT Crowd
-  Gauge weekly positioning history. Every figure is dated and linked to its
+  Gauge weekly positioning history and 61,600,000-path Monte Carlo pass probability study. Every figure is dated and linked to its
   primary source. Data only, not financial advice. Verified by TradingLookup.
 keywords:
   - proprietary trading

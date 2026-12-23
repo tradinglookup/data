@@ -1,0 +1,408 @@
+{
+ "dataset": "crypto-tax-hub",
+ "title": "Crypto tax software",
+ "as_of": "2026-12-22",
+ "version": "0.1.0",
+ "entities": [
+  {
+   "entity_slug": "blockpit",
+   "entity_name": "Blockpit",
+   "homepage": "https://www.blockpit.io/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "blockpit-pricing",
+     "url": "https://www.blockpit.io/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "0b779264ab62cdf1e3a4725205f24d14382c830af636aa82b7143473fa40e1a8"
+    },
+    {
+     "key": "blockpit-pricing-gb",
+     "url": "https://www.blockpit.io/intl/uk",
+     "purpose": "pricing-gb",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "537eace515893ed4d012afa923eed93e634aa3d8d396342b72729aae55fac267"
+    },
+    {
+     "key": "blockpit-pricing-us",
+     "url": "https://www.blockpit.io/intl/usa",
+     "purpose": "pricing-us",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "eae0a782ac135a316d74c6d9734d8b388cf3cc37d7922c351a18a35d6141c2dd"
+    },
+    {
+     "key": "blockpit-us-guide",
+     "url": "https://www.blockpit.io/tax-guides/crypto-tax-usa",
+     "purpose": "us-guide",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "d18239472491e19389339b633dcc2a2eb76f5509d1a6febfbb5ee75ce568a069"
+    }
+   ]
+  },
+  {
+   "entity_slug": "coinledger",
+   "entity_name": "CoinLedger",
+   "homepage": "https://coinledger.io/",
+   "affiliate_programme": "Approved tool affiliate partner on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "coinledger-pricing",
+     "url": "https://coinledger.io/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "77df0d5d28ea655494177e711bd8feb8e3be144f314d2dbd1bb0678ee388a284"
+    },
+    {
+     "key": "coinledger-uk",
+     "url": "https://coinledger.io/uk",
+     "purpose": "uk",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "4e834207888c5134ffdfb9f130736d7dbd9e1c5f37dad2d63c356987d653298b"
+    },
+    {
+     "key": "coinledger-uk-guide",
+     "url": "https://coinledger.io/guides/crypto-tax-uk",
+     "purpose": "uk-guide",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "5fc71d53a1f6048791f528af6110f88a302d9e6c31f688fbd9df3074d5318e40"
+    },
+    {
+     "key": "coinledger-1099da",
+     "url": "https://coinledger.io/blog/form-1099-da",
+     "purpose": "1099da",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "f1d6e72612a93e00a4745feec5a4a8b878e70cb76d6e4f164145bbc829b3f9ce"
+    }
+   ]
+  },
+  {
+   "entity_slug": "coinpanda",
+   "entity_name": "Coinpanda",
+   "homepage": "https://coinpanda.io/",
+   "affiliate_programme": "Approved tool affiliate partner on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "coinpanda-pricing",
+     "url": "https://coinpanda.io/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "f87e10ab32390fb5886e1b00f17958adab9ede543c92bcce73233504d22ea35a"
+    }
+   ]
+  },
+  {
+   "entity_slug": "cointracker",
+   "entity_name": "CoinTracker",
+   "homepage": "https://www.cointracker.com/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "cointracker-pricing",
+     "url": "https://www.cointracker.com/pricing",
+     "purpose": "pricing",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-22",
+     "sha256": ""
+    },
+    {
+     "key": "cointracker-pricing-help",
+     "url": "https://support.cointracker.com/hc/en-us/articles/4413049695249-CoinTracker-Personal-plan-pricing",
+     "purpose": "pricing-help",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-22",
+     "sha256": ""
+    },
+    {
+     "key": "cointracker-uk",
+     "url": "https://www.cointracker.com/uk",
+     "purpose": "uk",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-22",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "cointracking",
+   "entity_name": "CoinTracking",
+   "homepage": "https://cointracking.info/",
+   "affiliate_programme": "Approved tool affiliate partner on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "cointracking-pricing",
+     "url": "https://cointracking.info/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "41f6c9079dc5c9fbe6fd05dfdec3245b6c41e0955ef962e95d6cb347ad59978b"
+    }
+   ]
+  },
+  {
+   "entity_slug": "divly",
+   "entity_name": "Divly",
+   "homepage": "https://divly.com/",
+   "affiliate_programme": "Approved tool affiliate partner on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "divly-pricing",
+     "url": "https://divly.com/en/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "70aba15dca1f698decdfc77e5e115657e8d3fcb0de57c62aefb60574ff358d39"
+    }
+   ]
+  },
+  {
+   "entity_slug": "koinly",
+   "entity_name": "Koinly",
+   "homepage": "https://koinly.io/",
+   "affiliate_programme": "Approved tool affiliate partner on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "koinly-pricing",
+     "url": "https://koinly.io/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "c183f4c6c98293e230440969bf55985764720cdb1b19a05aff42695e3dcad35f"
+    },
+    {
+     "key": "koinly-uk",
+     "url": "https://koinly.io/gb/",
+     "purpose": "uk",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "b11977fd9affc955aac96406817c17bcc0fe950647d856e263b6bc2fdcd8b81f"
+    },
+    {
+     "key": "koinly-us",
+     "url": "https://koinly.io/us/",
+     "purpose": "us",
+     "outcome": "http_error",
+     "http_status": "404",
+     "note": "HTTP 404; not retried",
+     "checked_at": "2026-12-22",
+     "sha256": ""
+    },
+    {
+     "key": "koinly-free-plan",
+     "url": "https://support.koinly.io/en/articles/9489958-how-pricing-works-in-koinly",
+     "purpose": "free-plan",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "4e48ff8526fd4215725f3c00bcea0f5af37c1b946e9a9745e4086f239ebf354d"
+    },
+    {
+     "key": "koinly-uk-guide",
+     "url": "https://koinly.io/guides/hmrc-cryptocurrency-tax-guide/",
+     "purpose": "uk-guide",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "0ede40f805481aab423b4d6e327ce72ff5f8b6b1a3d1d3f4517e52db791c7355"
+    },
+    {
+     "key": "koinly-1099da",
+     "url": "https://koinly.io/blog/form-1099-da/",
+     "purpose": "1099da",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "5aca2bdd01f4325456d782eb4fa8275d37d4cc345002fb46c91986401d1f6d60"
+    }
+   ]
+  },
+  {
+   "entity_slug": "recap",
+   "entity_name": "Recap",
+   "homepage": "https://recap.io/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "recap-pricing",
+     "url": "https://recap.io/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "34441dcac86fab10959d8be5a147b6517ceb4c392c55f7fff5966da3440c3a74"
+    },
+    {
+     "key": "recap-home",
+     "url": "https://recap.io/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "381b0c4ea79d404b153776cdd637466cde2dcdfb785d98d8a524e607576f8ec4"
+    }
+   ]
+  },
+  {
+   "entity_slug": "summ",
+   "entity_name": "Summ (formerly CryptoTaxCalculator)",
+   "homepage": "https://summ.com/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "summ-uk-pricing",
+     "url": "https://summ.com/uk/pricing/personal",
+     "purpose": "uk-pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "125f5ad5a6193253d75d27ae9faf19d9805c137d46cc54a06b40bb7c848888f9"
+    },
+    {
+     "key": "summ-us-pricing",
+     "url": "https://summ.com/us/pricing/personal",
+     "purpose": "us-pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "abbb936a1752a226966dd7eba7ee4c9441af55096b7fdf5daf085274aabaf1f5"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tokentax",
+   "entity_name": "TokenTax",
+   "homepage": "https://tokentax.co/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "tokentax-pricing",
+     "url": "https://tokentax.co/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "72422d8c4ff598290e45d12fec894253a66f40673cc90fa9dfbe3deb26fa013b"
+    },
+    {
+     "key": "tokentax-home",
+     "url": "https://tokentax.co/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "8e8d1369794c02e1c72a201f14eded93ad188258b7be313ef940acc90163a00e"
+    }
+   ]
+  },
+  {
+   "entity_slug": "zenledger",
+   "entity_name": "ZenLedger",
+   "homepage": "https://zenledger.io/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "zenledger-pricing",
+     "url": "https://zenledger.io/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "3f5f7d723ceec9c5685bf78e4f15c297319f577d72273709f788c807b2fb0468"
+    },
+    {
+     "key": "zenledger-home",
+     "url": "https://zenledger.io/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "255aede5f3e1b31105cdaa47138f977ffb520435c818fccdd2a351ae0b9d7ac1"
+    },
+    {
+     "key": "zenledger-us-guide",
+     "url": "https://zenledger.io/crypto-tax-guides/us-crypto-tax-guide/",
+     "purpose": "us-guide",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "ad3f8b49dce6eda4df3abfa1fc304e1b254a57b9a4579ac28b6c0c2b0f3a5fc3"
+    }
+   ]
+  }
+ ],
+ "fetcher": {
+  "user_agent": "TradingLookupBot/0.1 (honest UA, robots.txt respected, no bot-wall bypass)",
+  "network_note": "Fetched from a cloud network outside the UK; vendors' own pages and gov.uk only"
+ },
+ "counts": {
+  "claims": 140,
+  "measured": 119,
+  "unverified": 21,
+  "pages_ok": 29,
+  "pages_total": 33
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "dataset": "trade-copiers",
+ "title": "Trade copiers and TradingView automation",
+ "as_of": "2026-12-22",
+ "version": "0.1.0",
+ "entities": [
+  {
+   "entity_slug": "crosstrade",
+   "entity_name": "CrossTrade",
+   "homepage": "https://crosstrade.io/",
+   "affiliate_programme": "Approved tool affiliate partner on TradingLookup (link-cookie attribution only; no checkout promo code)",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "crosstrade-pricing",
+     "url": "https://crosstrade.io/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "cff7ea41a4be8846d48a0223655edc19308668d6aab25e05eab4c62b78a3e0c9"
+    }
+   ]
+  },
+  {
+   "entity_slug": "duplikium",
+   "entity_name": "Duplikium",
+   "homepage": "https://www.trade-copier.com/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "duplikium-pricing",
+     "url": "https://www.trade-copier.com/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "d3c56cfaff289b9157b4146c598f647ddf293467f0ff8f67cd8232ec0c55f9c3"
+    }
+   ]
+  },
+  {
+   "entity_slug": "pickmytrade",
+   "entity_name": "PickMyTrade",
+   "homepage": "https://pickmytrade.io/",
+   "affiliate_programme": "Approved tool affiliate partner on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "pickmytrade-pricing",
+     "url": "https://pickmytrade.io/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "4176606496cc19ec439d443deb53fcb1f4fa40c0b25998f8976ac611b5ad026b"
+    }
+   ]
+  },
+  {
+   "entity_slug": "q-my-trade",
+   "entity_name": "Q-My-Trade",
+   "homepage": "https://qmytrade.com/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "qmytrade-pricing",
+     "url": "https://qmytrade.com/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "aabef21e31861019c86cdeb8c567fabcccfdc27c2e445390464caf26216fb40f"
+    },
+    {
+     "key": "qmytrade-home",
+     "url": "https://qmytrade.com/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "ef00ea2021f0457e34e817db0c50ad515325e0cb32e86be5b526f0f43a696e8b"
+    }
+   ]
+  },
+  {
+   "entity_slug": "social-trader-tools",
+   "entity_name": "Social Trader Tools",
+   "homepage": "https://www.socialtradertools.com/",
+   "affiliate_programme": "Approved tool affiliate partner on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "socialtradertools-pricing",
+     "url": "https://www.socialtradertools.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "77fadb84f5654d401c483550761f31cbca070964b9d62469169245cf7fd08cbf"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tradersconnect",
+   "entity_name": "TradersConnect",
+   "homepage": "https://tradersconnect.com/",
+   "affiliate_programme": "Approved tool affiliate partner on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "tradersconnect-pricing",
+     "url": "https://tradersconnect.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "8298b3acae5e4ce3af00f9710ae4360f44444b16af5ae8cae3ca1f42f66017bb"
+    }
+   ]
+  }
+ ],
+ "fetcher": {
+  "user_agent": "TradingLookupBot/0.1 (honest UA, robots.txt respected, no bot-wall bypass)",
+  "network_note": "Fetched from a cloud network outside the UK; vendors' own pages only"
+ },
+ "counts": {
+  "claims": 31,
+  "measured": 31,
+  "unverified": 0,
+  "pages_ok": 7,
+  "pages_total": 7
+ }
+}

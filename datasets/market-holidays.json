@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-13",
+ "as_of": "2026-12-18",
  "sources": {
   "us-federal": {
    "name": "US Office of Personnel Management (federal holidays)",
@@ -18,7 +18,7 @@
      "close": "",
      "claim": "c046",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-01-19",
@@ -27,7 +27,7 @@
      "close": "",
      "claim": "c047",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-02-16",
@@ -36,7 +36,7 @@
      "close": "",
      "claim": "c048",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-05-25",
@@ -45,7 +45,7 @@
      "close": "",
      "claim": "c049",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-06-19",
@@ -54,7 +54,7 @@
      "close": "",
      "claim": "c050",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-07-03",
@@ -63,7 +63,7 @@
      "close": "",
      "claim": "c051",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-09-07",
@@ -72,7 +72,7 @@
      "close": "",
      "claim": "c052",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-10-12",
@@ -81,7 +81,7 @@
      "close": "",
      "claim": "c001",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-11-11",
@@ -90,7 +90,7 @@
      "close": "",
      "claim": "c002",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-11-26",
@@ -99,7 +99,7 @@
      "close": "",
      "claim": "c032",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-12-25",
@@ -108,7 +108,7 @@
      "close": "",
      "claim": "c033",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-01-01",
@@ -117,7 +117,7 @@
      "close": "",
      "claim": "c034",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-01-18",
@@ -126,7 +126,7 @@
      "close": "",
      "claim": "c035",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-02-15",
@@ -135,7 +135,7 @@
      "close": "",
      "claim": "c036",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-05-31",
@@ -144,7 +144,7 @@
      "close": "",
      "claim": "c053",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-06-18",
@@ -153,7 +153,7 @@
      "close": "",
      "claim": "c054",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-07-05",
@@ -162,7 +162,7 @@
      "close": "",
      "claim": "c055",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-09-06",
@@ -171,7 +171,7 @@
      "close": "",
      "claim": "c056",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-10-11",
@@ -180,7 +180,7 @@
      "close": "",
      "claim": "c003",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-11-11",
@@ -189,7 +189,7 @@
      "close": "",
      "claim": "c004",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-11-25",
@@ -198,7 +198,7 @@
      "close": "",
      "claim": "c037",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-12-24",
@@ -207,7 +207,7 @@
      "close": "",
      "claim": "c038",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-12-31",
@@ -216,7 +216,7 @@
      "close": "",
      "claim": "c039",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-01-17",
@@ -225,7 +225,7 @@
      "close": "",
      "claim": "c040",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-02-21",
@@ -234,7 +234,7 @@
      "close": "",
      "claim": "c041",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-05-29",
@@ -243,7 +243,7 @@
      "close": "",
      "claim": "c057",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-06-19",
@@ -252,7 +252,7 @@
      "close": "",
      "claim": "c058",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-07-04",
@@ -261,7 +261,7 @@
      "close": "",
      "claim": "c059",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-09-04",
@@ -270,7 +270,7 @@
      "close": "",
      "claim": "c060",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-10-09",
@@ -279,7 +279,7 @@
      "close": "",
      "claim": "c042",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-11-10",
@@ -288,7 +288,7 @@
      "close": "",
      "claim": "c043",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-11-23",
@@ -297,7 +297,7 @@
      "close": "",
      "claim": "c044",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-12-25",
@@ -306,7 +306,7 @@
      "close": "",
      "claim": "c045",
      "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     }
    ]
   },
@@ -327,7 +327,7 @@
      "close": "",
      "claim": "c061",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-01-19",
@@ -336,7 +336,7 @@
      "close": "",
      "claim": "c062",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-02-16",
@@ -345,7 +345,7 @@
      "close": "",
      "claim": "c063",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-04-03",
@@ -354,7 +354,7 @@
      "close": "12:00",
      "claim": "c064",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-05-22",
@@ -363,7 +363,7 @@
      "close": "14:00",
      "claim": "c065",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-05-25",
@@ -372,7 +372,7 @@
      "close": "",
      "claim": "c066",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-06-19",
@@ -381,7 +381,7 @@
      "close": "",
      "claim": "c067",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-07-02",
@@ -390,7 +390,7 @@
      "close": "14:00",
      "claim": "c068",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-07-03",
@@ -399,7 +399,7 @@
      "close": "",
      "claim": "c069",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-09-07",
@@ -408,7 +408,7 @@
      "close": "",
      "claim": "c070",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-10-12",
@@ -417,7 +417,7 @@
      "close": "",
      "claim": "c005",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-11-11",
@@ -426,7 +426,7 @@
      "close": "",
      "claim": "c006",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-11-26",
@@ -435,7 +435,7 @@
      "close": "",
      "claim": "c007",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-11-27",
@@ -444,7 +444,7 @@
      "close": "14:00",
      "claim": "c008",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-12-24",
@@ -453,7 +453,7 @@
      "close": "14:00",
      "claim": "c009",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-12-25",
@@ -462,7 +462,7 @@
      "close": "",
      "claim": "c010",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-12-31",
@@ -471,7 +471,7 @@
      "close": "14:00",
      "claim": "c011",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-01-01",
@@ -480,7 +480,7 @@
      "close": "",
      "claim": "c012",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-01-18",
@@ -489,7 +489,7 @@
      "close": "",
      "claim": "c015",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-02-15",
@@ -498,7 +498,7 @@
      "close": "",
      "claim": "c016",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-03-25",
@@ -507,7 +507,7 @@
      "close": "14:00",
      "claim": "c018",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-03-26",
@@ -516,7 +516,7 @@
      "close": "",
      "claim": "c017",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-05-28",
@@ -525,7 +525,7 @@
      "close": "14:00",
      "claim": "c020",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-05-31",
@@ -534,7 +534,7 @@
      "close": "",
      "claim": "c019",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-06-18",
@@ -543,7 +543,7 @@
      "close": "",
      "claim": "c021",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-07-02",
@@ -552,7 +552,7 @@
      "close": "14:00",
      "claim": "c023",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-07-05",
@@ -561,7 +561,7 @@
      "close": "",
      "claim": "c022",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-09-06",
@@ -570,7 +570,7 @@
      "close": "",
      "claim": "c024",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-10-11",
@@ -579,7 +579,7 @@
      "close": "",
      "claim": "c025",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-11-11",
@@ -588,7 +588,7 @@
      "close": "",
      "claim": "c026",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-11-25",
@@ -597,7 +597,7 @@
      "close": "",
      "claim": "c027",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-11-26",
@@ -606,7 +606,7 @@
      "close": "14:00",
      "claim": "c028",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-12-23",
@@ -615,7 +615,7 @@
      "close": "14:00",
      "claim": "c030",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-12-24",
@@ -624,7 +624,7 @@
      "close": "",
      "claim": "c029",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-12-31",
@@ -633,7 +633,7 @@
      "close": "14:00",
      "claim": "c031",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     }
    ],
    "rules": [
@@ -644,7 +644,7 @@
      "name": "Scope of the recommendations",
      "claim": "c109",
      "source_url": "https://www.sifma.org/resources/general/holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     }
    ]
   },
@@ -695,7 +695,7 @@
      "close": "",
      "claim": "c071",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-01-19",
@@ -704,7 +704,7 @@
      "close": "",
      "claim": "c072",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-02-16",
@@ -713,7 +713,7 @@
      "close": "",
      "claim": "c073",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-05-25",
@@ -722,7 +722,7 @@
      "close": "",
      "claim": "c074",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-06-19",
@@ -731,7 +731,7 @@
      "close": "",
      "claim": "c075",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-07-03",
@@ -740,7 +740,7 @@
      "close": "",
      "claim": "c099",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-09-07",
@@ -749,7 +749,7 @@
      "close": "",
      "claim": "c076",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-10-12",
@@ -758,7 +758,7 @@
      "close": "",
      "claim": "c077",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-11-11",
@@ -767,7 +767,7 @@
      "close": "",
      "claim": "c078",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-11-26",
@@ -776,7 +776,7 @@
      "close": "",
      "claim": "c079",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2026-12-25",
@@ -785,7 +785,7 @@
      "close": "",
      "claim": "c080",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-01-01",
@@ -794,7 +794,7 @@
      "close": "",
      "claim": "c081",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-01-18",
@@ -803,7 +803,7 @@
      "close": "",
      "claim": "c082",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-02-15",
@@ -812,7 +812,7 @@
      "close": "",
      "claim": "c083",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-05-31",
@@ -821,7 +821,7 @@
      "close": "",
      "claim": "c084",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-06-18",
@@ -830,7 +830,7 @@
      "close": "",
      "claim": "c100",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-07-05",
@@ -839,7 +839,7 @@
      "close": "",
      "claim": "c098",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-09-06",
@@ -848,7 +848,7 @@
      "close": "",
      "claim": "c085",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-10-11",
@@ -857,7 +857,7 @@
      "close": "",
      "claim": "c086",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-11-11",
@@ -866,7 +866,7 @@
      "close": "",
      "claim": "c087",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-11-25",
@@ -875,7 +875,7 @@
      "close": "",
      "claim": "c088",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-12-24",
@@ -884,7 +884,7 @@
      "close": "",
      "claim": "c101",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-12-31",
@@ -893,7 +893,7 @@
      "close": "",
      "claim": "c102",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-01-17",
@@ -902,7 +902,7 @@
      "close": "",
      "claim": "c089",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-02-21",
@@ -911,7 +911,7 @@
      "close": "",
      "claim": "c090",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-05-29",
@@ -920,7 +920,7 @@
      "close": "",
      "claim": "c091",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-06-19",
@@ -929,7 +929,7 @@
      "close": "",
      "claim": "c092",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-07-04",
@@ -938,7 +938,7 @@
      "close": "",
      "claim": "c093",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-09-04",
@@ -947,7 +947,7 @@
      "close": "",
      "claim": "c094",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-10-09",
@@ -956,7 +956,7 @@
      "close": "",
      "claim": "c095",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-11-10",
@@ -965,7 +965,7 @@
      "close": "",
      "claim": "c103",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-11-23",
@@ -974,7 +974,7 @@
      "close": "",
      "claim": "c096",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2028-12-25",
@@ -983,7 +983,7 @@
      "close": "",
      "claim": "c097",
      "source_url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     }
    ]
   },
@@ -1004,7 +1004,7 @@
      "close": "",
      "claim": "c104",
      "source_url": "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-extension-holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-10-11",
@@ -1013,7 +1013,7 @@
      "close": "",
      "claim": "c105",
      "source_url": "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-extension-holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "date": "2027-11-11",
@@ -1022,7 +1022,7 @@
      "close": "",
      "claim": "c106",
      "source_url": "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-extension-holiday-schedule",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     }
    ]
   },
@@ -1041,7 +1041,7 @@
      "name": "T+1 compliance date",
      "claim": "c108",
      "source_url": "https://www.sec.gov/newsroom/press-releases/2023-29",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     },
     {
      "kind": "settlement_cycle",
@@ -1050,7 +1050,7 @@
      "name": "Standard settlement cycle",
      "claim": "c107",
      "source_url": "https://www.sec.gov/newsroom/press-releases/2023-29",
-     "checked_at": "2026-11-13"
+     "checked_at": "2026-12-19"
     }
    ]
   }

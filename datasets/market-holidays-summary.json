@@ -1,7 +1,7 @@
 {
  "dataset": "market-holidays",
  "title": "US market holiday status: federal dates, bond market and futures",
- "as_of": "2026-11-13",
+ "as_of": "2026-12-18",
  "version": "0.1.0",
  "entities": [
   {
@@ -20,8 +20,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-11-13",
-     "sha256": "a33e5ef70c2719e462a7fbe80d59296666f523ec7a87609116c947b707e20cd1"
+     "checked_at": "2026-12-19",
+     "sha256": "9ba82bf77bc5d6ce2b7927c1b73515aa9f36477b9c23956ecc2375d529fbdfdf"
     }
    ]
   },
@@ -41,8 +41,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-11-13",
-     "sha256": "81a8e2db1866d37001b0a1c5e0ae1493d9bbaa08c0762cda4fad8445f647cff0"
+     "checked_at": "2026-12-19",
+     "sha256": "e512d4e7065cd4539892d5626a35194d7e8d0c9cacb62fad3371232cdb5a3d68"
     }
    ]
   },
@@ -62,7 +62,7 @@
      "outcome": "robots",
      "http_status": "0",
      "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
-     "checked_at": "2026-11-13",
+     "checked_at": "2026-12-19",
      "sha256": ""
     },
     {
@@ -93,7 +93,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-11-13",
+     "checked_at": "2026-12-19",
      "sha256": "782d20606876363e1e375d99b4036b387a5fb630649639e75e2ada3afc5be443"
     }
    ]
@@ -114,7 +114,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-11-13",
+     "checked_at": "2026-12-19",
      "sha256": "13c805f4e982612edd01e4bbe5eabaea7cb720837cfbc6eec64185cbe151ad9f"
     }
    ]
@@ -135,8 +135,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-11-13",
-     "sha256": "f627450b2f323e206cfc1a5299288a1755843b6a5f3e0ba7cd7792b380b9ca1f"
+     "checked_at": "2026-12-19",
+     "sha256": "ab22b21b479748764c85469e7de647c6d5dd9dfd2235c0eee6c25f361d319f36"
     }
    ]
   }

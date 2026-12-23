@@ -92,3 +92,4 @@ date,target_low_pct,target_high_pct,change_bp,kind
 2025-10-30,3.75,4.0,-25,range
 2025-12-11,3.5,3.75,-25,range
 2026-09-17,3.75,4.0,25,range
+2026-12-10,4.0,4.25,25,range

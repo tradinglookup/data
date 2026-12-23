@@ -1,12 +1,12 @@
 TY  - DATA
 AU  - Burnett, Alexander
 AU  - Stones, Sydney
-TI  - Path-Dependent Ruin and Trailing Drawdown Math in Retail Proprietary Trading (44.4M-Path Monte Carlo Dataset)
+TI  - Path-Dependent Ruin and Trailing Drawdown Math in Retail Proprietary Trading (Monte Carlo Dataset, Version 1.2.1)
 PY  - 2026
-DA  - 2026/12/04
+DA  - 2026/12/23
 PB  - TradingLookup / Zenodo
-ET  - 1.1.0
-DO  - 10.5281/zenodo.24400039
+ET  - 1.2.1
+DO  - 10.5281/zenodo.24827828
 UR  - https://tradinglookup.com/prop-firms/pass-probability-study/
 L2  - https://tradinglookup.com/data/
 N1  - License: CC BY 4.0. Companion Zenodo DOIs: 10.5281/zenodo.24400015, 10.5281/zenodo.24400002.

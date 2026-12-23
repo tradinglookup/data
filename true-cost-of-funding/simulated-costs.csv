@@ -1,0 +1,613 @@
+edition,study_version,market,firm_slug,firm_name,plan,account_size_usd,evaluation,main_rules_stated,assumed_rules,input_price_usd,input_billing,input_activation_fee_usd,activation_fee_matches_stated_costs,input_payout_fee_usd,trader_profile,sim_win_rate_pct,sim_reward_to_risk,sim_edge_per_trade_r,sim_pass_rate_pct,sim_first_payout_probability_pct,sim_cost_to_first_payout_usd,sim_cost_as_multiple_of_price
+2027,1.2.1,forex,alpha-capital-group,Alpha Capital Group,Alpha One 10% 100K,100000,yes,yes,,397,one-off,0,no,0,conservative_45,45,1.5,0.125,68.52,51.61,769.17,1.94
+2027,1.2.1,forex,alpha-capital-group,Alpha Capital Group,Alpha One 10% 100K,100000,yes,yes,,397,one-off,0,no,0,balanced_50,50,1.3,0.15,67.83,47.97,827.56,2.08
+2027,1.2.1,forex,alpha-capital-group,Alpha Capital Group,Alpha One 10% 100K,100000,yes,yes,,397,one-off,0,no,0,aggressive_55,55,1.2,0.21,74.46,56.23,706.05,1.78
+2027,1.2.1,forex,alpha-capital-group,Alpha Capital Group,Alpha One 10% 100K,100000,yes,yes,,397,one-off,0,no,0,no_edge_40,40,1.5,0.0,23.24,6.48,6124.56,15.43
+2027,1.2.1,futures,alpha-futures,Alpha Futures,Standard 50K Evaluation,50000,yes,no,profit_target,149,monthly,0,yes,0,conservative_45,45,1.5,0.125,60.11,35.96,392.13,2.63
+2027,1.2.1,futures,alpha-futures,Alpha Futures,Standard 50K Evaluation,50000,yes,no,profit_target,149,monthly,0,yes,0,balanced_50,50,1.3,0.15,61.43,35.68,395.99,2.66
+2027,1.2.1,futures,alpha-futures,Alpha Futures,Standard 50K Evaluation,50000,yes,no,profit_target,149,monthly,0,yes,0,aggressive_55,55,1.2,0.21,66.2,42.39,335.57,2.25
+2027,1.2.1,futures,alpha-futures,Alpha Futures,Standard 50K Evaluation,50000,yes,no,profit_target,149,monthly,0,yes,0,no_edge_40,40,1.5,0.0,28.09,6.29,2140.88,14.37
+2027,1.2.1,futures,apex,Apex Trader Funding,Intraday Trail 50K,50000,yes,no,profit_target; daily_loss_limit,269,one-off,79,yes,0,conservative_45,45,1.5,0.125,57.02,33.38,940.73,3.5
+2027,1.2.1,futures,apex,Apex Trader Funding,Intraday Trail 50K,50000,yes,no,profit_target; daily_loss_limit,269,one-off,79,yes,0,balanced_50,50,1.3,0.15,57.05,31.83,986.83,3.67
+2027,1.2.1,futures,apex,Apex Trader Funding,Intraday Trail 50K,50000,yes,no,profit_target; daily_loss_limit,269,one-off,79,yes,0,aggressive_55,55,1.2,0.21,60.43,34.69,912.99,3.39
+2027,1.2.1,futures,apex,Apex Trader Funding,Intraday Trail 50K,50000,yes,no,profit_target; daily_loss_limit,269,one-off,79,yes,0,no_edge_40,40,1.5,0.0,28.19,6.65,4381.72,16.29
+2027,1.2.1,futures,aqua-futures,Aqua Futures,Daily 50K,50000,yes,no,profit_target; max_drawdown; daily_loss_limit; drawdown_type,124,one-off,0,yes,0,conservative_45,45,1.5,0.125,60.11,37.13,333.97,2.69
+2027,1.2.1,futures,aqua-futures,Aqua Futures,Daily 50K,50000,yes,no,profit_target; max_drawdown; daily_loss_limit; drawdown_type,124,one-off,0,yes,0,balanced_50,50,1.3,0.15,61.43,37.86,327.55,2.64
+2027,1.2.1,futures,aqua-futures,Aqua Futures,Daily 50K,50000,yes,no,profit_target; max_drawdown; daily_loss_limit; drawdown_type,124,one-off,0,yes,0,aggressive_55,55,1.2,0.21,68.12,45.28,273.85,2.21
+2027,1.2.1,futures,aqua-futures,Aqua Futures,Daily 50K,50000,yes,no,profit_target; max_drawdown; daily_loss_limit; drawdown_type,124,one-off,0,yes,0,no_edge_40,40,1.5,0.0,30.57,8.74,1418.57,11.44
+2027,1.2.1,forex,aquafunded,AquaFunded,2-Step Pro 100K,100000,yes,yes,,279,one-off,0,no,0,conservative_45,45,1.5,0.125,93.48,89.76,310.83,1.11
+2027,1.2.1,forex,aquafunded,AquaFunded,2-Step Pro 100K,100000,yes,yes,,279,one-off,0,no,0,balanced_50,50,1.3,0.15,92.58,88.68,314.62,1.13
+2027,1.2.1,forex,aquafunded,AquaFunded,2-Step Pro 100K,100000,yes,yes,,279,one-off,0,no,0,aggressive_55,55,1.2,0.21,95.18,92.61,301.26,1.08
+2027,1.2.1,forex,aquafunded,AquaFunded,2-Step Pro 100K,100000,yes,yes,,279,one-off,0,no,0,no_edge_40,40,1.5,0.0,32.38,11.7,2384.33,8.55
+2027,1.2.1,forex,atlas-funded,Atlas Funded,Instant 100K,100000,no test,yes,,635,one-off,0,no,0,conservative_45,45,1.5,0.125,,62.78,1011.45,1.59
+2027,1.2.1,forex,atlas-funded,Atlas Funded,Instant 100K,100000,no test,yes,,635,one-off,0,no,0,balanced_50,50,1.3,0.15,,62.08,1022.96,1.61
+2027,1.2.1,forex,atlas-funded,Atlas Funded,Instant 100K,100000,no test,yes,,635,one-off,0,no,0,aggressive_55,55,1.2,0.21,,69.77,910.15,1.43
+2027,1.2.1,forex,atlas-funded,Atlas Funded,Instant 100K,100000,no test,yes,,635,one-off,0,no,0,no_edge_40,40,1.5,0.0,,14.43,4401.47,6.93
+2027,1.2.1,forex,atmos-funded,Atmos Funded,2-Step 100K,100000,yes,yes,,549,one-off,0,yes,0,conservative_45,45,1.5,0.125,93.48,91.32,601.21,1.1
+2027,1.2.1,forex,atmos-funded,Atmos Funded,2-Step 100K,100000,yes,yes,,549,one-off,0,yes,0,balanced_50,50,1.3,0.15,92.58,89.87,610.89,1.11
+2027,1.2.1,forex,atmos-funded,Atmos Funded,2-Step 100K,100000,yes,yes,,549,one-off,0,yes,0,aggressive_55,55,1.2,0.21,95.17,93.12,589.56,1.07
+2027,1.2.1,forex,atmos-funded,Atmos Funded,2-Step 100K,100000,yes,yes,,549,one-off,0,yes,0,no_edge_40,40,1.5,0.0,32.36,23.47,2339.54,4.26
+2027,1.2.1,forex,audacity-capital,Audacity Capital,Ability Challenge (2 steps) 100K,100000,yes,no,payout_minimum,549,one-off,0,no,0,conservative_45,45,1.5,0.125,95.81,93.6,586.55,1.07
+2027,1.2.1,forex,audacity-capital,Audacity Capital,Ability Challenge (2 steps) 100K,100000,yes,no,payout_minimum,549,one-off,0,no,0,balanced_50,50,1.3,0.15,95.65,92.86,591.23,1.08
+2027,1.2.1,forex,audacity-capital,Audacity Capital,Ability Challenge (2 steps) 100K,100000,yes,no,payout_minimum,549,one-off,0,no,0,aggressive_55,55,1.2,0.21,97.21,95.12,577.14,1.05
+2027,1.2.1,forex,audacity-capital,Audacity Capital,Ability Challenge (2 steps) 100K,100000,yes,no,payout_minimum,549,one-off,0,no,0,no_edge_40,40,1.5,0.0,38.04,27.58,1990.29,3.63
+2027,1.2.1,forex,bem-funding,BEM Funding,BEM Classic 100K,100000,yes,no,payout_minimum,519,one-off,0,no,0,conservative_45,45,1.5,0.125,91.44,88.49,586.53,1.13
+2027,1.2.1,forex,bem-funding,BEM Funding,BEM Classic 100K,100000,yes,no,payout_minimum,519,one-off,0,no,0,balanced_50,50,1.3,0.15,90.15,86.61,599.22,1.15
+2027,1.2.1,forex,bem-funding,BEM Funding,BEM Classic 100K,100000,yes,no,payout_minimum,519,one-off,0,no,0,aggressive_55,55,1.2,0.21,93.29,90.43,573.93,1.11
+2027,1.2.1,forex,bem-funding,BEM Funding,BEM Classic 100K,100000,yes,no,payout_minimum,519,one-off,0,no,0,no_edge_40,40,1.5,0.0,32.63,22.92,2264.29,4.36
+2027,1.2.1,crypto,bitfunded,Bitfunded,1-Step Express 100K,100000,yes,no,payout_minimum,499,one-off,0,no,0,conservative_45,45,1.5,0.125,65.42,48.21,1035.03,2.07
+2027,1.2.1,crypto,bitfunded,Bitfunded,1-Step Express 100K,100000,yes,no,payout_minimum,499,one-off,0,no,0,balanced_50,50,1.3,0.15,64.93,45.94,1086.25,2.18
+2027,1.2.1,crypto,bitfunded,Bitfunded,1-Step Express 100K,100000,yes,no,payout_minimum,499,one-off,0,no,0,aggressive_55,55,1.2,0.21,70.31,51.71,964.91,1.93
+2027,1.2.1,crypto,bitfunded,Bitfunded,1-Step Express 100K,100000,yes,no,payout_minimum,499,one-off,0,no,0,no_edge_40,40,1.5,0.0,25.12,10.37,4811.28,9.64
+2027,1.2.1,forex,blue-guardian,Blue Guardian,Buy Now Pay Later 100K,100000,yes,yes,,10,one-off,686,yes,0,conservative_45,45,1.5,0.125,91.26,73.2,868.89,86.89
+2027,1.2.1,forex,blue-guardian,Blue Guardian,Buy Now Pay Later 100K,100000,yes,yes,,10,one-off,686,yes,0,balanced_50,50,1.3,0.15,90.51,70.5,894.95,89.5
+2027,1.2.1,forex,blue-guardian,Blue Guardian,Buy Now Pay Later 100K,100000,yes,yes,,10,one-off,686,yes,0,aggressive_55,55,1.2,0.21,93.16,77.79,834.44,83.44
+2027,1.2.1,forex,blue-guardian,Blue Guardian,Buy Now Pay Later 100K,100000,yes,yes,,10,one-off,686,yes,0,no_edge_40,40,1.5,0.0,60.81,12.23,3493.89,349.39
+2027,1.2.1,futures,blue-guardian-futures,Blue Guardian Futures,Reserve 50K,50000,yes,no,profit_target; max_drawdown,148.33,one-off,0,yes,0,conservative_45,45,1.5,0.125,60.11,37.13,399.5,2.69
+2027,1.2.1,futures,blue-guardian-futures,Blue Guardian Futures,Reserve 50K,50000,yes,no,profit_target; max_drawdown,148.33,one-off,0,yes,0,balanced_50,50,1.3,0.15,61.43,37.86,391.82,2.64
+2027,1.2.1,futures,blue-guardian-futures,Blue Guardian Futures,Reserve 50K,50000,yes,no,profit_target; max_drawdown,148.33,one-off,0,yes,0,aggressive_55,55,1.2,0.21,68.12,45.28,327.58,2.21
+2027,1.2.1,futures,blue-guardian-futures,Blue Guardian Futures,Reserve 50K,50000,yes,no,profit_target; max_drawdown,148.33,one-off,0,yes,0,no_edge_40,40,1.5,0.0,30.57,8.74,1696.91,11.44
+2027,1.2.1,forex,blueberry-funded,Blueberry Funded,1-Step 100K,100000,yes,yes,,605,one-off,0,no,0,conservative_45,45,1.5,0.125,87.03,79.36,732.73,1.21
+2027,1.2.1,forex,blueberry-funded,Blueberry Funded,1-Step 100K,100000,yes,yes,,605,one-off,0,no,0,balanced_50,50,1.3,0.15,86.05,77.29,750.12,1.24
+2027,1.2.1,forex,blueberry-funded,Blueberry Funded,1-Step 100K,100000,yes,yes,,605,one-off,0,no,0,aggressive_55,55,1.2,0.21,89.64,81.98,715.1,1.18
+2027,1.2.1,forex,blueberry-funded,Blueberry Funded,1-Step 100K,100000,yes,yes,,605,one-off,0,no,0,no_edge_40,40,1.5,0.0,37.04,22.44,2188.48,3.62
+2027,1.2.1,futures,blueberry-futures,Blueberry Futures,Accelerated,50000,yes,no,daily_loss_limit,184,monthly,0,yes,0,conservative_45,45,1.5,0.125,57.02,29.26,474.57,2.58
+2027,1.2.1,futures,blueberry-futures,Blueberry Futures,Accelerated,50000,yes,no,daily_loss_limit,184,monthly,0,yes,0,balanced_50,50,1.3,0.15,57.05,28.69,484.11,2.63
+2027,1.2.1,futures,blueberry-futures,Blueberry Futures,Accelerated,50000,yes,no,daily_loss_limit,184,monthly,0,yes,0,aggressive_55,55,1.2,0.21,60.43,33.21,428.93,2.33
+2027,1.2.1,futures,blueberry-futures,Blueberry Futures,Accelerated,50000,yes,no,daily_loss_limit,184,monthly,0,yes,0,no_edge_40,40,1.5,0.0,28.19,3.15,3447.92,18.74
+2027,1.2.1,futures,blusky,BluSky Trading,Launch 50K,50000,yes,no,profit_target; daily_loss_limit,59,monthly,99,yes,0,conservative_45,45,1.5,0.125,60.11,34.96,327.56,5.55
+2027,1.2.1,futures,blusky,BluSky Trading,Launch 50K,50000,yes,no,profit_target; daily_loss_limit,59,monthly,99,yes,0,balanced_50,50,1.3,0.15,61.43,35.11,330.22,5.6
+2027,1.2.1,futures,blusky,BluSky Trading,Launch 50K,50000,yes,no,profit_target; daily_loss_limit,59,monthly,99,yes,0,aggressive_55,55,1.2,0.21,67.01,42.61,286.44,4.85
+2027,1.2.1,futures,blusky,BluSky Trading,Launch 50K,50000,yes,no,profit_target; daily_loss_limit,59,monthly,99,yes,0,no_edge_40,40,1.5,0.0,29.25,6.13,1318.52,22.35
+2027,1.2.1,crypto,breakout,Breakout,1-Step Turbo 100K,100000,yes,yes,,330,one-off,0,yes,0,conservative_45,45,1.5,0.125,65.42,48.21,684.49,2.07
+2027,1.2.1,crypto,breakout,Breakout,1-Step Turbo 100K,100000,yes,yes,,330,one-off,0,yes,0,balanced_50,50,1.3,0.15,64.93,45.94,718.36,2.18
+2027,1.2.1,crypto,breakout,Breakout,1-Step Turbo 100K,100000,yes,yes,,330,one-off,0,yes,0,aggressive_55,55,1.2,0.21,70.31,51.71,638.12,1.93
+2027,1.2.1,crypto,breakout,Breakout,1-Step Turbo 100K,100000,yes,yes,,330,one-off,0,yes,0,no_edge_40,40,1.5,0.0,25.12,10.37,3181.81,9.64
+2027,1.2.1,forex,brightfunded,BrightFunded,2-Step Bright 100K,100000,yes,no,fx_converted_eur,515.16,one-off,0,no,0,conservative_45,45,1.5,0.125,88.2,84.24,611.52,1.19
+2027,1.2.1,forex,brightfunded,BrightFunded,2-Step Bright 100K,100000,yes,no,fx_converted_eur,515.16,one-off,0,no,0,balanced_50,50,1.3,0.15,86.76,82.04,627.9,1.22
+2027,1.2.1,forex,brightfunded,BrightFunded,2-Step Bright 100K,100000,yes,no,fx_converted_eur,515.16,one-off,0,no,0,aggressive_55,55,1.2,0.21,90.61,86.76,593.76,1.15
+2027,1.2.1,forex,brightfunded,BrightFunded,2-Step Bright 100K,100000,yes,no,fx_converted_eur,515.16,one-off,0,no,0,no_edge_40,40,1.5,0.0,29.98,20.38,2527.33,4.91
+2027,1.2.1,futures,bulenox,Bulenox,Qualification 50K,50000,yes,yes,,175,one-off,148,yes,0,conservative_45,45,1.5,0.125,67.07,42.65,568.15,3.25
+2027,1.2.1,futures,bulenox,Bulenox,Qualification 50K,50000,yes,yes,,175,one-off,148,yes,0,balanced_50,50,1.3,0.15,65.92,40.93,585.16,3.34
+2027,1.2.1,futures,bulenox,Bulenox,Qualification 50K,50000,yes,yes,,175,one-off,148,yes,0,aggressive_55,55,1.2,0.21,70.01,45.66,546.42,3.12
+2027,1.2.1,futures,bulenox,Bulenox,Qualification 50K,50000,yes,yes,,175,one-off,148,yes,0,no_edge_40,40,1.5,0.0,32.41,7.21,2182.47,12.47
+2027,1.2.1,forex,buoytrade,BuoyTrade,Apex Level 2 4K,4000,no test,no,payout_minimum,198,one-off,0,yes,0,conservative_45,45,1.5,0.125,,87.58,226.08,1.14
+2027,1.2.1,forex,buoytrade,BuoyTrade,Apex Level 2 4K,4000,no test,no,payout_minimum,198,one-off,0,yes,0,balanced_50,50,1.3,0.15,,85.64,231.2,1.17
+2027,1.2.1,forex,buoytrade,BuoyTrade,Apex Level 2 4K,4000,no test,no,payout_minimum,198,one-off,0,yes,0,aggressive_55,55,1.2,0.21,,87.64,225.93,1.14
+2027,1.2.1,forex,buoytrade,BuoyTrade,Apex Level 2 4K,4000,no test,no,payout_minimum,198,one-off,0,yes,0,no_edge_40,40,1.5,0.0,,56.73,349.05,1.76
+2027,1.2.1,crypto,carrot-funding,Carrot Funding,2-Phase 100K,100000,yes,yes,,309,one-off,0,yes,0,conservative_45,45,1.5,0.125,77.22,58.72,526.2,1.7
+2027,1.2.1,crypto,carrot-funding,Carrot Funding,2-Phase 100K,100000,yes,yes,,309,one-off,0,yes,0,balanced_50,50,1.3,0.15,75.66,56.56,546.3,1.77
+2027,1.2.1,crypto,carrot-funding,Carrot Funding,2-Phase 100K,100000,yes,yes,,309,one-off,0,yes,0,aggressive_55,55,1.2,0.21,81.45,64.36,480.14,1.55
+2027,1.2.1,crypto,carrot-funding,Carrot Funding,2-Phase 100K,100000,yes,yes,,309,one-off,0,yes,0,no_edge_40,40,1.5,0.0,19.68,7.29,4241.56,13.73
+2027,1.2.1,forex,city-traders-imperium,City Traders Imperium,1-Step Challenge 100K,100000,yes,no,payout_minimum,449,one-off,0,no,0,conservative_45,45,1.5,0.125,62.78,41.32,1086.59,2.42
+2027,1.2.1,forex,city-traders-imperium,City Traders Imperium,1-Step Challenge 100K,100000,yes,no,payout_minimum,449,one-off,0,no,0,balanced_50,50,1.3,0.15,62.51,40.68,1103.65,2.46
+2027,1.2.1,forex,city-traders-imperium,City Traders Imperium,1-Step Challenge 100K,100000,yes,no,payout_minimum,449,one-off,0,no,0,aggressive_55,55,1.2,0.21,68.75,48.28,929.96,2.07
+2027,1.2.1,forex,city-traders-imperium,City Traders Imperium,1-Step Challenge 100K,100000,yes,no,payout_minimum,449,one-off,0,no,0,no_edge_40,40,1.5,0.0,25.4,7.95,5646.48,12.58
+2027,1.2.1,crypto,coinhub-funded,Coinhub Funded,2-Step Professional 100K,100000,yes,yes,,695,one-off,0,yes,0,conservative_45,45,1.5,0.125,90.43,88.34,786.72,1.13
+2027,1.2.1,crypto,coinhub-funded,Coinhub Funded,2-Step Professional 100K,100000,yes,yes,,695,one-off,0,yes,0,balanced_50,50,1.3,0.15,89.26,86.65,802.08,1.15
+2027,1.2.1,crypto,coinhub-funded,Coinhub Funded,2-Step Professional 100K,100000,yes,yes,,695,one-off,0,yes,0,aggressive_55,55,1.2,0.21,92.64,90.65,766.71,1.1
+2027,1.2.1,crypto,coinhub-funded,Coinhub Funded,2-Step Professional 100K,100000,yes,yes,,695,one-off,0,yes,0,no_edge_40,40,1.5,0.0,29.07,21.08,3297.31,4.74
+2027,1.2.1,crypto,crypto-fund-trader,Crypto Fund Trader,Break 100K,100000,yes,no,daily_loss_limit; payout_minimum,199,one-off,328,yes,0,conservative_45,45,1.5,0.125,45.52,20.99,1659.33,8.34
+2027,1.2.1,crypto,crypto-fund-trader,Crypto Fund Trader,Break 100K,100000,yes,no,daily_loss_limit; payout_minimum,199,one-off,328,yes,0,balanced_50,50,1.3,0.15,46.16,20.47,1711.52,8.6
+2027,1.2.1,crypto,crypto-fund-trader,Crypto Fund Trader,Break 100K,100000,yes,no,daily_loss_limit; payout_minimum,199,one-off,328,yes,0,aggressive_55,55,1.2,0.21,51.17,24.89,1473.63,7.41
+2027,1.2.1,crypto,crypto-fund-trader,Crypto Fund Trader,Break 100K,100000,yes,no,daily_loss_limit; payout_minimum,199,one-off,328,yes,0,no_edge_40,40,1.5,0.0,21.03,3.64,7362.92,37
+2027,1.2.1,futures,daytraders,DayTraders.com,Static 50K,50000,yes,no,profit_target; max_drawdown; payout_minimum,50,monthly,5,yes,0,conservative_45,45,1.5,0.125,76.92,58.67,91.78,1.84
+2027,1.2.1,futures,daytraders,DayTraders.com,Static 50K,50000,yes,no,profit_target; max_drawdown; payout_minimum,50,monthly,5,yes,0,balanced_50,50,1.3,0.15,76.4,56.99,94.44,1.89
+2027,1.2.1,futures,daytraders,DayTraders.com,Static 50K,50000,yes,no,profit_target; max_drawdown; payout_minimum,50,monthly,5,yes,0,aggressive_55,55,1.2,0.21,80.17,63.68,84.81,1.7
+2027,1.2.1,futures,daytraders,DayTraders.com,Static 50K,50000,yes,no,profit_target; max_drawdown; payout_minimum,50,monthly,5,yes,0,no_edge_40,40,1.5,0.0,38.38,10.92,475.59,9.51
+2027,1.2.1,crypto,dojifunded,DojiFunded,2-Step Classic 100K,100000,yes,yes,,805,one-off,0,yes,0,conservative_45,45,1.5,0.125,77.3,70.45,1142.61,1.42
+2027,1.2.1,crypto,dojifunded,DojiFunded,2-Step Classic 100K,100000,yes,yes,,805,one-off,0,yes,0,balanced_50,50,1.3,0.15,75.77,68.02,1183.56,1.47
+2027,1.2.1,crypto,dojifunded,DojiFunded,2-Step Classic 100K,100000,yes,yes,,805,one-off,0,yes,0,aggressive_55,55,1.2,0.21,81.52,74.5,1080.48,1.34
+2027,1.2.1,crypto,dojifunded,DojiFunded,2-Step Classic 100K,100000,yes,yes,,805,one-off,0,yes,0,no_edge_40,40,1.5,0.0,19.57,11.85,6791.2,8.44
+2027,1.2.1,crypto,dolvero,Dolvero,Crypto 2-Step 100K,100000,yes,yes,,549,one-off,0,yes,0,conservative_45,45,1.5,0.125,76.96,68.29,803.87,1.46
+2027,1.2.1,crypto,dolvero,Dolvero,Crypto 2-Step 100K,100000,yes,yes,,549,one-off,0,yes,0,balanced_50,50,1.3,0.15,74.82,65.1,843.3,1.54
+2027,1.2.1,crypto,dolvero,Dolvero,Crypto 2-Step 100K,100000,yes,yes,,549,one-off,0,yes,0,aggressive_55,55,1.2,0.21,80.7,72.6,756.17,1.38
+2027,1.2.1,crypto,dolvero,Dolvero,Crypto 2-Step 100K,100000,yes,yes,,549,one-off,0,yes,0,no_edge_40,40,1.5,0.0,15.99,6.9,7957.05,14.49
+2027,1.2.1,forex,dpfunded,DPFunded,1-Stage Master 100K,100000,yes,no,drawdown_type; payout_minimum,758,one-off,0,no,0,conservative_45,45,1.5,0.125,87.03,79.36,955.1,1.26
+2027,1.2.1,forex,dpfunded,DPFunded,1-Stage Master 100K,100000,yes,no,drawdown_type; payout_minimum,758,one-off,0,no,0,balanced_50,50,1.3,0.15,86.05,77.29,980.75,1.29
+2027,1.2.1,forex,dpfunded,DPFunded,1-Stage Master 100K,100000,yes,no,drawdown_type; payout_minimum,758,one-off,0,no,0,aggressive_55,55,1.2,0.21,89.64,81.98,924.6,1.22
+2027,1.2.1,forex,dpfunded,DPFunded,1-Stage Master 100K,100000,yes,no,drawdown_type; payout_minimum,758,one-off,0,no,0,no_edge_40,40,1.5,0.0,37.04,22.44,3378.3,4.46
+2027,1.2.1,crypto,drift-fund,Drift Fund,2-Step 100K,100000,yes,yes,,449,one-off,0,no,0,conservative_45,45,1.5,0.125,75.76,67.03,669.9,1.49
+2027,1.2.1,crypto,drift-fund,Drift Fund,2-Step 100K,100000,yes,yes,,449,one-off,0,no,0,balanced_50,50,1.3,0.15,74.12,64.34,697.81,1.55
+2027,1.2.1,crypto,drift-fund,Drift Fund,2-Step 100K,100000,yes,yes,,449,one-off,0,no,0,aggressive_55,55,1.2,0.21,80.45,72.31,620.96,1.38
+2027,1.2.1,crypto,drift-fund,Drift Fund,2-Step 100K,100000,yes,yes,,449,one-off,0,no,0,no_edge_40,40,1.5,0.0,13.78,5.95,7550.43,16.82
+2027,1.2.1,futures,e8-futures,E8 Futures,E8 Signature 50K,50000,yes,no,profit_target; daily_loss_limit,170,one-off,0,yes,0,conservative_45,45,1.5,0.125,60.11,35.21,482.88,2.84
+2027,1.2.1,futures,e8-futures,E8 Futures,E8 Signature 50K,50000,yes,no,profit_target; daily_loss_limit,170,one-off,0,yes,0,balanced_50,50,1.3,0.15,61.43,35.23,482.5,2.84
+2027,1.2.1,futures,e8-futures,E8 Futures,E8 Signature 50K,50000,yes,no,profit_target; daily_loss_limit,170,one-off,0,yes,0,aggressive_55,55,1.2,0.21,68.12,43.35,392.2,2.31
+2027,1.2.1,futures,e8-futures,E8 Futures,E8 Signature 50K,50000,yes,no,profit_target; daily_loss_limit,170,one-off,0,yes,0,no_edge_40,40,1.5,0.0,30.57,6.57,2589.01,15.23
+2027,1.2.1,forex,e8-markets,E8 Markets,E8 One 100K,100000,yes,yes,,398,one-off,0,yes,0,conservative_45,45,1.5,0.125,57.02,31.92,1246.77,3.13
+2027,1.2.1,forex,e8-markets,E8 Markets,E8 One 100K,100000,yes,yes,,398,one-off,0,yes,0,balanced_50,50,1.3,0.15,58.12,31.74,1254.12,3.15
+2027,1.2.1,forex,e8-markets,E8 Markets,E8 One 100K,100000,yes,yes,,398,one-off,0,yes,0,aggressive_55,55,1.2,0.21,62.69,36.69,1084.75,2.73
+2027,1.2.1,forex,e8-markets,E8 Markets,E8 One 100K,100000,yes,yes,,398,one-off,0,yes,0,no_edge_40,40,1.5,0.0,28.19,5.7,6986.29,17.55
+2027,1.2.1,futures,earn2trade,Earn2Trade,Gauntlet Mini 50K,50000,yes,yes,,170,one-off,139,yes,0,conservative_45,45,1.5,0.125,57.17,36.2,689.07,4.05
+2027,1.2.1,futures,earn2trade,Earn2Trade,Gauntlet Mini 50K,50000,yes,yes,,170,one-off,139,yes,0,balanced_50,50,1.3,0.15,57.51,36.63,682.35,4.01
+2027,1.2.1,futures,earn2trade,Earn2Trade,Gauntlet Mini 50K,50000,yes,yes,,170,one-off,139,yes,0,aggressive_55,55,1.2,0.21,73.76,57.04,477.79,2.81
+2027,1.2.1,futures,earn2trade,Earn2Trade,Gauntlet Mini 50K,50000,yes,yes,,170,one-off,139,yes,0,no_edge_40,40,1.5,0.0,18.65,5.58,3512.98,20.66
+2027,1.2.1,forex,eightcap-challenges,Eightcap Challenges,Two Phase,100000,yes,yes,,599,one-off,0,no,0,conservative_45,45,1.5,0.125,93.62,90.99,658.32,1.1
+2027,1.2.1,forex,eightcap-challenges,Eightcap Challenges,Two Phase,100000,yes,yes,,599,one-off,0,no,0,balanced_50,50,1.3,0.15,92.5,89.19,671.63,1.12
+2027,1.2.1,forex,eightcap-challenges,Eightcap Challenges,Two Phase,100000,yes,yes,,599,one-off,0,no,0,aggressive_55,55,1.2,0.21,95.04,92.73,645.98,1.08
+2027,1.2.1,forex,eightcap-challenges,Eightcap Challenges,Two Phase,100000,yes,yes,,599,one-off,0,no,0,no_edge_40,40,1.5,0.0,31.86,19.24,3113.93,5.2
+2027,1.2.1,futures,elite,Elite Trader Funding,50K evaluation (firm's cost-calculator default),50000,yes,no,daily_loss_limit; drawdown_type,167,monthly,177,yes,0,conservative_45,45,1.5,0.125,60.11,38.2,590.4,3.54
+2027,1.2.1,futures,elite,Elite Trader Funding,50K evaluation (firm's cost-calculator default),50000,yes,no,daily_loss_limit; drawdown_type,167,monthly,177,yes,0,balanced_50,50,1.3,0.15,61.43,38.54,595.37,3.57
+2027,1.2.1,futures,elite,Elite Trader Funding,50K evaluation (firm's cost-calculator default),50000,yes,no,daily_loss_limit; drawdown_type,167,monthly,177,yes,0,aggressive_55,55,1.2,0.21,68.12,45.55,547.37,3.28
+2027,1.2.1,futures,elite,Elite Trader Funding,50K evaluation (firm's cost-calculator default),50000,yes,no,daily_loss_limit; drawdown_type,167,monthly,177,yes,0,no_edge_40,40,1.5,0.0,30.57,9.35,1473.76,8.82
+2027,1.2.1,forex,elites-funding,Elites Funding,Standard 2-Step 100K,100000,yes,no,payout_minimum,499,one-off,0,yes,0,conservative_45,45,1.5,0.125,93.61,90.45,551.69,1.11
+2027,1.2.1,forex,elites-funding,Elites Funding,Standard 2-Step 100K,100000,yes,no,payout_minimum,499,one-off,0,yes,0,balanced_50,50,1.3,0.15,92.62,88.91,561.24,1.12
+2027,1.2.1,forex,elites-funding,Elites Funding,Standard 2-Step 100K,100000,yes,no,payout_minimum,499,one-off,0,yes,0,aggressive_55,55,1.2,0.21,95.15,92.63,538.68,1.08
+2027,1.2.1,forex,elites-funding,Elites Funding,Standard 2-Step 100K,100000,yes,no,payout_minimum,499,one-off,0,yes,0,no_edge_40,40,1.5,0.0,34.1,16.34,3054.6,6.12
+2027,1.2.1,forex,evertrader,EverTrader,Transparent 1-Step 50K,50000,yes,yes,,349,one-off,0,yes,0,conservative_45,45,1.5,0.125,87.46,75.95,459.5,1.32
+2027,1.2.1,forex,evertrader,EverTrader,Transparent 1-Step 50K,50000,yes,yes,,349,one-off,0,yes,0,balanced_50,50,1.3,0.15,86.53,74.33,469.54,1.35
+2027,1.2.1,forex,evertrader,EverTrader,Transparent 1-Step 50K,50000,yes,yes,,349,one-off,0,yes,0,aggressive_55,55,1.2,0.21,89.9,80.33,434.45,1.24
+2027,1.2.1,forex,evertrader,EverTrader,Transparent 1-Step 50K,50000,yes,yes,,349,one-off,0,yes,0,no_edge_40,40,1.5,0.0,41.81,14.24,2451.61,7.02
+2027,1.2.1,forex,falcon-funded,Falcon Funded,Regular 2-Step 100K,100000,yes,yes,,494,one-off,0,yes,0,conservative_45,45,1.5,0.125,95.29,92.51,533.98,1.08
+2027,1.2.1,forex,falcon-funded,Falcon Funded,Regular 2-Step 100K,100000,yes,yes,,494,one-off,0,yes,0,balanced_50,50,1.3,0.15,94.44,91.09,542.33,1.1
+2027,1.2.1,forex,falcon-funded,Falcon Funded,Regular 2-Step 100K,100000,yes,yes,,494,one-off,0,yes,0,aggressive_55,55,1.2,0.21,96.54,94.21,524.39,1.06
+2027,1.2.1,forex,falcon-funded,Falcon Funded,Regular 2-Step 100K,100000,yes,yes,,494,one-off,0,yes,0,no_edge_40,40,1.5,0.0,38.38,22.34,2210.86,4.48
+2027,1.2.1,forex,finotive-funding,Finotive Funding,2-Step Solo 100K,100000,yes,yes,,325,one-off,0,no,0,conservative_45,45,1.5,0.125,93.48,91.32,355.9,1.1
+2027,1.2.1,forex,finotive-funding,Finotive Funding,2-Step Solo 100K,100000,yes,yes,,325,one-off,0,no,0,balanced_50,50,1.3,0.15,92.57,89.86,361.67,1.11
+2027,1.2.1,forex,finotive-funding,Finotive Funding,2-Step Solo 100K,100000,yes,yes,,325,one-off,0,no,0,aggressive_55,55,1.2,0.21,95.15,93.11,349.06,1.07
+2027,1.2.1,forex,finotive-funding,Finotive Funding,2-Step Solo 100K,100000,yes,yes,,325,one-off,0,no,0,no_edge_40,40,1.5,0.0,32.27,23.4,1388.88,4.27
+2027,1.2.1,forex,fintokei,Fintokei,ProTrader 100K,100000,yes,yes,,549,one-off,0,no,0,conservative_45,45,1.5,0.125,93.57,91.41,600.61,1.09
+2027,1.2.1,forex,fintokei,Fintokei,ProTrader 100K,100000,yes,yes,,549,one-off,0,no,0,balanced_50,50,1.3,0.15,92.53,89.82,611.22,1.11
+2027,1.2.1,forex,fintokei,Fintokei,ProTrader 100K,100000,yes,yes,,549,one-off,0,no,0,aggressive_55,55,1.2,0.21,95.15,93.17,589.22,1.07
+2027,1.2.1,forex,fintokei,Fintokei,ProTrader 100K,100000,yes,yes,,549,one-off,0,no,0,no_edge_40,40,1.5,0.0,34.03,24.68,2224.76,4.05
+2027,1.2.1,crypto,fondeo,Fondeo,Subscription 100K,100000,yes,yes,,300,monthly,0,yes,0,conservative_45,45,1.5,0.125,82.14,71.83,417.66,1.39
+2027,1.2.1,crypto,fondeo,Fondeo,Subscription 100K,100000,yes,yes,,300,monthly,0,yes,0,balanced_50,50,1.3,0.15,80.96,69.36,432.56,1.44
+2027,1.2.1,crypto,fondeo,Fondeo,Subscription 100K,100000,yes,yes,,300,monthly,0,yes,0,aggressive_55,55,1.2,0.21,85.26,74.69,401.68,1.34
+2027,1.2.1,crypto,fondeo,Fondeo,Subscription 100K,100000,yes,yes,,300,monthly,0,yes,0,no_edge_40,40,1.5,0.0,33.9,19.32,1552.93,5.18
+2027,1.2.1,forex,for-traders,For Traders,Fast 1-Step 100K,100000,yes,yes,,469,one-off,0,no,0,conservative_45,45,1.5,0.125,69.47,52.96,885.66,1.89
+2027,1.2.1,forex,for-traders,For Traders,Fast 1-Step 100K,100000,yes,yes,,469,one-off,0,no,0,balanced_50,50,1.3,0.15,68.85,51.36,913.14,1.95
+2027,1.2.1,forex,for-traders,For Traders,Fast 1-Step 100K,100000,yes,yes,,469,one-off,0,no,0,aggressive_55,55,1.2,0.21,75.16,59.42,789.29,1.68
+2027,1.2.1,forex,for-traders,For Traders,Fast 1-Step 100K,100000,yes,yes,,469,one-off,0,no,0,no_edge_40,40,1.5,0.0,26.12,9.64,4864.12,10.37
+2027,1.2.1,forex,ftmo,FTMO,2-Step 100K,100000,yes,no,fx_converted_eur,583.2,one-off,0,yes,0,conservative_45,45,1.5,0.125,93.48,91.32,638.66,1.1
+2027,1.2.1,forex,ftmo,FTMO,2-Step 100K,100000,yes,no,fx_converted_eur,583.2,one-off,0,yes,0,balanced_50,50,1.3,0.15,92.57,89.86,649,1.11
+2027,1.2.1,forex,ftmo,FTMO,2-Step 100K,100000,yes,no,fx_converted_eur,583.2,one-off,0,yes,0,aggressive_55,55,1.2,0.21,95.15,93.11,626.37,1.07
+2027,1.2.1,forex,ftmo,FTMO,2-Step 100K,100000,yes,no,fx_converted_eur,583.2,one-off,0,yes,0,no_edge_40,40,1.5,0.0,32.27,23.4,2492.29,4.27
+2027,1.2.1,futures,ftmo-futures,FTMO Futures,Growth 50K,50000,yes,no,profit_target; daily_loss_limit,119,monthly,0,yes,0,conservative_45,45,1.5,0.125,60.11,36.16,318.04,2.67
+2027,1.2.1,futures,ftmo-futures,FTMO Futures,Growth 50K,50000,yes,no,profit_target; daily_loss_limit,119,monthly,0,yes,0,balanced_50,50,1.3,0.15,58.96,34.52,332.87,2.8
+2027,1.2.1,futures,ftmo-futures,FTMO Futures,Growth 50K,50000,yes,no,profit_target; daily_loss_limit,119,monthly,0,yes,0,aggressive_55,55,1.2,0.21,64.5,41.33,279.37,2.35
+2027,1.2.1,futures,ftmo-futures,FTMO Futures,Growth 50K,50000,yes,no,profit_target; daily_loss_limit,119,monthly,0,yes,0,no_edge_40,40,1.5,0.0,23.68,5.5,2023.86,17.01
+2027,1.2.1,forex,ftuk,FTUK,Flex Challenge 100K,100000,yes,no,payout_minimum,9,one-off,672,yes,0,conservative_45,45,1.5,0.125,90.56,61.31,1007.35,111.93
+2027,1.2.1,forex,ftuk,FTUK,Flex Challenge 100K,100000,yes,no,payout_minimum,9,one-off,672,yes,0,balanced_50,50,1.3,0.15,89.6,59.45,1027.84,114.2
+2027,1.2.1,forex,ftuk,FTUK,Flex Challenge 100K,100000,yes,no,payout_minimum,9,one-off,672,yes,0,aggressive_55,55,1.2,0.21,91.84,67.23,931.34,103.48
+2027,1.2.1,forex,ftuk,FTUK,Flex Challenge 100K,100000,yes,no,payout_minimum,9,one-off,672,yes,0,no_edge_40,40,1.5,0.0,68.47,10.45,4489.22,498.8
+2027,1.2.1,forex,funded-academy,Funded Academy,2 Step Standard,100000,yes,yes,,566.99,one-off,0,no,0,conservative_45,45,1.5,0.125,93.89,91.72,618.2,1.09
+2027,1.2.1,forex,funded-academy,Funded Academy,2 Step Standard,100000,yes,yes,,566.99,one-off,0,no,0,balanced_50,50,1.3,0.15,92.82,90.11,629.25,1.11
+2027,1.2.1,forex,funded-academy,Funded Academy,2 Step Standard,100000,yes,yes,,566.99,one-off,0,no,0,aggressive_55,55,1.2,0.21,95.3,93.34,607.44,1.07
+2027,1.2.1,forex,funded-academy,Funded Academy,2 Step Standard,100000,yes,yes,,566.99,one-off,0,no,0,no_edge_40,40,1.5,0.0,37.79,27.4,2069.1,3.65
+2027,1.2.1,futures,funded-futures-family,Funded Futures Family,Velocity 50K,50000,yes,no,profit_target; payout_minimum,265,monthly,0,yes,0,conservative_45,45,1.5,0.125,62.15,38.38,690.42,2.61
+2027,1.2.1,futures,funded-futures-family,Funded Futures Family,Velocity 50K,50000,yes,no,profit_target; payout_minimum,265,monthly,0,yes,0,balanced_50,50,1.3,0.15,58.76,33.96,780.31,2.94
+2027,1.2.1,futures,funded-futures-family,Funded Futures Family,Velocity 50K,50000,yes,no,profit_target; payout_minimum,265,monthly,0,yes,0,aggressive_55,55,1.2,0.21,64.31,40.84,648.83,2.45
+2027,1.2.1,futures,funded-futures-family,Funded Futures Family,Velocity 50K,50000,yes,no,profit_target; payout_minimum,265,monthly,0,yes,0,no_edge_40,40,1.5,0.0,23.21,5.04,5262.49,19.86
+2027,1.2.1,futures,ffn,Funded Futures Network,MAX Standard 50K,50000,yes,no,profit_target,183,one-off,0,yes,0,conservative_45,45,1.5,0.125,60.11,35.96,416.79,2.28
+2027,1.2.1,futures,ffn,Funded Futures Network,MAX Standard 50K,50000,yes,no,profit_target,183,one-off,0,yes,0,balanced_50,50,1.3,0.15,58.96,34.37,433.33,2.37
+2027,1.2.1,futures,ffn,Funded Futures Network,MAX Standard 50K,50000,yes,no,profit_target,183,one-off,0,yes,0,aggressive_55,55,1.2,0.21,72,51.54,309.97,1.69
+2027,1.2.1,futures,ffn,Funded Futures Network,MAX Standard 50K,50000,yes,no,profit_target,183,one-off,0,yes,0,no_edge_40,40,1.5,0.0,23.68,5.32,2247.98,12.28
+2027,1.2.1,forex,funded-trader-markets,Funded Trader Markets,1-Step Nitro 100K,100000,yes,yes,,622,one-off,0,yes,0,conservative_45,45,1.5,0.125,68.52,51.06,1218.16,1.96
+2027,1.2.1,forex,funded-trader-markets,Funded Trader Markets,1-Step Nitro 100K,100000,yes,yes,,622,one-off,0,yes,0,balanced_50,50,1.3,0.15,67.83,48.91,1271.68,2.04
+2027,1.2.1,forex,funded-trader-markets,Funded Trader Markets,1-Step Nitro 100K,100000,yes,yes,,622,one-off,0,yes,0,aggressive_55,55,1.2,0.21,74.46,56.57,1099.49,1.77
+2027,1.2.1,forex,funded-trader-markets,Funded Trader Markets,1-Step Nitro 100K,100000,yes,yes,,622,one-off,0,yes,0,no_edge_40,40,1.5,0.0,23.24,7.08,8789.56,14.13
+2027,1.2.1,forex,funded-trader-network,Funded Trader Network,Two Step 100K,100000,yes,yes,,700,one-off,0,no,0,conservative_45,45,1.5,0.125,88.2,84.24,830.93,1.19
+2027,1.2.1,forex,funded-trader-network,Funded Trader Network,Two Step 100K,100000,yes,yes,,700,one-off,0,no,0,balanced_50,50,1.3,0.15,86.76,82.04,853.19,1.22
+2027,1.2.1,forex,funded-trader-network,Funded Trader Network,Two Step 100K,100000,yes,yes,,700,one-off,0,no,0,aggressive_55,55,1.2,0.21,90.63,86.79,806.57,1.15
+2027,1.2.1,forex,funded-trader-network,Funded Trader Network,Two Step 100K,100000,yes,yes,,700,one-off,0,no,0,no_edge_40,40,1.5,0.0,29.99,20.4,3432.2,4.9
+2027,1.2.1,forex,funded-traders-global,Funded Traders Global,3-Step 100K,100000,yes,no,payout_minimum,375,one-off,0,no,0,conservative_45,45,1.5,0.125,60.26,52.69,711.66,1.9
+2027,1.2.1,forex,funded-traders-global,Funded Traders Global,3-Step 100K,100000,yes,no,payout_minimum,375,one-off,0,no,0,balanced_50,50,1.3,0.15,58.17,49.82,752.71,2.01
+2027,1.2.1,forex,funded-traders-global,Funded Traders Global,3-Step 100K,100000,yes,no,payout_minimum,375,one-off,0,no,0,aggressive_55,55,1.2,0.21,65.66,57.53,651.87,1.74
+2027,1.2.1,forex,funded-traders-global,Funded Traders Global,3-Step 100K,100000,yes,no,payout_minimum,375,one-off,0,no,0,no_edge_40,40,1.5,0.0,12.09,6.86,5463.1,14.57
+2027,1.2.1,forex,funded-trading-plus,Funded Trading Plus,1-Step Express 100K,100000,yes,yes,,549,one-off,0,no,0,conservative_45,45,1.5,0.125,68.52,52.1,1053.81,1.92
+2027,1.2.1,forex,funded-trading-plus,Funded Trading Plus,1-Step Express 100K,100000,yes,yes,,549,one-off,0,no,0,balanced_50,50,1.3,0.15,67.83,50.02,1097.5,2
+2027,1.2.1,forex,funded-trading-plus,Funded Trading Plus,1-Step Express 100K,100000,yes,yes,,549,one-off,0,no,0,aggressive_55,55,1.2,0.21,74.46,57.34,957.37,1.74
+2027,1.2.1,forex,funded-trading-plus,Funded Trading Plus,1-Step Express 100K,100000,yes,yes,,549,one-off,0,no,0,no_edge_40,40,1.5,0.0,23.24,7.68,7150.7,13.02
+2027,1.2.1,forex,funded7,Funded7,Two Phase 15K,15000,yes,yes,,118.8,one-off,0,no,0,conservative_45,45,1.5,0.125,93.57,91.41,129.97,1.09
+2027,1.2.1,forex,funded7,Funded7,Two Phase 15K,15000,yes,yes,,118.8,one-off,0,no,0,balanced_50,50,1.3,0.15,92.53,89.82,132.27,1.11
+2027,1.2.1,forex,funded7,Funded7,Two Phase 15K,15000,yes,yes,,118.8,one-off,0,no,0,aggressive_55,55,1.2,0.21,95.15,93.17,127.5,1.07
+2027,1.2.1,forex,funded7,Funded7,Two Phase 15K,15000,yes,yes,,118.8,one-off,0,no,0,no_edge_40,40,1.5,0.0,34.03,24.68,481.42,4.05
+2027,1.2.1,forex,fundedcobra,FundedCobra,Venom 2.0 5K,5000,yes,no,profit_target,80,one-off,0,no,0,conservative_45,45,1.5,0.125,44.4,29.96,267.05,3.34
+2027,1.2.1,forex,fundedcobra,FundedCobra,Venom 2.0 5K,5000,yes,no,profit_target,80,one-off,0,no,0,balanced_50,50,1.3,0.15,43,28.24,283.28,3.54
+2027,1.2.1,forex,fundedcobra,FundedCobra,Venom 2.0 5K,5000,yes,no,profit_target,80,one-off,0,no,0,aggressive_55,55,1.2,0.21,48.41,33.26,240.51,3.01
+2027,1.2.1,forex,fundedcobra,FundedCobra,Venom 2.0 5K,5000,yes,no,profit_target,80,one-off,0,no,0,no_edge_40,40,1.5,0.0,8.8,2.72,2937.07,36.71
+2027,1.2.1,forex,fundedelite,FundedElite,Atom 2-Step 100K,100000,yes,yes,,215,one-off,0,no,0,conservative_45,45,1.5,0.125,93.75,91.12,235.94,1.1
+2027,1.2.1,forex,fundedelite,FundedElite,Atom 2-Step 100K,100000,yes,yes,,215,one-off,0,no,0,balanced_50,50,1.3,0.15,92.73,89.41,240.46,1.12
+2027,1.2.1,forex,fundedelite,FundedElite,Atom 2-Step 100K,100000,yes,yes,,215,one-off,0,no,0,aggressive_55,55,1.2,0.21,95.25,92.88,231.48,1.08
+2027,1.2.1,forex,fundedelite,FundedElite,Atom 2-Step 100K,100000,yes,yes,,215,one-off,0,no,0,no_edge_40,40,1.5,0.0,35.64,21.52,999.09,4.65
+2027,1.2.1,forex,fundedfirm,FundedFirm,2-Step,100000,yes,yes,,525,one-off,0,no,0,conservative_45,45,1.5,0.125,93.75,91.59,573.22,1.09
+2027,1.2.1,forex,fundedfirm,FundedFirm,2-Step,100000,yes,yes,,525,one-off,0,no,0,balanced_50,50,1.3,0.15,92.73,90.02,583.21,1.11
+2027,1.2.1,forex,fundedfirm,FundedFirm,2-Step,100000,yes,yes,,525,one-off,0,no,0,aggressive_55,55,1.2,0.21,95.24,93.19,563.37,1.07
+2027,1.2.1,forex,fundedfirm,FundedFirm,2-Step,100000,yes,yes,,525,one-off,0,no,0,no_edge_40,40,1.5,0.0,35.62,25.83,2032.5,3.87
+2027,1.2.1,futures,fundedhero-futures,FundedHero Futures,Hero ONE 2-Step 50K,50000,yes,yes,,93,one-off,99,yes,0,conservative_45,45,1.5,0.125,42,28.93,437.18,4.7
+2027,1.2.1,futures,fundedhero-futures,FundedHero Futures,Hero ONE 2-Step 50K,50000,yes,yes,,93,one-off,99,yes,0,balanced_50,50,1.3,0.15,43.27,28.67,446.08,4.8
+2027,1.2.1,futures,fundedhero-futures,FundedHero Futures,Hero ONE 2-Step 50K,50000,yes,yes,,93,one-off,99,yes,0,aggressive_55,55,1.2,0.21,54.4,37.82,371.43,3.99
+2027,1.2.1,futures,fundedhero-futures,FundedHero Futures,Hero ONE 2-Step 50K,50000,yes,yes,,93,one-off,99,yes,0,no_edge_40,40,1.5,0.0,13.61,4.02,2348.84,25.26
+2027,1.2.1,forex,fundedhive,FundedHive,Pay After You Pass 1-Step Bee 100K,100000,yes,no,payout_fee; funded_limits,249,one-off,0,no,999,conservative_45,45,1.5,0.125,96.35,84.25,1294.54,5.2
+2027,1.2.1,forex,fundedhive,FundedHive,Pay After You Pass 1-Step Bee 100K,100000,yes,no,payout_fee; funded_limits,249,one-off,0,no,999,balanced_50,50,1.3,0.15,95.93,84.64,1293.18,5.19
+2027,1.2.1,forex,fundedhive,FundedHive,Pay After You Pass 1-Step Bee 100K,100000,yes,no,payout_fee; funded_limits,249,one-off,0,no,999,aggressive_55,55,1.2,0.21,97.4,92.32,1268.71,5.1
+2027,1.2.1,forex,fundedhive,FundedHive,Pay After You Pass 1-Step Bee 100K,100000,yes,no,payout_fee; funded_limits,249,one-off,0,no,999,no_edge_40,40,1.5,0.0,49.59,28.65,1868.12,7.5
+2027,1.2.1,forex,fundednext,FundedNext,Stellar Lite 100K,100000,yes,yes,,399.99,one-off,0,yes,0,conservative_45,45,1.5,0.125,88.63,84.65,472.5,1.18
+2027,1.2.1,forex,fundednext,FundedNext,Stellar Lite 100K,100000,yes,yes,,399.99,one-off,0,yes,0,balanced_50,50,1.3,0.15,87.22,82.48,484.97,1.21
+2027,1.2.1,forex,fundednext,FundedNext,Stellar Lite 100K,100000,yes,yes,,399.99,one-off,0,yes,0,aggressive_55,55,1.2,0.21,90.95,87.06,459.43,1.15
+2027,1.2.1,forex,fundednext,FundedNext,Stellar Lite 100K,100000,yes,yes,,399.99,one-off,0,yes,0,no_edge_40,40,1.5,0.0,32.57,22.27,1795.96,4.49
+2027,1.2.1,futures,fundednext-futures,FundedNext Futures,Flex 50K,50000,yes,yes,,141.99,one-off,0,yes,0,conservative_45,45,1.5,0.125,49.9,27.46,409.42,2.88
+2027,1.2.1,futures,fundednext-futures,FundedNext Futures,Flex 50K,50000,yes,yes,,141.99,one-off,0,yes,0,balanced_50,50,1.3,0.15,49.45,26.07,430.32,3.03
+2027,1.2.1,futures,fundednext-futures,FundedNext Futures,Flex 50K,50000,yes,yes,,141.99,one-off,0,yes,0,aggressive_55,55,1.2,0.21,55.07,31.24,369.66,2.6
+2027,1.2.1,futures,fundednext-futures,FundedNext Futures,Flex 50K,50000,yes,yes,,141.99,one-off,0,yes,0,no_edge_40,40,1.5,0.0,19.4,4.68,2017.28,14.21
+2027,1.2.1,forex,funderpro,FunderPro,Classic 100K,100000,yes,yes,,539,one-off,0,no,0,conservative_45,45,1.5,0.125,93.48,91.32,590.25,1.1
+2027,1.2.1,forex,funderpro,FunderPro,Classic 100K,100000,yes,yes,,539,one-off,0,no,0,balanced_50,50,1.3,0.15,92.57,89.86,599.82,1.11
+2027,1.2.1,forex,funderpro,FunderPro,Classic 100K,100000,yes,yes,,539,one-off,0,no,0,aggressive_55,55,1.2,0.21,95.15,93.11,578.9,1.07
+2027,1.2.1,forex,funderpro,FunderPro,Classic 100K,100000,yes,yes,,539,one-off,0,no,0,no_edge_40,40,1.5,0.0,32.27,23.4,2303.4,4.27
+2027,1.2.1,futures,funderpro-futures,FunderPro Futures,Beginner,50000,yes,no,daily_loss_limit,79,monthly,0,yes,0,conservative_45,45,1.5,0.125,60.11,38.2,196.37,2.49
+2027,1.2.1,futures,funderpro-futures,FunderPro Futures,Beginner,50000,yes,no,daily_loss_limit,79,monthly,0,yes,0,balanced_50,50,1.3,0.15,58.96,35.77,209.39,2.65
+2027,1.2.1,futures,funderpro-futures,FunderPro Futures,Beginner,50000,yes,no,daily_loss_limit,79,monthly,0,yes,0,aggressive_55,55,1.2,0.21,64.5,41.97,179.76,2.28
+2027,1.2.1,futures,funderpro-futures,FunderPro Futures,Beginner,50000,yes,no,daily_loss_limit,79,monthly,0,yes,0,no_edge_40,40,1.5,0.0,23.68,6.28,1136.66,14.39
+2027,1.2.1,forex,funding-traders,Funding Traders,1-Step Pro 100K,100000,yes,yes,,589,one-off,0,no,0,conservative_45,45,1.5,0.125,89.37,83.69,703.81,1.19
+2027,1.2.1,forex,funding-traders,Funding Traders,1-Step Pro 100K,100000,yes,yes,,589,one-off,0,no,0,balanced_50,50,1.3,0.15,88.31,81.62,721.62,1.23
+2027,1.2.1,forex,funding-traders,Funding Traders,1-Step Pro 100K,100000,yes,yes,,589,one-off,0,no,0,aggressive_55,55,1.2,0.21,92.04,86.38,681.84,1.16
+2027,1.2.1,forex,funding-traders,Funding Traders,1-Step Pro 100K,100000,yes,yes,,589,one-off,0,no,0,no_edge_40,40,1.5,0.0,37.88,19.07,3089.21,5.24
+2027,1.2.1,forex,fundingpips,FundingPips,2-Step Flex 100K,100000,yes,yes,,555,one-off,0,no,0,conservative_45,45,1.5,0.125,95.96,94.83,585.23,1.05
+2027,1.2.1,forex,fundingpips,FundingPips,2-Step Flex 100K,100000,yes,yes,,555,one-off,0,no,0,balanced_50,50,1.3,0.15,95.63,94.12,589.7,1.06
+2027,1.2.1,forex,fundingpips,FundingPips,2-Step Flex 100K,100000,yes,yes,,555,one-off,0,no,0,aggressive_55,55,1.2,0.21,97.52,96.51,575.09,1.04
+2027,1.2.1,forex,fundingpips,FundingPips,2-Step Flex 100K,100000,yes,yes,,555,one-off,0,no,0,no_edge_40,40,1.5,0.0,31.63,24,2312.67,4.17
+2027,1.2.1,forex,fundyourfx,FundYourFX,1-Step Classic,100000,yes,yes,,470,one-off,0,yes,0,conservative_45,45,1.5,0.125,87.03,79.36,592.21,1.26
+2027,1.2.1,forex,fundyourfx,FundYourFX,1-Step Classic,100000,yes,yes,,470,one-off,0,yes,0,balanced_50,50,1.3,0.15,86.05,77.29,608.12,1.29
+2027,1.2.1,forex,fundyourfx,FundYourFX,1-Step Classic,100000,yes,yes,,470,one-off,0,yes,0,aggressive_55,55,1.2,0.21,89.64,81.98,573.32,1.22
+2027,1.2.1,forex,fundyourfx,FundYourFX,1-Step Classic,100000,yes,yes,,470,one-off,0,yes,0,no_edge_40,40,1.5,0.0,37.04,22.44,2094.89,4.46
+2027,1.2.1,futures,futureify,Futureify (FXIFY Futures),Flex 50K,50000,yes,no,profit_target,179,one-off,0,yes,0,conservative_45,45,1.5,0.125,54.74,29.98,461.26,2.58
+2027,1.2.1,futures,futureify,Futureify (FXIFY Futures),Flex 50K,50000,yes,no,profit_target,179,one-off,0,yes,0,balanced_50,50,1.3,0.15,59.63,34.61,412.2,2.3
+2027,1.2.1,futures,futureify,Futureify (FXIFY Futures),Flex 50K,50000,yes,no,profit_target,179,one-off,0,yes,0,aggressive_55,55,1.2,0.21,74.15,54.78,284.31,1.59
+2027,1.2.1,futures,futureify,Futureify (FXIFY Futures),Flex 50K,50000,yes,no,profit_target,179,one-off,0,yes,0,no_edge_40,40,1.5,0.0,26.55,5.99,1883.77,10.52
+2027,1.2.1,futures,futures-elite,FuturesElite,Elite,50000,yes,yes,,160,one-off,0,yes,0,conservative_45,45,1.5,0.125,60.11,37.13,354.65,2.22
+2027,1.2.1,futures,futures-elite,FuturesElite,Elite,50000,yes,yes,,160,one-off,0,yes,0,balanced_50,50,1.3,0.15,58.96,36.45,359.04,2.24
+2027,1.2.1,futures,futures-elite,FuturesElite,Elite,50000,yes,yes,,160,one-off,0,yes,0,aggressive_55,55,1.2,0.21,64.5,42.87,314.44,1.97
+2027,1.2.1,futures,futures-elite,FuturesElite,Elite,50000,yes,yes,,160,one-off,0,yes,0,no_edge_40,40,1.5,0.0,23.68,6.84,1548.1,9.68
+2027,1.2.1,forex,fx2-funding,FX2 Funding,2-Step 50K,50000,yes,yes,,465,one-off,0,no,0,conservative_45,45,1.5,0.125,93.75,91.59,507.71,1.09
+2027,1.2.1,forex,fx2-funding,FX2 Funding,2-Step 50K,50000,yes,yes,,465,one-off,0,no,0,balanced_50,50,1.3,0.15,92.73,90.02,516.56,1.11
+2027,1.2.1,forex,fx2-funding,FX2 Funding,2-Step 50K,50000,yes,yes,,465,one-off,0,no,0,aggressive_55,55,1.2,0.21,95.25,93.2,498.91,1.07
+2027,1.2.1,forex,fx2-funding,FX2 Funding,2-Step 50K,50000,yes,yes,,465,one-off,0,no,0,no_edge_40,40,1.5,0.0,35.64,25.84,1799.36,3.87
+2027,1.2.1,forex,fxify,FXIFY,One Phase 25K,25000,yes,yes,,199,one-off,0,no,0,conservative_45,45,1.5,0.125,68.52,52.1,381.98,1.92
+2027,1.2.1,forex,fxify,FXIFY,One Phase 25K,25000,yes,yes,,199,one-off,0,no,0,balanced_50,50,1.3,0.15,67.83,50.45,394.41,1.98
+2027,1.2.1,forex,fxify,FXIFY,One Phase 25K,25000,yes,yes,,199,one-off,0,no,0,aggressive_55,55,1.2,0.21,74.45,58.86,338.12,1.7
+2027,1.2.1,forex,fxify,FXIFY,One Phase 25K,25000,yes,yes,,199,one-off,0,no,0,no_edge_40,40,1.5,0.0,23.23,8.58,2319.99,11.66
+2027,1.2.1,futures,goat-funded-futures,Goat Funded Futures,GOAT Daily Payouts 50K,50000,yes,no,profit_target; daily_loss_limit,198,one-off,0,yes,0,conservative_45,45,1.5,0.125,60.11,35.19,424.36,2.14
+2027,1.2.1,futures,goat-funded-futures,Goat Funded Futures,GOAT Daily Payouts 50K,50000,yes,no,profit_target; daily_loss_limit,198,one-off,0,yes,0,balanced_50,50,1.3,0.15,58.96,33.64,439.77,2.22
+2027,1.2.1,futures,goat-funded-futures,Goat Funded Futures,GOAT Daily Payouts 50K,50000,yes,no,profit_target; daily_loss_limit,198,one-off,0,yes,0,aggressive_55,55,1.2,0.21,64.5,37.67,410.65,2.07
+2027,1.2.1,futures,goat-funded-futures,Goat Funded Futures,GOAT Daily Payouts 50K,50000,yes,no,profit_target; daily_loss_limit,198,one-off,0,yes,0,no_edge_40,40,1.5,0.0,23.68,6.26,1674.92,8.46
+2027,1.2.1,forex,goat-funded-trader,Goat Funded Trader,Pay Later 100K,100000,yes,yes,,5,one-off,598,yes,0,conservative_45,45,1.5,0.125,93.25,66.55,845.46,169.09
+2027,1.2.1,forex,goat-funded-trader,Goat Funded Trader,Pay Later 100K,100000,yes,yes,,5,one-off,598,yes,0,balanced_50,50,1.3,0.15,92.27,61.89,899.67,179.93
+2027,1.2.1,forex,goat-funded-trader,Goat Funded Trader,Pay Later 100K,100000,yes,yes,,5,one-off,598,yes,0,aggressive_55,55,1.2,0.21,94.03,67.64,838.65,167.73
+2027,1.2.1,forex,goat-funded-trader,Goat Funded Trader,Pay Later 100K,100000,yes,yes,,5,one-off,598,yes,0,no_edge_40,40,1.5,0.0,67.81,15.83,2593.72,518.74
+2027,1.2.1,crypto,hash-hedge,Hash Hedge,2-Stage 100K,100000,yes,no,drawdown_type,799,one-off,0,no,0,conservative_45,45,1.5,0.125,82.48,72.29,1105.29,1.38
+2027,1.2.1,crypto,hash-hedge,Hash Hedge,2-Stage 100K,100000,yes,no,drawdown_type,799,one-off,0,no,0,balanced_50,50,1.3,0.15,80.8,69.71,1146.14,1.43
+2027,1.2.1,crypto,hash-hedge,Hash Hedge,2-Stage 100K,100000,yes,no,drawdown_type,799,one-off,0,no,0,aggressive_55,55,1.2,0.21,85.54,76.42,1045.51,1.31
+2027,1.2.1,crypto,hash-hedge,Hash Hedge,2-Stage 100K,100000,yes,no,drawdown_type,799,one-off,0,no,0,no_edge_40,40,1.5,0.0,28.95,13.95,5725.73,7.17
+2027,1.2.1,forex,hola-prime,Hola Prime,1-Step Prime 100K,100000,yes,yes,,549,one-off,0,no,0,conservative_45,45,1.5,0.125,87.03,77.28,710.41,1.29
+2027,1.2.1,forex,hola-prime,Hola Prime,1-Step Prime 100K,100000,yes,yes,,549,one-off,0,no,0,balanced_50,50,1.3,0.15,86.05,74.97,732.33,1.33
+2027,1.2.1,forex,hola-prime,Hola Prime,1-Step Prime 100K,100000,yes,yes,,549,one-off,0,no,0,aggressive_55,55,1.2,0.21,89.64,80.72,680.1,1.24
+2027,1.2.1,forex,hola-prime,Hola Prime,1-Step Prime 100K,100000,yes,yes,,549,one-off,0,no,0,no_edge_40,40,1.5,0.0,37.04,16.04,3422.6,6.23
+2027,1.2.1,futures,hola-prime-futures,Hola Prime Futures,1-Step Prime 50K,50000,yes,no,profit_target; daily_loss_limit,159,monthly,0,yes,0,conservative_45,45,1.5,0.125,60.11,34.98,454.49,2.86
+2027,1.2.1,futures,hola-prime-futures,Hola Prime Futures,1-Step Prime 50K,50000,yes,no,profit_target; daily_loss_limit,159,monthly,0,yes,0,balanced_50,50,1.3,0.15,58.96,33.76,471.01,2.96
+2027,1.2.1,futures,hola-prime-futures,Hola Prime Futures,1-Step Prime 50K,50000,yes,no,profit_target; daily_loss_limit,159,monthly,0,yes,0,aggressive_55,55,1.2,0.21,64.5,40.88,388.95,2.45
+2027,1.2.1,futures,hola-prime-futures,Hola Prime Futures,1-Step Prime 50K,50000,yes,no,profit_target; daily_loss_limit,159,monthly,0,yes,0,no_edge_40,40,1.5,0.0,23.68,4.9,3243.91,20.4
+2027,1.2.1,crypto,humbprop,HUMBPROP,2-Step Pay As You Progress 100K,100000,yes,no,payout_minimum,239,one-off,0,no,0,conservative_45,45,1.5,0.125,77.68,70.79,337.6,1.41
+2027,1.2.1,crypto,humbprop,HUMBPROP,2-Step Pay As You Progress 100K,100000,yes,no,payout_minimum,239,one-off,0,no,0,balanced_50,50,1.3,0.15,76.06,68.09,350.99,1.47
+2027,1.2.1,crypto,humbprop,HUMBPROP,2-Step Pay As You Progress 100K,100000,yes,no,payout_minimum,239,one-off,0,no,0,aggressive_55,55,1.2,0.21,81.31,74.24,321.93,1.35
+2027,1.2.1,crypto,humbprop,HUMBPROP,2-Step Pay As You Progress 100K,100000,yes,no,payout_minimum,239,one-off,0,no,0,no_edge_40,40,1.5,0.0,21.88,13.25,1803.39,7.55
+2027,1.2.1,crypto,hydra-funding,Hydra Funding,Crypto Instant Lite 100K,100000,no test,yes,,399,one-off,0,no,0,conservative_45,45,1.5,0.125,,50.3,793.3,1.99
+2027,1.2.1,crypto,hydra-funding,Hydra Funding,Crypto Instant Lite 100K,100000,no test,yes,,399,one-off,0,no,0,balanced_50,50,1.3,0.15,,50.94,783.23,1.96
+2027,1.2.1,crypto,hydra-funding,Hydra Funding,Crypto Instant Lite 100K,100000,no test,yes,,399,one-off,0,no,0,aggressive_55,55,1.2,0.21,,56.88,701.44,1.76
+2027,1.2.1,crypto,hydra-funding,Hydra Funding,Crypto Instant Lite 100K,100000,no test,yes,,399,one-off,0,no,0,no_edge_40,40,1.5,0.0,,7.99,4990.62,12.51
+2027,1.2.1,crypto,hypernova,Hypernova,1-Step Tight Risk 100K,100000,yes,yes,,400,one-off,0,no,0,conservative_45,45,1.5,0.125,65.42,48.21,829.69,2.07
+2027,1.2.1,crypto,hypernova,Hypernova,1-Step Tight Risk 100K,100000,yes,yes,,400,one-off,0,no,0,balanced_50,50,1.3,0.15,64.93,45.94,870.74,2.18
+2027,1.2.1,crypto,hypernova,Hypernova,1-Step Tight Risk 100K,100000,yes,yes,,400,one-off,0,no,0,aggressive_55,55,1.2,0.21,70.31,51.71,773.48,1.93
+2027,1.2.1,crypto,hypernova,Hypernova,1-Step Tight Risk 100K,100000,yes,yes,,400,one-off,0,no,0,no_edge_40,40,1.5,0.0,25.12,10.37,3856.74,9.64
+2027,1.2.1,crypto,hyrotrader,HyroTrader,Hyro Core 100K,100000,yes,yes,,349,one-off,0,no,0,conservative_45,45,1.5,0.125,82.14,71.83,485.87,1.39
+2027,1.2.1,crypto,hyrotrader,HyroTrader,Hyro Core 100K,100000,yes,yes,,349,one-off,0,no,0,balanced_50,50,1.3,0.15,80.97,69.36,503.14,1.44
+2027,1.2.1,crypto,hyrotrader,HyroTrader,Hyro Core 100K,100000,yes,yes,,349,one-off,0,no,0,aggressive_55,55,1.2,0.21,85.3,74.72,467.09,1.34
+2027,1.2.1,crypto,hyrotrader,HyroTrader,Hyro Core 100K,100000,yes,yes,,349,one-off,0,no,0,no_edge_40,40,1.5,0.0,34.06,19.41,1798.2,5.15
+2027,1.2.1,forex,icfunded,IC Funded,2-Step Professional 5K,5000,yes,no,payout_minimum,74,one-off,0,no,0,conservative_45,45,1.5,0.125,93.48,91.32,81.04,1.1
+2027,1.2.1,forex,icfunded,IC Funded,2-Step Professional 5K,5000,yes,no,payout_minimum,74,one-off,0,no,0,balanced_50,50,1.3,0.15,92.58,89.87,82.34,1.11
+2027,1.2.1,forex,icfunded,IC Funded,2-Step Professional 5K,5000,yes,no,payout_minimum,74,one-off,0,no,0,aggressive_55,55,1.2,0.21,95.17,93.12,79.47,1.07
+2027,1.2.1,forex,icfunded,IC Funded,2-Step Professional 5K,5000,yes,no,payout_minimum,74,one-off,0,no,0,no_edge_40,40,1.5,0.0,32.36,23.47,315.35,4.26
+2027,1.2.1,crypto,klein-funding,Klein Funding,Flex 1-Step 100K,100000,yes,no,drawdown_type; payout_minimum,528,one-off,0,no,0,conservative_45,45,1.5,0.125,44.88,24.36,2167.18,4.1
+2027,1.2.1,crypto,klein-funding,Klein Funding,Flex 1-Step 100K,100000,yes,no,drawdown_type; payout_minimum,528,one-off,0,no,0,balanced_50,50,1.3,0.15,46.67,24.82,2127.12,4.03
+2027,1.2.1,crypto,klein-funding,Klein Funding,Flex 1-Step 100K,100000,yes,no,drawdown_type; payout_minimum,528,one-off,0,no,0,aggressive_55,55,1.2,0.21,54,31.31,1686.62,3.19
+2027,1.2.1,crypto,klein-funding,Klein Funding,Flex 1-Step 100K,100000,yes,no,drawdown_type; payout_minimum,528,one-off,0,no,0,no_edge_40,40,1.5,0.0,16,4.2,12575.91,23.82
+2027,1.2.1,forex,lark-funding,Lark Funding,1-Step Max 100K,100000,yes,yes,,599,one-off,0,no,0,conservative_45,45,1.5,0.125,97.48,96.33,621.81,1.04
+2027,1.2.1,forex,lark-funding,Lark Funding,1-Step Max 100K,100000,yes,yes,,599,one-off,0,no,0,balanced_50,50,1.3,0.15,97.73,96.19,622.7,1.04
+2027,1.2.1,forex,lark-funding,Lark Funding,1-Step Max 100K,100000,yes,yes,,599,one-off,0,no,0,aggressive_55,55,1.2,0.21,98.7,97.67,613.32,1.02
+2027,1.2.1,forex,lark-funding,Lark Funding,1-Step Max 100K,100000,yes,yes,,599,one-off,0,no,0,no_edge_40,40,1.5,0.0,49.21,37.57,1594.32,2.66
+2027,1.2.1,futures,legacy-funded-futures,Legacy Funded Futures,Rise 50K,50000,yes,no,daily_loss_limit; consistency_rule,99,monthly,99,yes,0,conservative_45,45,1.5,0.125,48.99,26.83,549.8,5.55
+2027,1.2.1,futures,legacy-funded-futures,Legacy Funded Futures,Rise 50K,50000,yes,no,daily_loss_limit; consistency_rule,99,monthly,99,yes,0,balanced_50,50,1.3,0.15,50.75,26.84,556.12,5.62
+2027,1.2.1,futures,legacy-funded-futures,Legacy Funded Futures,Rise 50K,50000,yes,no,daily_loss_limit; consistency_rule,99,monthly,99,yes,0,aggressive_55,55,1.2,0.21,57.73,32.9,474.69,4.79
+2027,1.2.1,futures,legacy-funded-futures,Legacy Funded Futures,Rise 50K,50000,yes,no,daily_loss_limit; consistency_rule,99,monthly,99,yes,0,no_edge_40,40,1.5,0.0,23.58,5.64,2168.69,21.91
+2027,1.2.1,futures,legends-trading,Legends Trading,Apprentice 50K,50000,yes,no,payout_minimum,185,monthly,99,yes,0,conservative_45,45,1.5,0.125,57.17,35.22,685.95,3.71
+2027,1.2.1,futures,legends-trading,Legends Trading,Apprentice 50K,50000,yes,no,payout_minimum,185,monthly,99,yes,0,balanced_50,50,1.3,0.15,56.4,34.71,693.95,3.75
+2027,1.2.1,futures,legends-trading,Legends Trading,Apprentice 50K,50000,yes,no,payout_minimum,185,monthly,99,yes,0,aggressive_55,55,1.2,0.21,63.06,42.06,588.26,3.18
+2027,1.2.1,futures,legends-trading,Legends Trading,Apprentice 50K,50000,yes,no,payout_minimum,185,monthly,99,yes,0,no_edge_40,40,1.5,0.0,19.13,5.52,3696.68,19.98
+2027,1.2.1,forex,legionfunding,LegionFunding,2-Step 100K,100000,yes,yes,,529,one-off,0,no,0,conservative_45,45,1.5,0.125,93.75,91.59,577.59,1.09
+2027,1.2.1,forex,legionfunding,LegionFunding,2-Step 100K,100000,yes,yes,,529,one-off,0,no,0,balanced_50,50,1.3,0.15,92.73,90.02,587.66,1.11
+2027,1.2.1,forex,legionfunding,LegionFunding,2-Step 100K,100000,yes,yes,,529,one-off,0,no,0,aggressive_55,55,1.2,0.21,95.24,93.19,567.67,1.07
+2027,1.2.1,forex,legionfunding,LegionFunding,2-Step 100K,100000,yes,yes,,529,one-off,0,no,0,no_edge_40,40,1.5,0.0,35.62,25.83,2047.98,3.87
+2027,1.2.1,forex,leveraged,Leveraged,ONE 1-Step 100K,100000,yes,no,drawdown_type,188,one-off,0,yes,0,conservative_45,45,1.5,0.125,77.91,54.53,344.74,1.83
+2027,1.2.1,forex,leveraged,Leveraged,ONE 1-Step 100K,100000,yes,no,drawdown_type,188,one-off,0,yes,0,balanced_50,50,1.3,0.15,77.72,53.43,351.89,1.87
+2027,1.2.1,forex,leveraged,Leveraged,ONE 1-Step 100K,100000,yes,no,drawdown_type,188,one-off,0,yes,0,aggressive_55,55,1.2,0.21,83.34,63.27,297.12,1.58
+2027,1.2.1,forex,leveraged,Leveraged,ONE 1-Step 100K,100000,yes,no,drawdown_type,188,one-off,0,yes,0,no_edge_40,40,1.5,0.0,40.87,6.66,2821.61,15.01
+2027,1.2.1,futures,lucid,Lucid Trading,LucidFlex 50K,50000,yes,no,daily_loss_limit,128.43,one-off,0,yes,0,conservative_45,45,1.5,0.125,60.11,37.13,345.9,2.69
+2027,1.2.1,futures,lucid,Lucid Trading,LucidFlex 50K,50000,yes,no,daily_loss_limit,128.43,one-off,0,yes,0,balanced_50,50,1.3,0.15,58.96,36.45,352.36,2.74
+2027,1.2.1,futures,lucid,Lucid Trading,LucidFlex 50K,50000,yes,no,daily_loss_limit,128.43,one-off,0,yes,0,aggressive_55,55,1.2,0.21,64.5,42.87,299.59,2.33
+2027,1.2.1,futures,lucid,Lucid Trading,LucidFlex 50K,50000,yes,no,daily_loss_limit,128.43,one-off,0,yes,0,no_edge_40,40,1.5,0.0,23.68,6.84,1878.99,14.63
+2027,1.2.1,forex,lux-trading-firm,Lux Trading Firm,1-Step Evaluation 100K,100000,yes,no,fx_converted_gbp; daily_loss_limit; payout_minimum,252.73,one-off,0,no,0,conservative_45,45,1.5,0.125,87.03,79.36,318.45,1.26
+2027,1.2.1,forex,lux-trading-firm,Lux Trading Firm,1-Step Evaluation 100K,100000,yes,no,fx_converted_gbp; daily_loss_limit; payout_minimum,252.73,one-off,0,no,0,balanced_50,50,1.3,0.15,86.05,77.29,327,1.29
+2027,1.2.1,forex,lux-trading-firm,Lux Trading Firm,1-Step Evaluation 100K,100000,yes,no,fx_converted_gbp; daily_loss_limit; payout_minimum,252.73,one-off,0,no,0,aggressive_55,55,1.2,0.21,89.64,81.98,308.27,1.22
+2027,1.2.1,forex,lux-trading-firm,Lux Trading Firm,1-Step Evaluation 100K,100000,yes,no,fx_converted_gbp; daily_loss_limit; payout_minimum,252.73,one-off,0,no,0,no_edge_40,40,1.5,0.0,37.04,22.44,1126.35,4.46
+2027,1.2.1,futures,lvlup-futures,Lvlup Futures,Starter Account 50K,50000,yes,no,profit_target; daily_loss_limit,194,one-off,0,yes,0,conservative_45,45,1.5,0.125,60.11,35.96,539.44,2.78
+2027,1.2.1,futures,lvlup-futures,Lvlup Futures,Starter Account 50K,50000,yes,no,profit_target; daily_loss_limit,194,one-off,0,yes,0,balanced_50,50,1.3,0.15,58.96,34.37,564.43,2.91
+2027,1.2.1,futures,lvlup-futures,Lvlup Futures,Starter Account 50K,50000,yes,no,profit_target; daily_loss_limit,194,one-off,0,yes,0,aggressive_55,55,1.2,0.21,64.5,41.24,470.39,2.42
+2027,1.2.1,futures,lvlup-futures,Lvlup Futures,Starter Account 50K,50000,yes,no,profit_target; daily_loss_limit,194,one-off,0,yes,0,no_edge_40,40,1.5,0.0,23.68,5.32,3644.71,18.79
+2027,1.2.1,forex,maven-trading,Maven Trading,Standard 1-Step 100K,100000,yes,yes,,380,one-off,0,no,0,conservative_45,45,1.5,0.125,58.25,38.95,975.54,2.57
+2027,1.2.1,forex,maven-trading,Maven Trading,Standard 1-Step 100K,100000,yes,yes,,380,one-off,0,no,0,balanced_50,50,1.3,0.15,57,36.88,1030.44,2.71
+2027,1.2.1,forex,maven-trading,Maven Trading,Standard 1-Step 100K,100000,yes,yes,,380,one-off,0,no,0,aggressive_55,55,1.2,0.21,61.05,40.06,948.61,2.5
+2027,1.2.1,forex,maven-trading,Maven Trading,Standard 1-Step 100K,100000,yes,yes,,380,one-off,0,no,0,no_edge_40,40,1.5,0.0,21.3,6.37,5962.29,15.69
+2027,1.2.1,crypto,mubite,Mubite,2-Step 100K,100000,yes,yes,,729,one-off,0,yes,0,conservative_45,45,1.5,0.125,87.89,82.75,880.97,1.21
+2027,1.2.1,crypto,mubite,Mubite,2-Step 100K,100000,yes,yes,,729,one-off,0,yes,0,balanced_50,50,1.3,0.15,86.5,80.41,906.61,1.24
+2027,1.2.1,crypto,mubite,Mubite,2-Step 100K,100000,yes,yes,,729,one-off,0,yes,0,aggressive_55,55,1.2,0.21,90.49,85.93,848.35,1.16
+2027,1.2.1,crypto,mubite,Mubite,2-Step 100K,100000,yes,yes,,729,one-off,0,yes,0,no_edge_40,40,1.5,0.0,26.97,13.65,5340.46,7.33
+2027,1.2.1,futures,mffu,MyFundedFutures,Builder 50K,50000,yes,no,profit_target; daily_loss_limit,153,one-off,0,yes,0,conservative_45,45,1.5,0.125,60.11,37.13,412.08,2.69
+2027,1.2.1,futures,mffu,MyFundedFutures,Builder 50K,50000,yes,no,profit_target; daily_loss_limit,153,one-off,0,yes,0,balanced_50,50,1.3,0.15,61.43,36.98,413.75,2.7
+2027,1.2.1,futures,mffu,MyFundedFutures,Builder 50K,50000,yes,no,profit_target; daily_loss_limit,153,one-off,0,yes,0,aggressive_55,55,1.2,0.21,68.12,44.24,345.86,2.26
+2027,1.2.1,futures,mffu,MyFundedFutures,Builder 50K,50000,yes,no,profit_target; daily_loss_limit,153,one-off,0,yes,0,no_edge_40,40,1.5,0.0,30.57,7.84,1951.98,12.76
+2027,1.2.1,crypto,myfundedperps,MyFundedPerps,Elite 3% DLL 50K,50000,yes,yes,,580,one-off,0,no,0,conservative_45,45,1.5,0.125,82.14,71.83,807.46,1.39
+2027,1.2.1,crypto,myfundedperps,MyFundedPerps,Elite 3% DLL 50K,50000,yes,yes,,580,one-off,0,no,0,balanced_50,50,1.3,0.15,80.97,69.36,836.16,1.44
+2027,1.2.1,crypto,myfundedperps,MyFundedPerps,Elite 3% DLL 50K,50000,yes,yes,,580,one-off,0,no,0,aggressive_55,55,1.2,0.21,85.3,74.72,776.24,1.34
+2027,1.2.1,crypto,myfundedperps,MyFundedPerps,Elite 3% DLL 50K,50000,yes,yes,,580,one-off,0,no,0,no_edge_40,40,1.5,0.0,34.06,19.41,2988.32,5.15
+2027,1.2.1,forex,neom-funded,NEOM Funded,NEO NOVA 100K,100000,yes,yes,,240,one-off,0,no,0,conservative_45,45,1.5,0.125,45.52,21.36,1123.39,4.68
+2027,1.2.1,forex,neom-funded,NEOM Funded,NEO NOVA 100K,100000,yes,yes,,240,one-off,0,no,0,balanced_50,50,1.3,0.15,45.92,20.46,1172.94,4.89
+2027,1.2.1,forex,neom-funded,NEOM Funded,NEO NOVA 100K,100000,yes,yes,,240,one-off,0,no,0,aggressive_55,55,1.2,0.21,49.38,23.37,1026.89,4.28
+2027,1.2.1,forex,neom-funded,NEOM Funded,NEO NOVA 100K,100000,yes,yes,,240,one-off,0,no,0,no_edge_40,40,1.5,0.0,21.03,3.74,6409.37,26.71
+2027,1.2.1,forex,next-level-funded,Next Level Funded,1 Step,100000,yes,yes,,198,one-off,0,no,0,conservative_45,45,1.5,0.125,82.14,71.83,275.65,1.39
+2027,1.2.1,forex,next-level-funded,Next Level Funded,1 Step,100000,yes,yes,,198,one-off,0,no,0,balanced_50,50,1.3,0.15,80.97,69.36,285.45,1.44
+2027,1.2.1,forex,next-level-funded,Next Level Funded,1 Step,100000,yes,yes,,198,one-off,0,no,0,aggressive_55,55,1.2,0.21,89.76,82.05,241.3,1.22
+2027,1.2.1,forex,next-level-funded,Next Level Funded,1 Step,100000,yes,yes,,198,one-off,0,no,0,no_edge_40,40,1.5,0.0,34.06,19.41,1020.15,5.15
+2027,1.2.1,forex,nys-markets,NYS Markets,2 Step 100K,100000,yes,no,daily_loss_limit; drawdown_type,1956,one-off,0,no,0,conservative_45,45,1.5,0.125,41.41,26.52,7375.5,3.77
+2027,1.2.1,forex,nys-markets,NYS Markets,2 Step 100K,100000,yes,no,daily_loss_limit; drawdown_type,1956,one-off,0,no,0,balanced_50,50,1.3,0.15,42.73,27.36,7149.87,3.66
+2027,1.2.1,forex,nys-markets,NYS Markets,2 Step 100K,100000,yes,no,daily_loss_limit; drawdown_type,1956,one-off,0,no,0,aggressive_55,55,1.2,0.21,50.97,34.76,5627.91,2.88
+2027,1.2.1,forex,nys-markets,NYS Markets,2 Step 100K,100000,yes,no,daily_loss_limit; drawdown_type,1956,one-off,0,no,0,no_edge_40,40,1.5,0.0,12.98,4.33,45170.96,23.09
+2027,1.2.1,forex,onefunded,OneFunded,Core 2-Step 25K,25000,yes,yes,,139,one-off,0,yes,0,conservative_45,45,1.5,0.125,93.75,91.12,152.54,1.1
+2027,1.2.1,forex,onefunded,OneFunded,Core 2-Step 25K,25000,yes,yes,,139,one-off,0,yes,0,balanced_50,50,1.3,0.15,92.73,89.41,155.46,1.12
+2027,1.2.1,forex,onefunded,OneFunded,Core 2-Step 25K,25000,yes,yes,,139,one-off,0,yes,0,aggressive_55,55,1.2,0.21,95.24,92.87,149.68,1.08
+2027,1.2.1,forex,onefunded,OneFunded,Core 2-Step 25K,25000,yes,yes,,139,one-off,0,yes,0,no_edge_40,40,1.5,0.0,35.62,21.51,646.23,4.65
+2027,1.2.1,futures,oneup,OneUp Trader,Evaluation 50K,50000,yes,yes,,75,monthly,0,no,0,conservative_45,45,1.5,0.125,66.69,42.41,176.86,2.36
+2027,1.2.1,futures,oneup,OneUp Trader,Evaluation 50K,50000,yes,yes,,75,monthly,0,no,0,balanced_50,50,1.3,0.15,64.45,40.31,186.06,2.48
+2027,1.2.1,futures,oneup,OneUp Trader,Evaluation 50K,50000,yes,yes,,75,monthly,0,no,0,aggressive_55,55,1.2,0.21,67.15,44.57,168.28,2.24
+2027,1.2.1,futures,oneup,OneUp Trader,Evaluation 50K,50000,yes,yes,,75,monthly,0,no,0,no_edge_40,40,1.5,0.0,29.2,7.41,1012.42,13.5
+2027,1.2.1,forex,orion-funded,Orion Funded,2-Step Standard 100K,100000,yes,yes,,629,one-off,0,no,0,conservative_45,45,1.5,0.125,77.83,71,885.86,1.41
+2027,1.2.1,forex,orion-funded,Orion Funded,2-Step Standard 100K,100000,yes,yes,,629,one-off,0,no,0,balanced_50,50,1.3,0.15,76.2,68.25,921.55,1.47
+2027,1.2.1,forex,orion-funded,Orion Funded,2-Step Standard 100K,100000,yes,yes,,629,one-off,0,no,0,aggressive_55,55,1.2,0.21,81.79,74.79,840.97,1.34
+2027,1.2.1,forex,orion-funded,Orion Funded,2-Step Standard 100K,100000,yes,yes,,629,one-off,0,no,0,no_edge_40,40,1.5,0.0,24.64,14.89,4223.56,6.71
+2027,1.2.1,forex,papaya-funding,Papaya Funding,Papaya Signature 100K,100000,yes,yes,,324,one-off,0,no,0,conservative_45,45,1.5,0.125,65.42,46.13,702.41,2.17
+2027,1.2.1,forex,papaya-funding,Papaya Funding,Papaya Signature 100K,100000,yes,yes,,324,one-off,0,no,0,balanced_50,50,1.3,0.15,64.93,43.87,738.48,2.28
+2027,1.2.1,forex,papaya-funding,Papaya Funding,Papaya Signature 100K,100000,yes,yes,,324,one-off,0,no,0,aggressive_55,55,1.2,0.21,70.31,50.4,642.91,1.98
+2027,1.2.1,forex,papaya-funding,Papaya Funding,Papaya Signature 100K,100000,yes,yes,,324,one-off,0,no,0,no_edge_40,40,1.5,0.0,25.12,8.31,3898.2,12.03
+2027,1.2.1,futures,papaya-funding-futures,Papaya Funding Futures,Papaya Signature 50K,50000,yes,no,profit_target,149,monthly,0,no,0,conservative_45,45,1.5,0.125,48.99,24.51,608.01,4.08
+2027,1.2.1,futures,papaya-funding-futures,Papaya Funding Futures,Papaya Signature 50K,50000,yes,no,profit_target,149,monthly,0,no,0,balanced_50,50,1.3,0.15,50.75,24.72,602.74,4.05
+2027,1.2.1,futures,papaya-funding-futures,Papaya Funding Futures,Papaya Signature 50K,50000,yes,no,profit_target,149,monthly,0,no,0,aggressive_55,55,1.2,0.21,57.73,31.51,472.93,3.17
+2027,1.2.1,futures,papaya-funding-futures,Papaya Funding Futures,Papaya Signature 50K,50000,yes,no,profit_target,149,monthly,0,no,0,no_edge_40,40,1.5,0.0,23.58,4.41,3381.38,22.69
+2027,1.2.1,futures,phidias,Phidias,Express to Live 100K (one-time payment),100000,yes,no,profit_target; daily_loss_limit; payout_minimum,900,one-off,0,yes,0,conservative_45,45,1.5,0.125,41.95,19.59,4593.89,5.1
+2027,1.2.1,futures,phidias,Phidias,Express to Live 100K (one-time payment),100000,yes,no,profit_target; daily_loss_limit; payout_minimum,900,one-off,0,yes,0,balanced_50,50,1.3,0.15,53.98,30.62,2939.49,3.27
+2027,1.2.1,futures,phidias,Phidias,Express to Live 100K (one-time payment),100000,yes,no,profit_target; daily_loss_limit; payout_minimum,900,one-off,0,yes,0,aggressive_55,55,1.2,0.21,68.75,47.84,1881.42,2.09
+2027,1.2.1,futures,phidias,Phidias,Express to Live 100K (one-time payment),100000,yes,no,profit_target; daily_loss_limit; payout_minimum,900,one-off,0,yes,0,no_edge_40,40,1.5,0.0,12.39,3.12,28832.07,32.04
+2027,1.2.1,futures,phoenix-trader-funding,Phoenix Trader Funding,Classic Growth V3 50K,50000,yes,no,daily_loss_limit,128,one-off,0,yes,0,conservative_45,45,1.5,0.125,60.11,38.2,335.09,2.62
+2027,1.2.1,futures,phoenix-trader-funding,Phoenix Trader Funding,Classic Growth V3 50K,50000,yes,no,daily_loss_limit,128,one-off,0,yes,0,balanced_50,50,1.3,0.15,61.43,38.54,332.14,2.59
+2027,1.2.1,futures,phoenix-trader-funding,Phoenix Trader Funding,Classic Growth V3 50K,50000,yes,no,daily_loss_limit,128,one-off,0,yes,0,aggressive_55,55,1.2,0.21,66.2,44.3,288.92,2.26
+2027,1.2.1,futures,phoenix-trader-funding,Phoenix Trader Funding,Classic Growth V3 50K,50000,yes,no,daily_loss_limit,128,one-off,0,yes,0,no_edge_40,40,1.5,0.0,28.09,8.59,1489.66,11.64
+2027,1.2.1,forex,pipcy,Pipcy,Pipcy Classic,100000,yes,no,payout_minimum,699,one-off,0,no,0,conservative_45,45,1.5,0.125,95.31,94.19,742.14,1.06
+2027,1.2.1,forex,pipcy,Pipcy,Pipcy Classic,100000,yes,no,payout_minimum,699,one-off,0,no,0,balanced_50,50,1.3,0.15,97.62,96.09,727.43,1.04
+2027,1.2.1,forex,pipcy,Pipcy,Pipcy Classic,100000,yes,no,payout_minimum,699,one-off,0,no,0,aggressive_55,55,1.2,0.21,98.69,97.67,715.69,1.02
+2027,1.2.1,forex,pipcy,Pipcy,Pipcy Classic,100000,yes,no,payout_minimum,699,one-off,0,no,0,no_edge_40,40,1.5,0.0,36.95,28.21,2477.69,3.54
+2027,1.2.1,forex,pipfarm,PipFarm,Pay With Profits 100K,100000,yes,no,payout_minimum; payout_fee; funded_limits,79,one-off,0,no,1500,conservative_45,45,1.5,0.125,93.84,83.91,1594.14,20.18
+2027,1.2.1,forex,pipfarm,PipFarm,Pay With Profits 100K,100000,yes,no,payout_minimum; payout_fee; funded_limits,79,one-off,0,no,1500,balanced_50,50,1.3,0.15,92.78,81.39,1597.06,20.22
+2027,1.2.1,forex,pipfarm,PipFarm,Pay With Profits 100K,100000,yes,no,payout_minimum; payout_fee; funded_limits,79,one-off,0,no,1500,aggressive_55,55,1.2,0.21,95.28,85.9,1591.97,20.15
+2027,1.2.1,forex,pipfarm,PipFarm,Pay With Profits 100K,100000,yes,no,payout_minimum; payout_fee; funded_limits,79,one-off,0,no,1500,no_edge_40,40,1.5,0.0,38.7,18.67,1923.09,24.34
+2027,1.2.1,forex,pipstone-capital,Pipstone Capital,2-Step 100K,100000,yes,no,payout_minimum; drawdown_type,599,one-off,0,yes,0,conservative_45,45,1.5,0.125,96.57,95.44,627.61,1.05
+2027,1.2.1,forex,pipstone-capital,Pipstone Capital,2-Step 100K,100000,yes,no,payout_minimum; drawdown_type,599,one-off,0,yes,0,balanced_50,50,1.3,0.15,95.99,94.53,633.65,1.06
+2027,1.2.1,forex,pipstone-capital,Pipstone Capital,2-Step 100K,100000,yes,no,payout_minimum; drawdown_type,599,one-off,0,yes,0,aggressive_55,55,1.2,0.21,97.66,96.59,620.17,1.04
+2027,1.2.1,forex,pipstone-capital,Pipstone Capital,2-Step 100K,100000,yes,no,payout_minimum; drawdown_type,599,one-off,0,yes,0,no_edge_40,40,1.5,0.0,40.47,30.71,1950.8,3.26
+2027,1.2.1,futures,proped-capital,PropEd Capital,Standard Eval 50K,50000,yes,no,profit_target; daily_loss_limit,175,one-off,0,yes,0,conservative_45,45,1.5,0.125,60.11,35.96,486.61,2.78
+2027,1.2.1,futures,proped-capital,PropEd Capital,Standard Eval 50K,50000,yes,no,profit_target; daily_loss_limit,175,one-off,0,yes,0,balanced_50,50,1.3,0.15,58.96,34.37,509.15,2.91
+2027,1.2.1,futures,proped-capital,PropEd Capital,Standard Eval 50K,50000,yes,no,profit_target; daily_loss_limit,175,one-off,0,yes,0,aggressive_55,55,1.2,0.21,64.5,41.24,424.32,2.42
+2027,1.2.1,futures,proped-capital,PropEd Capital,Standard Eval 50K,50000,yes,no,profit_target; daily_loss_limit,175,one-off,0,yes,0,no_edge_40,40,1.5,0.0,23.68,5.32,3287.76,18.79
+2027,1.2.1,crypto,propr,Propr,Turbo 1-Step 100K,100000,yes,yes,,450,one-off,0,no,0,conservative_45,45,1.5,0.125,65.42,48.21,933.4,2.07
+2027,1.2.1,crypto,propr,Propr,Turbo 1-Step 100K,100000,yes,yes,,450,one-off,0,no,0,balanced_50,50,1.3,0.15,64.93,45.94,979.59,2.18
+2027,1.2.1,crypto,propr,Propr,Turbo 1-Step 100K,100000,yes,yes,,450,one-off,0,no,0,aggressive_55,55,1.2,0.21,70.31,51.71,870.16,1.93
+2027,1.2.1,crypto,propr,Propr,Turbo 1-Step 100K,100000,yes,yes,,450,one-off,0,no,0,no_edge_40,40,1.5,0.0,25.12,10.37,4338.83,9.64
+2027,1.2.1,futures,propshoptrader,PropShopTrader,Pro Futures Assessment (Tickblaze),50000,yes,no,profit_target; daily_loss_limit,169,one-off,0,no,0,conservative_45,45,1.5,0.125,60.11,35.96,469.92,2.78
+2027,1.2.1,futures,propshoptrader,PropShopTrader,Pro Futures Assessment (Tickblaze),50000,yes,no,profit_target; daily_loss_limit,169,one-off,0,no,0,balanced_50,50,1.3,0.15,61.43,35.68,473.66,2.8
+2027,1.2.1,futures,propshoptrader,PropShopTrader,Pro Futures Assessment (Tickblaze),50000,yes,no,profit_target; daily_loss_limit,169,one-off,0,no,0,aggressive_55,55,1.2,0.21,68.12,43.57,387.86,2.3
+2027,1.2.1,futures,propshoptrader,PropShopTrader,Pro Futures Assessment (Tickblaze),50000,yes,no,profit_target; daily_loss_limit,169,one-off,0,no,0,no_edge_40,40,1.5,0.0,30.57,6.84,2470.05,14.62
+2027,1.2.1,stocks,propshoptrader-equities,PropShopTrader Equities,Equities 100K,100000,yes,no,drawdown_type,859,one-off,0,no,0,conservative_45,45,1.5,0.125,44.29,20.57,4176.32,4.86
+2027,1.2.1,stocks,propshoptrader-equities,PropShopTrader Equities,Equities 100K,100000,yes,no,drawdown_type,859,one-off,0,no,0,balanced_50,50,1.3,0.15,45.98,21.2,4051.01,4.72
+2027,1.2.1,stocks,propshoptrader-equities,PropShopTrader Equities,Equities 100K,100000,yes,no,drawdown_type,859,one-off,0,no,0,aggressive_55,55,1.2,0.21,60.08,36.26,2368.96,2.76
+2027,1.2.1,stocks,propshoptrader-equities,PropShopTrader Equities,Equities 100K,100000,yes,no,drawdown_type,859,one-off,0,no,0,no_edge_40,40,1.5,0.0,14.23,1.79,47970.86,55.85
+2027,1.2.1,forex,propxp,PropXP,2-Step 100K,100000,yes,yes,,549,one-off,0,no,0,conservative_45,45,1.5,0.125,93.35,90.49,606.69,1.11
+2027,1.2.1,forex,propxp,PropXP,2-Step 100K,100000,yes,yes,,549,one-off,0,no,0,balanced_50,50,1.3,0.15,92.24,88.71,618.87,1.13
+2027,1.2.1,forex,propxp,PropXP,2-Step 100K,100000,yes,yes,,549,one-off,0,no,0,aggressive_55,55,1.2,0.21,94.93,92.52,593.41,1.08
+2027,1.2.1,forex,propxp,PropXP,2-Step 100K,100000,yes,yes,,549,one-off,0,no,0,no_edge_40,40,1.5,0.0,27.54,15.17,3618.33,6.59
+2027,1.2.1,futures,purdia,Purdia Capital,50k EOD Evaluation,50000,yes,no,profit_target; daily_loss_limit; payout_minimum,179,monthly,130,yes,0,conservative_45,45,1.5,0.125,60.11,37.13,606.62,3.39
+2027,1.2.1,futures,purdia,Purdia Capital,50k EOD Evaluation,50000,yes,no,profit_target; daily_loss_limit; payout_minimum,179,monthly,130,yes,0,balanced_50,50,1.3,0.15,61.43,37.86,602.27,3.36
+2027,1.2.1,futures,purdia,Purdia Capital,50k EOD Evaluation,50000,yes,no,profit_target; daily_loss_limit; payout_minimum,179,monthly,130,yes,0,aggressive_55,55,1.2,0.21,68.12,45.28,534.57,2.99
+2027,1.2.1,futures,purdia,Purdia Capital,50k EOD Evaluation,50000,yes,no,profit_target; daily_loss_limit; payout_minimum,179,monthly,130,yes,0,no_edge_40,40,1.5,0.0,30.57,8.74,1866.96,10.43
+2027,1.2.1,futures,rev-one-trading,Rev One Trading,Flex 50K,50000,yes,no,daily_loss_limit,125,one-off,0,yes,0,conservative_45,45,1.5,0.125,63.65,39.29,306.58,2.45
+2027,1.2.1,futures,rev-one-trading,Rev One Trading,Flex 50K,50000,yes,no,daily_loss_limit,125,one-off,0,yes,0,balanced_50,50,1.3,0.15,62.54,38.54,312.17,2.5
+2027,1.2.1,futures,rev-one-trading,Rev One Trading,Flex 50K,50000,yes,no,daily_loss_limit,125,one-off,0,yes,0,aggressive_55,55,1.2,0.21,67.16,44.67,270.64,2.17
+2027,1.2.1,futures,rev-one-trading,Rev One Trading,Flex 50K,50000,yes,no,daily_loss_limit,125,one-off,0,yes,0,no_edge_40,40,1.5,0.0,29.56,8.45,1374.7,11
+2027,1.2.1,forex,sabiotrade,SabioTrade,Advanced 100K,100000,yes,yes,,549,one-off,0,no,0,conservative_45,45,1.5,0.125,68.52,52.1,1053.81,1.92
+2027,1.2.1,forex,sabiotrade,SabioTrade,Advanced 100K,100000,yes,yes,,549,one-off,0,no,0,balanced_50,50,1.3,0.15,67.83,50.45,1088.11,1.98
+2027,1.2.1,forex,sabiotrade,SabioTrade,Advanced 100K,100000,yes,yes,,549,one-off,0,no,0,aggressive_55,55,1.2,0.21,74.46,58.86,932.68,1.7
+2027,1.2.1,forex,sabiotrade,SabioTrade,Advanced 100K,100000,yes,yes,,549,one-off,0,no,0,no_edge_40,40,1.5,0.0,23.24,8.58,6398.45,11.65
+2027,1.2.1,futures,savius,Savius,Savius Evaluation 50K (Fixed EOD),50000,yes,yes,,159,one-off,0,yes,0,conservative_45,45,1.5,0.125,69.06,47.81,274.32,1.73
+2027,1.2.1,futures,savius,Savius,Savius Evaluation 50K (Fixed EOD),50000,yes,yes,,159,one-off,0,yes,0,balanced_50,50,1.3,0.15,77.9,60.96,228.19,1.44
+2027,1.2.1,futures,savius,Savius,Savius Evaluation 50K (Fixed EOD),50000,yes,yes,,159,one-off,0,yes,0,aggressive_55,55,1.2,0.21,89.37,79.88,187.07,1.18
+2027,1.2.1,futures,savius,Savius,Savius Evaluation 50K (Fixed EOD),50000,yes,yes,,159,one-off,0,yes,0,no_edge_40,40,1.5,0.0,29.4,8.94,1067.27,6.71
+2027,1.2.1,futures,shark-futures,Shark Futures,"PACE (3-day pass, daily loss limit kept)",50000,yes,yes,,107,one-off,0,yes,0,conservative_45,45,1.5,0.125,60.11,37.13,277.44,2.59
+2027,1.2.1,futures,shark-futures,Shark Futures,"PACE (3-day pass, daily loss limit kept)",50000,yes,yes,,107,one-off,0,yes,0,balanced_50,50,1.3,0.15,58.96,36.45,282.31,2.64
+2027,1.2.1,futures,shark-futures,Shark Futures,"PACE (3-day pass, daily loss limit kept)",50000,yes,yes,,107,one-off,0,yes,0,aggressive_55,55,1.2,0.21,72.12,53.15,196.09,1.83
+2027,1.2.1,futures,shark-futures,Shark Futures,"PACE (3-day pass, daily loss limit kept)",50000,yes,yes,,107,one-off,0,yes,0,no_edge_40,40,1.5,0.0,23.68,6.84,1453.8,13.59
+2027,1.2.1,forex,sharkfunded,SharkFunded,Lite 2-Step,100000,yes,no,drawdown_type; payout_minimum,356,one-off,0,no,0,conservative_45,45,1.5,0.125,77.83,71,501.38,1.41
+2027,1.2.1,forex,sharkfunded,SharkFunded,Lite 2-Step,100000,yes,no,drawdown_type; payout_minimum,356,one-off,0,no,0,balanced_50,50,1.3,0.15,76.2,68.25,521.58,1.47
+2027,1.2.1,forex,sharkfunded,SharkFunded,Lite 2-Step,100000,yes,no,drawdown_type; payout_minimum,356,one-off,0,no,0,aggressive_55,55,1.2,0.21,81.79,74.79,475.97,1.34
+2027,1.2.1,forex,sharkfunded,SharkFunded,Lite 2-Step,100000,yes,no,drawdown_type; payout_minimum,356,one-off,0,no,0,no_edge_40,40,1.5,0.0,24.64,14.89,2390.44,6.71
+2027,1.2.1,crypto,sizeprop,SizeProp,Degen 100K,100000,yes,yes,,521,one-off,0,no,0,conservative_45,45,1.5,0.125,65.9,48.35,1077.5,2.07
+2027,1.2.1,crypto,sizeprop,SizeProp,Degen 100K,100000,yes,yes,,521,one-off,0,no,0,balanced_50,50,1.3,0.15,69.09,51.44,1012.89,1.94
+2027,1.2.1,crypto,sizeprop,SizeProp,Degen 100K,100000,yes,yes,,521,one-off,0,no,0,aggressive_55,55,1.2,0.21,82.35,69.65,748,1.44
+2027,1.2.1,crypto,sizeprop,SizeProp,Degen 100K,100000,yes,yes,,521,one-off,0,no,0,no_edge_40,40,1.5,0.0,27.2,11.89,4382.12,8.41
+2027,1.2.1,forex,sure-leverage-funding,Sure Leverage Funding,1-Step Evaluation 100K,100000,yes,yes,,710,one-off,0,no,0,conservative_45,45,1.5,0.125,90.39,85.19,833.42,1.17
+2027,1.2.1,forex,sure-leverage-funding,Sure Leverage Funding,1-Step Evaluation 100K,100000,yes,yes,,710,one-off,0,no,0,balanced_50,50,1.3,0.15,89.56,83.47,850.56,1.2
+2027,1.2.1,forex,sure-leverage-funding,Sure Leverage Funding,1-Step Evaluation 100K,100000,yes,yes,,710,one-off,0,no,0,aggressive_55,55,1.2,0.21,93.19,88.39,803.24,1.13
+2027,1.2.1,forex,sure-leverage-funding,Sure Leverage Funding,1-Step Evaluation 100K,100000,yes,yes,,710,one-off,0,no,0,no_edge_40,40,1.5,0.0,39.42,20.44,3473.57,4.89
+2027,1.2.1,forex,sway-funded,Sway Funded,Regular Challenge 100K,100000,yes,yes,,499,one-off,0,no,0,conservative_45,45,1.5,0.125,81.69,76.41,653.08,1.31
+2027,1.2.1,forex,sway-funded,Sway Funded,Regular Challenge 100K,100000,yes,yes,,499,one-off,0,no,0,balanced_50,50,1.3,0.15,78.69,72.47,688.59,1.38
+2027,1.2.1,forex,sway-funded,Sway Funded,Regular Challenge 100K,100000,yes,yes,,499,one-off,0,no,0,aggressive_55,55,1.2,0.21,84.78,79.84,624.97,1.25
+2027,1.2.1,forex,sway-funded,Sway Funded,Regular Challenge 100K,100000,yes,yes,,499,one-off,0,no,0,no_edge_40,40,1.5,0.0,17.18,9.44,5288.28,10.6
+2027,1.2.1,futures,swiss-firmup,Swiss Firmup,Pro 50K,50000,yes,yes,,119,one-off,0,yes,0,conservative_45,45,1.5,0.125,60.11,36.16,295.98,2.49
+2027,1.2.1,futures,swiss-firmup,Swiss Firmup,Pro 50K,50000,yes,yes,,119,one-off,0,yes,0,balanced_50,50,1.3,0.15,61.43,35.87,299.53,2.52
+2027,1.2.1,futures,swiss-firmup,Swiss Firmup,Pro 50K,50000,yes,yes,,119,one-off,0,yes,0,aggressive_55,55,1.2,0.21,66.2,42.48,256.26,2.15
+2027,1.2.1,futures,swiss-firmup,Swiss Firmup,Pro 50K,50000,yes,yes,,119,one-off,0,yes,0,no_edge_40,40,1.5,0.0,28.09,6.51,1497.32,12.58
+2027,1.2.1,futures,tpt,Take Profit Trader,Intraday 50K,50000,yes,no,daily_loss_limit; payout_minimum,150,monthly,130,yes,0,conservative_45,45,1.5,0.125,57.02,33.38,592.85,3.95
+2027,1.2.1,futures,tpt,Take Profit Trader,Intraday 50K,50000,yes,no,daily_loss_limit; payout_minimum,150,monthly,130,yes,0,balanced_50,50,1.3,0.15,57.05,32.51,608.95,4.06
+2027,1.2.1,futures,tpt,Take Profit Trader,Intraday 50K,50000,yes,no,daily_loss_limit; payout_minimum,150,monthly,130,yes,0,aggressive_55,55,1.2,0.21,58.72,34.4,584.72,3.9
+2027,1.2.1,futures,tpt,Take Profit Trader,Intraday 50K,50000,yes,no,daily_loss_limit; payout_minimum,150,monthly,130,yes,0,no_edge_40,40,1.5,0.0,25.93,6.77,2045.3,13.64
+2027,1.2.1,forex,takecap-ft,TakeCap FT,2-Phase Consistency 100K,100000,yes,yes,,655,one-off,0,yes,0,conservative_45,45,1.5,0.125,93.35,90.49,723.83,1.11
+2027,1.2.1,forex,takecap-ft,TakeCap FT,2-Phase Consistency 100K,100000,yes,yes,,655,one-off,0,yes,0,balanced_50,50,1.3,0.15,92.24,88.71,738.36,1.13
+2027,1.2.1,forex,takecap-ft,TakeCap FT,2-Phase Consistency 100K,100000,yes,yes,,655,one-off,0,yes,0,aggressive_55,55,1.2,0.21,94.93,92.52,707.98,1.08
+2027,1.2.1,forex,takecap-ft,TakeCap FT,2-Phase Consistency 100K,100000,yes,yes,,655,one-off,0,yes,0,no_edge_40,40,1.5,0.0,27.54,15.17,4316.95,6.59
+2027,1.2.1,forex,tentrade,TenTrade (funded accounts),TenEdge Legend 100K,100000,yes,no,payout_minimum,585,one-off,0,no,0,conservative_45,45,1.5,0.125,90.67,85.05,687.83,1.18
+2027,1.2.1,forex,tentrade,TenTrade (funded accounts),TenEdge Legend 100K,100000,yes,no,payout_minimum,585,one-off,0,no,0,balanced_50,50,1.3,0.15,89.9,83.32,702.12,1.2
+2027,1.2.1,forex,tentrade,TenTrade (funded accounts),TenEdge Legend 100K,100000,yes,no,payout_minimum,585,one-off,0,no,0,aggressive_55,55,1.2,0.21,92.64,87.07,671.85,1.15
+2027,1.2.1,forex,tentrade,TenTrade (funded accounts),TenEdge Legend 100K,100000,yes,no,payout_minimum,585,one-off,0,no,0,no_edge_40,40,1.5,0.0,41.05,26.67,2193.21,3.75
+2027,1.2.1,forex,texaris,Texaris,2-Step,100000,yes,yes,,699,one-off,0,no,0,conservative_45,45,1.5,0.125,93.75,90.88,769.12,1.1
+2027,1.2.1,forex,texaris,Texaris,2-Step,100000,yes,yes,,699,one-off,0,no,0,balanced_50,50,1.3,0.15,92.73,89.22,783.45,1.12
+2027,1.2.1,forex,texaris,Texaris,2-Step,100000,yes,yes,,699,one-off,0,no,0,aggressive_55,55,1.2,0.21,95.24,92.79,753.33,1.08
+2027,1.2.1,forex,texaris,Texaris,2-Step,100000,yes,yes,,699,one-off,0,no,0,no_edge_40,40,1.5,0.0,35.62,19.63,3561.32,5.09
+2027,1.2.1,forex,the-concept-trading,The Concept Trading,XTREME GOAT 100K,100000,yes,no,payout_minimum,5000,one-off,0,no,0,conservative_45,45,1.5,0.125,67.44,49.43,10114.29,2.02
+2027,1.2.1,forex,the-concept-trading,The Concept Trading,XTREME GOAT 100K,100000,yes,no,payout_minimum,5000,one-off,0,no,0,balanced_50,50,1.3,0.15,67.05,47.54,10517.82,2.1
+2027,1.2.1,forex,the-concept-trading,The Concept Trading,XTREME GOAT 100K,100000,yes,no,payout_minimum,5000,one-off,0,no,0,aggressive_55,55,1.2,0.21,71.92,52.68,9491.03,1.9
+2027,1.2.1,forex,the-concept-trading,The Concept Trading,XTREME GOAT 100K,100000,yes,no,payout_minimum,5000,one-off,0,no,0,no_edge_40,40,1.5,0.0,33.22,13.68,36562.36,7.31
+2027,1.2.1,forex,the-trading-pit,The Trading Pit (CFDs),Prime 1-Phase 50K,50000,yes,yes,,303,one-off,0,no,0,conservative_45,45,1.5,0.125,87.03,79.36,381.79,1.26
+2027,1.2.1,forex,the-trading-pit,The Trading Pit (CFDs),Prime 1-Phase 50K,50000,yes,yes,,303,one-off,0,no,0,balanced_50,50,1.3,0.15,86.05,77.29,392.04,1.29
+2027,1.2.1,forex,the-trading-pit,The Trading Pit (CFDs),Prime 1-Phase 50K,50000,yes,yes,,303,one-off,0,no,0,aggressive_55,55,1.2,0.21,89.64,81.98,369.59,1.22
+2027,1.2.1,forex,the-trading-pit,The Trading Pit (CFDs),Prime 1-Phase 50K,50000,yes,yes,,303,one-off,0,no,0,no_edge_40,40,1.5,0.0,37.04,22.44,1350.39,4.46
+2027,1.2.1,futures,tradingpit,The Trading Pit (futures),Futures Prime 50K,50000,yes,no,profit_target; daily_loss_limit; payout_minimum,99,one-off,0,yes,0,conservative_45,45,1.5,0.125,60.11,37.13,245.15,2.48
+2027,1.2.1,futures,tradingpit,The Trading Pit (futures),Futures Prime 50K,50000,yes,no,profit_target; daily_loss_limit; payout_minimum,99,one-off,0,yes,0,balanced_50,50,1.3,0.15,58.96,36.45,249.1,2.52
+2027,1.2.1,futures,tradingpit,The Trading Pit (futures),Futures Prime 50K,50000,yes,no,profit_target; daily_loss_limit; payout_minimum,99,one-off,0,yes,0,aggressive_55,55,1.2,0.21,64.5,42.87,214.38,2.17
+2027,1.2.1,futures,tradingpit,The Trading Pit (futures),Futures Prime 50K,50000,yes,no,profit_target; daily_loss_limit; payout_minimum,99,one-off,0,yes,0,no_edge_40,40,1.5,0.0,23.68,6.84,1225.1,12.37
+2027,1.2.1,forex,the5ers,The5ers,2-Step New 100K,100000,yes,no,drawdown_type,149,one-off,0,no,0,conservative_45,45,1.5,0.125,93.48,90.85,164,1.1
+2027,1.2.1,forex,the5ers,The5ers,2-Step New 100K,100000,yes,no,drawdown_type,149,one-off,0,no,0,balanced_50,50,1.3,0.15,92.58,89.26,166.92,1.12
+2027,1.2.1,forex,the5ers,The5ers,2-Step New 100K,100000,yes,no,drawdown_type,149,one-off,0,no,0,aggressive_55,55,1.2,0.21,95.18,92.81,160.54,1.08
+2027,1.2.1,forex,the5ers,The5ers,2-Step New 100K,100000,yes,no,drawdown_type,149,one-off,0,no,0,no_edge_40,40,1.5,0.0,32.38,19.55,762.15,5.12
+2027,1.2.1,futures,the5ers-futures,The5ers Futures,Day Trade 50K,50000,yes,no,daily_loss_limit,97,one-off,0,no,0,conservative_45,45,1.5,0.125,60.11,36.16,268.23,2.77
+2027,1.2.1,futures,the5ers-futures,The5ers Futures,Day Trade 50K,50000,yes,no,daily_loss_limit,97,one-off,0,no,0,balanced_50,50,1.3,0.15,61.43,35.87,270.45,2.79
+2027,1.2.1,futures,the5ers-futures,The5ers Futures,Day Trade 50K,50000,yes,no,daily_loss_limit,97,one-off,0,no,0,aggressive_55,55,1.2,0.21,68.12,43.67,222.12,2.29
+2027,1.2.1,futures,the5ers-futures,The5ers Futures,Day Trade 50K,50000,yes,no,daily_loss_limit,97,one-off,0,no,0,no_edge_40,40,1.5,0.0,30.57,7.08,1370.04,14.12
+2027,1.2.1,forex,think-capital,Think Capital,Nexus 100K,100000,yes,yes,,349,one-off,0,no,0,conservative_45,45,1.5,0.125,82.97,79.26,440.32,1.26
+2027,1.2.1,forex,think-capital,Think Capital,Nexus 100K,100000,yes,yes,,349,one-off,0,no,0,balanced_50,50,1.3,0.15,80.93,76.58,455.72,1.31
+2027,1.2.1,forex,think-capital,Think Capital,Nexus 100K,100000,yes,yes,,349,one-off,0,no,0,aggressive_55,55,1.2,0.21,86.34,82.63,422.37,1.21
+2027,1.2.1,forex,think-capital,Think Capital,Nexus 100K,100000,yes,yes,,349,one-off,0,no,0,no_edge_40,40,1.5,0.0,18.37,12.51,2790.58,8
+2027,1.2.1,forex,tigerfunded,TigerFunded,Instant Elite 100K,100000,no test,yes,,704,one-off,0,no,0,conservative_45,45,1.5,0.125,,67.58,1041.67,1.48
+2027,1.2.1,forex,tigerfunded,TigerFunded,Instant Elite 100K,100000,no test,yes,,704,one-off,0,no,0,balanced_50,50,1.3,0.15,,65.77,1070.35,1.52
+2027,1.2.1,forex,tigerfunded,TigerFunded,Instant Elite 100K,100000,no test,yes,,704,one-off,0,no,0,aggressive_55,55,1.2,0.21,,75.39,933.85,1.33
+2027,1.2.1,forex,tigerfunded,TigerFunded,Instant Elite 100K,100000,no test,yes,,704,one-off,0,no,0,no_edge_40,40,1.5,0.0,,30.96,2273.98,3.23
+2027,1.2.1,futures,topone,Top One Futures,Elite Daily 50K Evaluation,50000,yes,no,profit_target; max_drawdown; daily_loss_limit; payout_minimum,218,one-off,0,yes,0,conservative_45,45,1.5,0.125,60.11,37.13,476.49,2.19
+2027,1.2.1,futures,topone,Top One Futures,Elite Daily 50K Evaluation,50000,yes,no,profit_target; max_drawdown; daily_loss_limit; payout_minimum,218,one-off,0,yes,0,balanced_50,50,1.3,0.15,58.96,36.45,482.14,2.21
+2027,1.2.1,futures,topone,Top One Futures,Elite Daily 50K Evaluation,50000,yes,no,profit_target; max_drawdown; daily_loss_limit; payout_minimum,218,one-off,0,yes,0,aggressive_55,55,1.2,0.21,64.5,42.87,423.23,1.94
+2027,1.2.1,futures,topone,Top One Futures,Elite Daily 50K Evaluation,50000,yes,no,profit_target; max_drawdown; daily_loss_limit; payout_minimum,218,one-off,0,yes,0,no_edge_40,40,1.5,0.0,23.68,6.84,2039.36,9.35
+2027,1.2.1,forex,top-one-trader,Top One Trader,2-Step Pro V2 100K,100000,yes,yes,,541,one-off,0,no,0,conservative_45,45,1.5,0.125,91.46,88.14,589.76,1.09
+2027,1.2.1,forex,top-one-trader,Top One Trader,2-Step Pro V2 100K,100000,yes,yes,,541,one-off,0,no,0,balanced_50,50,1.3,0.15,90.1,86.12,599.69,1.11
+2027,1.2.1,forex,top-one-trader,Top One Trader,2-Step Pro V2 100K,100000,yes,yes,,541,one-off,0,no,0,aggressive_55,55,1.2,0.21,93.28,90.29,580.69,1.07
+2027,1.2.1,forex,top-one-trader,Top One Trader,2-Step Pro V2 100K,100000,yes,yes,,541,one-off,0,no,0,no_edge_40,40,1.5,0.0,32.39,21.8,1712.53,3.17
+2027,1.2.1,futures,topstep,Topstep,Trading Combine 50K (No Activation Fee path),50000,yes,no,profit_target; daily_loss_limit,95,monthly,0,yes,0,conservative_45,45,1.5,0.125,60.11,38.2,248.7,2.62
+2027,1.2.1,futures,topstep,Topstep,Trading Combine 50K (No Activation Fee path),50000,yes,no,profit_target; daily_loss_limit,95,monthly,0,yes,0,balanced_50,50,1.3,0.15,61.43,38.54,246.51,2.59
+2027,1.2.1,futures,topstep,Topstep,Trading Combine 50K (No Activation Fee path),50000,yes,no,profit_target; daily_loss_limit,95,monthly,0,yes,0,aggressive_55,55,1.2,0.21,67.01,44.81,212.02,2.23
+2027,1.2.1,futures,topstep,Topstep,Trading Combine 50K (No Activation Fee path),50000,yes,no,profit_target; daily_loss_limit,95,monthly,0,yes,0,no_edge_40,40,1.5,0.0,29.25,8.95,1061.99,11.18
+2027,1.2.1,stocks,trade-the-pool,Trade The Pool,Edge 100K,100000,yes,no,drawdown_type,266,one-off,0,no,0,conservative_45,45,1.5,0.125,60.11,36.2,734.74,2.76
+2027,1.2.1,stocks,trade-the-pool,Trade The Pool,Edge 100K,100000,yes,no,drawdown_type,266,one-off,0,no,0,balanced_50,50,1.3,0.15,66.45,43.97,605,2.27
+2027,1.2.1,stocks,trade-the-pool,Trade The Pool,Edge 100K,100000,yes,no,drawdown_type,266,one-off,0,no,0,aggressive_55,55,1.2,0.21,81.73,66.95,397.28,1.49
+2027,1.2.1,stocks,trade-the-pool,Trade The Pool,Edge 100K,100000,yes,no,drawdown_type,266,one-off,0,no,0,no_edge_40,40,1.5,0.0,29.97,8.18,3251.19,12.22
+2027,1.2.1,futures,tradeday,TradeDay,"Daily Payouts, Intraday 50k",50000,yes,no,profit_target; daily_loss_limit,124,one-off,0,yes,0,conservative_45,45,1.5,0.125,54.23,32.52,381.32,3.08
+2027,1.2.1,futures,tradeday,TradeDay,"Daily Payouts, Intraday 50k",50000,yes,no,profit_target; daily_loss_limit,124,one-off,0,yes,0,balanced_50,50,1.3,0.15,52.4,30.4,407.89,3.29
+2027,1.2.1,futures,tradeday,TradeDay,"Daily Payouts, Intraday 50k",50000,yes,no,profit_target; daily_loss_limit,124,one-off,0,yes,0,aggressive_55,55,1.2,0.21,55.95,33.13,374.33,3.02
+2027,1.2.1,futures,tradeday,TradeDay,"Daily Payouts, Intraday 50k",50000,yes,no,profit_target; daily_loss_limit,124,one-off,0,yes,0,no_edge_40,40,1.5,0.0,17.72,4.97,2494.68,20.12
+2027,1.2.1,stocks,tradefundrr,TradeFundrr,Stock Pre-Prop 100K,100000,yes,yes,,599,monthly,0,no,0,conservative_45,45,1.5,0.125,83.5,51.66,1159.61,1.94
+2027,1.2.1,stocks,tradefundrr,TradeFundrr,Stock Pre-Prop 100K,100000,yes,yes,,599,monthly,0,no,0,balanced_50,50,1.3,0.15,89.31,67.16,891.84,1.49
+2027,1.2.1,stocks,tradefundrr,TradeFundrr,Stock Pre-Prop 100K,100000,yes,yes,,599,monthly,0,no,0,aggressive_55,55,1.2,0.21,95.35,85.13,703.63,1.17
+2027,1.2.1,stocks,tradefundrr,TradeFundrr,Stock Pre-Prop 100K,100000,yes,yes,,599,monthly,0,no,0,no_edge_40,40,1.5,0.0,61.85,15.45,3876.87,6.47
+2027,1.2.1,futures,tradeify,Tradeify,Select 50K,50000,yes,no,profit_target; max_drawdown; daily_loss_limit; payout_minimum,174,one-off,0,yes,0,conservative_45,45,1.5,0.125,60.11,37.13,409.55,2.35
+2027,1.2.1,futures,tradeify,Tradeify,Select 50K,50000,yes,no,profit_target; max_drawdown; daily_loss_limit; payout_minimum,174,one-off,0,yes,0,balanced_50,50,1.3,0.15,58.96,36.45,415.46,2.39
+2027,1.2.1,futures,tradeify,Tradeify,Select 50K,50000,yes,no,profit_target; max_drawdown; daily_loss_limit; payout_minimum,174,one-off,0,yes,0,aggressive_55,55,1.2,0.21,64.5,42.87,360.35,2.07
+2027,1.2.1,futures,tradeify,Tradeify,Select 50K,50000,yes,no,profit_target; max_drawdown; daily_loss_limit; payout_minimum,174,one-off,0,yes,0,no_edge_40,40,1.5,0.0,23.68,6.84,1931.58,11.1
+2027,1.2.1,forex,tradeify-fx,Tradeify FX,Daily (1-Step),100000,yes,yes,,429,one-off,0,yes,0,conservative_45,45,1.5,0.125,75,61.56,696.88,1.62
+2027,1.2.1,forex,tradeify-fx,Tradeify FX,Daily (1-Step),100000,yes,yes,,429,one-off,0,yes,0,balanced_50,50,1.3,0.15,74.32,59.34,722.95,1.69
+2027,1.2.1,forex,tradeify-fx,Tradeify FX,Daily (1-Step),100000,yes,yes,,429,one-off,0,yes,0,aggressive_55,55,1.2,0.21,79.23,65.13,658.7,1.54
+2027,1.2.1,forex,tradeify-fx,Tradeify FX,Daily (1-Step),100000,yes,yes,,429,one-off,0,yes,0,no_edge_40,40,1.5,0.0,29.09,14.65,2927.41,6.82
+2027,1.2.1,stocks,trader2b,trader2B,Toro100,100000,yes,no,payout_minimum; consistency_rule; drawdown_type,199,monthly,0,yes,0,conservative_45,45,1.5,0.125,92.84,88.73,224.26,1.13
+2027,1.2.1,stocks,trader2b,trader2B,Toro100,100000,yes,no,payout_minimum; consistency_rule; drawdown_type,199,monthly,0,yes,0,balanced_50,50,1.3,0.15,98,96.62,205.97,1.04
+2027,1.2.1,stocks,trader2b,trader2B,Toro100,100000,yes,no,payout_minimum; consistency_rule; drawdown_type,199,monthly,0,yes,0,aggressive_55,55,1.2,0.21,99.86,99.67,199.66,1
+2027,1.2.1,stocks,trader2b,trader2B,Toro100,100000,yes,no,payout_minimum; consistency_rule; drawdown_type,199,monthly,0,yes,0,no_edge_40,40,1.5,0.0,22.79,13.18,1509.47,7.59
+2027,1.2.1,futures,traders-launch,Traders Launch,Futures 100K (80% split),100000,yes,yes,,159,one-off,0,yes,0,conservative_45,45,1.5,0.125,38.77,12.31,1291.17,8.12
+2027,1.2.1,futures,traders-launch,Traders Launch,Futures 100K (80% split),100000,yes,yes,,159,one-off,0,yes,0,balanced_50,50,1.3,0.15,46.38,18.59,855.43,5.38
+2027,1.2.1,futures,traders-launch,Traders Launch,Futures 100K (80% split),100000,yes,yes,,159,one-off,0,yes,0,aggressive_55,55,1.2,0.21,56.97,30.32,524.38,3.3
+2027,1.2.1,futures,traders-launch,Traders Launch,Futures 100K (80% split),100000,yes,yes,,159,one-off,0,yes,0,no_edge_40,40,1.5,0.0,23.92,3.64,4370.57,27.49
+2027,1.2.1,crypto,tradexprop,TradeXProp,X-2 Step Crypto 100K,100000,yes,no,payout_minimum,900,one-off,0,no,0,conservative_45,45,1.5,0.125,91.05,88.11,1021.47,1.13
+2027,1.2.1,crypto,tradexprop,TradeXProp,X-2 Step Crypto 100K,100000,yes,no,payout_minimum,900,one-off,0,no,0,balanced_50,50,1.3,0.15,89.71,86.09,1045.39,1.16
+2027,1.2.1,crypto,tradexprop,TradeXProp,X-2 Step Crypto 100K,100000,yes,no,payout_minimum,900,one-off,0,no,0,aggressive_55,55,1.2,0.21,93.05,90.22,997.6,1.11
+2027,1.2.1,crypto,tradexprop,TradeXProp,X-2 Step Crypto 100K,100000,yes,no,payout_minimum,900,one-off,0,no,0,no_edge_40,40,1.5,0.0,29.57,20.68,4353.06,4.84
+2027,1.2.1,forex,tx3-funding,TX3 Funding,Instant Standard 100K,100000,no test,no,drawdown_type,475,one-off,0,no,0,conservative_45,45,1.5,0.125,,81.32,584.14,1.23
+2027,1.2.1,forex,tx3-funding,TX3 Funding,Instant Standard 100K,100000,no test,no,drawdown_type,475,one-off,0,no,0,balanced_50,50,1.3,0.15,,80.38,590.93,1.24
+2027,1.2.1,forex,tx3-funding,TX3 Funding,Instant Standard 100K,100000,no test,no,drawdown_type,475,one-off,0,no,0,aggressive_55,55,1.2,0.21,,85.01,558.73,1.18
+2027,1.2.1,forex,tx3-funding,TX3 Funding,Instant Standard 100K,100000,no test,no,drawdown_type,475,one-off,0,no,0,no_edge_40,40,1.5,0.0,,18.03,2634.21,5.55
+2027,1.2.1,futures,tx3-futures,TX3 Futures,Core 50K,50000,yes,no,profit_target,214,one-off,0,yes,0,conservative_45,45,1.5,0.125,60.11,36.16,591.77,2.77
+2027,1.2.1,futures,tx3-futures,TX3 Futures,Core 50K,50000,yes,no,profit_target,214,one-off,0,yes,0,balanced_50,50,1.3,0.15,63.86,39.75,538.35,2.52
+2027,1.2.1,futures,tx3-futures,TX3 Futures,Core 50K,50000,yes,no,profit_target,214,one-off,0,yes,0,aggressive_55,55,1.2,0.21,78.06,60.77,352.13,1.65
+2027,1.2.1,futures,tx3-futures,TX3 Futures,Core 50K,50000,yes,no,profit_target,214,one-off,0,yes,0,no_edge_40,40,1.5,0.0,28.21,6.77,3159.73,14.77
+2027,1.2.1,futures,uprofit,UProfit,Day Soft 50K,50000,yes,no,payout_minimum,130,monthly,0,yes,0,conservative_45,45,1.5,0.125,60.11,35.96,303.8,2.34
+2027,1.2.1,futures,uprofit,UProfit,Day Soft 50K,50000,yes,no,payout_minimum,130,monthly,0,yes,0,balanced_50,50,1.3,0.15,62.38,36.92,299.14,2.3
+2027,1.2.1,futures,uprofit,UProfit,Day Soft 50K,50000,yes,no,payout_minimum,130,monthly,0,yes,0,aggressive_55,55,1.2,0.21,76.06,56.98,206.3,1.59
+2027,1.2.1,futures,uprofit,UProfit,Day Soft 50K,50000,yes,no,payout_minimum,130,monthly,0,yes,0,no_edge_40,40,1.5,0.0,27.8,6.25,1478.86,11.38
+2027,1.2.1,crypto,upscale,Upscale,Basic RWA 100K,100000,yes,yes,,699,one-off,0,no,0,conservative_45,45,1.5,0.125,93.74,91.57,763.31,1.09
+2027,1.2.1,crypto,upscale,Upscale,Basic RWA 100K,100000,yes,yes,,699,one-off,0,no,0,balanced_50,50,1.3,0.15,92.81,90.15,775.38,1.11
+2027,1.2.1,crypto,upscale,Upscale,Basic RWA 100K,100000,yes,yes,,699,one-off,0,no,0,aggressive_55,55,1.2,0.21,95.24,93.28,749.37,1.07
+2027,1.2.1,crypto,upscale,Upscale,Basic RWA 100K,100000,yes,yes,,699,one-off,0,no,0,no_edge_40,40,1.5,0.0,35.68,25.87,2701.88,3.87
+2027,1.2.1,stocks,vanquish-trader,Vanquish Trader,Rapid Express 100K,100000,yes,yes,,399,monthly,0,no,0,conservative_45,45,1.5,0.125,41.69,20.92,1349.64,3.38
+2027,1.2.1,stocks,vanquish-trader,Vanquish Trader,Rapid Express 100K,100000,yes,yes,,399,monthly,0,no,0,balanced_50,50,1.3,0.15,42.23,18.16,1561.19,3.91
+2027,1.2.1,stocks,vanquish-trader,Vanquish Trader,Rapid Express 100K,100000,yes,yes,,399,monthly,0,no,0,aggressive_55,55,1.2,0.21,46.31,17.81,1637.64,4.1
+2027,1.2.1,stocks,vanquish-trader,Vanquish Trader,Rapid Express 100K,100000,yes,yes,,399,monthly,0,no,0,no_edge_40,40,1.5,0.0,14.26,2.68,8492.25,21.28
+2027,1.2.1,crypto,vanta-trading,Vanta Trading,"Classic 100K (100/0 split, 3% daily)",100000,yes,yes,,1099,one-off,0,yes,0,conservative_45,45,1.5,0.125,82.14,71.83,1530,1.39
+2027,1.2.1,crypto,vanta-trading,Vanta Trading,"Classic 100K (100/0 split, 3% daily)",100000,yes,yes,,1099,one-off,0,yes,0,balanced_50,50,1.3,0.15,80.97,69.36,1584.38,1.44
+2027,1.2.1,crypto,vanta-trading,Vanta Trading,"Classic 100K (100/0 split, 3% daily)",100000,yes,yes,,1099,one-off,0,yes,0,aggressive_55,55,1.2,0.21,85.3,74.72,1470.84,1.34
+2027,1.2.1,crypto,vanta-trading,Vanta Trading,"Classic 100K (100/0 split, 3% daily)",100000,yes,yes,,1099,one-off,0,yes,0,no_edge_40,40,1.5,0.0,34.06,19.41,5662.36,5.15
+2027,1.2.1,crypto,velotrade,Velotrade,PRO 1-Step 100K,100000,yes,yes,,558,one-off,0,no,0,conservative_45,45,1.5,0.125,65.11,47.98,1162.96,2.08
+2027,1.2.1,crypto,velotrade,Velotrade,PRO 1-Step 100K,100000,yes,yes,,558,one-off,0,no,0,balanced_50,50,1.3,0.15,64.55,45.78,1218.84,2.18
+2027,1.2.1,crypto,velotrade,Velotrade,PRO 1-Step 100K,100000,yes,yes,,558,one-off,0,no,0,aggressive_55,55,1.2,0.21,70.05,51.4,1085.58,1.95
+2027,1.2.1,crypto,velotrade,Velotrade,PRO 1-Step 100K,100000,yes,yes,,558,one-off,0,no,0,no_edge_40,40,1.5,0.0,22.99,9.5,5872.34,10.52
+2027,1.2.1,crypto,vest-markets,Vest Markets,1-Step Emerald 50K,50000,yes,yes,,850,one-off,0,no,0,conservative_45,45,1.5,0.125,87.03,79.36,1071.02,1.26
+2027,1.2.1,crypto,vest-markets,Vest Markets,1-Step Emerald 50K,50000,yes,yes,,850,one-off,0,no,0,balanced_50,50,1.3,0.15,86.05,77.29,1099.79,1.29
+2027,1.2.1,crypto,vest-markets,Vest Markets,1-Step Emerald 50K,50000,yes,yes,,850,one-off,0,no,0,aggressive_55,55,1.2,0.21,89.64,81.98,1036.81,1.22
+2027,1.2.1,crypto,vest-markets,Vest Markets,1-Step Emerald 50K,50000,yes,yes,,850,one-off,0,no,0,no_edge_40,40,1.5,0.0,37.04,22.44,3788.23,4.46
+2027,1.2.1,forex,wall-street-funded,Wall Street Funded,Classic 100K,100000,yes,yes,,579,one-off,0,no,0,conservative_45,45,1.5,0.125,88.2,84.24,687.3,1.19
+2027,1.2.1,forex,wall-street-funded,Wall Street Funded,Classic 100K,100000,yes,yes,,579,one-off,0,no,0,balanced_50,50,1.3,0.15,86.74,82.03,705.88,1.22
+2027,1.2.1,forex,wall-street-funded,Wall Street Funded,Classic 100K,100000,yes,yes,,579,one-off,0,no,0,aggressive_55,55,1.2,0.21,90.58,86.73,667.56,1.15
+2027,1.2.1,forex,wall-street-funded,Wall Street Funded,Classic 100K,100000,yes,yes,,579,one-off,0,no,0,no_edge_40,40,1.5,0.0,29.87,20.31,2850.55,4.92
+2027,1.2.1,forex,wegetfunded,WeGetFunded,1 Step 100K,100000,yes,no,fx_converted_eur,300.24,monthly,214.92,no,0,conservative_45,45,1.5,0.125,58.02,29.42,1444.48,4.81
+2027,1.2.1,forex,wegetfunded,WeGetFunded,1 Step 100K,100000,yes,no,fx_converted_eur,300.24,monthly,214.92,no,0,balanced_50,50,1.3,0.15,59.37,27,1584.71,5.28
+2027,1.2.1,forex,wegetfunded,WeGetFunded,1 Step 100K,100000,yes,no,fx_converted_eur,300.24,monthly,214.92,no,0,aggressive_55,55,1.2,0.21,62.31,29.68,1462.64,4.87
+2027,1.2.1,forex,wegetfunded,WeGetFunded,1 Step 100K,100000,yes,no,fx_converted_eur,300.24,monthly,214.92,no,0,no_edge_40,40,1.5,0.0,26.7,3.76,9515.51,31.69
+2027,1.2.1,forex,wemastertrade,WeMasterTrade,51010 100K,100000,no test,yes,,820,one-off,0,no,0,conservative_45,45,1.5,0.125,,96.1,853.27,1.04
+2027,1.2.1,forex,wemastertrade,WeMasterTrade,51010 100K,100000,no test,yes,,820,one-off,0,no,0,balanced_50,50,1.3,0.15,,95.79,856.03,1.04
+2027,1.2.1,forex,wemastertrade,WeMasterTrade,51010 100K,100000,no test,yes,,820,one-off,0,no,0,aggressive_55,55,1.2,0.21,,97.36,842.25,1.03
+2027,1.2.1,forex,wemastertrade,WeMasterTrade,51010 100K,100000,no test,yes,,820,one-off,0,no,0,no_edge_40,40,1.5,0.0,,35.39,2316.78,2.83
+2027,1.2.1,crypto,wencrypto,WenCrypto,Double Pass 100K,100000,yes,no,payout_minimum,759,one-off,0,no,0,conservative_45,45,1.5,0.125,87.59,83.66,907.29,1.2
+2027,1.2.1,crypto,wencrypto,WenCrypto,Double Pass 100K,100000,yes,no,payout_minimum,759,one-off,0,no,0,balanced_50,50,1.3,0.15,86.12,81.37,932.73,1.23
+2027,1.2.1,crypto,wencrypto,WenCrypto,Double Pass 100K,100000,yes,no,payout_minimum,759,one-off,0,no,0,aggressive_55,55,1.2,0.21,90.29,86.56,876.9,1.16
+2027,1.2.1,crypto,wencrypto,WenCrypto,Double Pass 100K,100000,yes,no,payout_minimum,759,one-off,0,no,0,no_edge_40,40,1.5,0.0,25.61,17.41,4359.54,5.74
+2027,1.2.1,futures,winbance,Winbance,Challenge EDGE 50K,50000,yes,no,profit_target; daily_loss_limit,239,one-off,0,yes,0,conservative_45,45,1.5,0.125,60.11,38.2,625.68,2.62
+2027,1.2.1,futures,winbance,Winbance,Challenge EDGE 50K,50000,yes,no,profit_target; daily_loss_limit,239,one-off,0,yes,0,balanced_50,50,1.3,0.15,61.43,38.54,620.18,2.59
+2027,1.2.1,futures,winbance,Winbance,Challenge EDGE 50K,50000,yes,no,profit_target; daily_loss_limit,239,one-off,0,yes,0,aggressive_55,55,1.2,0.21,66.2,44.3,539.48,2.26
+2027,1.2.1,futures,winbance,Winbance,Challenge EDGE 50K,50000,yes,no,profit_target; daily_loss_limit,239,one-off,0,yes,0,no_edge_40,40,1.5,0.0,28.09,8.59,2781.48,11.64

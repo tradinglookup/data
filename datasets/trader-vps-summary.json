@@ -1,0 +1,95 @@
+{
+ "dataset": "trader-vps",
+ "title": "Trading VPS hosting",
+ "as_of": "2026-12-22",
+ "version": "0.1.0",
+ "entities": [
+  {
+   "entity_slug": "beeksfx",
+   "entity_name": "Beeks Group (BeeksFX)",
+   "homepage": "https://beeksgroup.com/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "beeksfx-vps",
+     "url": "https://beeksgroup.com/",
+     "purpose": "vps",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "37b210e8a5cb1fa0d950899bf937c1bb49c1558fde659fc005047ce37d11398a"
+    }
+   ]
+  },
+  {
+   "entity_slug": "forexvps",
+   "entity_name": "ForexVPS",
+   "homepage": "https://www.forexvps.net/",
+   "affiliate_programme": "Approved tool affiliate partner on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "forexvps-home",
+     "url": "https://www.forexvps.net/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "737700213ea5d8b24aa6c30597b70f55610bd508f67cdb130c33742c0e97aa5f"
+    }
+   ]
+  },
+  {
+   "entity_slug": "quantvps",
+   "entity_name": "QuantVPS",
+   "homepage": "https://www.quantvps.com/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "quantvps-pricing",
+     "url": "https://www.quantvps.com/pricing",
+     "purpose": "pricing",
+     "outcome": "blocked",
+     "http_status": "429",
+     "note": "HTTP 429; not retried",
+     "checked_at": "2026-12-22",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "tradingfxvps",
+   "entity_name": "TradingFXVPS",
+   "homepage": "https://tradingfxvps.com/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "tradingfxvps-home",
+     "url": "https://tradingfxvps.com/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-22",
+     "sha256": "88cf68eadc5cf69b553d7d29406ae057f8ee569f04a186706e71d9c6569115ac"
+    }
+   ]
+  }
+ ],
+ "fetcher": {
+  "user_agent": "TradingLookupBot/0.1 (honest UA, robots.txt respected, no bot-wall bypass)",
+  "network_note": "Fetched from a cloud network outside the UK; vendors' own pages only"
+ },
+ "counts": {
+  "claims": 21,
+  "measured": 20,
+  "unverified": 1,
+  "pages_ok": 3,
+  "pages_total": 4
+ }
+}

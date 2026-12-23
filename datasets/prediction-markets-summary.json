@@ -1,7 +1,7 @@
 {
  "dataset": "prediction-markets",
  "title": "US prediction markets: state access, fees, payments and markets",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-18",
  "version": "0.1.0",
  "entities": [
   {
@@ -17,7 +17,7 @@
      "outcome": "blocked",
      "http_status": "429",
      "note": "HTTP 429; not retried",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": ""
     },
     {
@@ -27,7 +27,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "bda044513660fbb811b9f3416026401cf7e867844b14cba67fd1c1496d911a37"
     },
     {
@@ -37,7 +37,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "c1015b947ec17fe76c3d121eea5d3cf8ce0e3ca97e595c9688ab2fc6958b2c3a"
     },
     {
@@ -47,8 +47,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "bc3456c75cec76b8cff20e570579fdf0baeac5fcb188e98564af3928579b37c7"
+     "checked_at": "2026-12-19",
+     "sha256": "b6e80ad6e580e28188744aa11602796d83b1bbf410c323ef62c3e9f700481075"
     },
     {
      "key": "kalshi-signup",
@@ -57,8 +57,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "3b6d9ae4a69dae8285b433fe835a30b4ef6a4e5d8f7771abc9b3b4177f0471db"
+     "checked_at": "2026-12-19",
+     "sha256": "1f998a2c8de15c1444236b84905e1eedc6fe6cdd6e30e7e9cc0b5df5311dc8ad"
     },
     {
      "key": "kalshi-outside-us",
@@ -67,8 +67,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "3c24422134bbd7d7eb1119d36a480482ea05f5e85b3199abb28deb656c7c6330"
+     "checked_at": "2026-12-19",
+     "sha256": "25861fd2c78f25cba4dfe8e5779478148a81d70b2c1fa83b15ce47874a6a7688"
     },
     {
      "key": "kalshi-what",
@@ -77,8 +77,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "00986a3ca5381dc637e68d17fe996af5f1938e1e79b68b714b168f52b9387317"
+     "checked_at": "2026-12-19",
+     "sha256": "55f8d5aadc9322e4a05907702c92d471a640cf69b2857c8f202e3bc5f0cb7b86"
     },
     {
      "key": "kalshi-fees",
@@ -87,8 +87,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "a7059c15f9501280990df6f487adee81760e0eb49658145d39c784a6b742cf3c"
+     "checked_at": "2026-12-19",
+     "sha256": "af3d38c07dbf697b16bd2c58394283522eefd4810d7f4bfbd68c761cbd477e21"
     },
     {
      "key": "kalshi-transfers",
@@ -97,8 +97,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "8a76c85a0c351a35b616ebabe4bd6d9833bdabf533e30b7d90691363ba70f9e1"
+     "checked_at": "2026-12-19",
+     "sha256": "841a4a5bfa609484cb4b7d166a3b00777c0c4bf85c4cc2aefb1869efd5df6fbb"
     },
     {
      "key": "kalshi-card-dep",
@@ -107,7 +107,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "421a230b47a43fb94d2f6716317ecee3f54dd3b4e0c5852dbb7e0589955ef3df"
     },
     {
@@ -117,8 +117,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "46e0c07087d5bacd266cc00798873e76a1cce5df869d4c64572959390a0155f4"
+     "checked_at": "2026-12-19",
+     "sha256": "91e67636a2b2b1cc0a15aeb7f6717d14c3d6f6590170242aeaf6c80a85f21682"
     },
     {
      "key": "kalshi-wire-dep",
@@ -127,8 +127,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "33c3aa61dd68ff37f1f7e65a506a4eec6aef2e3aaa101a002e0d81480d389192"
+     "checked_at": "2026-12-19",
+     "sha256": "46b0116312a5563fad5c6378decb754b1113f84e6e742ceeaf6fea84a028eb99"
     },
     {
      "key": "kalshi-bank-wd",
@@ -137,7 +137,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "a4b3f2d8e0317cd5c77f2de500926b163f406f3bed37bf72c21fa54919f3f5f0"
     },
     {
@@ -147,8 +147,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "cc3ee66901cad3ed16f56fa85d2e64db64a22f99b315ee28ef2c1560a18b6299"
+     "checked_at": "2026-12-19",
+     "sha256": "5c7984f6c2dc28fe8af4830c613e2041329b870650407cb8633488d28c37bf0f"
     },
     {
      "key": "kalshi-crypto-wd",
@@ -157,8 +157,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "37838a6619a4f1fb1123a3afa959388a3919554c95acd25c9b7e06ade4cc26a3"
+     "checked_at": "2026-12-19",
+     "sha256": "b806b57cfa8a6841ee4bf7a179acef7f6eef77af190df1ad953de9d5098f477f"
     },
     {
      "key": "kalshi-markets",
@@ -167,8 +167,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "b929b7420f26e775649820e30bc0912a9685a128684a603385ff7b1b8aba9f97"
+     "checked_at": "2026-12-19",
+     "sha256": "6bdf2cf9770540dc76da8f7f19c5a4e6a0567a83235601b0f1713f50074c8518"
     },
     {
      "key": "kalshi-fee-schedule",
@@ -177,7 +177,7 @@
      "outcome": "blocked",
      "http_status": "429",
      "note": "HTTP 429; not retried",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": ""
     },
     {
@@ -187,7 +187,7 @@
      "outcome": "robots",
      "http_status": "0",
      "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": ""
     },
     {
@@ -197,7 +197,7 @@
      "outcome": "blocked",
      "http_status": "429",
      "note": "HTTP 429; not retried",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": ""
     }
    ]
@@ -215,7 +215,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "0d7a8f250067d6d4cb3e86bad11fe8bc2d41df3f9d01f886b368805d0353efdc"
     },
     {
@@ -225,8 +225,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "c885691e96886aebeb2427a169282bcf07afc088d3bd654826065d209791e37e"
+     "checked_at": "2026-12-19",
+     "sha256": "5a5f7fd716417cc32402990f613c6c3f8a41093cc5d310e7579035e0cbdafde8"
     },
     {
      "key": "pmus-fees",
@@ -235,8 +235,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "622a3a9d514b18947337083e99aee11c740c14aeef9e8920489ea6e47640df2a"
+     "checked_at": "2026-12-19",
+     "sha256": "4fb3097cdd32bc9fc35c497f90afddf57b4657d858b47aec3ccd907c6abad5b9"
     },
     {
      "key": "pmus-faq",
@@ -245,8 +245,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "133acdb209174df8a467d92dac4af6b8c37d3d03bc0d2ac1cb68dfb23bbe5817"
+     "checked_at": "2026-12-19",
+     "sha256": "10105fdeb3bf38443ea8e878d211c19df1b15b75f7a29fe4b32417ee3158a6c7"
     },
     {
      "key": "pmus-fund",
@@ -255,8 +255,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "95d374ab8ed2843939efe3d674a828d5007b47d68fb2c85b3b73ba0a45a2e073"
+     "checked_at": "2026-12-19",
+     "sha256": "49e6463442225eff868a8cdf85849f5fa7af23f32842fee18015d40596ad9b18"
     },
     {
      "key": "pmus-withdraw",
@@ -265,8 +265,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "ab8341e2d9976a4843399eb91bebf2de0bc4fb285d73669efc7dda8ecfee747f"
+     "checked_at": "2026-12-19",
+     "sha256": "2dc0c5086f167614aac6e99689fb0658d3217636372442eb72131c07d9e63d51"
     },
     {
      "key": "pmus-limits",
@@ -275,8 +275,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "ff065405938dddba25d3881f14d56f63db4b9a6ffe1e44027579fc455238d1e1"
+     "checked_at": "2026-12-19",
+     "sha256": "0ca1e9fc4fd48bdc798a6de7ed485c7d84c42e63222121617a331e1161a64d20"
     },
     {
      "key": "pmus-restrictions",
@@ -285,8 +285,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "1dcd81f92b00093cdcbb8343478deffb0758852a19385b2980a53203709bea3e"
+     "checked_at": "2026-12-19",
+     "sha256": "fb02a48894e1f159b2bf45b33e5b7736721198edeb08c29fe79925c9b7b80ba7"
     },
     {
      "key": "pmus-rulebook",
@@ -295,7 +295,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 88e6bebcddb061f3…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "88b7dbec49505da33aa4ff812ae2470fde35118ee0748f961b351ba3de059107"
     },
     {
@@ -305,8 +305,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "f9b82a9fe47a4137784784a363f481393f69f0191ea2362fce0c1c523d78145e"
+     "checked_at": "2026-12-19",
+     "sha256": "e71261b2b1b68e556e72b43f5244a9037c6d09b9fcbb0bb324d79e1596197fb5"
     },
     {
      "key": "pmus-signup",
@@ -315,8 +315,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "5658c117d4de0ccb55635cfe5d0b226071a4581155715d9a1923f5910b6635db"
+     "checked_at": "2026-12-19",
+     "sha256": "69d063a7873174c558001f27a6c273f74a06918b9cb2908daee5b9835ee80270"
     },
     {
      "key": "pmus-transparency",
@@ -325,7 +325,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "28c57426d966883349f2ab2d8eac21c73b95b6b83d14a0ec3f5353968faa71bb"
     }
    ]
@@ -343,8 +343,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "fcb02fa3ac9bb6de32a778cd8cf724f7b827a8cb3e79c7394a38eff6ec9aaac0"
+     "checked_at": "2026-12-19",
+     "sha256": "f5c72ffc9f99eace1399fa0a19fc98eac7a640508b846ce1bba68c30cf032de5"
     },
     {
      "key": "rh-restrictions",
@@ -353,8 +353,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "fc18185a0b109bf7855e499486eb51dc9cf56d6f92d4a59ac78dbc079a5ef0e5"
+     "checked_at": "2026-12-19",
+     "sha256": "5207aa611f58a258ecd8e644586882894e8f8da0183b52a2ba570d6ea141a68a"
     },
     {
      "key": "rh-funding",
@@ -363,8 +363,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "65843cd75d028c1f3378a18d2523a6777efcdb85d13b1e86508dcbbd95a71d99"
+     "checked_at": "2026-12-19",
+     "sha256": "2da1bee226267ba6d2cbcef4bacb1f433df3327df02f7f403f8f63b71f713cd6"
     },
     {
      "key": "rh-settlement",
@@ -373,8 +373,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "eda7d5115527aa71c316f0b4c66c9cf0a84fd16cc7d254e2fc30acfbe0a8c58c"
+     "checked_at": "2026-12-19",
+     "sha256": "79d44ef13be3bf4b6f9864fd14ba35c48e1ce1f131d6763424af159f28cb2310"
     }
    ]
   },
@@ -391,7 +391,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "7d655ea4443b79dc29a7d1272f3920f9a003e9a1cb28b8094db73ba6aa058c04"
     },
     {
@@ -401,8 +401,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "5c8592e5661f69aecc5547fcf3812d6ba3f7ae9cc5bb2bc4563107972bf37b6a"
+     "checked_at": "2026-12-19",
+     "sha256": "45c93dc769b137cb0c70678813fec828f4fb143dfe36af32724d3c1c4da150e8"
     },
     {
      "key": "cdc-geo",
@@ -411,8 +411,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "864d59033a172fb8fd1795f9bcd40ba8e7a8bcd89e09c2cf185c321dd479f80f"
+     "checked_at": "2026-12-19",
+     "sha256": "5d4483d32729df48ccd9e9958374d254e6ee04ed380494d3988afd807b974291"
     },
     {
      "key": "cdc-us-terms",
@@ -421,7 +421,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 f45c22665f8c5422…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "6828aa91944786fd0c1fc452a36cabc1133aab8075573abc139cf2a132f46b68"
     },
     {
@@ -431,8 +431,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "d67815fa397de737644f7f88c831db0b5facb2ea1c60f0065e307a9a06d06263"
+     "checked_at": "2026-12-19",
+     "sha256": "36e8c8b4ad3192c1fedd51988767155c1d0f8aa372572c35275dc0421287b4e9"
     }
    ]
   },
@@ -449,7 +449,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "fcb978a4bf0b2148678867bc0570755b11bf6f24686cd9b4ab35046d2c40898d"
     },
     {
@@ -459,7 +459,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "d05238516c432bb68957168751b46e9f63185adfc41ffc8b2e7c67f3cba44477"
     },
     {
@@ -469,8 +469,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "55b803d72f27805f375f69569e4e78b0fde60ac9e3ec60077cb5fc1200f85aaf"
+     "checked_at": "2026-12-19",
+     "sha256": "99e8ea72a9e24f84a652350464a2a046c00816f5e8dc2762d1ff52d1230d9edb"
     },
     {
      "key": "novig-fees",
@@ -479,8 +479,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "dc98dfa50352e49254883910325b78d2979787be9a5bd20eb195d3d5cf3d33a2"
+     "checked_at": "2026-12-19",
+     "sha256": "b0f523a9b48de126198204a91dd2130a4424c1fb12336dd7b334cbdc19b30e81"
     },
     {
      "key": "novig-pricing",
@@ -489,8 +489,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "ed65caab4ca4f92d95c5fb2d9f43b9a1d4fa3144b4b4c602878b7dcc7dbe8b5a"
+     "checked_at": "2026-12-19",
+     "sha256": "8f95a0b323028226f061ac2b1b072d1861d0a2736e8b173ebcfc008d961b02b1"
     },
     {
      "key": "novig-withdraw",
@@ -499,7 +499,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "4e7526f7282235af227daac5fdd133b9f2da484fa1450b7dac67cd422ebf5134"
     }
    ]
@@ -517,7 +517,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "621b26eb84eff1ca0109283d13655ad5f85f31d041a1f5fe39b3a18f83bcf25d"
     },
     {
@@ -527,7 +527,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "e4deb55feb568038a233a4a9b3af962562b34dad32d8cd7dba0b512aa02d4fc2"
     },
     {
@@ -537,8 +537,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "f8ea6f4f14c8055fd7bb4ffdace31c99a5fc54b9445db46524b6f382ddeda2db"
+     "checked_at": "2026-12-19",
+     "sha256": "0ebff491168d009ab7eeeaf8b77eb518117d751200c66800d09fe7336f05a7a4"
     },
     {
      "key": "prophetx-faq",
@@ -547,7 +547,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "db7a1145aaf5565363ebb7ce9b681c2a09159c7883a0a9f3f9e7fce40c5ba846"
     },
     {
@@ -557,8 +557,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "8be2801dbb1aadb255ed03792cb5bea3f84c25b2ce52e0e9bd921b12d8fc1719"
+     "checked_at": "2026-12-19",
+     "sha256": "1a8dd5c65b165b1c1f571ea26380d08b7bd1c69f6a4bc14c1eada3ee22b1b7cd"
     }
    ]
   },
@@ -575,7 +575,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "85d6d99a92953e546390aa6365574b8ac1bdeee890772f9491b29be39147956c"
     },
     {
@@ -585,7 +585,7 @@
      "outcome": "http_error",
      "http_status": "404",
      "note": "HTTP 404; not retried",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": ""
     },
     {
@@ -595,7 +595,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "fd93b9d900b6a2e8d0c97ecbac4d7b7ad2f5a2dd5070b0178145ba1f5a4e2f8e"
     },
     {
@@ -605,8 +605,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "58525d37fc2b73391928221ea0d400c113ea27c0d8e5561045e8979dc26445fc"
+     "checked_at": "2026-12-19",
+     "sha256": "997e2ca3b02c3eb2a7f71eaa2b00bf40a558f9f8c8cc82084cbaa978fc89cbcc"
     },
     {
      "key": "fanduel-where",
@@ -615,8 +615,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "915bc7720a427286e0f41109976ecd40e5b0a4ff4a9d3ac3a41d6c25f7bbd4d9"
+     "checked_at": "2026-12-19",
+     "sha256": "8ee74db7af2b93d9a6cd202e42bc864c64c5d183ee334a8ac0e195a376963535"
     },
     {
      "key": "fanduel-predicts",
@@ -625,7 +625,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "e2397d0996492c8af2d394e4802adcc9c720d9e7c3cb980f482e1e7be40b92cd"
     },
     {
@@ -635,7 +635,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "98c9c0c3893bba0a4ef4f4896cfd4d671c38d3c095f6b137ecaa5f2e569c0232"
     }
    ]
@@ -653,8 +653,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "ddbf784be2183ba4bc969cd78366c4900eec56f59a0afeca3761c66c9d07819a"
+     "checked_at": "2026-12-19",
+     "sha256": "a823accf0b0c14d562da265de83e0f8eab2480b30472fc71d41eb28ba257d29a"
     },
     {
      "key": "pmi-geoblock",
@@ -663,8 +663,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "b7ef99a183e985d3e749f743c1731ab13ab0dc2069234a86a5eb0032ee3fdeaa"
+     "checked_at": "2026-12-19",
+     "sha256": "3163f2bf3ec5a62a001b470e502d2d3268a62596ddc12702104185dcbd9217c3"
     },
     {
      "key": "pmi-fees",
@@ -673,7 +673,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "4e22fe03c52ea163a1e27227512060f8eed133a0c3f033690819e03999f3ef9c"
     }
    ]
@@ -691,7 +691,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "eb6c5dcdbf2236ac39d8cba21ad58b755d901759d0142d1ff935e5bd05ead317"
     },
     {
@@ -701,7 +701,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 ade8cd911fa59b87…",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "7162ce7f4a74bc7423d76fa03fecec15c19d507608ee3114f341af9afd1b898b"
     },
     {
@@ -711,7 +711,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "66de8f4c62ed53d8077d3cc88035aece0ab29771588b0633e112dd6098fe82f0"
     },
     {
@@ -721,7 +721,7 @@
      "outcome": "blocked",
      "http_status": "200",
      "note": "bot wall / HTTP block; stopped, not retried",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": ""
     },
     {
@@ -731,7 +731,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "8abdffaecb33c020703dacd1548ac7df52911ac7985ec21019976c4e66e1bb95"
     }
    ]
@@ -749,7 +749,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": ""
     },
     {
@@ -759,7 +759,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": ""
     },
     {
@@ -769,7 +769,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": ""
     },
     {
@@ -779,8 +779,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "c1ecbbcd6ab09ff00b28a0d7b367d1ca03b91bd15786ef1f4d95ecd212874da4"
+     "checked_at": "2026-12-19",
+     "sha256": "28b4b8210f58815b22468f68c9f632c90856a401d97d7d44f2ffd07fb750ec16"
     },
     {
      "key": "dk-railbird",
@@ -789,7 +789,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": ""
     }
    ]
@@ -802,13 +802,13 @@
    "sources": [
     {
      "key": "underdog-states",
-     "url": "https://help.underdogsports.com/en/articles/14127517-eligible-states-for-prediction-picks",
+     "url": "https://help.underdogsports.com/en/articles/14127517",
      "purpose": "eligible states for prediction picks",
-     "outcome": "ok",
-     "http_status": "200",
-     "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "e1216edebfcbd7163cf3b9d56285da84afe87d04422541e9ce22da4a6e225a66"
+     "outcome": "http_error",
+     "http_status": "404",
+     "note": "HTTP 404; not retried",
+     "checked_at": "2026-12-19",
+     "sha256": ""
     },
     {
      "key": "underdog-overview",
@@ -817,8 +817,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "ef6e7d909a4e775f945b970bb4362a5183a07328780180778aa0f2ee18680f01"
+     "checked_at": "2026-12-19",
+     "sha256": "52628ee65c66540312db9280a3f520b1b4ede18b691c9f503469e685f8dd53f2"
     },
     {
      "key": "underdog-what",
@@ -827,8 +827,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "50ae6f1e588d92d386eb5540061ee2daa30c25acfe15721d99924b7719a5bbdf"
+     "checked_at": "2026-12-19",
+     "sha256": "cd7e7055df3c2e951212ae5374a16a3f2508badc9262920d2b8934e479213c55"
     },
     {
      "key": "underdog-rules",
@@ -837,8 +837,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "f1797d9ffcbc998fd03a11c2e639a289704062f8c591a8f07485e0edbfb9bb7c"
+     "checked_at": "2026-12-19",
+     "sha256": "8a705ba569e33c781575df58f28728d5a6a6d3136674f6a0ded5b4ea0fa6e979"
     }
    ]
   },
@@ -855,7 +855,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "847fb68e7581fa05e2112e4da946286a083ba04bb924b4b421e0e610d82decbb"
     },
     {
@@ -865,7 +865,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "84109f1fe495c8c04bf016995c88fa6487be632a5ae0d2d7ba73efb49fa9cffe"
     },
     {
@@ -875,8 +875,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "c4d6096249fbe247860088d297231180858731960b1fd47a088746c215938f6f"
+     "checked_at": "2026-12-19",
+     "sha256": "10b90939d8bdf79d5cc6eaee89b2e40974358a48f0c8da908b58d0eeb7522c54"
     }
    ]
   },
@@ -893,8 +893,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "4f131c8ccaa14cef502002ae2a62eee58fb07d04038b8b941a9206c279e815ff"
+     "checked_at": "2026-12-19",
+     "sha256": "b72ac5846761d4a9a722663dc9628214fdcdbec24bd52bf288621d4a69d18545"
     }
    ]
   },
@@ -911,8 +911,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "0f83273fc362899176e05f75b39155c3e080fd3366a15858ac0c658405885193"
+     "checked_at": "2026-12-19",
+     "sha256": "d460a5e75077c7237230f5e8370cdbb5d33af62ccbf4b41757024cba833c1f13"
     },
     {
      "key": "fan-availability",
@@ -921,8 +921,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "60328e61f79763f55f28569dc761e9ee5795f6b3176dce7476d65c6a88381d65"
+     "checked_at": "2026-12-19",
+     "sha256": "0c16af4ca7fb7bc78b1faeed2f39bbca9857fe0614edf3f413801435c8786281"
     },
     {
      "key": "fan-fees",
@@ -931,8 +931,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "d084123c7d670bd4d7802add8682b1a9da756d2d73e6f793636ff87320be9882"
+     "checked_at": "2026-12-19",
+     "sha256": "11a5747be206e5c12fccd18d818d632ecda9c46ffc02007e807c0b86c3740b8c"
     }
    ]
   },
@@ -949,7 +949,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
+     "checked_at": "2026-12-19",
      "sha256": "20bcc1ae2d26de294e0eddc5c6007719e8fab72dc438156110f98fa6089d026f"
     },
     {
@@ -958,7 +958,7 @@
      "purpose": "home page (US launch status)",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "c4a1351e21e469ec23915f597ce3c06bf5e26d003c88a1933230bbb689df8d0d"
     },
@@ -969,8 +969,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-01",
-     "sha256": "1a2cd99c056239fea7a75f046563e5c092bac2b6004c853a861c40c76d61f863"
+     "checked_at": "2026-12-19",
+     "sha256": "5bce2d911eb37686e709d3da7b841da1464076baff3800d43ad4798507d216a3"
     }
    ]
   }
@@ -981,9 +981,9 @@
  },
  "counts": {
   "claims": 209,
-  "measured": 184,
-  "unverified": 25,
-  "pages_ok": 117,
+  "measured": 173,
+  "unverified": 36,
+  "pages_ok": 116,
   "pages_total": 131
  },
  "platforms": [
@@ -1056,12 +1056,12 @@
   {
    "slug": "fanduel-predicts",
    "name": "FanDuel Predicts",
-   "basis": "all_states_statement",
+   "basis": "no_statement",
    "counts_50_dc": {
-    "available": 26,
+    "available": 0,
     "not_available": 0,
     "limited": 25,
-    "not_stated": 0
+    "not_stated": 26
    }
   },
   {
@@ -1307,8 +1307,8 @@
  "ladder": {
   "cells_50_dc": 663,
   "by_rung": {
-   "own": 251,
-   "regulator": 157,
+   "own": 225,
+   "regulator": 183,
    "judged": 102,
    "none": 153
   },
@@ -1319,8 +1319,8 @@
    "Not known": 153
   },
   "by_evidence": {
-   "measured": 256,
-   "judged": 254,
+   "measured": 230,
+   "judged": 280,
    "none": 153
   }
  }

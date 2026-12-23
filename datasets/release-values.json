@@ -1,19 +1,19 @@
 {
- "built": "2026-12-01T16:38Z",
- "read": "2026-12-01",
+ "built": "2026-12-14T12:40Z",
+ "read": "2026-12-14",
  "source": "FRED fredgraph.csv, public-domain series from the BLS, the Census Bureau and the BEA. Changes computed by TradingLookup. Figures are the agencies' current ones and may have been revised since first release.",
  "releases": {
   "us-nfp": {
-   "period": "October 2026",
-   "figure": "+165,000 jobs",
-   "sentence": "US non-farm payrolls rose by 165,000 in October 2026, and the unemployment rate was 4.1% (latest official figures, Bureau of Labor Statistics).",
+   "period": "November 2026",
+   "figure": "−6,000 jobs",
+   "sentence": "US non-farm payrolls fell by 6,000 in November 2026, and the unemployment rate was 4.0% (latest official figures, Bureau of Labor Statistics).",
    "series": [
     "PAYEMS",
     "UNRATE"
    ],
    "owner": "Bureau of Labor Statistics",
-   "next_release": "2026-12-04",
-   "next_period": "November 2026"
+   "next_release": "2027-01-08",
+   "next_period": "December 2026"
   },
   "us-retail-sales": {
    "period": "October 2026",
@@ -38,15 +38,15 @@
    "next_period": "November 2026"
   },
   "us-jolts": {
-   "period": "September 2026",
-   "figure": "7.53 million openings",
-   "sentence": "US job openings stood at 7.53 million in September 2026 (latest official figure, Bureau of Labor Statistics).",
+   "period": "October 2026",
+   "figure": "7.74 million openings",
+   "sentence": "US job openings stood at 7.74 million in October 2026 (latest official figure, Bureau of Labor Statistics).",
    "series": [
     "JTSJOL"
    ],
    "owner": "Bureau of Labor Statistics",
-   "next_release": "2026-12-01",
-   "next_period": "October 2026"
+   "next_release": "2027-01-05",
+   "next_period": "November 2026"
   },
   "us-gdp": {
    "period": "Q3 2026",
@@ -58,6 +58,17 @@
    "owner": "Bureau of Economic Analysis",
    "next_release": "2026-12-23",
    "next_period": "Q3 2026 (third)"
+  },
+  "us-cpi": {
+   "period": "November 2026",
+   "figure": "+3.73% on the year",
+   "sentence": "US consumer prices (CPI) rose 3.73% in the 12 months to November 2026 (latest official figures, Bureau of Labor Statistics; our arithmetic on its index).",
+   "series": [
+    "CPIAUCSL"
+   ],
+   "owner": "Bureau of Labor Statistics",
+   "next_release": "2027-01-13",
+   "next_period": "December 2026"
   },
   "us-pce": {
    "period": "October 2026",
@@ -76,15 +87,21 @@
    "unit": "change in jobs, thousands (seasonally adjusted); unemployment rate %",
    "rows": [
     {
+     "period": "November 2026",
+     "month": "2026-11",
+     "value": -6,
+     "unemployment_pct": 4.0
+    },
+    {
      "period": "October 2026",
      "month": "2026-10",
-     "value": 165,
+     "value": 144,
      "unemployment_pct": 4.1
     },
     {
      "period": "September 2026",
      "month": "2026-09",
-     "value": 60,
+     "value": 3,
      "unemployment_pct": 4.2
     },
     {
@@ -140,12 +157,6 @@
      "month": "2025-12",
      "value": -17,
      "unemployment_pct": 4.4
-    },
-    {
-     "period": "November 2025",
-     "month": "2025-11",
-     "value": 41,
-     "unemployment_pct": 4.5
     }
    ],
    "series": [
@@ -406,6 +417,18 @@
    "unit": "% change on the year; core excludes food and energy",
    "rows": [
     {
+     "period": "November 2026",
+     "month": "2026-11",
+     "value": 3.73,
+     "core": 2.93
+    },
+    {
+     "period": "October 2026",
+     "month": "2026-10",
+     "value": null,
+     "core": null
+    },
+    {
      "period": "September 2026",
      "month": "2026-09",
      "value": 3.72,
@@ -464,18 +487,6 @@
      "month": "2025-12",
      "value": 2.65,
      "core": 2.65
-    },
-    {
-     "period": "November 2025",
-     "month": "2025-11",
-     "value": 2.7,
-     "core": 2.6
-    },
-    {
-     "period": "October 2025",
-     "month": "2025-10",
-     "value": null,
-     "core": null
     }
    ],
    "series": [
