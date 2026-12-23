@@ -1,14 +1,14 @@
 # TradingLookup Open Financial Datasets
 
-Public CC BY 4.0 data mirror for [TradingLookup](https://tradinglookup.com/data/), an independent read-only financial data directory maintained by Alexander Burnett and Sydney Stones. Release `v2026.12.5` (December 2026, snapshot generated 2026-12-23).
+Public CC BY 4.0 data mirror for [TradingLookup](https://tradinglookup.com/data/), an independent read-only financial data directory maintained by Alexander Burnett and Sydney Stones. Release `v2026.12.6` (December 2026, snapshot generated 2026-12-23).
 
 Every figure is read from each firm's own public pages, an official regulatory register, or a primary exchange or CFTC release, with verification dates and source links preserved in the published tables. Scores, indexes and `calc_` columns are our own calculations. Simulated files hold results of a computer model and say so.
 
 ## Release Summary
 
-- **Release Version:** `v2026.12.5` (2026-12-23)
+- **Release Version:** `v2026.12.6` (2026-12-23)
 - **Published Files:** 131 files (74 CSV tables, 57 JSON metadata and summary files)
-- **Total CSV Rows:** 145,856
+- **Total CSV Rows:** 148,671
 - **Integrity Manifest:** `checksums.json` (SHA-256 hashes for every file in `datasets/` and `teaching-labs/`)
 - **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 - **Paid Placements:** 0 (data and methodology are never for sale)
@@ -17,22 +17,22 @@ Every figure is read from each firm's own public pages, an official regulatory r
 
 | Dataset | File | Rows / Scope | Verified As Of | SHA-256 (prefix) | Source Hub |
 |---|---|---|---|---|---|
-| US Futures Prop Firm Ledger | `datasets/futures-prop-us.csv` | 357 | 2026-12-22 | `6ff5ea11514d` | [Canonical page](https://tradinglookup.com/prop-firms/us-futures/) |
+| US Futures Prop Firm Ledger | `datasets/futures-prop-us.csv` | 578 | 2026-12-22 | `e0aa58af8e6c` | [Canonical page](https://tradinglookup.com/prop-firms/us-futures/) |
 | Forex Prop Firm Ledger | `datasets/prop-forex.csv` | 846 | 2026-12-22 | `67f3252cef99` | [Canonical page](https://tradinglookup.com/prop-firms/forex/) |
 | Crypto Prop Firm Ledger | `datasets/prop-crypto.csv` | 263 | 2026-12-22 | `3307fabcadaf` | [Canonical page](https://tradinglookup.com/prop-firms/crypto/) |
 | Stocks Prop Firm Ledger | `datasets/prop-stocks.csv` | 48 | 2026-12-22 | `f4243f405b6f` | [Canonical page](https://tradinglookup.com/prop-firms/stocks/) |
-| Prop Firm Fine Print Index | `datasets/prop-fine-print.csv` | 50 | 2026-12-22 | `ac6d3a4411c6` | [Canonical page](https://tradinglookup.com/prop-firms/fine-print-index/) |
+| Prop Firm Fine Print Index | `datasets/prop-fine-print.csv` | 50 | 2026-12-22 | `76f0b843ffc3` | [Canonical page](https://tradinglookup.com/prop-firms/fine-print-index/) |
 | Prop Firm Rule Stress Test (simulated) | `datasets/prop-stress-test.csv` | 91 | 2026-12-22 | `f001a1794295` | [Canonical page](https://tradinglookup.com/prop-firms/pass-probability-study/) |
 | Retail CFD Loss-Rate Series (Live) | `datasets/cfd-loss-rates-live.csv` | 31 | Oct 2026 primary read | `105e0d59bc77` | [Canonical page](https://tradinglookup.com/brokers/cfd-loss-rates/) |
 | Retail CFD Loss-Rate Series (Quarterly History) | `datasets/cfd-loss-rates-history.csv` | 404 | Oct 2026 primary read | `b0f95e8a5fd6` | [Canonical page](https://tradinglookup.com/data/state-of-retail-cfd-losses/) |
 | Prop Firm Payout Proof Ledger | `datasets/payout-proof.csv` | 50 | 2026-12-18 | `93aefb5ebdb8` | [Canonical page](https://tradinglookup.com/prop-firms/payout-proof/) |
 | Prop Firm Published Pass and Payout Rates | `datasets/prop-firm-published-rates.csv` | 24 | 2026-12-18 | `0117f3097733` | [Canonical page](https://tradinglookup.com/prop-firms/pass-and-payout-rates/) |
-| UK FCA Cryptoasset Register Tracker | `datasets/crypto-licence-uk.csv` | 54 | 2026-12-18 | `2674b1ad0d6f` | [Canonical page](https://tradinglookup.com/crypto-exchanges/uk-licence-tracker/) |
+| UK FCA Cryptoasset Register Tracker | `datasets/crypto-licence-uk.csv` | 54 | 2026-12-18 | `b28dfbaf437b` | [Canonical page](https://tradinglookup.com/crypto-exchanges/uk-licence-tracker/) |
 | US Crypto Exchange State Availability | `datasets/us-crypto-state-access.csv` | 1,176 | 2026-12-18 | `78d779f89624` | [Canonical page](https://tradinglookup.com/crypto-exchanges/availability/) |
 | Crypto Exchange Spot Fee Schedules | `datasets/crypto-exchange-fees.csv` | 55 | 2026-12-08 | `b9bec82dcec1` | [Canonical page](https://tradinglookup.com/crypto-exchanges/fees/) |
 | Crypto Perpetual Futures Fees and Funding | `datasets/crypto-perps.csv` | 53 | 2026-12-18 | `8d0af4c544fe` | [Canonical page](https://tradinglookup.com/crypto-exchanges/perps/) |
-| Economic Calendar Releases | `datasets/economic-calendar.csv` | 245 | 2026-12-21 | `cf7be05de6c4` | [Canonical page](https://tradinglookup.com/economic-calendar/) |
-| Prop Firm Rule & Price Changelog | `datasets/data-changelog.csv` | 17,501 | 2026-12-23 | `605073d0c96a` | [Canonical page](https://tradinglookup.com/prop-firms/changes/) |
+| Economic Calendar Releases | `datasets/economic-calendar.csv` | 249 | 2026-12-21 | `2a8d6b691995` | [Canonical page](https://tradinglookup.com/economic-calendar/) |
+| Prop Firm Rule & Price Changelog | `datasets/data-changelog.csv` | 20,074 | 2026-12-23 | `dd91167dacd1` | [Canonical page](https://tradinglookup.com/prop-firms/changes/) |
 | Prop Firm Pass Probability Study (61,600,000 simulated paths, 154 firms) | `datasets/monte-carlo-pass-rates.json` | 154 firms | 2026-12-22 | `a4e6015b4364` | [Study page](https://tradinglookup.com/prop-firms/pass-probability-study/) |
 
 ## Key Snapshots
@@ -65,14 +65,14 @@ Ordered deterministically by Fine Print Index disclosure score (16-term audit), 
 | [FuturesElite](https://tradinglookup.com/prop-firms/futures-elite/) | Elite | $160 | $0 | EOD Trailing | 40% eval / None funded | $359.04 | 2026-12-22 |
 | [FunderPro Futures](https://tradinglookup.com/prop-firms/funderpro-futures/) | Beginner | $79 | $0 | EOD Trailing | 40% eval / 50% funded | $209.39 | 2026-12-22 |
 | [Futureify (FXIFY Futures)](https://tradinglookup.com/prop-firms/futureify/) | Flex 50K | $179 | $0 | EOD Trailing | 50% eval / 40% funded | $412.20 | 2026-12-22 |
-| [FTMO Futures](https://tradinglookup.com/prop-firms/ftmo-futures/) | Growth 50K | $119 | $0 | EOD Trailing | 40% eval / 40% funded | $332.87 | 2026-12-22 |
 | [Funded Futures Network](https://tradinglookup.com/prop-firms/ffn/) | MAX Standard 50K | $183 | $0 | EOD Trailing | 40% eval / 40% funded | $433.33 | 2026-12-22 |
+| [FTMO Futures](https://tradinglookup.com/prop-firms/ftmo-futures/) | Growth 50K | $119 | $0 | EOD Trailing | 40% eval / 40% funded | $332.87 | 2026-12-22 |
 | [DayTraders.com](https://tradinglookup.com/prop-firms/daytraders/) | Static 50K | $50 | $5 | Static | 50% eval / 30% funded | $94.44 | 2026-12-22 |
 | [E8 Futures](https://tradinglookup.com/prop-firms/e8-futures/) | E8 Signature 50K | $170 | $0 | EOD Trailing | None eval / 35% funded | $482.50 | 2026-12-22 |
-| [Lucid Trading](https://tradinglookup.com/prop-firms/lucid/) | LucidFlex 50K | $128.43 | $0 | EOD Trailing | 40% eval / None funded | $352.36 | 2026-12-19 |
 | [Funded Futures Family](https://tradinglookup.com/prop-firms/funded-futures-family/) | Velocity 50K | $265 | $0 | Intraday Trailing | 40% eval / 40% funded | $780.31 | 2026-12-22 |
+| [Lucid Trading](https://tradinglookup.com/prop-firms/lucid/) | LucidFlex 50K | $128.43 | $0 | EOD Trailing | 40% eval / None funded | $352.36 | 2026-12-19 |
+| [Elite Trader Funding](https://tradinglookup.com/prop-firms/elite/) | 50K evaluation (firm's cost-calculator default) | $167 | $177 | Intraday Trailing | None stated | $595.37 | 2026-12-22 |
 | [Phoenix Trader Funding](https://tradinglookup.com/prop-firms/phoenix-trader-funding/) | Classic Growth V3 50K | $128 | $0 | EOD Trailing | 50% eval / None funded | $332.14 | 2026-12-22 |
-| [Hola Prime Futures](https://tradinglookup.com/prop-firms/hola-prime-futures/) | 1-Step Prime 50K | $159 | $0 | EOD Trailing | 40% eval / 35% funded | $471.01 | 2026-11-11 |
 
 ### 15 Cleanest-Scoring Forex Prop Firms (Fine Print Trap Index)
 
@@ -189,7 +189,7 @@ Use `CITATION.cff` or link directly to the canonical study pages on https://trad
   author    = {Burnett, Alexander and Stones, Sydney},
   title     = {{TradingLookup Open Financial Datasets}},
   year      = {2026},
-  version   = {2026.12.5},
+  version   = {2026.12.6},
   publisher = {TradingLookup / Zenodo},
   doi       = {10.5281/zenodo.23735499},
   license   = {CC-BY-4.0},

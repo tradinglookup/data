@@ -3,7 +3,7 @@ cff-version: 1.2.0
 message: "If you use these datasets, please cite TradingLookup and link to https://tradinglookup.com/data/."
 type: dataset
 title: "TradingLookup Open Financial Datasets"
-version: "2026.12.5"
+version: "2026.12.6"
 date-released: "2026-12-23"
 authors:
   - family-names: "Burnett"
@@ -122,7 +122,7 @@ identifiers:
 abstract: >-
   CC BY 4.0 open financial datasets maintained by TradingLookup (independent read-only
   financial data directory maintained by Alexander Burnett and Sydney Stones), comprising
-  131 published CSV and JSON files (145,856 CSV rows)
+  131 published CSV and JSON files (148,671 CSV rows)
   covering proprietary trading firm pricing and rules, Fine Print Index scores, retail CFD
   loss-rate disclosures (live and archived quarterly series from 2018-Q3), CFTC COT Crowd
   Gauge weekly positioning history and 61,600,000-path Monte Carlo pass probability study. Every figure is dated and linked to its

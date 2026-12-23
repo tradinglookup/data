@@ -5,7 +5,7 @@
     "Alexander Burnett",
     "Sydney Stones"
   ],
-  "release_version": "2026.12.5",
+  "release_version": "2026.12.6",
   "release_date": "2026-12-23",
   "license": "CC-BY-4.0",
   "canonical_url": "https://tradinglookup.com/data/",
@@ -13,8 +13,8 @@
   "file_count": 131,
   "csv_file_count": 74,
   "json_file_count": 57,
-  "total_csv_rows": 145856,
-  "total_bytes": 48715327,
+  "total_csv_rows": 148671,
+  "total_bytes": 52879227,
   "teaching_lab_file_count": 37,
   "disclaimer": "Data only, not financial advice. Verified by TradingLookup.",
   "files": [
@@ -267,15 +267,15 @@
       "name": "crypto-licence-uk-summary.json",
       "format": "json",
       "bytes": 3424,
-      "sha256": "7ee4bf35827af5a52d278b8348fa699bed016825263389232105fc867994b335",
+      "sha256": "41f9782e5ec46a9ec8ac827cb63bc98d86103aef2069bdfae5fd8f421bf7710c",
       "as_of": "2026-12-18"
     },
     {
       "file": "datasets/crypto-licence-uk.csv",
       "name": "crypto-licence-uk.csv",
       "format": "csv",
-      "bytes": 44476,
-      "sha256": "2674b1ad0d6f9ba105dc717cc18ae6a683ea80f05645378fbb2536f832d71561",
+      "bytes": 44751,
+      "sha256": "b28dfbaf437be3a59595a25e0160c8d2b660b9fd0bcba7f8848ada15fb9e34e5",
       "rows": 54
     },
     {
@@ -338,9 +338,9 @@
       "file": "datasets/data-changelog.csv",
       "name": "data-changelog.csv",
       "format": "csv",
-      "bytes": 5500680,
-      "sha256": "605073d0c96ab8a0c2101f83df75169f90a8282a2ef32e39ae688367064ebaef",
-      "rows": 17501
+      "bytes": 6252358,
+      "sha256": "dd91167dacd149df73b5bc14f533bdc177229aecab3b6fdfc389906e88dd71de",
+      "rows": 20074
     },
     {
       "file": "datasets/datapackage.json",
@@ -353,25 +353,25 @@
       "file": "datasets/economic-calendar-claims.csv",
       "name": "economic-calendar-claims.csv",
       "format": "csv",
-      "bytes": 194150,
-      "sha256": "908f2067cd76ab00eebbcd7e46cbebe7f98c5195b27d4a2f406eb0875e90bdeb",
-      "rows": 328
+      "bytes": 195403,
+      "sha256": "df0b4b02aea48b4a173b6202b1859002362401347c434f1076216b1aa9d1c291",
+      "rows": 329
     },
     {
       "file": "datasets/economic-calendar-summary.json",
       "name": "economic-calendar-summary.json",
       "format": "json",
-      "bytes": 68558,
-      "sha256": "81db19f9d63c7ffcb32bc6dacdb0d4d882405b2ed822ef7d963ff94ebfcc4fac",
+      "bytes": 69124,
+      "sha256": "31a66cd153a98cc74625e183741df72d4dd13e64f477da1c96f218c6012a996c",
       "as_of": "2026-12-21"
     },
     {
       "file": "datasets/economic-calendar.csv",
       "name": "economic-calendar.csv",
       "format": "csv",
-      "bytes": 63321,
-      "sha256": "cf7be05de6c42f533808a8d383a753b6e6c126ed62f567d986c4b6b8fda1d6f2",
-      "rows": 245
+      "bytes": 64449,
+      "sha256": "2a8d6b691995923f86d35b8b3ebd75f160c76b4f284c430ef4b04ee7e39bc2e4",
+      "rows": 249
     },
     {
       "file": "datasets/fed-rate-history.csv",
@@ -392,17 +392,17 @@
       "file": "datasets/futures-prop-us-summary.json",
       "name": "futures-prop-us-summary.json",
       "format": "json",
-      "bytes": 25463,
-      "sha256": "09ed58f2b1153a4b7dce544464fa6766f47802b0d145b4d961f380be4fcf82be",
+      "bytes": 25716,
+      "sha256": "622e5d10b142d13e610b929b40bbee25cdfa797096d4727e947aea07b914eeae",
       "as_of": "2026-12-22"
     },
     {
       "file": "datasets/futures-prop-us.csv",
       "name": "futures-prop-us.csv",
       "format": "csv",
-      "bytes": 4540563,
-      "sha256": "6ff5ea11514d214cc3489982bd37763848ce6b5ab7ce14d35e90339e8e828285",
-      "rows": 357
+      "bytes": 7274869,
+      "sha256": "e0aa58af8e6c9879f312b31be782f046a48991f97c551e77e1f6ed49bc3d83ef",
+      "rows": 578
     },
     {
       "file": "datasets/fx-brokers-summary.json",
@@ -448,17 +448,17 @@
       "file": "datasets/india-brokerage-claims.csv",
       "name": "india-brokerage-claims.csv",
       "format": "csv",
-      "bytes": 45995,
-      "sha256": "7cde79f0d15c71d3ac1afde22e1813d3de0185c54c77bddd90095b60f476863c",
-      "rows": 80
+      "bytes": 46516,
+      "sha256": "34006118ae321bfe14d3458e6c7b07e1481b87228ca24c0d398eb99b9dfa0c1b",
+      "rows": 81
     },
     {
       "file": "datasets/india-brokerage-summary.json",
       "name": "india-brokerage-summary.json",
       "format": "json",
-      "bytes": 37268,
-      "sha256": "98250dfbb408283d24f9f7dc6d0d980722157fa701e44a613975bb4d61a82932",
-      "as_of": "2026-12-19"
+      "bytes": 37929,
+      "sha256": "9a685d2ff49069f96a72ce4de16114ae0ca17d936b56ae6d9da90a06d51533e0",
+      "as_of": "2026-12-23"
     },
     {
       "file": "datasets/inflation-daily.csv",
@@ -527,24 +527,24 @@
       "file": "datasets/market-hours-claims.csv",
       "name": "market-hours-claims.csv",
       "format": "csv",
-      "bytes": 325016,
-      "sha256": "b1d1b6a28970e451307b2f08159b0f4e9ff20b74c0b2934c3b6cb1965df1cb93",
-      "rows": 480
+      "bytes": 335026,
+      "sha256": "d3ec2ed19b06343cf267b4984ed4e1f9762813cc81c75d442f4703f84844546d",
+      "rows": 495
     },
     {
       "file": "datasets/market-hours-summary.json",
       "name": "market-hours-summary.json",
       "format": "json",
-      "bytes": 52784,
-      "sha256": "4e45b492b4d9845eca8ba43436ab92e3d9b4f9b5083d133e3bcd51d771e85484",
+      "bytes": 55319,
+      "sha256": "b7e24f197c7ae29b03ca62a71980e82849fd868257b4777192e689dee13f3b8c",
       "as_of": "2026-12-18"
     },
     {
       "file": "datasets/market-hours.json",
       "name": "market-hours.json",
       "format": "json",
-      "bytes": 63825,
-      "sha256": "bd1c426cedd7c0f372713231887abc48cb1302fc50009844b4269b0f8687772a",
+      "bytes": 66194,
+      "sha256": "590df0ee42a7dde120cf8ca8b6ec5be1dc7c37b4d2ecd11ae5e12472310be72b",
       "as_of": "2026-12-18"
     },
     {
@@ -639,8 +639,8 @@
       "file": "datasets/prop-calculator-presets.json",
       "name": "prop-calculator-presets.json",
       "format": "json",
-      "bytes": 461434,
-      "sha256": "357fdde2e7535ebc8a049e5d241fcd692d903aebf1d071dc34109152796d9be4",
+      "bytes": 1119781,
+      "sha256": "df6b39f0e07ae8413cc3325dd4bc959cb34bbd8bbae1471c293852f463ed449c",
       "as_of": "2026-12-22"
     },
     {
@@ -680,15 +680,15 @@
       "name": "prop-fine-print-summary.json",
       "format": "json",
       "bytes": 2985,
-      "sha256": "d53ef19587ed6382ce5a94599dc4fb3c345066cdd30805adef44a2ee4e51eb1c",
+      "sha256": "5570d8fca9d5cd070da3a81bb4f28df81a5b432b9e941448f1dd1bb083004c0a",
       "as_of": "2026-12-22"
     },
     {
       "file": "datasets/prop-fine-print.csv",
       "name": "prop-fine-print.csv",
       "format": "csv",
-      "bytes": 9057,
-      "sha256": "ac6d3a4411c66bb00408018525b61436f4aef77b69ba0e1c41c56ba01e361396",
+      "bytes": 9055,
+      "sha256": "76f0b843ffc3ad88025e9509e4d835f8659ae0d6c185fd33a19cf14c58d57cc6",
       "rows": 50
     },
     {

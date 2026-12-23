@@ -12,7 +12,7 @@ No file mixes stated and simulated costs. The build refuses pass probability stu
 
 ## Sources
 
-The four published ledgers in `data/published/`: `futures-prop-us.csv`, `prop-forex.csv`, `prop-crypto.csv` and `prop-stocks.csv`. They hold the firm's words, page and read date behind each fee. Loss limits also come from `data/processed/futures-prop-limits.csv` and `forex-prop-limits.csv`, and pass rates from `prop-firm-published-rates.csv`.
+The four published ledgers in `data/published/`: `futures-prop-us.csv`, `prop-forex.csv`, `prop-crypto.csv` and `prop-stocks.csv`. They hold the firm's words, page and read date behind each fee. Loss limits also come from the `futures-prop-limits` and `forex-prop-limits` files in `data/processed/`, and pass rates from `prop-firm-published-rates.csv`.
 
 Not used: the change log. Some of its price rises are changes in our own reading, not in the firm's price.
 
@@ -32,7 +32,7 @@ Not used: the change log. Some of its price rises are changes in our own reading
 
 ## Rules
 
-1. **Blank means not stated.** No gap is filled with a typical value. If any part of a total is missing, the total is blank and `calc_total_missing` says why.
+1. **Blank means we found no clear figure from the firm for that plan.** No gap is filled with a typical value. If any part of a total is missing, the total is blank and `calc_total_missing` says why.
 2. **Prices are without a promo code.** Where a page shows only a code price, the plan has no price here. This includes a page whose only price is marked "price with coupon". A sale price shown next to a higher list price counts as the price on the day we read it. Most pages do not say how long the sale lasts. If the page does not say whether the lower price needs a code, and the firm's other discounts do need one, we use the list price. Then `price_basis` says "firm's sale price", `list_price_usd` gives the price without the sale, and `calc_total_first_try_at_list_usd` uses it.
 3. **A $0 activation fee needs the firm's own words.** Either the plan's quote says so, or Claude has read a sentence on the firm's page and noted which plans it covers (`readings/activation.csv`). If the sentence is gone from the ledger or the saved page, the reading stops applying. Lines that our page reader writes itself do not count, because some of them show $0 when the reader found no fee.
 4. **Refunds are quoted, never subtracted.** Many depend on a later payout.
@@ -49,7 +49,9 @@ Each firm gets one plan: the evaluation plan with the lowest first-try total at 
 - Firms with a full total are not a random sample. They are the ones whose pages answer the question.
 - Read dates differ by plan (`price_read_on`). The oldest are from October 2026.
 - A monthly plan is counted as one month per try, so its totals are minimums.
-- A firm's pass rate covers all its buyers and plans. It is not one person's odds, and not the rate for the one plan priced here.
+- A firm's pass rate is an average across many buyers and usually several plans. It is not one person's odds, and not the rate for the one plan priced here. It can also be older than that plan.
+- Where a firm names the plans in its pass rate, we price only those plans. Earn2Trade's rate leaves out Access, and Tradeify's page does not say if Growth Gauntlet counts, so neither is used (`pass-rate-plans.json` in rebuild.zip).
+- The price the simulation used (`input_price_usd`) can differ from the one in stated-costs.csv, because of a sale, a later correction or a price we no longer hold.
 - Some payout rates count people while pass rates count evaluations. The cost per paid trader is then a minimum.
 
 ## Rebuild

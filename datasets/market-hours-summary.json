@@ -612,9 +612,9 @@
    "tz": "Asia/Dubai",
    "homepage": "https://www.dfm.ae/",
    "hours_note": "DFM's How to Trade page gives the times but not the trading days, so Monday to Friday is our reading, not DFM's words. The same page lists a pre-opening session from 09:30 to 10:00, a pre-closing session from 14:45 to 14:55 and trading at last from 14:55 to 15:00 (UAE time).",
-   "listed_to": "",
-   "list_note": "",
-   "list_from": "",
+   "listed_to": "2026-12-31",
+   "list_note": "The DFM hasn't published a 2027 holiday list that we could find (we looked on 23 December 2026). The UAE has declared Friday 1 January 2027 a public holiday, so we list it as closed. Check DFM notices for the rest of 2027.",
+   "list_from": "government only",
    "sources": [
     {
      "key": "dfm-how-to-trade",
@@ -635,6 +635,16 @@
      "note": "blocked this week (blocked HTTP 429: HTTP 429; not retried); kept read of 2026-12-01",
      "checked_at": "2026-12-01",
      "sha256": "bdc1e661e2988bc40ad45cf695569fa8bf7f6d8ebba363cc61ec57273c4e2cc9"
+    },
+    {
+     "key": "uae-new-year-2027",
+     "url": "https://www.wam.ae/en/article/c3qc3zq-friday-january-2027-announced-public-holiday-for",
+     "purpose": "WAM (Emirates News Agency): 1 January 2027 public holiday",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-23",
+     "sha256": "a2407c72f7a777b9ded98cce37357e428fb9d526f4f90313921850b4090f48b8"
     }
    ]
   },
@@ -903,9 +913,9 @@
    "tz": "Asia/Ho_Chi_Minh",
    "homepage": "https://www.hsx.vn/en",
    "hours_note": "",
-   "listed_to": "",
-   "list_note": "",
-   "list_from": "",
+   "listed_to": "2027-12-31",
+   "list_note": "We found no 2027 holiday list from HOSE itself. It closes on Vietnam's public holidays, so these dates come from the government. 27 July is a new public holiday from 2027. Check HOSE's notices before you trade near a holiday.",
+   "list_from": "government only",
    "sources": [
     {
      "key": "hose-trading-hours-pdf",
@@ -926,6 +936,26 @@
      "note": "",
      "checked_at": "2026-12-19",
      "sha256": "53bb7005c27817a3f3dc301c0ff39dc8d0aba52e4e410268bc212c1e26383275"
+    },
+    {
+     "key": "vn-government-holidays-2027",
+     "url": "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-nghi-le-2027-119261115134738791.htm",
+     "purpose": "Vietnam government portal: public holiday calendar 2027 (in Vietnamese)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-23",
+     "sha256": "d8579c4e2d1a157026bee498684827f1964f3f6423f8fd3e548b67fc407afcac"
+    },
+    {
+     "key": "vn-gratitude-day-2027",
+     "url": "https://xaydungchinhsach.chinhphu.vn/ngay-27-7-hang-nam-la-ngay-to-quoc-tri-an-va-ngay-thuong-binh-liet-si-ngay-nghi-le-toan-quoc-nguoi-lao-dong-duoc-huong-nguyen-luong-119261128180718327.htm",
+     "purpose": "Vietnam government portal: 27 July is a national paid holiday from 2027 (in Vietnamese)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-23",
+     "sha256": "25dc88987b64ac3fc8841e78a405fc63419379ed6e01c675a1506325f09ee284"
     }
    ]
   },
@@ -1025,9 +1055,9 @@
    "tz": "Asia/Dubai",
    "homepage": "https://www.adx.ae/",
    "hours_note": "ADX's Operational Rules Booklet (2022) gives the times but not the trading days, so Monday to Friday is our reading, not ADX's words.",
-   "listed_to": "",
-   "list_note": "",
-   "list_from": "",
+   "listed_to": "2026-12-31",
+   "list_note": "The ADX hasn't published a 2027 holiday list that we could find (we looked on 23 December 2026). The UAE has declared Friday 1 January 2027 a public holiday, so we list it as closed. Check ADX notices for the rest of 2027.",
+   "list_from": "government only",
    "sources": [
     {
      "key": "adx-how-to-invest",
@@ -1048,6 +1078,16 @@
      "note": "pdf sha256 15024e10ac335818…",
      "checked_at": "2026-12-19",
      "sha256": "e2145aa4a107422f355d694f3849b42d27cf7c2e4e3672a728a71a67d2fe5f07"
+    },
+    {
+     "key": "uae-new-year-2027-adx",
+     "url": "https://www.wam.ae/en/article/c3qc3zq-friday-january-2027-announced-public-holiday-for",
+     "purpose": "WAM (Emirates News Agency): 1 January 2027 public holiday",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-23",
+     "sha256": "a2407c72f7a777b9ded98cce37357e428fb9d526f4f90313921850b4090f48b8"
     }
    ]
   },
@@ -1434,12 +1474,12 @@
   "network_note": "Fetched from a GitHub-hosted runner (US); exchanges' own pages only"
  },
  "counts": {
-  "claims": 480,
-  "measured": 480,
+  "claims": 495,
+  "measured": 495,
   "unverified": 0,
-  "pages_ok": 65,
-  "pages_total": 95
+  "pages_ok": 69,
+  "pages_total": 99
  },
  "exchanges_with_hours": 16,
- "holidays": 240
+ "holidays": 255
 }

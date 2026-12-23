@@ -1796,9 +1796,18 @@
      "close": "14:45"
     }
    ],
-   "holidays": [],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "claim": "c481"
+    }
+   ],
    "early_closes": [],
-   "special_sessions": []
+   "special_sessions": [],
+   "listed_to": "2026-12-31",
+   "list_note": "The DFM hasn't published a 2027 holiday list that we could find (we looked on 23 December 2026). The UAE has declared Friday 1 January 2027 a public holiday, so we list it as closed. Check DFM notices for the rest of 2027.",
+   "list_from": "government only"
   },
   {
    "slug": "nse-kenya",
@@ -2150,9 +2159,78 @@
      "close": "14:45"
     }
    ],
-   "holidays": [],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "claim": "c483"
+    },
+    {
+     "date": "2027-02-04",
+     "name": "Tet (Lunar New Year)",
+     "claim": "c484"
+    },
+    {
+     "date": "2027-02-05",
+     "name": "Tet (Lunar New Year)",
+     "claim": "c485"
+    },
+    {
+     "date": "2027-02-08",
+     "name": "Tet (Lunar New Year)",
+     "claim": "c486"
+    },
+    {
+     "date": "2027-02-09",
+     "name": "Tet (Lunar New Year)",
+     "claim": "c487"
+    },
+    {
+     "date": "2027-02-10",
+     "name": "Tet (Lunar New Year)",
+     "claim": "c488"
+    },
+    {
+     "date": "2027-04-16",
+     "name": "Hung Kings' Day",
+     "claim": "c489"
+    },
+    {
+     "date": "2027-04-30",
+     "name": "Reunification Day",
+     "claim": "c490"
+    },
+    {
+     "date": "2027-05-03",
+     "name": "Labour Day (observed)",
+     "claim": "c491"
+    },
+    {
+     "date": "2027-07-27",
+     "name": "War Invalids and Martyrs Day",
+     "claim": "c495"
+    },
+    {
+     "date": "2027-09-02",
+     "name": "National Day",
+     "claim": "c492"
+    },
+    {
+     "date": "2027-09-03",
+     "name": "National Day",
+     "claim": "c493"
+    },
+    {
+     "date": "2027-11-24",
+     "name": "Vietnam Culture Day",
+     "claim": "c494"
+    }
+   ],
    "early_closes": [],
    "special_sessions": [],
+   "listed_to": "2027-12-31",
+   "list_note": "We found no 2027 holiday list from HOSE itself. It closes on Vietnam's public holidays, so these dates come from the government. 27 July is a new public holiday from 2027. Check HOSE's notices before you trade near a holiday.",
+   "list_from": "government only",
    "phases": [
     {
      "name": "Opening call auction",
@@ -2387,9 +2465,18 @@
      "close": "14:45"
     }
    ],
-   "holidays": [],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "claim": "c482"
+    }
+   ],
    "early_closes": [],
    "special_sessions": [],
+   "listed_to": "2026-12-31",
+   "list_note": "The ADX hasn't published a 2027 holiday list that we could find (we looked on 23 December 2026). The UAE has declared Friday 1 January 2027 a public holiday, so we list it as closed. Check ADX notices for the rest of 2027.",
+   "list_from": "government only",
    "phases": [
     {
      "name": "Pre-opening (price ticks)",
