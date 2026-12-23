@@ -1,12 +1,12 @@
 # TradingLookup Open Financial Datasets
 
-Public CC BY 4.0 data mirror for [TradingLookup](https://tradinglookup.com/data/), an independent read-only financial data directory maintained by Alexander Burnett and Sydney Stones. Release `v2026.12.6` (December 2026, snapshot generated 2026-12-23).
+Public CC BY 4.0 data mirror for [TradingLookup](https://tradinglookup.com/data/), an independent read-only financial data directory maintained by Alexander Burnett and Sydney Stones. Release `v2026.12.7` (December 2026, snapshot generated 2026-12-23).
 
 Every figure is read from each firm's own public pages, an official regulatory register, or a primary exchange or CFTC release, with verification dates and source links preserved in the published tables. Scores, indexes and `calc_` columns are our own calculations. Simulated files hold results of a computer model and say so.
 
 ## Release Summary
 
-- **Release Version:** `v2026.12.6` (2026-12-23)
+- **Release Version:** `v2026.12.7` (2026-12-23)
 - **Published Files:** 131 files (74 CSV tables, 57 JSON metadata and summary files)
 - **Total CSV Rows:** 148,671
 - **Integrity Manifest:** `checksums.json` (SHA-256 hashes for every file in `datasets/` and `teaching-labs/`)
@@ -157,7 +157,7 @@ All permanent Zenodo DOIs below are open for reuse under CC BY 4.0:
 
 | Dataset Bundle | Version DOI | Concept DOI | Version | Canonical Hub |
 |---|---|---|---|---|
-| 2027 True Cost of Getting Funded (earlier versions: US futures activation fees) | [10.5281/zenodo.25577826](https://doi.org/10.5281/zenodo.25577826) | [10.5281/zenodo.25016955](https://doi.org/10.5281/zenodo.25016955) | `2027.1` | [Canonical page](https://tradinglookup.com/data/) |
+| 2027 True Cost of Getting Funded (earlier versions: US futures activation fees) | [10.5281/zenodo.25584256](https://doi.org/10.5281/zenodo.25584256) | [10.5281/zenodo.25016955](https://doi.org/10.5281/zenodo.25016955) | `2027.2` | [Canonical page](https://tradinglookup.com/data/) |
 | Retail Prop Firm Payout Rules and Consistency Buffers | [10.5281/zenodo.25016959](https://doi.org/10.5281/zenodo.25016959) | [10.5281/zenodo.25016958](https://doi.org/10.5281/zenodo.25016958) | `2026.12` | [Canonical page](https://tradinglookup.com/prop-firms/payout-rules/) |
 | Prop Firm Fine Print Disclosure Index (2026) | [10.5281/zenodo.25016961](https://doi.org/10.5281/zenodo.25016961) | [10.5281/zenodo.25016960](https://doi.org/10.5281/zenodo.25016960) | `2026.12` | [Canonical page](https://tradinglookup.com/prop-firms/fine-print-index/) |
 | Prop Firm Monte Carlo Pass Probability and Ruin Math | [10.5281/zenodo.25577875](https://doi.org/10.5281/zenodo.25577875) | [10.5281/zenodo.25016962](https://doi.org/10.5281/zenodo.25016962) | `1.2.1` | [Canonical page](https://tradinglookup.com/prop-firms/pass-probability-study/) |
@@ -189,7 +189,7 @@ Use `CITATION.cff` or link directly to the canonical study pages on https://trad
   author    = {Burnett, Alexander and Stones, Sydney},
   title     = {{TradingLookup Open Financial Datasets}},
   year      = {2026},
-  version   = {2026.12.6},
+  version   = {2026.12.7},
   publisher = {TradingLookup / Zenodo},
   doi       = {10.5281/zenodo.23735499},
   license   = {CC-BY-4.0},

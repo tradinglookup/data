@@ -3,7 +3,7 @@ cff-version: 1.2.0
 message: "If you use these datasets, please cite TradingLookup and link to https://tradinglookup.com/data/."
 type: dataset
 title: "TradingLookup Open Financial Datasets"
-version: "2026.12.6"
+version: "2026.12.7"
 date-released: "2026-12-23"
 authors:
   - family-names: "Burnett"
