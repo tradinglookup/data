@@ -1,7 +1,7 @@
 {
  "dataset": "us-crypto-state-access",
  "title": "US crypto platform access by state",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-25",
  "version": "0.1.0",
  "entities": [
   {
@@ -17,8 +17,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "43a24abe3321ab3a00c725baadbf8136492ccb1aae431b1e881df07f818cdc5e"
+     "checked_at": "2026-12-25",
+     "sha256": "a50a1ad5a63719d0e74a2885fd72d37cb5ca66bed8030930101513686d2cb38a"
     },
     {
      "key": "binance-us-licences",
@@ -27,7 +27,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "00ceb224c96fd03da41a15a4f0617294d5cf6df2b4f209854e534ea00b448a9f"
     }
    ]
@@ -45,7 +45,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "021aae78d1c15e9726890b5c69f0a4c6434cafb28396f9ac5055829c8ed6d113"
     },
     {
@@ -55,7 +55,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "2d3684982991521e9f29311bbb2d9aec4ff0ccfd5fa4d61162e81c9d7a2d95c1"
     }
    ]
@@ -73,7 +73,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "3613aa072859e3b5c439bead13c44d1811619849c17249f4393c50e795e05c0a"
     },
     {
@@ -83,7 +83,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "f195eb01dcaf408128159e40f023cc9d412f4d13fbac7b9b54856cb26dc00116"
     }
    ]
@@ -100,7 +100,7 @@
      "purpose": "licences by state",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (blocked HTTP 403: bot wall / HTTP block; stopped, not retried); kept read of 2026-12-19",
      "checked_at": "2026-12-19",
      "sha256": "866ef14681cc6b1b43fce2b8fc93ffa9d71a859030d8e7f5d327eb09abdce7fb"
     },
@@ -110,7 +110,7 @@
      "purpose": "product carve-out (staking states)",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (blocked HTTP 403: bot wall / HTTP block; stopped, not retried); kept read of 2026-12-19",
      "checked_at": "2026-12-19",
      "sha256": "b0f91304b7eac58ecd99a0dec6e074bb7a7a9decb1e38515beb4a1352fa81fb4"
     },
@@ -121,7 +121,7 @@
      "outcome": "missing",
      "http_status": "0",
      "note": "no hand-saved copy yet; run add-manual",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     }
    ]
@@ -139,8 +139,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "4dec86d48ef9cbd65513e70d8be389574b2933063ef3792b32ac037487bce95d"
+     "checked_at": "2026-12-25",
+     "sha256": "01d5cf15b8b1a3aa90dd4df322542b1b30d5e9f4c031114d363b96046bc1a9c1"
     }
    ]
   },
@@ -157,8 +157,18 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "b71af43c2ff24dc1af92a7f2378f66d2d5bbb7bdc81885e698c9cfcbc925afab"
+     "checked_at": "2026-12-25",
+     "sha256": "63f5d54ef31b69ea99226a9270a4ebb8aa0b12957061213500d37b04dc3bb582"
+    },
+    {
+     "key": "etoro-us-crypto",
+     "url": "https://www.etoro.com/en-us/crypto/",
+     "purpose": "where its crypto trading is not available",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "d5436864e736da0fab5d81bbb294d9b6d7258dc1b70bf6eb55ddb01acfb73c51"
     }
    ]
   },
@@ -193,8 +203,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "56ec2ba218c369faa7a6e1bb63c80b2fd154e543b60758b7624143d8286d9366"
+     "checked_at": "2026-12-25",
+     "sha256": "06b6034437afedf5f1d1a276b2ae6b51cebdfec294036724974b4fc827a453ec"
     },
     {
      "key": "kraken-us-quickstart",
@@ -203,8 +213,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "b513d4cf074a25c86e3005f4b270b42060f6b2354962ab76d5687104b065d582"
+     "checked_at": "2026-12-25",
+     "sha256": "677dfe9c7dc2e128df25d0a4a654c1b3ddf827ecd76d81bd1bba29420effad84"
     }
    ]
   },
@@ -221,8 +231,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "ca7234f32fb0b7d95b4697f297a62fb4a145a277081eb3842d0efe0907d201c0"
+     "checked_at": "2026-12-25",
+     "sha256": "b723a9b0a12677beca1504e42a60235fb75cdd74e8555e551970a20b3f2c1691"
     }
    ]
   },
@@ -236,21 +246,21 @@
      "key": "paypal-crypto-terms",
      "url": "https://www.paypal.com/us/legalhub/paypal/cryptocurrencies-tnc",
      "purpose": "eligibility statement",
-     "outcome": "ok",
-     "http_status": "200",
-     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-10-22",
-     "checked_at": "2026-10-22",
-     "sha256": "eecba039b4285d8b430db4c916e4e592c9497dbb4d8fac193c1f2192c705eb72"
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-25",
+     "sha256": ""
     },
     {
      "key": "paypal-crypto-faq",
      "url": "https://www.paypal.com/us/cshelp/article/paypal-cryptocurrency-faqs-help565",
      "purpose": "crypto FAQ (who can use crypto)",
-     "outcome": "ok",
-     "http_status": "200",
-     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-10-23",
-     "checked_at": "2026-10-23",
-     "sha256": "caa847210fa96698dd14ee1117cf6128822dcbd032e322779ac3b9c6e73e0472"
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-25",
+     "sha256": ""
     },
     {
      "key": "paypal-licences",
@@ -259,7 +269,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     }
    ]
@@ -276,7 +286,7 @@
      "purpose": "state exclusion list",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (blocked HTTP 403: bot wall / HTTP block; stopped, not retried); kept read of 2026-12-19",
      "checked_at": "2026-12-19",
      "sha256": "a39b99a458a8617eb8d3323f06172b6b27756c585ffb97d77d69b965fe42f32d"
     },
@@ -287,8 +297,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "8222a84773c2d01735b4686637adf99b257a8e549af44146b850cface0a41933"
+     "checked_at": "2026-12-25",
+     "sha256": "c6e80ceef57dd8df074398cb0c62d0e21bd377ac8b7014be33eff4284073d04f"
     }
    ]
   },
@@ -305,8 +315,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "f82d737bdf77aa9c28b5bff392355806d12ef9c675788dd07fb732456182c746"
+     "checked_at": "2026-12-25",
+     "sha256": "e8cf8fab8f337ddb37b1c6577341d97c11eefc4c6f6c0dd12d15b3ff3cf6cdd3"
     },
     {
      "key": "robinhood-coins",
@@ -315,8 +325,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "234cb6145cbdb7c6dac7aa0ba65ab1323ce74e151d26af6eeb76193d492d7e6f"
+     "checked_at": "2026-12-25",
+     "sha256": "1596f49fe211c02acc6165c5330e44906a93dcdc86a2584f63e51ecb229e2424"
     }
    ]
   },
@@ -328,23 +338,23 @@
    "sources": [
     {
      "key": "strike-licences",
-     "url": "https://strike.me/gb/en/legal/us-state-license-disclosures/",
+     "url": "https://strike.me/legal/us-state-license-disclosures/",
      "purpose": "licences by state",
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "33166dfb14da736611f45b1f09b44c99e60f0804ad03161662d77aa494ddbe13"
+     "checked_at": "2026-12-25",
+     "sha256": "af6a72f685ad2cfe468a84e49d649cac3ea6b7bea6c343e1dc54baed2745a214"
     },
     {
      "key": "strike-where",
-     "url": "https://strike.me/gb/en/support/where-is-strike-available/",
+     "url": "https://strike.me/support/where-is-strike-available/",
      "purpose": "where Strike is available (countries and US states)",
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "1c6a9ac34fb3eaf879f9d5383c0312f5f988e898073714d535ea476fab158b98"
+     "checked_at": "2026-12-25",
+     "sha256": "7ee0c8c576e60d0a12aace98e82543890acd47fb35609976335208a8a9b8b537"
     }
    ]
   },
@@ -356,13 +366,13 @@
    "sources": [
     {
      "key": "uphold-licences",
-     "url": "https://uphold.com/en-gb/legal/regulators-for-residents-of-united-states",
+     "url": "https://uphold.com/en-us/legal/regulators-for-residents-of-united-states",
      "purpose": "licences by state",
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "5792525eda51df8eeb8715bb4c19efa850cb280cd41eab0780fcc1b9de36ac6b"
+     "checked_at": "2026-12-25",
+     "sha256": "e82f877501eb431077372cda30353e84689b6af7ac00425c530c3d539b4bad88"
     },
     {
      "key": "uphold-supported",
@@ -381,7 +391,7 @@
      "outcome": "missing",
      "http_status": "0",
      "note": "no hand-saved copy yet; run add-manual",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     }
    ]
@@ -399,7 +409,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "9e3991d48ecbfe1b73b4cae9e63d6ebd776f4c127f4c108e5cc8261ce56511db"
     },
     {
@@ -409,7 +419,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "b458676847c9d7a0ce6895d8db0215e75ca4c62888672a5797fd240241ba3fd2"
     }
    ]
@@ -427,7 +437,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "42b87b31e565a72b6541dc11045a6bec39fd4ad8b13dbcae034f0b39b998a5b5"
     },
     {
@@ -437,7 +447,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "8e1f5bce5e7e45c478ce67fffd1629a55330acca2f7ba0a4ab4f47634450a4ad"
     }
    ]
@@ -450,13 +460,13 @@
    "sources": [
     {
      "key": "coinjar-us-states",
-     "url": "https://www.coinjar.com/uk-interstitial",
+     "url": "https://www.coinjar.com/which-states-does-coinjar-operate-in",
      "purpose": "supported states list + coming-soon list",
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "d43bbf7dadb6354ffcb4d1d46abb8eb116bfd8229d4d5a7291407c1b924c41d4"
+     "checked_at": "2026-12-25",
+     "sha256": "3768f72b2d8f1ed20f006813369a04343a37a5474aef418b60fd48b35e5e5d85"
     }
    ]
   },
@@ -472,7 +482,7 @@
      "purpose": "supported countries page (US states listed)",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (blocked HTTP 403: bot wall / HTTP block; stopped, not retried); kept read of 2026-12-19",
      "checked_at": "2026-12-19",
      "sha256": "cd2e289ad0cd80c05f25f44628a12a7fccc53d5f25e249273957183f3e7a4974"
     }
@@ -491,7 +501,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "d48765f59a553960f4ba86a12191f54aaf2dc4208796afe49fac3ba62feb8b4d"
     }
    ]
@@ -509,8 +519,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "5dc3a710078c17274e42bb075577b87808bc4f644d45af0c3cb55b3a2445e53b"
+     "checked_at": "2026-12-25",
+     "sha256": "5bb096e037a9d282f46c4ad2f65dbeb5ea66da9ea4a54cb727862316b2f0a9ef"
     },
     {
      "key": "wadfi-coinme",
@@ -519,7 +529,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "c46dbdf0127e9b8a6684b69144371d96bf1acdd65b0d9fc2ae4c0e3d6d5caf0d"
     },
     {
@@ -529,7 +539,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "f3aaeaf63c56c1a84c2ffd5ebb768f7b2bec1d02547f36b4cd0cd8ce4523d7da"
     }
    ]
@@ -558,11 +568,11 @@
   "network_note": "Fetched from a cloud network outside the UK (US-facing pages)"
  },
  "counts": {
-  "claims": 331,
-  "measured": 316,
-  "unverified": 15,
-  "pages_ok": 37,
-  "pages_total": 41
+  "claims": 334,
+  "measured": 323,
+  "unverified": 11,
+  "pages_ok": 36,
+  "pages_total": 42
  },
  "platforms": [
   {
@@ -623,12 +633,12 @@
   {
    "slug": "etoro-us",
    "name": "eToro US",
-   "basis": "no_statement",
+   "basis": "crypto_exclusion_list",
    "counts_50_dc": {
-    "available": 0,
-    "not_available": 0,
+    "available": 49,
+    "not_available": 2,
     "limited": 0,
-    "not_stated": 51
+    "not_stated": 0
    }
   },
   {
@@ -667,12 +677,12 @@
   {
    "slug": "paypal",
    "name": "PayPal (crypto)",
-   "basis": "all_states_statement",
+   "basis": "no_statement",
    "counts_50_dc": {
-    "available": 51,
+    "available": 0,
     "not_available": 0,
     "limited": 0,
-    "not_stated": 0
+    "not_stated": 51
    }
   },
   {
@@ -733,23 +743,23 @@
   {
    "slug": "fidelity-crypto",
    "name": "Fidelity Crypto",
-   "basis": "no_statement",
+   "basis": "exclusion_list",
    "counts_50_dc": {
-    "available": 0,
+    "available": 51,
     "not_available": 0,
     "limited": 0,
-    "not_stated": 51
+    "not_stated": 0
    }
   },
   {
    "slug": "coinjar-us",
    "name": "CoinJar (US)",
-   "basis": "no_statement",
+   "basis": "inclusion_list",
    "counts_50_dc": {
-    "available": 0,
-    "not_available": 0,
+    "available": 20,
+    "not_available": 30,
     "limited": 0,
-    "not_stated": 51
+    "not_stated": 1
    }
   },
   {
@@ -912,37 +922,37 @@
   "cells": 1176,
   "cells_50_dc": 1071,
   "by_rung": {
-   "own": 751,
-   "other": 105,
+   "own": 852,
+   "other": 68,
    "regulator": 0,
    "judged": 89,
-   "none": 231
+   "none": 167
   },
   "by_verdict": {
-   "Yes": 825,
-   "Partly": 27,
-   "No": 93,
-   "Unclear": 231,
-   "Not read yet": 0
+   "Yes": 854,
+   "Partly": 25,
+   "No": 130,
+   "Unclear": 111,
+   "Not read yet": 56
   },
   "by_evidence": {
-   "measured": 755,
-   "judged": 190,
-   "none": 231
+   "measured": 857,
+   "judged": 152,
+   "none": 167
   },
   "by_rung_50_dc": {
-   "own": 714,
-   "other": 100,
+   "own": 815,
+   "other": 62,
    "regulator": 0,
    "judged": 89,
-   "none": 168
+   "none": 105
   },
   "by_verdict_50_dc": {
-   "Yes": 806,
-   "Partly": 18,
-   "No": 79,
-   "Unclear": 168,
-   "Not read yet": 0
+   "Yes": 839,
+   "Partly": 16,
+   "No": 111,
+   "Unclear": 54,
+   "Not read yet": 51
   }
  }
 }

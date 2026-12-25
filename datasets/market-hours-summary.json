@@ -1,7 +1,7 @@
 {
  "dataset": "market-hours",
  "title": "Exchange trading hours and holidays from the exchanges' own pages",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-25",
  "version": "0.1.0",
  "entities": [
   {
@@ -23,8 +23,18 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "734cdec48f8f07eb40723fa576018049da47194f14b56a13a588361e16863d4c"
+    },
+    {
+     "key": "nyse-2029-release",
+     "url": "https://ir.theice.com/press/news-details/2026/NYSE-Group-Announces-2027-2028-and-2029-Holiday-and-Early-Closings-Calendar/default.aspx",
+     "purpose": "NYSE Group 2027 to 2029 holiday announcement (22 December 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "a5e308086cc8c949dd9a93ddd7d0935a23197b4f5cf6378bd4f155496a41e88d"
     }
    ]
   },
@@ -44,20 +54,20 @@
      "key": "nasdaq-hours",
      "url": "https://www.nasdaq.com/stock-market-trading-hours-for-nasdaq",
      "purpose": "Nasdaq trading hours",
-     "outcome": "error",
+     "outcome": "robots",
      "http_status": "0",
-     "note": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.nasdaq.com/stock-market-trading-hours-for-nasdaq",
-     "checked_at": "2026-12-19",
+     "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
      "key": "nasdaq-holidays",
      "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
      "purpose": "Nasdaq holiday schedule",
-     "outcome": "error",
+     "outcome": "robots",
      "http_status": "0",
-     "note": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
-     "checked_at": "2026-12-19",
+     "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -76,7 +86,7 @@
      "purpose": "Nasdaq Trader holiday calendar",
      "outcome": "ok",
      "http_status": "200",
-     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-23",
+     "note": "blocked this week (http_error: HTTP 0; not retried); kept read of 2026-11-23",
      "checked_at": "2026-11-23",
      "sha256": "843c782c51f2d024ce0ff72006cac0fa13c5c5e894503d924a53a90a359d0cfa"
     },
@@ -86,9 +96,19 @@
      "purpose": "Nasdaq systems hours of operation (PDF)",
      "outcome": "ok",
      "http_status": "200",
-     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-23",
+     "note": "blocked this week (http_error: HTTP 0; not retried); kept read of 2026-11-23",
      "checked_at": "2026-11-23",
      "sha256": "7ee136afd13db4ff385dfb0ac4b492dfff12bd482640bd93198cf1b115e16a67"
+    },
+    {
+     "key": "nasdaq-night-session-filing",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/html/2026-24965.htm",
+     "purpose": "Nasdaq rule filing with the SEC: day and night session hours (Federal Register, 9 December 2026)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "47d9f0edef93f55e39e849c26878ee9bfb30c5e34811e84f68fb7eca72fcdfb0"
     }
    ]
   },
@@ -110,9 +130,9 @@
      "purpose": "LSE business days",
      "outcome": "ok",
      "http_status": "200",
-     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
-     "checked_at": "2026-12-01",
-     "sha256": "5b5f3f4db820a02525f46d643bbca9763ae2a226917fb77f02f1f0b11c4bffa7"
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "53e862f282d8f41a991adc3087fd73b41d70ea7ff5bacc9e1c4154992d9e57c1"
     },
     {
      "key": "lse-hours",
@@ -120,8 +140,8 @@
      "purpose": "LSE trading hours",
      "outcome": "ok",
      "http_status": "200",
-     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
-     "checked_at": "2026-12-01",
+     "note": "",
+     "checked_at": "2026-12-25",
      "sha256": "e6c896ac6adfc3da08835c892d6423cc668350e9674a8e098d919bb16f47287e"
     },
     {
@@ -131,7 +151,7 @@
      "outcome": "http_error",
      "http_status": "404",
      "note": "HTTP 404",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     }
    ]
@@ -155,7 +175,7 @@
      "outcome": "error",
      "http_status": "0",
      "note": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.nseindia.com/market-data/market-timings",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -165,7 +185,7 @@
      "outcome": "error",
      "http_status": "0",
      "note": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.nseindia.com/resources/exchange-communication-holidays",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -175,7 +195,7 @@
      "outcome": "robots",
      "http_status": "0",
      "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -185,7 +205,7 @@
      "outcome": "robots",
      "http_status": "0",
      "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -195,7 +215,7 @@
      "outcome": "robots",
      "http_status": "0",
      "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -269,7 +289,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -279,7 +299,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -333,7 +353,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "8517db0cc3f8491cd11eaa101b563238941040ae4a600c82168463e57f9368f9"
     },
     {
@@ -343,8 +363,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "7dd7d1f989f5f7c2153bd5ce9aec82623eaecec0ee0cb11c52b343f4704206b1"
+     "checked_at": "2026-12-25",
+     "sha256": "6a2bd3f71c3b3f14048166c2a385dbc6dba96c0d6bb9e11054082f328b779975"
     },
     {
      "key": "psx-holidays",
@@ -353,7 +373,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "81164c01a814cf02828ef5d9c42cf1dd4d1bc4e952adbe5cec0531794d6abddd"
     },
     {
@@ -363,7 +383,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 6d0520716e884368…",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "48c7b02335c7f264623cb67af9d6914d6e19ae03b4e5a3ed68ca687c93223270"
     },
     {
@@ -373,7 +393,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 461361d0884df7a9…",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "e626a463c513b8cce14512009b6e79feea2b8c12370b58de7a673ba4267ef619"
     }
    ]
@@ -397,7 +417,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "f1f42addc99a59929319291a63d1c82be5fcde3fee394b3567c9d1f7a582672d"
     },
     {
@@ -407,7 +427,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "8adbe326cab401100388beaaede77eb0242b0b71f6289a618c113e100299e7d9"
     },
     {
@@ -417,7 +437,7 @@
      "outcome": "http_error",
      "http_status": "404",
      "note": "HTTP 404; not retried",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -427,7 +447,7 @@
      "outcome": "http_error",
      "http_status": "404",
      "note": "HTTP 404; not retried",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -437,7 +457,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "ceb7c7602e0e16a815b36c8889d5538b0ec98687e07b5e7256027ccde39a964c"
     },
     {
@@ -447,8 +467,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-23",
-     "sha256": "d09c9571b3c4a525572037bcf295bc0c13436caaef9ccce9e3bc2e35e901021b"
+     "checked_at": "2026-12-25",
+     "sha256": "effa10eb8efad0d652d79c9257e6f8e40fcbebd62db589bc7e2e4bf8ed4ed7f3"
     },
     {
      "key": "ngx-weekly-report-2026-03-18",
@@ -457,7 +477,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-25",
      "sha256": "e1b8e692e3175b32f4cdde9d8f3dfe28c0773160d35d6ed229c1d19ce0d4bdf9"
     }
    ]
@@ -481,7 +501,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -491,7 +511,7 @@
      "outcome": "http_error",
      "http_status": "404",
      "note": "HTTP 404",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -501,7 +521,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     }
    ]
@@ -525,7 +545,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "bot wall / HTTP block; stopped, not retried",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -535,7 +555,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "bot wall / HTTP block; stopped, not retried",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -545,7 +565,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "bot wall / HTTP block; stopped, not retried",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -555,7 +575,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "bot wall / HTTP block; stopped, not retried",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -599,7 +619,7 @@
      "outcome": "robots",
      "http_status": "0",
      "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     }
    ]
@@ -643,7 +663,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-25",
      "sha256": "a2407c72f7a777b9ded98cce37357e428fb9d526f4f90313921850b4090f48b8"
     }
    ]
@@ -666,9 +686,9 @@
      "purpose": "NSE Kenya FAQs (market days and trading hours)",
      "outcome": "ok",
      "http_status": "200",
-     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
-     "checked_at": "2026-12-01",
-     "sha256": "8348fdd6138bc1b6a39b6cf49f22585a39a32bd1f0cc7e63097b74e9f34d00de"
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "c357fb3975b19279419774400f642f54ca2098f9a0c4550c50ecce87ccf84fde"
     },
     {
      "key": "nse-kenya-equity-rules",
@@ -676,8 +696,8 @@
      "purpose": "NSE Kenya trading rules for equity securities (amended July 2025; trading sessions)",
      "outcome": "ok",
      "http_status": "200",
-     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
-     "checked_at": "2026-12-01",
+     "note": "pdf sha256 26d03ba18d69f042…",
+     "checked_at": "2026-12-25",
      "sha256": "24b4fb5c97e0f2aca31ecf8b17b3b1372630b0ba0d4bd12d1ba91df013855c6f"
     }
    ]
@@ -701,7 +721,7 @@
      "outcome": "robots",
      "http_status": "0",
      "note": "robots.txt disallows this path for our user-agent",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -711,7 +731,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "6e4ab88a2b67d018a90a33ee3b43bc2143567c98ca30ca646dd2f526ba21040e"
     },
     {
@@ -721,7 +741,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 53ce92e19d673d20…",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "03efdcf9a11cf9f47b767ad2602b504842d58550ae07cbb6adc05d57212abd4e"
     }
    ]
@@ -745,7 +765,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -799,7 +819,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "21f0812b05a12f300e18aaa8116adac29148cc1d01e4e936fdffb9eefeb5e976"
     },
     {
@@ -809,8 +829,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "24a43f7467572917e71384f198a6359dffbe970e560ddf20a29d6e6cfc65b955"
+     "checked_at": "2026-12-25",
+     "sha256": "ba42392fb9fd26d3aa3e5484b80fca90ce329b5fc5e4a1b0eef70bdd81d46152"
     },
     {
      "key": "b3-holidays-pt",
@@ -819,8 +839,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "b0bf2b80f8411725dc72d76946fe6858ba9340389f23cbe203d19b2c70f07337"
+     "checked_at": "2026-12-25",
+     "sha256": "8296cd5ab6bdbaf541c7d4fa1404ba377bb403e7f4fab10ce54dee860b77379f"
     },
     {
      "key": "b3-holidays-2026-circular",
@@ -829,7 +849,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 5a36ac65ad924235…",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "48bd82ae9d4f75aae2bdcc73e8548d10e992055434ddb6e1a0620d3d89345841"
     }
    ]
@@ -852,7 +872,7 @@
      "purpose": "Bursa Malaysia equities trading sessions",
      "outcome": "ok",
      "http_status": "200",
-     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-11-23",
+     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-11-23",
      "checked_at": "2026-11-23",
      "sha256": "fa4643d981adcf0d471046ab4539251303604905cb8f4cc6f3aae72b26f1a3ff"
     },
@@ -860,10 +880,10 @@
      "key": "bursa-calendar",
      "url": "https://www.bursamalaysia.com/about_bursa/about_us/calendar",
      "purpose": "Bursa Malaysia calendar (market holidays)",
-     "outcome": "robots",
-     "http_status": "0",
-     "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
-     "checked_at": "2026-12-19",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-25",
      "sha256": ""
     }
    ]
@@ -887,7 +907,7 @@
      "outcome": "robots",
      "http_status": "0",
      "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     }
    ]
@@ -924,7 +944,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 9e67fce7bda11a61…",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "5896aca1fb0702a6f9477e4f157ee6698dbea3fa4274c35db179fe5a80b981f3"
     },
     {
@@ -934,7 +954,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "53bb7005c27817a3f3dc301c0ff39dc8d0aba52e4e410268bc212c1e26383275"
     },
     {
@@ -943,9 +963,9 @@
      "purpose": "Vietnam government portal: public holiday calendar 2027 (in Vietnamese)",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
-     "checked_at": "2026-12-23",
-     "sha256": "d8579c4e2d1a157026bee498684827f1964f3f6423f8fd3e548b67fc407afcac"
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-24",
+     "checked_at": "2026-12-24",
+     "sha256": "25ff7efaed123a587fdb34e4643891264d64764dbbe5662a2809f45d11c5e53f"
     },
     {
      "key": "vn-gratitude-day-2027",
@@ -953,8 +973,8 @@
      "purpose": "Vietnam government portal: 27 July is a national paid holiday from 2027 (in Vietnamese)",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
-     "checked_at": "2026-12-23",
+     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-24",
+     "checked_at": "2026-12-24",
      "sha256": "25dc88987b64ac3fc8841e78a405fc63419379ed6e01c675a1506325f09ee284"
     }
    ]
@@ -978,8 +998,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "ad469d53e2ab8ba95c861ed5b25d7d269c57f91523e61f47c6363b8c4c175865"
+     "checked_at": "2026-12-25",
+     "sha256": "4883364a5ed7b323adb050179e3376940be0f3374abd7bbf45ae44ab44bac09d"
     },
     {
      "key": "set-holidays",
@@ -988,8 +1008,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "b1550ba62b3bc24b698c2fdf86342929030b980380623db6c470be6f8f67098c"
+     "checked_at": "2026-12-25",
+     "sha256": "439f7e312739218ca07820c611866a0b1b62384767f73417106c17f07b52b964"
     }
    ]
   },
@@ -1042,7 +1062,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 3c7360b999907767…",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-25",
      "sha256": "4b1f26052b1534e8f25b70a19037cc00a966cbd4a737131bc9a9fb738914bb77"
     }
    ]
@@ -1066,8 +1086,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "6c413b7cc1e33c0b0fdf43cd80695b189264c48791710b4316eea7dacb47fb55"
+     "checked_at": "2026-12-25",
+     "sha256": "c32108ab253488bd05d713e619b64eb551b4a1f06e3e86495c179b3973ddcbe4"
     },
     {
      "key": "adx-rules-book",
@@ -1076,7 +1096,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 15024e10ac335818…",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "e2145aa4a107422f355d694f3849b42d27cf7c2e4e3672a728a71a67d2fe5f07"
     },
     {
@@ -1086,7 +1106,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-25",
      "sha256": "a2407c72f7a777b9ded98cce37357e428fb9d526f4f90313921850b4090f48b8"
     }
    ]
@@ -1110,8 +1130,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "ab2ff22b06bbfd3d2b9d3c66fe57d450c106950f7e17af8c366d705a410b4744"
+     "checked_at": "2026-12-25",
+     "sha256": "689d8905e13c3793a4f75b19d171ea7557f9bf68bf9c9d202c664f4601ec5dae"
     },
     {
      "key": "qse-faqs",
@@ -1120,8 +1140,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "1a46f0a8af0359d11637670073eac3dbcae62c02a56d96a26624316a250ef022"
+     "checked_at": "2026-12-25",
+     "sha256": "f78883ecc16a10fe4a86266a7ee10521c49a8a8de4cd18324a7f3a5ab70dd41b"
     }
    ]
   },
@@ -1178,8 +1198,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "e8ec892457f0a5322d109ae1553f042afd26f8cd363ddf1f792a51f9c4c1d374"
+     "checked_at": "2026-12-25",
+     "sha256": "8678e1ff43417944cadf61fa632c86da3fd9393cbeef44f2e2e1275182021d4e"
     },
     {
      "key": "bmv-manual-operativo",
@@ -1188,7 +1208,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 03bf41e799ed0956…",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "9fb8163dd1b00b0ccf2357b72709ff0dd5eed9533674a17b1bba73f5c149c021"
     },
     {
@@ -1198,8 +1218,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "eebae5be5d674997b8565b95f739e2b817a7bedd23764fd805e2e4ab19cebfad"
+     "checked_at": "2026-12-25",
+     "sha256": "60b11fe122558f0a433d346d4b9338735d58cc20c52a632e64ee4a36835d01b9"
     }
    ]
   },
@@ -1219,11 +1239,11 @@
      "key": "santiago-horarios-feriados",
      "url": "https://www.bolsadesantiago.com/mercado_horarios_feriados",
      "purpose": "Bolsa de Santiago horarios y feriados (hours and holidays)",
-     "outcome": "blocked",
+     "outcome": "ok",
      "http_status": "200",
-     "note": "bot wall / HTTP block; stopped, not retried",
-     "checked_at": "2026-12-19",
-     "sha256": ""
+     "note": "blocked this week (blocked HTTP 200: bot wall / HTTP block; stopped, not retried); kept read of 2026-12-24",
+     "checked_at": "2026-12-24",
+     "sha256": "9295933875c677bc5394ad0e8ed5c9f5494902b9f2d0372513f6aa5c945b3d56"
     }
    ]
   },
@@ -1243,10 +1263,10 @@
      "key": "bvl-horarios-feriados",
      "url": "https://documents.bvl.com.pe/mercferiadoshorneg2.html",
      "purpose": "BVL feriados y horario de negociación (holidays and trading hours)",
-     "outcome": "robots",
-     "http_status": "0",
-     "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
-     "checked_at": "2026-12-19",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-25",
      "sha256": ""
     }
    ]
@@ -1270,7 +1290,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "1f5d0f5ae1f11e3201be6207ac713f3ac9893b6ef5d76642fff87aceaec59f5a"
     },
     {
@@ -1280,8 +1300,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
-     "sha256": "40872d4d92258ca761a3121920fb13619ec04be11034683160909d2e35c3e832"
+     "checked_at": "2026-12-25",
+     "sha256": "24cb398d99a49b76233a08c09a9c579e04516d2bd160e82dc7373fba406f7928"
     }
    ]
   },
@@ -1304,7 +1324,7 @@
      "outcome": "robots",
      "http_status": "0",
      "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -1314,7 +1334,7 @@
      "outcome": "robots",
      "http_status": "0",
      "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     }
    ]
@@ -1338,7 +1358,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "6c910d1b2672c5c9574daeba96458e2f74e4661100ae06404ff7df19214be8d3"
     },
     {
@@ -1348,7 +1368,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "4bc645e0778cf3ef9adeb3817e30a41c9f35d784a6653ecb75755a1a8c64a892"
     }
    ]
@@ -1385,7 +1405,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 1d2555afaa3edf94…",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "c4f444ad1fc39e9f9c3a75bfeddc3dc3e8a7fbcd0fc6e08cf4f7cc77ead3672c"
     },
     {
@@ -1395,7 +1415,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": "a14df6681245cea05d6b812e4c396497fe0e61d1c8af573f2d816f2f23168d5f"
     }
    ]
@@ -1418,8 +1438,8 @@
      "purpose": "RSE public holidays and trading schedule",
      "outcome": "ok",
      "http_status": "200",
-     "note": "blocked this week (robots: robots.txt could not be read (server error or no connection); treated as disallowed); kept read of 2026-12-01",
-     "checked_at": "2026-12-01",
+     "note": "",
+     "checked_at": "2026-12-25",
      "sha256": "1be1d30172cef31a51ff52aa867922028509c348cd71c391fa146de4c86e9658"
     },
     {
@@ -1429,7 +1449,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 d50b3dc0be175f56…",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-25",
      "sha256": "f735c09ae7a59937fea7a7c82e4bd43a9e035208f7919c71197310c8388b752a"
     }
    ]
@@ -1453,7 +1473,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     },
     {
@@ -1463,7 +1483,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-19",
+     "checked_at": "2026-12-25",
      "sha256": ""
     }
    ]
@@ -1474,12 +1494,12 @@
   "network_note": "Fetched from a GitHub-hosted runner (US); exchanges' own pages only"
  },
  "counts": {
-  "claims": 495,
-  "measured": 495,
-  "unverified": 0,
-  "pages_ok": 69,
-  "pages_total": 99
+  "claims": 516,
+  "measured": 513,
+  "unverified": 3,
+  "pages_ok": 72,
+  "pages_total": 101
  },
  "exchanges_with_hours": 16,
- "holidays": 255
+ "holidays": 265
 }

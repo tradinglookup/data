@@ -1,7 +1,7 @@
 {
  "dataset": "trade-copiers",
  "title": "Trade copiers and TradingView automation",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-25",
  "version": "0.1.0",
  "entities": [
   {
@@ -18,8 +18,118 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
-     "sha256": "cff7ea41a4be8846d48a0223655edc19308668d6aab25e05eab4c62b78a3e0c9"
+     "checked_at": "2026-12-25",
+     "sha256": "75b077b4539b8289b82f03004e3ee54aaa66de7eddb17d64519b64b80c74d3c2"
+    },
+    {
+     "key": "crosstrade-copier",
+     "url": "https://crosstrade.io/trade-copier",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "fab8f31d6e7f8c0209552724dc78401abf78afb2df8e81d4a319711c5516a431"
+    },
+    {
+     "key": "crosstrade-tradovate-copier",
+     "url": "https://crosstrade.io/tradovate-trade-copier",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "3e0c7d740a0ac2a7d8066232d8a5eccc3d68f3c304f8f869a42b12c924989873"
+    },
+    {
+     "key": "crosstrade-copier-faq",
+     "url": "https://crosstrade.io/docs/trade-copier/faqs",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "b65e6a35767c913cda8151630459d0789b838c63d86e01ddefa90a835da974ee"
+    },
+    {
+     "key": "crosstrade-copier-trouble",
+     "url": "https://crosstrade.io/docs/trade-copier/troubleshooting",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "0b44933c81f81c8cc35e54e226917711a61e56fedc2a176fb67a8a213cc4d791"
+    },
+    {
+     "key": "crosstrade-autosync",
+     "url": "https://crosstrade.io/docs/trade-copier/features/auto-sync-engine",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "5995aefe9531465e762474387ac15abd797a199cda5567abca0a52748b655a34"
+    },
+    {
+     "key": "crosstrade-sizing",
+     "url": "https://crosstrade.io/docs/trade-copier/features/position-sizing",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "ff18c38f0397438dab44920ee0a7833747a789eb691d8a1b9165e8283879e865"
+    },
+    {
+     "key": "crosstrade-tradovate-docs",
+     "url": "https://crosstrade.io/docs/tradovate/trade-copier",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "7248c313741ee4caf1f0944720b008bab8724c995adc25a49341b09ab207f0a3"
+    },
+    {
+     "key": "crosstrade-refund",
+     "url": "https://crosstrade.io/legal/refund-policy",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "ee23a8ddbfa0fda9ac20e83e879eeae90ae5d0305f9ca704e56e9a6028dd9543"
+    },
+    {
+     "key": "crosstrade-vps",
+     "url": "https://crosstrade.io/vps",
+     "purpose": "vps",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "ab2ef8175f5a029741eeae2101a8b5d54a7b053be606cfa166ece223c7ba30f5"
+    },
+    {
+     "key": "crosstrade-faq-prop",
+     "url": "https://crosstrade.io/answers/faq/accounts-and-prop-firms",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "f9387056a4c172f37a070df3eecb63332a95d8dfc02c206b52eaf8dcaacb4c22"
+    },
+    {
+     "key": "crosstrade-installation",
+     "url": "https://crosstrade.io/docs/getting-started/installation",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "82ad229cc1997cc6e2563e7585a971d02cdca442fff65714c9aada85c5900627"
     }
    ]
   },
@@ -37,8 +147,98 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "d3c56cfaff289b9157b4146c598f647ddf293467f0ff8f67cd8232ec0c55f9c3"
+    },
+    {
+     "key": "duplikium-prepay",
+     "url": "https://www.trade-copier.com/pricing/prepay",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "719c983f669c0c98df5b24ba5276aeed7769917ed8dfd506302a6e904f8ccb7e"
+    },
+    {
+     "key": "duplikium-free",
+     "url": "https://www.trade-copier.com/pricing/free",
+     "purpose": "trial",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "3ce46fd9880e822e4657720f208073959265308c9848e44367734e015826c9bb"
+    },
+    {
+     "key": "duplikium-refund",
+     "url": "https://www.trade-copier.com/?view=article&id=1083:refund-policy&catid=15",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "456f6879e282064f0fe7e14d8caa06f93527e033151cfeeec9c9b0bc00715111"
+    },
+    {
+     "key": "duplikium-platforms",
+     "url": "https://www.trade-copier.com/features/supported-platforms",
+     "purpose": "platforms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "068b0754dbe7d7510ae3524ce59c830591e00bef63b942d45806cc82d511f148"
+    },
+    {
+     "key": "duplikium-tradovate",
+     "url": "https://www.trade-copier.com/features/supported-platforms/tradovate-trade-copier",
+     "purpose": "platforms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "1f918741de6ab9650b1a32cc9643df5e3ce700f416ccfde7aac1a993f1de6bc1"
+    },
+    {
+     "key": "duplikium-prop",
+     "url": "https://www.trade-copier.com/features/solutions/prop-firm-trade-copier",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "a1bad43581f8006480c703c3d0e442caae3d1d80bd184314d320d804c393d788"
+    },
+    {
+     "key": "duplikium-protection",
+     "url": "https://www.trade-copier.com/?view=article&id=420:account-protection&catid=135",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "3aadf7f215e15e3a14ddc1bebcade20a3ba6ebfd90555d9628826c41b5f654d4"
+    },
+    {
+     "key": "duplikium-faqs",
+     "url": "https://support.trade-copier.com/hc/",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "612fe73213ebc5fbe6146efd8534166d85f43a2be93bf0d6c87970229065bb1d"
+    },
+    {
+     "key": "duplikium-trouble",
+     "url": "https://support.trade-copier.com/hc/categories/57/troubleshooting",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "f4e68ab3b8b30288fa2134b57d29719813d0e767e8fc5f79443149a675711ac0"
     }
    ]
   },
@@ -56,8 +256,88 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
-     "sha256": "4176606496cc19ec439d443deb53fcb1f4fa40c0b25998f8976ac611b5ad026b"
+     "checked_at": "2026-12-25",
+     "sha256": "4d345508952b55e04a31c09e7e1ea47774fe797e80957eb0605753128977fbd6"
+    },
+    {
+     "key": "pickmytrade-copier",
+     "url": "https://pickmytrade.io/cloud-trade-copier/",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "e900bc3a92c6b1ea3c8c6ecb4082c1f4a9c8f3fdff61bb425bb5fb50946a3f7f"
+    },
+    {
+     "key": "pickmytrade-pricefaq",
+     "url": "https://pickmytrade.io/faq/pricing-costs/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "46b8c3ad62d34ad10fc114fb3fbcaa8c313446737c7a41b6019c881ec879ae04"
+    },
+    {
+     "key": "pickmytrade-propfaq",
+     "url": "https://pickmytrade.io/faq/prop-firm-automation/",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "017a8927a64e79be22518edf353bdad1b7abc92ea8fee6fa246533bf0d307617"
+    },
+    {
+     "key": "pickmytrade-genfaq",
+     "url": "https://pickmytrade.io/general-faq/",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "73edfeb4423b0abd2f67ed0f61b17468d7e06674630f1e9784be14d4ea5d75e0"
+    },
+    {
+     "key": "pickmytrade-trouble",
+     "url": "https://pickmytrade.io/faq/troubleshooting/",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "10e4cf58c0c64afa3ba1e5622e3c3fba7181ad87aa8c14fc96635b65ec473254"
+    },
+    {
+     "key": "pickmytrade-projectx",
+     "url": "https://pickmytrade.io/broker-faq/projectx-faq/",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "3b8c9d00e1c0ee547e3aceefd7821789e54e740a0cc753c88264a9c3e54a3efb"
+    },
+    {
+     "key": "pickmytrade-rithmic",
+     "url": "https://pickmytrade.io/broker-faq/rithmic-faq/",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "86f4d9f4d98be3ef0b76a3ae4eb4fd1ecc58351d3c4841e2231386c17e125232"
+    },
+    {
+     "key": "pickmytrade-terms",
+     "url": "https://pickmytrade.io/legal/terms/",
+     "purpose": "terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "19e47f7fb2c80a799cc3d50b7300915365dbaf359af8cf7a730561a4deb2be65"
     }
    ]
   },
@@ -75,7 +355,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "aabef21e31861019c86cdeb8c567fabcccfdc27c2e445390464caf26216fb40f"
     },
     {
@@ -85,8 +365,97 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "ef00ea2021f0457e34e817db0c50ad515325e0cb32e86be5b526f0f43a696e8b"
+    },
+    {
+     "key": "qmytrade-faqs",
+     "url": "https://qmytrade.com/faqs/",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "0ab79b705a9f02bffdaf027cfb272c964974775e9767894bd91629a550890bce"
+    },
+    {
+     "key": "qmytrade-terms",
+     "url": "https://qmytrade.com/terms-of-use/",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "d852c58c43757e3eb7cdb423c7a2e6f64da643b298bde42cdb68390dc560419d"
+    },
+    {
+     "key": "qmytrade-how",
+     "url": "https://qmytrade.com/how-it-works/",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "076bef238e5cd86f897babc27fdd23696282ad55a5f81434bc626923309b5747"
+    },
+    {
+     "key": "qmytrade-whatsnew",
+     "url": "https://qmytrade.com/whats-new/",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "e4b7ff8c67ef58d5b53d2b91025fd93a1f88e0e74f253d3d3b134b25a1480cd0"
+    }
+   ]
+  },
+  {
+   "entity_slug": "replikanto",
+   "entity_name": "Replikanto",
+   "homepage": "https://replikanto.com/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "replikanto-home",
+     "url": "https://replikanto.com/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "89c347757dab6332198bc2426d27c93b1df63e12498aa1fa234647758144f111"
+    },
+    {
+     "key": "replikanto-store",
+     "url": "https://flowbots.ninja/product/replikanto/?v=3cb56c81f4b8",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "4bf9627f32d98ae768524ef9601a3b8d2ecc758e839b00248c38b20638a23084"
+    },
+    {
+     "key": "replikanto-credits",
+     "url": "https://flowbots.ninja/product/replikanto-remote-credit/?v=3cb56c81f4b8",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "1f18de523fc1d1730109b9af64e3227f7a5b50a81958eb50149634b5031b14e9"
+    },
+    {
+     "key": "replikanto-terms",
+     "url": "https://flowbots.ninja/terms-and-conditions/?v=3cb56c81f4b8",
+     "purpose": "terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "94520461888d7de4e135b5edf6088d527b800e430dbad675adef4c52e1c629dc"
     }
    ]
   },
@@ -104,8 +473,148 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "77fadb84f5654d401c483550761f31cbca070964b9d62469169245cf7fd08cbf"
+    },
+    {
+     "key": "socialtradertools-prop",
+     "url": "https://www.socialtradertools.com/prop-firm-trade-copier",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "6eb53b1b83ef4038ec183179c11ae3be8cf98d14612225c822bf07ec7d8764b3"
+    },
+    {
+     "key": "socialtradertools-copier",
+     "url": "https://www.socialtradertools.com/trade-copier",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "82a54698494cd1eb9dfa02aaee79b547f701965c32f63139c005e6d687bd4736"
+    },
+    {
+     "key": "socialtradertools-faq-price",
+     "url": "https://www.socialtradertools.com/faq/how-is-pricing-structured",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "3a17e30a25e2d7b3f616c3f1ad2517f716f743beac4931e4e28870a488771237"
+    },
+    {
+     "key": "socialtradertools-faq-trial",
+     "url": "https://www.socialtradertools.com/faq/do-you-provide-a-free-trial",
+     "purpose": "trial",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "606aa85847b6ed5d84f873dbe7d22da7074243e220e67990065b224399d2b5ab"
+    },
+    {
+     "key": "socialtradertools-faq-cancel",
+     "url": "https://www.socialtradertools.com/faq/how-do-i-cancel-my-subscription",
+     "purpose": "cancel",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "1c1159cc8e538389187a4265133dc80d9f65dbe7f7e33d7688b6fff28d9a38e7"
+    },
+    {
+     "key": "socialtradertools-faq-vps",
+     "url": "https://www.socialtradertools.com/faq/do-i-need-a-vps",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "ad8461043080a9d267a0f9d3dab370c12b338c068a3f998ee8fab9a763b81432"
+    },
+    {
+     "key": "socialtradertools-faq-risk",
+     "url": "https://www.socialtradertools.com/faq/what-are-the-risk-types-i-can-choose-from",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "4132bff16127bf270f6eca5058e490b879138e8cbf9bef8426e49e931d349116"
+    },
+    {
+     "key": "socialtradertools-faq-monitor",
+     "url": "https://www.socialtradertools.com/faq/what-types-of-equity-monitors-are-available",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "7b0af23d2514c6dcb18a2e3d9ddfc7ccb06b80c465a39f5ec3812f3c2504ee18"
+    },
+    {
+     "key": "socialtradertools-faq-nocopy",
+     "url": "https://www.socialtradertools.com/faq/why-didnt-my-trade-copy",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "546a370cc91a2e6065408f5fde08c90feef77eede55726611261a108e081fb8e"
+    },
+    {
+     "key": "socialtradertools-faq-firms",
+     "url": "https://www.socialtradertools.com/faq/which-prop-firms-are-supported",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "e60a178d77cccb68e382d14e81f7bbc0c1856033df29044cbeef6cb2a72a00ef"
+    },
+    {
+     "key": "socialtradertools-faq-ctrader",
+     "url": "https://www.socialtradertools.com/faq/can-i-copy-trades-from-ctrader",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "c16833885f6835a109bf2b82b1362975b77a41c230fc53ef182f4eee0aac1101"
+    },
+    {
+     "key": "socialtradertools-faq-tradelocker",
+     "url": "https://www.socialtradertools.com/faq/can-i-copy-trades-from-tradelocker",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "162ff6278041e4092aedfa1b6a851ccb7b8fc94d747c878708b17ad79627129b"
+    },
+    {
+     "key": "socialtradertools-faq-servers",
+     "url": "https://www.socialtradertools.com/faq/where-are-your-servers-located",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "79a5fbb70b87a5e7a80c1b6f08155b33d6eca7fb8e5f15320742171a2569750a"
+    },
+    {
+     "key": "socialtradertools-terms",
+     "url": "https://www.socialtradertools.com/terms-of-use",
+     "purpose": "terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "6b50b2cdba3911ab3cca7193111389da0e4fa799315907acb8194322e523d397"
     }
    ]
   },
@@ -123,8 +632,336 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "8298b3acae5e4ce3af00f9710ae4360f44444b16af5ae8cae3ca1f42f66017bb"
+    },
+    {
+     "key": "tradersconnect-faq",
+     "url": "https://www.tradersconnect.com/faq",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "fe4bfa6ebdeed340c659638df2f029fd366a9248fbba07fe618c2770ad9d2b36"
+    },
+    {
+     "key": "tradersconnect-copier",
+     "url": "https://www.tradersconnect.com/copier",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "c8b9c2f4a39ff532319012758505c9830d4b42dbee9cadfe8ec3d3a348d70563"
+    },
+    {
+     "key": "tradersconnect-platforms",
+     "url": "https://www.tradersconnect.com/integrations",
+     "purpose": "platforms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "800b97f89f1204f0f2f4be49f457103a3752eb638e63bc50781de9f3f264cbec"
+    },
+    {
+     "key": "tradersconnect-equity",
+     "url": "https://www.tradersconnect.com/equity-protection",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "6bfd87086bea8a7c1644562677b886dc71781e66bb0f5d7f6e5fd68c06675c61"
+    },
+    {
+     "key": "tradersconnect-dedicated",
+     "url": "https://www.tradersconnect.com/dedicated-environment",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "297db83763c3f79dbd8201b12680c94ea6d4353d82c5a15c5544b311d698cae5"
+    },
+    {
+     "key": "tradersconnect-logs",
+     "url": "https://www.tradersconnect.com/copier-logs",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "e96b6b60c3e5dd5a9a85767e14b2c8ae2f72d0a283440210a524c10f13de15da"
+    },
+    {
+     "key": "tradersconnect-legal",
+     "url": "https://www.tradersconnect.com/legal",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "e93e4807e13b5dc871a11eec409eac6e7d0de396f72a6423cc9c1e3626385486"
+    },
+    {
+     "key": "tradersconnect-prop",
+     "url": "https://www.tradersconnect.com/prop-firm-friendly",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "cb7aaabef27900ab04b546aaf3f36bbb7589e7a8001ae1bc1d887d572acbc9d0"
+    }
+   ]
+  },
+  {
+   "entity_slug": "traderspost",
+   "entity_name": "TradersPost",
+   "homepage": "https://traderspost.io/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "traderspost-pricing",
+     "url": "https://traderspost.io/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "4da26a503a2a89b7cb089d8dd0231b61b3ac0c502ee7e750be2159666f6a7c3c"
+    },
+    {
+     "key": "traderspost-faq",
+     "url": "https://docs.traderspost.io/docs/additional-information/faq",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "0e9634776c5362c11d9e848940803ded947097b54826cfe6096217341cbedbfc"
+    },
+    {
+     "key": "traderspost-terms",
+     "url": "https://traderspost.io/terms",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "0f10808c8877bab875b0361eb2292f52b4803cff596a39ce9823f79e4f33a18e"
+    },
+    {
+     "key": "traderspost-propfirms",
+     "url": "https://traderspost.io/prop-firms",
+     "purpose": "platforms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "e8aa9179febe603f35a7dda9c7d6faed5082ce98423052fe5d6401216eb08f5e"
+    },
+    {
+     "key": "traderspost-prop",
+     "url": "https://traderspost.io/use-cases/prop-firms",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "ee3f52af7e939943981a816f8520b2e1f48111a50977dd81bf2e65e5307d46a4"
+    },
+    {
+     "key": "traderspost-tradovate",
+     "url": "https://traderspost.io/connections/tradovate",
+     "purpose": "platforms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "647dd85f9f1df6890dc12d032f1a906f5ac7e1c6712cffc01e9259fe3ceaa184"
+    },
+    {
+     "key": "traderspost-projectx",
+     "url": "https://traderspost.io/connections/projectx",
+     "purpose": "platforms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "bc84982523c885f07620e6e3d138d0e36734dcb9c124f9b8e4ed0f760cd714d4"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tradesyncer",
+   "entity_name": "Tradesyncer",
+   "homepage": "https://tradesyncer.com/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "tradesyncer-pricing",
+     "url": "https://tradesyncer.com/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "0e8289c02d4f591c3c552bfa9d232e4bced5db1e765c86e19d724f48a647c399"
+    },
+    {
+     "key": "tradesyncer-free",
+     "url": "https://tradesyncer.com/trade-copier/free/",
+     "purpose": "trial",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "108d6cff5b459a091eeb0f1970e353fc9d4299a667b8040e60e5c22c3fbfff67"
+    },
+    {
+     "key": "tradesyncer-copier",
+     "url": "https://tradesyncer.com/trade-copier/",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "6754efb01d912a19e0705637c9bc7a091e7317620c0701c9c3cf7fcec69bacaa"
+    },
+    {
+     "key": "tradesyncer-risk",
+     "url": "https://tradesyncer.com/risk-management/",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "1cc33042b7ea4c0ecb656baa27d6c33423a30617b7f4a97212009699f06f0ffd"
+    },
+    {
+     "key": "tradesyncer-propfirms",
+     "url": "https://tradesyncer.com/propfirms/",
+     "purpose": "platforms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "40845a3c5c3a22dac792d49af82d36feca3ba015b2650aa0695f33b313a8e015"
+    },
+    {
+     "key": "tradesyncer-terms",
+     "url": "https://tradesyncer.com/terms-and-conditions/",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "5db5d3f2de536572ce4c028e33e46d60ded32fb4fbc6f7d9b60f7e9553c31dc5"
+    },
+    {
+     "key": "tradesyncer-plans",
+     "url": "https://help.tradesyncer.com/en/articles/16102922-which-subscription-plans-are-available",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "52fc991993055664a18077d1893d93768b2d7d47f034d0318b1667c53c9f4dab"
+    },
+    {
+     "key": "tradesyncer-cancel",
+     "url": "https://help.tradesyncer.com/en/articles/16102931-cancellation-and-account-termination",
+     "purpose": "cancel",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "60bf2beaec26583453126ed6e887cc0ed47c402a6f83a490d051aa71ecd7a140"
+    },
+    {
+     "key": "tradesyncer-billing",
+     "url": "https://help.tradesyncer.com/en/articles/16102933-how-billing-cycles-work",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "51c75df04e0029d25e39b19651a2610561176ae99b53576163833734a133faf9"
+    },
+    {
+     "key": "tradesyncer-limits",
+     "url": "https://help.tradesyncer.com/en/articles/16102825-account-and-connection-limits",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "c7735d87987bef7d6dcfc4092ae0d68eadf7febafc41ec354c6dc541e8b307af"
+    },
+    {
+     "key": "tradesyncer-fail",
+     "url": "https://help.tradesyncer.com/en/articles/16102746-why-orders-fail-and-how-to-prevent-it",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "77df3741076c32068d95c3b0538a5cb8f9de1bfc64268e08f7514357b97e747c"
+    },
+    {
+     "key": "tradesyncer-follower",
+     "url": "https://help.tradesyncer.com/en/articles/10410714-how-to-use-follower-protection",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "71e377f4bfdb3ab9eb93264708e0a65738513731e9d0c18bb8fa675cebabe794"
+    },
+    {
+     "key": "tradesyncer-lockouts",
+     "url": "https://help.tradesyncer.com/en/articles/12332177-risk-management-and-account-lockouts",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "ccf23ce31add6ad848da9050d182a77dce1fe8adef8e436d9a9651702b1e05a5"
+    },
+    {
+     "key": "tradesyncer-platforms",
+     "url": "https://help.tradesyncer.com/en/articles/16105027-what-brokers-platforms-and-datafeeds-are-supported",
+     "purpose": "platforms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "c72c1d1702149de1eb975413ae4b9816cced2bd1f4d1f6c1a7dcc4334d11bcc9"
+    },
+    {
+     "key": "tradesyncer-devices",
+     "url": "https://help.tradesyncer.com/en/articles/16102725-which-devices-and-operating-systems-are-supported",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "feaf531dea278b438ee8fc005bae2d706357fb30975ed4033c17ba2dd23bbde3"
+    },
+    {
+     "key": "tradesyncer-known",
+     "url": "https://help.tradesyncer.com/en/articles/10216822-known-limitations",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "ce1bf1004bf1510cf0b230ead922728812a6dc2f92c67734de1b591246de78b0"
     }
    ]
   }
@@ -134,10 +971,10 @@
   "network_note": "Fetched from a cloud network outside the UK; vendors' own pages only"
  },
  "counts": {
-  "claims": 31,
-  "measured": 31,
+  "claims": 195,
+  "measured": 195,
   "unverified": 0,
-  "pages_ok": 7,
-  "pages_total": 7
+  "pages_ok": 88,
+  "pages_total": 88
  }
 }

@@ -1,6 +1,6 @@
 {
- "built": "2026-12-14T12:40Z",
- "read": "2026-12-14",
+ "built": "2026-12-25T11:24Z",
+ "read": "2026-12-25",
  "source": "FRED fredgraph.csv, public-domain series from the BLS, the Census Bureau and the BEA. Changes computed by TradingLookup. Figures are the agencies' current ones and may have been revised since first release.",
  "releases": {
   "us-nfp": {
@@ -16,26 +16,26 @@
    "next_period": "December 2026"
   },
   "us-retail-sales": {
-   "period": "October 2026",
-   "figure": "+0.2% on the month",
-   "sentence": "US retail and food services sales rose 0.2% in October 2026 from the month before, seasonally adjusted (latest official figure, Census Bureau).",
+   "period": "November 2026",
+   "figure": "0.0% on the month",
+   "sentence": "US retail and food services sales were unchanged in November 2026 from the month before, seasonally adjusted (latest official figure, Census Bureau).",
    "series": [
     "RSAFS"
    ],
    "owner": "Census Bureau",
-   "next_release": "2026-12-16",
-   "next_period": "November 2026"
+   "next_release": "2027-01-15",
+   "next_period": "December 2026"
   },
   "us-ppi": {
-   "period": "October 2026",
-   "figure": "+0.3% on the month",
-   "sentence": "The US producer price index for final demand rose 0.3% in October 2026 from the month before, seasonally adjusted (latest official figure, Bureau of Labor Statistics).",
+   "period": "November 2026",
+   "figure": "−0.1% on the month",
+   "sentence": "The US producer price index for final demand fell 0.1% in November 2026 from the month before, seasonally adjusted (latest official figure, Bureau of Labor Statistics).",
    "series": [
     "PPIFIS"
    ],
    "owner": "Bureau of Labor Statistics",
-   "next_release": "2026-12-15",
-   "next_period": "November 2026"
+   "next_release": "2027-01-14",
+   "next_period": "December 2026"
   },
   "us-jolts": {
    "period": "October 2026",
@@ -56,8 +56,8 @@
     "A191RL1Q225SBEA"
    ],
    "owner": "Bureau of Economic Analysis",
-   "next_release": "2026-12-23",
-   "next_period": "Q3 2026 (third)"
+   "next_release": "2027-01-28",
+   "next_period": "Q4 2026 (advance)"
   },
   "us-cpi": {
    "period": "November 2026",
@@ -71,15 +71,15 @@
    "next_period": "December 2026"
   },
   "us-pce": {
-   "period": "October 2026",
-   "figure": "+3.84% on the year",
-   "sentence": "The US PCE price index rose 3.84% in the 12 months to October 2026 (latest official figures, Bureau of Economic Analysis; our arithmetic on its index).",
+   "period": "November 2026",
+   "figure": "+3.75% on the year",
+   "sentence": "The US PCE price index rose 3.75% in the 12 months to November 2026 (latest official figures, Bureau of Economic Analysis; our arithmetic on its index).",
    "series": [
     "PCEPI"
    ],
    "owner": "Bureau of Economic Analysis",
-   "next_release": "2026-12-23",
-   "next_period": "November 2026"
+   "next_release": "2027-01-28",
+   "next_period": "December 2026"
   }
  },
  "history": {
@@ -169,9 +169,14 @@
    "unit": "% change on the month (seasonally adjusted)",
    "rows": [
     {
+     "period": "November 2026",
+     "month": "2026-11",
+     "value": 0.0
+    },
+    {
      "period": "October 2026",
      "month": "2026-10",
-     "value": 0.2
+     "value": 0.3
     },
     {
      "period": "September 2026",
@@ -221,12 +226,7 @@
     {
      "period": "December 2025",
      "month": "2025-12",
-     "value": 0.1
-    },
-    {
-     "period": "November 2025",
-     "month": "2025-11",
-     "value": 0.7
+     "value": 0.2
     }
    ],
    "series": [
@@ -238,9 +238,14 @@
    "unit": "% change on the month (seasonally adjusted)",
    "rows": [
     {
+     "period": "November 2026",
+     "month": "2026-11",
+     "value": -0.1
+    },
+    {
      "period": "October 2026",
      "month": "2026-10",
-     "value": 0.3
+     "value": 0.1
     },
     {
      "period": "September 2026",
@@ -255,7 +260,7 @@
     {
      "period": "July 2026",
      "month": "2026-07",
-     "value": 0.1
+     "value": 0.2
     },
     {
      "period": "June 2026",
@@ -290,11 +295,6 @@
     {
      "period": "December 2025",
      "month": "2025-12",
-     "value": 0.4
-    },
-    {
-     "period": "November 2025",
-     "month": "2025-11",
      "value": 0.4
     }
    ],
@@ -499,27 +499,33 @@
    "unit": "% change on the year; core excludes food and energy",
    "rows": [
     {
+     "period": "November 2026",
+     "month": "2026-11",
+     "value": 3.75,
+     "core": 3.41
+    },
+    {
      "period": "October 2026",
      "month": "2026-10",
-     "value": 3.84,
-     "core": 3.26
+     "value": 3.9,
+     "core": 3.32
     },
     {
      "period": "September 2026",
      "month": "2026-09",
-     "value": 3.67,
-     "core": 3.14
+     "value": 3.7,
+     "core": 3.18
     },
     {
      "period": "August 2026",
      "month": "2026-08",
      "value": 3.46,
-     "core": 3.05
+     "core": 3.06
     },
     {
      "period": "July 2026",
      "month": "2026-07",
-     "value": 3.37,
+     "value": 3.38,
      "core": 3.0
     },
     {
@@ -563,12 +569,6 @@
      "month": "2025-12",
      "value": 2.78,
      "core": 2.87
-    },
-    {
-     "period": "November 2025",
-     "month": "2025-11",
-     "value": 2.71,
-     "core": 2.72
     }
    ],
    "series": [

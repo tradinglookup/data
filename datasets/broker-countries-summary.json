@@ -1,29 +1,31 @@
 {
   "title": "Broker country answers",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-24",
   "release_status": "provisional",
   "method": "Each broker's own pages, read by our reader (honest user-agent, robots.txt first). Each statement is quoted word for word and checked against the saved page. Blocked pages are recorded, never routed around.",
   "brokers": 53,
   "countries": 29,
   "rows": 1537,
-  "statements": 70,
+  "statements": 78,
   "status_counts": {
     "blocked": 261,
-    "licence": 25,
-    "no_list_published": 818,
+    "licence": 27,
+    "no_list_published": 846,
     "not_on_partial_list": 238,
     "not_read": 29,
-    "restricted": 151,
-    "served": 15
+    "restricted": 113,
+    "served": 23
   },
   "pages_read": [
     "activtrades-home",
     "aj-bell-reg",
     "axi-int",
+    "axi-uk",
     "cmc-legal",
     "commsec-home",
     "degiro-home",
     "eightcap-home",
+    "eightcap-uk",
     "etoro-reg",
     "fidelity-commissions",
     "firstrade-intl",
@@ -36,6 +38,7 @@
     "libertex-home",
     "lightyear-help",
     "markets-com-reg",
+    "markets-com-uk",
     "moomoo-ent",
     "oanda-group",
     "oanda-home",
@@ -60,7 +63,11 @@
     "wealthsimple-home",
     "webull-home",
     "webull-uk-home",
-    "xtb-help"
+    "xtb-de",
+    "xtb-es",
+    "xtb-fr",
+    "xtb-help",
+    "xtb-pl"
   ],
   "pages_not_read": [
     {
@@ -124,5 +131,5 @@
       "note": "HTTP 403 to our reader on 2026-10-23; not asked again, not routed around"
     }
   ],
-  "evidence_folder": "data/raw/evidence-archive/broker-countries/2026-12-08/"
+  "evidence_folder": "data/raw/evidence-archive/broker-countries/2026-12-24/"
 }

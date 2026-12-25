@@ -2,121 +2,123 @@
  "title": "Fine Print Index (futures prop firms)",
  "version": "0.1.0",
  "release_status": "provisional (built from the provisional US Futures Prop Access Ledger)",
- "as_of": "2026-12-22",
- "headline": "Of 50 futures prop firms whose pages we could read, the median states 15 of 16 key terms on those pages; 11 of 50 publish their own pass or payout rates.",
- "firms_scored": 50,
+ "read_from": "2026-10-15",
+ "as_of": "2026-12-25",
+ "headline": "Of 48 futures prop firms whose pages we could read, the median states 15 of 16 key terms on those pages; 11 of 48 publish their own pass or payout rates.",
+ "firms_scored": 48,
  "terms_checked": 16,
- "median_score": 15.0,
+ "median_score": 15,
  "counts": [
   {
    "term": "evaluation_price",
    "label": "Evaluation price",
    "firms_stating": 48,
-   "firms_scored": 50
+   "firms_scored": 48
   },
   {
    "term": "billing",
    "label": "Billing (one-off or monthly)",
-   "firms_stating": 47,
-   "firms_scored": 50
+   "firms_stating": 46,
+   "firms_scored": 48
   },
   {
    "term": "activation_fee",
    "label": "Activation fee",
    "firms_stating": 45,
-   "firms_scored": 50
+   "firms_scored": 48
   },
   {
    "term": "reset_fee",
    "label": "Reset fee",
-   "firms_stating": 40,
-   "firms_scored": 50
+   "firms_stating": 36,
+   "firms_scored": 48
   },
   {
    "term": "drawdown_type",
    "label": "Drawdown type",
-   "firms_stating": 49,
-   "firms_scored": 50
+   "firms_stating": 48,
+   "firms_scored": 48
   },
   {
    "term": "consistency_rule",
    "label": "Consistency rule",
-   "firms_stating": 49,
-   "firms_scored": 50
+   "firms_stating": 48,
+   "firms_scored": 48
   },
   {
    "term": "profit_split",
    "label": "Profit split",
-   "firms_stating": 49,
-   "firms_scored": 50
+   "firms_stating": 48,
+   "firms_scored": 48
   },
   {
    "term": "payout_schedule",
    "label": "Payout schedule",
-   "firms_stating": 49,
-   "firms_scored": 50
+   "firms_stating": 48,
+   "firms_scored": 48
   },
   {
    "term": "payout_minimum",
    "label": "Payout minimum",
    "firms_stating": 45,
-   "firms_scored": 50
+   "firms_scored": 48
   },
   {
    "term": "payout_method",
    "label": "Payout method",
-   "firms_stating": 44,
-   "firms_scored": 50
+   "firms_stating": 45,
+   "firms_scored": 48
   },
   {
    "term": "platforms",
    "label": "Platforms",
    "firms_stating": 48,
-   "firms_scored": 50
+   "firms_scored": 48
   },
   {
    "term": "us_access",
    "label": "US access",
-   "firms_stating": 36,
-   "firms_scored": 50
+   "firms_stating": 43,
+   "firms_scored": 48
   },
   {
    "term": "restricted_countries",
    "label": "Restricted countries",
-   "firms_stating": 44,
-   "firms_scored": 50
+   "firms_stating": 45,
+   "firms_scored": 48
   },
   {
    "term": "corporate_entity",
    "label": "Corporate entity",
-   "firms_stating": 49,
-   "firms_scored": 50
+   "firms_stating": 47,
+   "firms_scored": 48
   },
   {
    "term": "entity_jurisdiction",
    "label": "Entity jurisdiction",
-   "firms_stating": 47,
-   "firms_scored": 50
+   "firms_stating": 45,
+   "firms_scored": 48
   },
   {
    "term": "outcome_stats",
    "label": "Pass or payout rates",
    "firms_stating": 11,
-   "firms_scored": 50
+   "firms_scored": 48
   }
  ],
- "firms_not_read": [],
+ "firms_not_read": [
+  "Leeloo Trading"
+ ],
  "firms_partly_read": [
   "Alpha Futures",
   "Apex Trader Funding",
   "BluSky Trading",
   "Earn2Trade",
-  "Leeloo Trading",
   "PropShopTrader",
   "Shark Futures",
   "TradeDay"
  ],
- "method": "Mechanical count over the US Futures Prop Access Ledger. A term is stated if the ledger value is not empty and not 'not stated' or 'not read'. Plan-level terms count if any plan row or the firm-level field states them. Pass or payout rates count only as a percentage of traders or accounts that passed or were paid; marketing totals don't. Equal weight, 16 terms. Firms not read are left out; partly read firms may be understated.",
+ "method": "Mechanical count over the US Futures Prop Access Ledger. A term is stated if the ledger value is not empty and not 'not stated' or 'not read'. Plan-level terms count if any plan row or the firm-level field states them. Pass or payout rates count only as a percentage of traders or accounts that passed or were paid; marketing totals don't. A reset fee counts only with an amount or a clear 'none'. US access counts if the firm names the US as accepted or its closed restricted-country list leaves the US off. Equal weight, 16 terms. Firms not read are left out, as are firms with two or more terms on pages that are blocked or gone; partly read firms may be understated.",
  "source": "futures-prop-us.csv",
  "licence": "CC BY 4.0"
 }

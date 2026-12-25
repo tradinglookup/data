@@ -1,33 +1,33 @@
 {
  "title": "Prop firm payout board",
  "version": "0.1.0",
- "as_of": "2026-12-23T13:04:23Z",
+ "as_of": "2026-12-25T15:05:26Z",
  "firms_tracked_onchain": 3,
- "firms_with_precise_counter": 6,
+ "firms_with_precise_counter": 7,
  "windows": {
   "24h": {
-   "paid_usd": 92091.07,
-   "payouts": 125,
+   "paid_usd": 76489.13,
+   "payouts": 84,
    "top_firm": "hypernova"
   },
   "7d": {
-   "paid_usd": 570021.95,
-   "payouts": 648,
+   "paid_usd": 510906.93,
+   "payouts": 607,
    "top_firm": "hypernova"
   },
   "30d": {
-   "paid_usd": 3233401.06,
-   "payouts": 3385,
+   "paid_usd": 3171268.62,
+   "payouts": 3372,
    "top_firm": "hypernova"
   },
   "1y": {
-   "paid_usd": 11777891.0,
-   "payouts": 13535,
+   "paid_usd": 11936875.63,
+   "payouts": 13732,
    "top_firm": "hypernova"
   },
   "all": {
-   "paid_usd": 11838792.18,
-   "payouts": 13606,
+   "paid_usd": 11990155.92,
+   "payouts": 13797,
    "top_firm": "hypernova"
   }
  },
@@ -43,7 +43,7 @@
    "role": "payout",
    "source_url": "https://hypernova.xyz/docs/smart-contract.md",
    "quote": "The USDC that pays out profit is held on-chain - in the Vault contract that settles payouts, topped up from a public reserve wallet.",
-   "verified_at": "2026-12-23T15:34:14Z",
+   "verified_at": "2026-12-25T15:20:34Z",
    "feed_url": ""
   },
   {
@@ -56,7 +56,7 @@
    "role": "internal",
    "source_url": "https://hypernova.xyz/docs/smart-contract.md",
    "quote": "Payout reserve (Hypernova-controlled)",
-   "verified_at": "2026-12-23T15:34:14Z",
+   "verified_at": "2026-12-25T15:20:34Z",
    "feed_url": ""
   },
   {
@@ -69,7 +69,7 @@
    "role": "internal",
    "source_url": "https://hypernova.xyz/docs/smart-contract.md",
    "quote": "TradingAccounts",
-   "verified_at": "2026-12-23T15:34:14Z",
+   "verified_at": "2026-12-25T15:20:34Z",
    "feed_url": ""
   },
   {
@@ -82,7 +82,7 @@
    "role": "payout",
    "source_url": "https://www.vantatrading.io/verify",
    "quote": "Rewards in this ledger were sent from Base \u00b7 0xdfbe85153cefe647fd3dfcc1273d2c6c062c1ab3",
-   "verified_at": "2026-12-23T15:34:15Z",
+   "verified_at": "2026-12-25T15:20:35Z",
    "feed_url": "https://www.vantatrading.io/verify/payouts.csv"
   },
   {
@@ -95,7 +95,7 @@
    "role": "payout",
    "source_url": "https://www.propr.xyz/transparency",
    "quote": "Payout Distributor: Smart contract for payout distribution",
-   "verified_at": "2026-12-23T15:34:19Z",
+   "verified_at": "2026-12-25T15:20:39Z",
    "feed_url": "",
    "via_contract": "0x6e810d5c33a4355ce1b4107f5722787bfd7acf24"
   },
@@ -109,7 +109,7 @@
    "role": "internal",
    "source_url": "https://www.propr.xyz/transparency",
    "quote": "Cold reserve for long-term storage",
-   "verified_at": "2026-12-23T15:34:19Z",
+   "verified_at": "2026-12-25T15:20:39Z",
    "feed_url": ""
   },
   {
@@ -122,7 +122,7 @@
    "role": "internal",
    "source_url": "https://www.propr.xyz/transparency",
    "quote": "Additional cold reserve for long-term storage",
-   "verified_at": "2026-12-23T15:34:19Z",
+   "verified_at": "2026-12-25T15:20:39Z",
    "feed_url": ""
   },
   {
@@ -135,7 +135,7 @@
    "role": "internal",
    "source_url": "https://www.propr.xyz/transparency",
    "quote": "Referral & affiliate commission payouts",
-   "verified_at": "2026-12-23T15:34:19Z",
+   "verified_at": "2026-12-25T15:20:39Z",
    "feed_url": ""
   }
  ],
@@ -143,28 +143,19 @@
  "counters": [
   {
    "firm_slug": "aquafunded",
-   "claim_id": "aqua-1",
-   "latest_value": "$10,609,563",
-   "latest_checked_at": "2026-12-19",
-   "previous_value": "$10,439,134",
-   "previous_checked_at": "2026-12-08",
-   "change_usd": "170429.00",
-   "days_between": 11,
-   "source_url": "https://www.aquafunded.com/rewards"
-  },
-  {
-   "firm_slug": "aquafunded",
+   "firm_name": "AquaFunded",
    "claim_id": "aquafunded-total",
-   "latest_value": "$10,661,093",
-   "latest_checked_at": "2026-12-23",
-   "previous_value": "$10,554,337",
-   "previous_checked_at": "2026-12-16",
-   "change_usd": "106756.00",
+   "latest_value": "$10,665,018",
+   "latest_checked_at": "2026-12-25",
+   "previous_value": "$10,603,217",
+   "previous_checked_at": "2026-12-18",
+   "change_usd": "61801.00",
    "days_between": 7,
    "source_url": "https://www.aquafunded.com/rewards"
   },
   {
    "firm_slug": "blueberry-funded",
+   "firm_name": "",
    "claim_id": "bb-1",
    "latest_value": "$9,830,553",
    "latest_checked_at": "2026-12-19",
@@ -176,28 +167,31 @@
   },
   {
    "firm_slug": "crypto-fund-trader",
+   "firm_name": "Crypto Fund Trader",
    "claim_id": "crypto-fund-trader-1",
    "latest_value": "$22,612,185",
-   "latest_checked_at": "2026-12-23",
+   "latest_checked_at": "2026-12-25",
    "previous_value": "$22,612,185",
-   "previous_checked_at": "2026-12-16",
+   "previous_checked_at": "2026-12-18",
    "change_usd": "0.00",
    "days_between": 7,
    "source_url": "https://cryptofundtrader.com/"
   },
   {
    "firm_slug": "hyrotrader",
+   "firm_name": "HyroTrader",
    "claim_id": "hyrotrader-total",
-   "latest_value": "$10,228,073",
-   "latest_checked_at": "2026-12-23",
-   "previous_value": "$10,081,961",
-   "previous_checked_at": "2026-12-16",
-   "change_usd": "146112.00",
+   "latest_value": "$10,237,648",
+   "latest_checked_at": "2026-12-25",
+   "previous_value": "$10,137,400",
+   "previous_checked_at": "2026-12-18",
+   "change_usd": "100248.00",
    "days_between": 7,
    "source_url": "https://www.hyrotrader.com/transparency/"
   },
   {
    "firm_slug": "propr",
+   "firm_name": "Propr",
    "claim_id": "propr-1",
    "latest_value": "$5,165,746",
    "latest_checked_at": "2026-12-19",
@@ -208,7 +202,20 @@
    "source_url": "https://www.propr.xyz/"
   },
   {
+   "firm_slug": "upscale",
+   "firm_name": "Upscale",
+   "claim_id": "upscale-total",
+   "latest_value": "$4,759,649",
+   "latest_checked_at": "2026-12-25",
+   "previous_value": "$4,752,160",
+   "previous_checked_at": "2026-12-24",
+   "change_usd": "7489.00",
+   "days_between": 1,
+   "source_url": "https://upscale.trade/transparency"
+  },
+  {
    "firm_slug": "vanta-trading",
+   "firm_name": "Vanta Trading",
    "claim_id": "vanta-trading-1",
    "latest_value": "$1,450,727.11",
    "latest_checked_at": "2026-12-19",

@@ -1,0 +1,188 @@
+{
+ "title": "Share of accounts that lost money on an on-chain exchange",
+ "as_of": "2026-12-25",
+ "venue": "GMX v2",
+ "networks": [
+  "Arbitrum",
+  "Avalanche"
+ ],
+ "from": "2023-07-13",
+ "min_capital_usd": 500,
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://docs.gmx.io/docs/api/graphql/",
+ "headline": {
+  "date": "2026-12-25",
+  "venue": "GMX v2",
+  "network": "All",
+  "group": "capital: $500 or more",
+  "accounts": 35355,
+  "lost": 25709,
+  "lost_pct": 72.7,
+  "lost_before_costs_pct": 60.0,
+  "median_result_usd": -384,
+  "result_before_costs_usd": -8986946,
+  "result_after_costs_usd": -209178972
+ },
+ "by_network": [
+  {
+   "date": "2026-12-25",
+   "venue": "GMX v2",
+   "network": "Arbitrum",
+   "group": "capital: $500 or more",
+   "accounts": 33394,
+   "lost": 24279,
+   "lost_pct": 72.7,
+   "lost_before_costs_pct": 59.8,
+   "median_result_usd": -353,
+   "result_before_costs_usd": -6545164,
+   "result_after_costs_usd": -196300429
+  },
+  {
+   "date": "2026-12-25",
+   "venue": "GMX v2",
+   "network": "Avalanche",
+   "group": "capital: $500 or more",
+   "accounts": 3044,
+   "lost": 2076,
+   "lost_pct": 68.2,
+   "lost_before_costs_pct": 60.1,
+   "median_result_usd": -575,
+   "result_before_costs_usd": -2468078,
+   "result_after_costs_usd": -12880460
+  }
+ ],
+ "by_capital": [
+  {
+   "date": "2026-12-25",
+   "venue": "GMX v2",
+   "network": "All",
+   "group": "capital: any amount",
+   "accounts": 185871,
+   "lost": 147203,
+   "lost_pct": 79.2,
+   "lost_before_costs_pct": 59.8,
+   "median_result_usd": 0,
+   "result_before_costs_usd": -8587748,
+   "result_after_costs_usd": -209916794
+  },
+  {
+   "date": "2026-12-25",
+   "venue": "GMX v2",
+   "network": "All",
+   "group": "capital: $100 or more",
+   "accounts": 55742,
+   "lost": 40539,
+   "lost_pct": 72.7,
+   "lost_before_costs_pct": 59.2,
+   "median_result_usd": -65,
+   "result_before_costs_usd": -8655856,
+   "result_after_costs_usd": -209798581
+  },
+  {
+   "date": "2026-12-25",
+   "venue": "GMX v2",
+   "network": "All",
+   "group": "capital: $500 or more",
+   "accounts": 35355,
+   "lost": 25709,
+   "lost_pct": 72.7,
+   "lost_before_costs_pct": 60.0,
+   "median_result_usd": -384,
+   "result_before_costs_usd": -8986946,
+   "result_after_costs_usd": -209178972
+  },
+  {
+   "date": "2026-12-25",
+   "venue": "GMX v2",
+   "network": "All",
+   "group": "capital: $10,000 or more",
+   "accounts": 8499,
+   "lost": 5942,
+   "lost_pct": 69.9,
+   "lost_before_costs_pct": 60.0,
+   "median_result_usd": -8063,
+   "result_before_costs_usd": -8917148,
+   "result_after_costs_usd": -193199129
+  },
+  {
+   "date": "2026-12-25",
+   "venue": "GMX v2",
+   "network": "All",
+   "group": "capital: $100,000 or more",
+   "accounts": 1567,
+   "lost": 1060,
+   "lost_pct": 67.6,
+   "lost_before_costs_pct": 59.5,
+   "median_result_usd": -54826,
+   "result_before_costs_usd": -5494871,
+   "result_after_costs_usd": -133509952
+  }
+ ],
+ "by_closed_positions": [
+  {
+   "date": "2026-12-25",
+   "venue": "GMX v2",
+   "network": "All",
+   "group": "closed positions: 1",
+   "accounts": 6354,
+   "lost": 4232,
+   "lost_pct": 66.6,
+   "lost_before_costs_pct": 56.6,
+   "median_result_usd": -13,
+   "result_before_costs_usd": -10552860,
+   "result_after_costs_usd": -16189040
+  },
+  {
+   "date": "2026-12-25",
+   "venue": "GMX v2",
+   "network": "All",
+   "group": "closed positions: 2 to 4",
+   "accounts": 10161,
+   "lost": 7294,
+   "lost_pct": 71.8,
+   "lost_before_costs_pct": 58.7,
+   "median_result_usd": -21,
+   "result_before_costs_usd": -16889591,
+   "result_after_costs_usd": -25384617
+  },
+  {
+   "date": "2026-12-25",
+   "venue": "GMX v2",
+   "network": "All",
+   "group": "closed positions: 5 to 19",
+   "accounts": 9202,
+   "lost": 6338,
+   "lost_pct": 68.9,
+   "lost_before_costs_pct": 60.0,
+   "median_result_usd": -512,
+   "result_before_costs_usd": -8775997,
+   "result_after_costs_usd": -37542084
+  },
+  {
+   "date": "2026-12-25",
+   "venue": "GMX v2",
+   "network": "All",
+   "group": "closed positions: 20 to 99",
+   "accounts": 6590,
+   "lost": 5184,
+   "lost_pct": 78.7,
+   "lost_before_costs_pct": 62.7,
+   "median_result_usd": -1296,
+   "result_before_costs_usd": 19822324,
+   "result_after_costs_usd": -50076150
+  },
+  {
+   "date": "2026-12-25",
+   "venue": "GMX v2",
+   "network": "All",
+   "group": "closed positions: 100 or more",
+   "accounts": 3048,
+   "lost": 2661,
+   "lost_pct": 87.3,
+   "lost_before_costs_pct": 65.0,
+   "median_result_usd": -5076,
+   "result_before_costs_usd": 7409177,
+   "result_after_costs_usd": -79987082
+  }
+ ]
+}

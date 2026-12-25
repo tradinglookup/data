@@ -1888,3 +1888,6 @@ date,scope,value_0_100,band,markets,method_version
 2026-12-11,crypto,22.68,extreme_fear,2,1.0
 2026-12-11,bitcoin,23.24,extreme_fear,1,1.0
 2026-12-11,stock-market,65.6,greed,3,1.0
+2026-12-18,crypto,24.36,extreme_fear,2,1.1
+2026-12-18,bitcoin,19.23,extreme_fear,1,1.1
+2026-12-18,stock-market,48.72,neutral,3,1.1

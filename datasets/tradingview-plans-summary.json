@@ -1,7 +1,7 @@
 {
  "dataset": "tradingview-plans",
  "title": "TradingView plans: prices and limits from TradingView's own pricing page",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-24",
  "version": "0.1.0",
  "entities": [
   {
@@ -28,8 +28,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "b601783a0e575995a20a45f7f6bb44c1efd2ff7736c773c181912fd3d5d655e1"
+     "checked_at": "2026-12-24",
+     "sha256": "86b45d4b9c2ecc8df8c7a3f0349dccda449326f333ed86b5b183d226dc957eb8"
     },
     {
      "key": "tradingview-pricing-us-static",
@@ -38,8 +38,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-08",
-     "sha256": "66942f5bf437a202849b7794dd2cc15e3de879b36f85580ebf728103a5cc4a67"
+     "checked_at": "2026-12-24",
+     "sha256": "4c09a1b0bf582c0f36bd75a5b2366798717fd7183784d306e63259dcb71b0534"
     }
    ]
   }
@@ -52,7 +52,7 @@
   "claims": 61,
   "measured": 61,
   "unverified": 0,
-  "pages_ok": 3,
-  "pages_total": 3
+  "pages_ok": 5,
+  "pages_total": 5
  }
 }

@@ -2,17 +2,17 @@
   "title": "Forex Prop Firm Ledger",
   "version": "0.1.0",
   "release_status": "provisional (v0, not yet human-checked)",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "firms_in_ledger": 80,
   "firms_read": 79,
   "firms_not_read": [
     "SuperFunded"
   ],
-  "claims_checked": 12081,
-  "claims_verified": 11295,
-  "claims_read_by_hand": 12,
-  "sources_fetched": 1413,
-  "sources_ok": 1375,
+  "claims_checked": 20640,
+  "claims_verified": 19936,
+  "claims_read_by_hand": 0,
+  "sources_fetched": 1622,
+  "sources_ok": 1584,
   "sources_blocked_or_failed": [
     "audacity-capital-accounts",
     "fundedhive-models",
@@ -53,14 +53,14 @@
     "wmtb-resetdisc",
     "wmtb-resetpol"
   ],
-  "read_from": "United States network address, 2026-12-22",
+  "read_from": "United States network address, 2026-12-23",
   "licence": "CC BY 4.0",
-  "headline": "As of 22 December 2026, the median price of the cheapest $100K evaluation, across the 63 forex prop firms whose own pages state one, is $525 without a promo code, at the prices shown on each firm's check date, between 19 October 2026 and 22 December 2026 (including any activation fee). We read the pages of 79 of the 80 firms in the ledger; 1 blocked or did not answer our reader.",
+  "headline": "As of 24 December 2026, the median price of the cheapest $100K evaluation, across the 68 forex prop firms whose own pages state one, is $491 without a promo code, at the prices shown on each firm's check date, between 19 October 2026 and 24 December 2026 (including any activation fee). We read the pages of 79 of the 80 firms in the ledger; 1 blocked or did not answer our reader.",
   "headline_basis": "measured prices (each firm's own page, saved and hashed on the check date); the median is judged arithmetic over the cheapest stated price per firm at that account size, plus any activation fee the plan states. A price the firm's page ties to a promo code is replaced by the firm's own price without the code; where the page states none, that plan is left out",
   "headline_account_size_usd": "100000",
-  "median_cheapest_price_usd": 525.0,
+  "median_cheapest_price_usd": 490.5,
   "median_prices_read_from": "2026-10-19",
-  "median_prices_read_to": "2026-12-22",
+  "median_prices_read_to": "2026-12-24",
   "firms_with_measured_prices": [
     "Alpha Capital Group",
     "AquaFunded",
@@ -102,9 +102,11 @@
     "FunderPro",
     "Funding Traders",
     "FundingPips",
+    "FundingRock",
     "Goat Funded Trader",
     "Hola Prime",
     "IC Funded",
+    "Instant Funding",
     "Lark Funding",
     "LegionFunding",
     "Leveraged",
@@ -120,6 +122,7 @@
     "Pipcy",
     "Pipstone Capital",
     "PropXP",
+    "RebelsFunding",
     "SabioTrade",
     "SharkFunded",
     "Sure Leverage Funding",
@@ -145,7 +148,6 @@
     "Blueberry Funded",
     "BuoyTrade",
     "DPFunded",
-    "FTMO",
     "FX2 Funding",
     "FXIFY",
     "Falcon Funded",
@@ -165,9 +167,9 @@
     "Wall Street Funded",
     "WeMasterTrade"
   ],
-  "plan_rows": 852,
-  "plan_rows_with_price": 814,
-  "plans_needing_code": 162,
+  "plan_rows": 1751,
+  "plan_rows_with_price": 1741,
+  "plans_needing_code": 176,
   "firms_with_prices_needing_code": [
     "Atlas Funded",
     "Audacity Capital",
@@ -185,30 +187,43 @@
   "firms_left_out_of_median_code_only": [],
   "cheapest_price_by_firm": [
     {
-      "firm": "PipFarm",
-      "slug": "pipfarm",
-      "plan": "Pay With Profits 100K",
+      "firm": "Alpha Capital Group",
+      "slug": "alpha-capital-group",
+      "plan": "Alpha 99 100K",
       "account_size_usd": 100000.0,
-      "total_usd": 79.0,
-      "eval_price_usd": 79.0,
-      "needs_code": true,
-      "price_used_usd": 79.0,
+      "total_usd": 99.0,
+      "eval_price_usd": 99.0,
+      "needs_code": false,
+      "price_used_usd": 99.0,
       "activation_fee_usd": null,
-      "eval_list_price_usd": 79.0,
-      "source_url": "https://pipfarm.com/"
+      "eval_list_price_usd": null,
+      "source_url": "https://help.alphacapitalgroup.uk/en/articles/19003606-alpha-99"
+    },
+    {
+      "firm": "Goat Funded Trader",
+      "slug": "goat-funded-trader",
+      "plan": "2-Step Promo 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 99.0,
+      "eval_price_usd": 99.0,
+      "needs_code": false,
+      "price_used_usd": 99.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://help.goatfundedtrader.com/2-step-promo-100k.html"
     },
     {
       "firm": "The5ers",
       "slug": "the5ers",
-      "plan": "2-Step New 100K",
+      "plan": "Winter Plan 2-Step 100K",
       "account_size_usd": 100000.0,
-      "total_usd": 149.0,
-      "eval_price_usd": 149.0,
+      "total_usd": 139.0,
+      "eval_price_usd": 139.0,
       "needs_code": false,
-      "price_used_usd": 149.0,
+      "price_used_usd": 139.0,
       "activation_fee_usd": null,
       "eval_list_price_usd": null,
-      "source_url": "https://the5ers.com/faqs/2-step-plan-rules-specifications/"
+      "source_url": "https://the5ers.com/"
     },
     {
       "firm": "Leveraged",
@@ -276,6 +291,19 @@
       "source_url": "https://fundedtradermarkets.com/1-step"
     },
     {
+      "firm": "Blue Guardian",
+      "slug": "blue-guardian",
+      "plan": "2 Step Nano 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 278.83,
+      "eval_price_usd": 278.83,
+      "needs_code": false,
+      "price_used_usd": 278.83,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://blueguardian.com/home?market=cfd"
+    },
+    {
       "firm": "AquaFunded",
       "slug": "aquafunded",
       "plan": "2-Step Pro 100K",
@@ -287,6 +315,19 @@
       "activation_fee_usd": null,
       "eval_list_price_usd": null,
       "source_url": "https://www.aquafunded.com/"
+    },
+    {
+      "firm": "PipFarm",
+      "slug": "pipfarm",
+      "plan": "One-Stage 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 320.0,
+      "eval_price_usd": 320.0,
+      "needs_code": true,
+      "price_used_usd": 320.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": 320.0,
+      "source_url": "https://pipfarm.com/"
     },
     {
       "firm": "Papaya Funding",
@@ -315,6 +356,45 @@
       "source_url": "https://finotivefunding.com/terms-and-conditions"
     },
     {
+      "firm": "Lark Funding",
+      "slug": "lark-funding",
+      "plan": "Beta 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 329.0,
+      "eval_price_usd": 329.0,
+      "needs_code": false,
+      "price_used_usd": 329.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://larkfunding.com/?program=beta"
+    },
+    {
+      "firm": "Tradeify FX",
+      "slug": "tradeify-fx",
+      "plan": "2-Step Lite",
+      "account_size_usd": 100000.0,
+      "total_usd": 332.0,
+      "eval_price_usd": 332.0,
+      "needs_code": false,
+      "price_used_usd": 332.0,
+      "activation_fee_usd": 0.0,
+      "eval_list_price_usd": null,
+      "source_url": "https://help.tradeifyfx.co/en/articles/16975771-account-sizes-and-pricing"
+    },
+    {
+      "firm": "WeMasterTrade",
+      "slug": "wemastertrade",
+      "plan": "Customize 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 345.0,
+      "eval_price_usd": 345.0,
+      "needs_code": false,
+      "price_used_usd": 345.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://wemastertrade.com/instant/"
+    },
+    {
       "firm": "Think Capital",
       "slug": "think-capital",
       "plan": "Nexus 100K",
@@ -326,6 +406,19 @@
       "activation_fee_usd": null,
       "eval_list_price_usd": null,
       "source_url": "https://www.thinkcapital.com/"
+    },
+    {
+      "firm": "FundingRock",
+      "slug": "fundingrock",
+      "plan": "2-Step 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 350.0,
+      "eval_price_usd": 350.0,
+      "needs_code": false,
+      "price_used_usd": 350.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://www.fundingrock.com/"
     },
     {
       "firm": "SharkFunded",
@@ -367,30 +460,30 @@
       "source_url": "https://maventrading.com/challenges/1-step"
     },
     {
-      "firm": "Alpha Capital Group",
-      "slug": "alpha-capital-group",
-      "plan": "Alpha One 10% 100K",
-      "account_size_usd": 100000.0,
-      "total_usd": 397.0,
-      "eval_price_usd": 397.0,
-      "needs_code": false,
-      "price_used_usd": 397.0,
-      "activation_fee_usd": null,
-      "eval_list_price_usd": null,
-      "source_url": "https://alphacapitalgroup.uk/#"
-    },
-    {
       "firm": "E8 Markets",
       "slug": "e8-markets",
-      "plan": "$100K Challenge",
+      "plan": "E8 One 100K",
       "account_size_usd": 100000.0,
       "total_usd": 398.0,
       "eval_price_usd": 398.0,
       "needs_code": false,
       "price_used_usd": 398.0,
-      "activation_fee_usd": null,
+      "activation_fee_usd": 0.0,
       "eval_list_price_usd": 398.0,
       "source_url": "https://e8markets.com/"
+    },
+    {
+      "firm": "FXIFY",
+      "slug": "fxify",
+      "plan": "Three Phase 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 399.0,
+      "eval_price_usd": 399.0,
+      "needs_code": false,
+      "price_used_usd": 399.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://fxify.com/programs/two-phase/"
     },
     {
       "firm": "FundedNext",
@@ -406,17 +499,30 @@
       "source_url": "https://fundednext.com/"
     },
     {
-      "firm": "Tradeify FX",
-      "slug": "tradeify-fx",
-      "plan": "Daily (1-Step)",
+      "firm": "TigerFunded",
+      "slug": "tigerfunded",
+      "plan": "2 Step Standard 100K",
       "account_size_usd": 100000.0,
-      "total_usd": 429.0,
-      "eval_price_usd": 429.0,
+      "total_usd": 425.0,
+      "eval_price_usd": 425.0,
       "needs_code": false,
-      "price_used_usd": 429.0,
-      "activation_fee_usd": 0.0,
-      "eval_list_price_usd": null,
-      "source_url": "https://help.tradeifyfx.co/en/articles/16975771-account-sizes-and-pricing"
+      "price_used_usd": 425.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": 425.0,
+      "source_url": "https://tigerfunded.com/"
+    },
+    {
+      "firm": "Atlas Funded",
+      "slug": "atlas-funded",
+      "plan": "2-Step 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 443.0,
+      "eval_price_usd": 443.0,
+      "needs_code": false,
+      "price_used_usd": 443.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": 443.0,
+      "source_url": "https://www.atlasfunded.com/evaluations"
     },
     {
       "firm": "City Traders Imperium",
@@ -430,6 +536,32 @@
       "activation_fee_usd": null,
       "eval_list_price_usd": null,
       "source_url": "https://citytradersimperium.com/1-step-challenge/"
+    },
+    {
+      "firm": "Pipcy",
+      "slug": "pipcy",
+      "plan": "Pips Mastery X3",
+      "account_size_usd": 100000.0,
+      "total_usd": 449.0,
+      "eval_price_usd": 449.0,
+      "needs_code": false,
+      "price_used_usd": 449.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://pipcy.com/challenges/pips-mastery"
+    },
+    {
+      "firm": "BEM Funding",
+      "slug": "bem-funding",
+      "plan": "BEM One Only 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 460.0,
+      "eval_price_usd": 460.0,
+      "needs_code": false,
+      "price_used_usd": 460.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": 460.0,
+      "source_url": "https://bemfunding.com/challenges/bem-one-only"
     },
     {
       "firm": "For Traders",
@@ -484,17 +616,17 @@
       "source_url": "https://www.tx3funding.com/en/fx/select-challenge"
     },
     {
-      "firm": "Pipcy",
-      "slug": "pipcy",
-      "plan": "Pips Mastery X2",
+      "firm": "DPFunded",
+      "slug": "dpfunded",
+      "plan": "2-Stage Master 100K",
       "account_size_usd": 100000.0,
-      "total_usd": 479.0,
-      "eval_price_usd": 479.0,
+      "total_usd": 488.0,
+      "eval_price_usd": 488.0,
       "needs_code": false,
-      "price_used_usd": 479.0,
+      "price_used_usd": 488.0,
       "activation_fee_usd": null,
       "eval_list_price_usd": null,
-      "source_url": "https://pipcy.com/challenges/pips-mastery"
+      "source_url": "https://dpfunded.com/en"
     },
     {
       "firm": "Funded Trading Plus",
@@ -523,9 +655,9 @@
       "source_url": "https://falconfunded.com/"
     },
     {
-      "firm": "Elites Funding",
-      "slug": "elites-funding",
-      "plan": "Standard 2-Step 100K",
+      "firm": "Fintokei",
+      "slug": "fintokei",
+      "plan": "SwiftTrader 100K",
       "account_size_usd": 100000.0,
       "total_usd": 499.0,
       "eval_price_usd": 499.0,
@@ -533,7 +665,33 @@
       "price_used_usd": 499.0,
       "activation_fee_usd": null,
       "eval_list_price_usd": null,
-      "source_url": "https://elitesfunding.com/"
+      "source_url": "https://www.fintokei.com/swifttrader/"
+    },
+    {
+      "firm": "FundedHive",
+      "slug": "fundedhive",
+      "plan": "2-Step Classic NewBee 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 499.0,
+      "eval_price_usd": 499.0,
+      "needs_code": false,
+      "price_used_usd": 499.0,
+      "activation_fee_usd": 0.0,
+      "eval_list_price_usd": null,
+      "source_url": "https://fundedhive.com/"
+    },
+    {
+      "firm": "Elites Funding",
+      "slug": "elites-funding",
+      "plan": "Evaluation 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 499.0,
+      "eval_price_usd": 499.0,
+      "needs_code": false,
+      "price_used_usd": 499.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://elitesfunding.com/shop/"
     },
     {
       "firm": "Wall Street Funded",
@@ -562,17 +720,17 @@
       "source_url": "https://swayfunded.kb.help/pricing/"
     },
     {
-      "firm": "BEM Funding",
-      "slug": "bem-funding",
-      "plan": "BEM Classic 100K",
+      "firm": "Instant Funding",
+      "slug": "instant-funding",
+      "plan": "One-Phase Lite 100K",
       "account_size_usd": 100000.0,
-      "total_usd": 519.0,
-      "eval_price_usd": 519.0,
+      "total_usd": 500.0,
+      "eval_price_usd": 500.0,
       "needs_code": false,
-      "price_used_usd": 519.0,
+      "price_used_usd": 500.0,
       "activation_fee_usd": null,
-      "eval_list_price_usd": 519.0,
-      "source_url": "https://bemfunding.com/challenges ; https://bemfunding.com/challenges/bem-classic"
+      "eval_list_price_usd": null,
+      "source_url": "https://instantfunding.com/"
     },
     {
       "firm": "Texaris",
@@ -629,7 +787,7 @@
     {
       "firm": "Top One Trader",
       "slug": "top-one-trader",
-      "plan": "2-Step Pro V2 100K",
+      "plan": "Two-Step Pro 100K",
       "account_size_usd": 100000.0,
       "total_usd": 541.0,
       "eval_price_usd": 541.0,
@@ -651,19 +809,6 @@
       "activation_fee_usd": null,
       "eval_list_price_usd": 549.0,
       "source_url": "https://audacity.capital/two-step-prop-firm-ability-challenge/"
-    },
-    {
-      "firm": "Fintokei",
-      "slug": "fintokei",
-      "plan": "ProTrader 100K",
-      "account_size_usd": 100000.0,
-      "total_usd": 549.0,
-      "eval_price_usd": 549.0,
-      "needs_code": false,
-      "price_used_usd": 549.0,
-      "activation_fee_usd": null,
-      "eval_list_price_usd": null,
-      "source_url": "https://www.fintokei.com/"
     },
     {
       "firm": "Hola Prime",
@@ -731,9 +876,22 @@
       "source_url": "https://fundingpips.com/"
     },
     {
+      "firm": "FX2 Funding",
+      "slug": "fx2-funding",
+      "plan": "1-Step 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 565.0,
+      "eval_price_usd": 565.0,
+      "needs_code": false,
+      "price_used_usd": 565.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://fx2funding.com/funding-programs/"
+    },
+    {
       "firm": "Funded Academy",
       "slug": "funded-academy",
-      "plan": "2 Step Standard",
+      "plan": "2 Step Pro Flex",
       "account_size_usd": 100000.0,
       "total_usd": 566.99,
       "eval_price_usd": 566.99,
@@ -770,17 +928,17 @@
       "source_url": "https://fundingtraders.com/"
     },
     {
-      "firm": "Lark Funding",
-      "slug": "lark-funding",
-      "plan": "1-Step Max 100K",
+      "firm": "Funded7",
+      "slug": "funded7",
+      "plan": "PAYG 100K",
       "account_size_usd": 100000.0,
-      "total_usd": 599.0,
-      "eval_price_usd": 599.0,
+      "total_usd": 597.0,
+      "eval_price_usd": 149.0,
       "needs_code": false,
-      "price_used_usd": 599.0,
-      "activation_fee_usd": null,
+      "price_used_usd": 149.0,
+      "activation_fee_usd": 448.0,
       "eval_list_price_usd": null,
-      "source_url": "https://larkfunding.com/?program=beta"
+      "source_url": "https://funded7.com/two-phase/"
     },
     {
       "firm": "Pipstone Capital",
@@ -809,19 +967,6 @@
       "source_url": "https://challenges.eightcap.com/"
     },
     {
-      "firm": "Goat Funded Trader",
-      "slug": "goat-funded-trader",
-      "plan": "Pay Later 100K",
-      "account_size_usd": 100000.0,
-      "total_usd": 603.0,
-      "eval_price_usd": 5.0,
-      "needs_code": false,
-      "price_used_usd": 5.0,
-      "activation_fee_usd": 598.0,
-      "eval_list_price_usd": null,
-      "source_url": "https://help.goatfundedtrader.com/en/articles/12822025-pay-later-model"
-    },
-    {
       "firm": "Blueberry Funded",
       "slug": "blueberry-funded",
       "plan": "1-Step 100K",
@@ -833,19 +978,6 @@
       "activation_fee_usd": null,
       "eval_list_price_usd": null,
       "source_url": "https://help.blueberryfunded.com/en/articles/15285827-account-resets"
-    },
-    {
-      "firm": "Blue Guardian",
-      "slug": "blue-guardian",
-      "plan": "Instant Standard 100K",
-      "account_size_usd": 100000.0,
-      "total_usd": 623.0,
-      "eval_price_usd": 623.0,
-      "needs_code": false,
-      "price_used_usd": 623.0,
-      "activation_fee_usd": null,
-      "eval_list_price_usd": null,
-      "source_url": "https://blueguardian.com/#evaluation"
     },
     {
       "firm": "Orion Funded",
@@ -861,19 +993,6 @@
       "source_url": "https://www.orionfunded.com/"
     },
     {
-      "firm": "Atlas Funded",
-      "slug": "atlas-funded",
-      "plan": "Instant 100K",
-      "account_size_usd": 100000.0,
-      "total_usd": 635.0,
-      "eval_price_usd": 635.0,
-      "needs_code": true,
-      "price_used_usd": 635.0,
-      "activation_fee_usd": null,
-      "eval_list_price_usd": 635.0,
-      "source_url": "https://www.atlasfunded.com/evaluations"
-    },
-    {
       "firm": "TakeCap FT",
       "slug": "takecap-ft",
       "plan": "2-Phase Consistency 100K",
@@ -885,19 +1004,6 @@
       "activation_fee_usd": 0.0,
       "eval_list_price_usd": 655.0,
       "source_url": "https://takecapft.com/en/"
-    },
-    {
-      "firm": "WeMasterTrade",
-      "slug": "wemastertrade",
-      "plan": "51010 100K",
-      "account_size_usd": 100000.0,
-      "total_usd": 656.0,
-      "eval_price_usd": 656.0,
-      "needs_code": false,
-      "price_used_usd": 656.0,
-      "activation_fee_usd": null,
-      "eval_list_price_usd": 820.0,
-      "source_url": "https://wemastertrade.com/instant/"
     },
     {
       "firm": "FTUK",
@@ -926,19 +1032,6 @@
       "source_url": "https://fundedtradernetwork.com/"
     },
     {
-      "firm": "TigerFunded",
-      "slug": "tigerfunded",
-      "plan": "Instant Elite 100K",
-      "account_size_usd": 100000.0,
-      "total_usd": 704.0,
-      "eval_price_usd": 704.0,
-      "needs_code": true,
-      "price_used_usd": 704.0,
-      "activation_fee_usd": null,
-      "eval_list_price_usd": 704.0,
-      "source_url": "https://tigerfunded.com/"
-    },
-    {
       "firm": "Sure Leverage Funding",
       "slug": "sure-leverage-funding",
       "plan": "1-Step Evaluation 100K",
@@ -950,32 +1043,6 @@
       "activation_fee_usd": null,
       "eval_list_price_usd": null,
       "source_url": "https://sureleveragefunding.com/challenges"
-    },
-    {
-      "firm": "DPFunded",
-      "slug": "dpfunded",
-      "plan": "1-Stage Master 100K",
-      "account_size_usd": 100000.0,
-      "total_usd": 758.0,
-      "eval_price_usd": 758.0,
-      "needs_code": false,
-      "price_used_usd": 758.0,
-      "activation_fee_usd": null,
-      "eval_list_price_usd": null,
-      "source_url": "https://dpfunded.com/en"
-    },
-    {
-      "firm": "FundedHive",
-      "slug": "fundedhive",
-      "plan": "Pay After You Pass 1-Step Bee 100K",
-      "account_size_usd": 100000.0,
-      "total_usd": 1248.0,
-      "eval_price_usd": 249.0,
-      "needs_code": false,
-      "price_used_usd": 249.0,
-      "activation_fee_usd": 999.0,
-      "eval_list_price_usd": null,
-      "source_url": "https://fundedhive.com/"
     },
     {
       "firm": "NYS Markets",
@@ -1008,6 +1075,6 @@
     "Data only. 'Not stated' means the firm's pages we read do not say. It is not a finding either way.",
     "Prices change often and promotions are frequent. Each value is the price shown on the check date.",
     "Regulatory status is shown only where the firm states it.",
-    "Promo codes: 162 plans at 12 firms show a price that the firm's own page ties to a promo code. We never publish codes. The median uses the firm's own price without the code; where its page states none, the plan is left out."
+    "Promo codes: 176 plans at 12 firms show a price that the firm's own page ties to a promo code. We never publish codes. The median uses the firm's own price without the code; where its page states none, the plan is left out."
   ]
 }

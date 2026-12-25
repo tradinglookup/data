@@ -1,20 +1,24 @@
 {
   "title": "CFD loss-rate series",
   "version": "1.0.0",
-  "as_of": "2026-10-06",
-  "count": 31,
+  "as_of": "2026-12-25",
+  "first_read": "2026-10-06",
+  "oldest_read": "2026-10-06",
+  "read_earlier": 9,
+  "count": 29,
   "fetched_from": "UK",
   "regulators": {
     "BaFin": 1,
     "CySEC": 6,
-    "FCA": 22,
+    "FCA": 20,
     "Not confirmed": 2
   },
-  "median_pct": 73.46,
-  "mean_pct": 70.4,
+  "median_pct": 70.0,
+  "mean_pct": 70.5,
   "min": {
-    "pct": 51.0,
+    "pct": 55.0,
     "brokers": [
+      "Darwinex",
       "eToro"
     ]
   },
@@ -25,25 +29,25 @@
     ]
   },
   "fca_only": {
-    "count": 22,
-    "median_pct": 71.8,
-    "mean_pct": 70.41,
+    "count": 20,
+    "median_pct": 70.0,
+    "mean_pct": 70.35,
     "min_pct": 55.0,
-    "max_pct": 78.23
+    "max_pct": 78.0
   },
-  "headline": "On 6 October 2026 (7 figures updated on 13 October 2026), the median CFD provider in our set said 73.46% of its retail accounts lose money, across 31 CFD providers whose sites we read from the UK (range 51% to 84%; the 51% figure is eToro's, whose legal entity we haven't confirmed). Provisional: an independent automated second read on 13 October 2026 matched 16 of 31 figures.",
+  "headline": "On 25 December 2026 (9 figures last read earlier, from 6 October 2026), the median CFD provider in our set said 70% of its retail accounts lose money, across 29 CFD providers whose sites we read from the UK (range 55% to 84%; the 55% figure is eToro's, whose legal entity we haven't confirmed). Provisional: a second automated read on another day matched 21 of 29 figures.",
   "release_status": "provisional",
   "second_read": {
-    "date": "2026-10-13",
-    "what": "Independent automated second read of each source page (not a person). Honest user agent, robots.txt respected, no bot-wall bypass.",
-    "fetched_from": "the build environment in the US (Ohio), not the UK",
-    "evidence": "data/raw/evidence-archive/cfd-reread/2026-10-13",
+    "date": "2026-12-25",
+    "what": "Another automated read of each source page on a different day (not a person). Honest user agent, robots.txt respected, no bot-wall bypass. Each row carries its own date.",
+    "fetched_from": "UK (our own computer, automated read); the read of 2026-10-13 ran from the build environment in the US (Ohio), not the UK",
+    "evidence": "data/raw/evidence-archive/cfd-reread",
     "counts": {
-      "match": 16,
+      "match": 21,
       "changed": 0,
-      "not_found": 5,
-      "blocked": 10,
-      "none": 0
+      "not_found": 0,
+      "blocked": 7,
+      "none": 1
     },
     "changed": []
   },
@@ -56,18 +60,6 @@
   ],
   "warning_text_mismatches": [],
   "change_vs_earliest_history": [
-    {
-      "broker": "eToro",
-      "slug": "etoro",
-      "live_pct": 51.0,
-      "earliest_quarter": "2018-Q4",
-      "earliest_pct": 65.0,
-      "change_points": -14.0,
-      "history_quarters": 14,
-      "history_flags": [
-        "entity unclear"
-      ]
-    },
     {
       "broker": "Tickmill",
       "slug": "tickmill",
@@ -87,6 +79,18 @@
       "change_points": -12.79,
       "history_quarters": 32,
       "history_flags": []
+    },
+    {
+      "broker": "eToro",
+      "slug": "etoro",
+      "live_pct": 55.0,
+      "earliest_quarter": "2018-Q4",
+      "earliest_pct": 65.0,
+      "change_points": -10.0,
+      "history_quarters": 14,
+      "history_flags": [
+        "entity unclear"
+      ]
     },
     {
       "broker": "CMC Markets",
@@ -119,18 +123,6 @@
       "history_flags": []
     },
     {
-      "broker": "Spreadex",
-      "slug": "spreadex",
-      "live_pct": 61.0,
-      "earliest_quarter": "2018-Q3",
-      "earliest_pct": 67.0,
-      "change_points": -6.0,
-      "history_quarters": 33,
-      "history_flags": [
-        "same figure 6 quarters running (page may not have been updated)"
-      ]
-    },
-    {
       "broker": "AvaTrade",
       "slug": "avatrade",
       "live_pct": 65.0,
@@ -154,34 +146,12 @@
       "history_flags": []
     },
     {
-      "broker": "Trading 212",
-      "slug": "trading-212",
-      "live_pct": 74.0,
-      "earliest_quarter": "2018-Q3",
-      "earliest_pct": 80.0,
-      "change_points": -6.0,
-      "history_quarters": 13,
-      "history_flags": [
-        "same figure 10 quarters running (page may not have been updated)"
-      ]
-    },
-    {
-      "broker": "XTB",
-      "slug": "xtb",
-      "live_pct": 74.0,
-      "earliest_quarter": "2018-Q3",
-      "earliest_pct": 80.0,
-      "change_points": -6.0,
-      "history_quarters": 33,
-      "history_flags": []
-    },
-    {
       "broker": "Swissquote",
       "slug": "swissquote",
-      "live_pct": 78.23,
+      "live_pct": 76.92,
       "earliest_quarter": "2025-Q2",
       "earliest_pct": 82.48,
-      "change_points": -4.25,
+      "change_points": -5.56,
       "history_quarters": 6,
       "history_flags": []
     },
@@ -198,6 +168,18 @@
       ]
     },
     {
+      "broker": "Spreadex",
+      "slug": "spreadex",
+      "live_pct": 64.0,
+      "earliest_quarter": "2018-Q3",
+      "earliest_pct": 67.0,
+      "change_points": -3.0,
+      "history_quarters": 33,
+      "history_flags": [
+        "same figure 6 quarters running (page may not have been updated)"
+      ]
+    },
+    {
       "broker": "Pepperstone",
       "slug": "pepperstone",
       "live_pct": 73.6,
@@ -205,6 +187,16 @@
       "earliest_pct": 76.5,
       "change_points": -2.9,
       "history_quarters": 24,
+      "history_flags": []
+    },
+    {
+      "broker": "XTB",
+      "slug": "xtb",
+      "live_pct": 78.0,
+      "earliest_quarter": "2018-Q3",
+      "earliest_pct": 80.0,
+      "change_points": -2.0,
+      "history_quarters": 33,
       "history_flags": []
     },
     {
@@ -258,16 +250,6 @@
       "history_flags": []
     },
     {
-      "broker": "Capital.com",
-      "slug": "capital-com",
-      "live_pct": 65.0,
-      "earliest_quarter": null,
-      "earliest_pct": null,
-      "change_points": null,
-      "history_quarters": 0,
-      "history_flags": []
-    },
-    {
       "broker": "FXCM Europe",
       "slug": "fxcm-europe",
       "live_pct": 65.0,
@@ -298,9 +280,29 @@
       "history_flags": []
     },
     {
+      "broker": "Capital.com",
+      "slug": "capital-com",
+      "live_pct": 69.0,
+      "earliest_quarter": null,
+      "earliest_pct": null,
+      "change_points": null,
+      "history_quarters": 0,
+      "history_flags": []
+    },
+    {
       "broker": "ActivTrades",
       "slug": "activtrades",
-      "live_pct": 69.0,
+      "live_pct": 70.0,
+      "earliest_quarter": null,
+      "earliest_pct": null,
+      "change_points": null,
+      "history_quarters": 0,
+      "history_flags": []
+    },
+    {
+      "broker": "OANDA",
+      "slug": "oanda",
+      "live_pct": 73.0,
       "earliest_quarter": null,
       "earliest_pct": null,
       "change_points": null,
@@ -338,26 +340,6 @@
       "history_flags": []
     },
     {
-      "broker": "ThinkMarkets",
-      "slug": "thinkmarkets",
-      "live_pct": 75.0,
-      "earliest_quarter": null,
-      "earliest_pct": null,
-      "change_points": null,
-      "history_quarters": 0,
-      "history_flags": []
-    },
-    {
-      "broker": "OANDA",
-      "slug": "oanda",
-      "live_pct": 76.6,
-      "earliest_quarter": null,
-      "earliest_pct": null,
-      "change_points": null,
-      "history_quarters": 0,
-      "history_flags": []
-    },
-    {
       "broker": "Eightcap",
       "slug": "eightcap",
       "live_pct": 78.0,
@@ -376,6 +358,43 @@
       "change_points": null,
       "history_quarters": 0,
       "history_flags": []
+    }
+  ],
+  "max_read_age_days": 90,
+  "not_confirmed": [
+    {
+      "broker": "ThinkMarkets",
+      "slug": "thinkmarkets",
+      "entity": "TF Global Markets (UK) Limited",
+      "regulator": "FCA",
+      "status": "not confirmed",
+      "reason": "conflict",
+      "site_pct": "75",
+      "site_read_at": "2026-10-06",
+      "site_url": "https://www.thinkmarkets.com/en/",
+      "site_warning_text": "75% of retail investor accounts lose money when trading CFDs with this provider",
+      "listing_pct": "64.65",
+      "listing_store": "Apple App Store",
+      "listing_updated_at": "2026-12-19",
+      "listing_read_at": "2026-12-24",
+      "listing_url": "https://apps.apple.com/gb/app/thinkmarkets-trading/id329476057"
+    },
+    {
+      "broker": "Trading 212",
+      "slug": "trading-212",
+      "entity": "Trading 212 UK Ltd",
+      "regulator": "FCA",
+      "status": "not confirmed",
+      "reason": "conflict",
+      "site_pct": "74",
+      "site_read_at": "2026-10-06",
+      "site_url": "https://www.trading212.com/cfd",
+      "site_warning_text": "74% of retail investor accounts lose money when trading CFDs with this provider",
+      "listing_pct": "77",
+      "listing_store": "Apple App Store and Google Play",
+      "listing_updated_at": "2026-12-22",
+      "listing_read_at": "2026-12-24",
+      "listing_url": "https://apps.apple.com/gb/app/trading-212/id566325832"
     }
   ],
   "excluded_no_figure": [
@@ -416,7 +435,7 @@
     }
   ],
   "notes": [
-    "Every figure is measured: the broker's own mandated risk warning, read from its website from the UK on the as_of date.",
+    "Every figure is measured: the broker's own mandated risk warning, read from its website from the UK on the date in its checked_at column (most on the as_of date).",
     "Change vs earliest history compares today's live figure with the first archived (Wayback) figure; the live page and the archived page are not always the same URL. Brokers with history_flags should not be used in comparisons.",
     "Figures are trailing 12 months and refreshed quarterly by each firm.",
     "Regulator comes from our own list of firms, not yet checked on a regulator's register. Where the legal entity is not confirmed, the regulator is 'Not confirmed' and the row is left out of the regulator split and fca_only."

@@ -1,7 +1,7 @@
 {
  "dataset": "trader-vps",
  "title": "Trading VPS hosting",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-25",
  "version": "0.1.0",
  "entities": [
   {
@@ -18,8 +18,215 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "37b210e8a5cb1fa0d950899bf937c1bb49c1558fde659fc005047ce37d11398a"
+    },
+    {
+     "key": "beeksfx-vps-page",
+     "url": "https://beeksgroup.com/products/trading-infrastructure/virtual-private-servers-vps/",
+     "purpose": "vps",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "7be47bd5ba068831468b0bf4f6aeba8d1c8eb209d3b7947f0b3b42072eb680c3"
+    },
+    {
+     "key": "beeksfx-terms",
+     "url": "https://beeksgroup.com/landing-pages/checkout-terms-conditions/",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "39621a8282984b395d7e0e1ad84fa7446298489754b5266ce3c8474531f201ab"
+    },
+    {
+     "key": "beeksfx-cancel",
+     "url": "https://beeksgroup.com/landing-pages/cancellation-of-service/",
+     "purpose": "cancel",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "bdfce928185df456d0c0bd216e61e965343f12ee3a77e5f9b79c702ffdbe22f2"
+    }
+   ]
+  },
+  {
+   "entity_slug": "chartvps",
+   "entity_name": "ChartVPS",
+   "homepage": "https://chartvps.com/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "chartvps-pricing",
+     "url": "https://chartvps.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "fcd362211359351ef73bc9305e9ad6a06140000cda8b9a745ccced08c870f931"
+    },
+    {
+     "key": "chartvps-fair",
+     "url": "https://chartvps.com/fair-pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "ed99019ddfc4e541cdc59ce4bebf9c386ad487bd175fc205e23d094f8afd6684"
+    },
+    {
+     "key": "chartvps-mini",
+     "url": "https://chartvps.com/mini",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "2b797edc32a0e4c541839565eb757186b5307e09a5f97fd45515df9c19b99f0c"
+    },
+    {
+     "key": "chartvps-alpha",
+     "url": "https://chartvps.com/alpha",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "98da1f4037823c62496c8b1abafb89c530117b47a7ff81e8a67734a7cf2c5599"
+    },
+    {
+     "key": "chartvps-delta",
+     "url": "https://chartvps.com/delta",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "03538fd672b7330abbaf36fc70e913e1251d83c9862105595a50722dc86325fb"
+    },
+    {
+     "key": "chartvps-refund",
+     "url": "https://chartvps.com/refund-policy",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "2e511a859b3d52b7118e2519281b66cf635e393ddd2f4253f4703e169459439b"
+    },
+    {
+     "key": "chartvps-terms",
+     "url": "https://chartvps.com/terms-of-service",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "fee324dded127f0797747baaccfaf97a709bbd4651c2d4c6300d148bc4d21810"
+    },
+    {
+     "key": "chartvps-tech",
+     "url": "https://chartvps.com/technology",
+     "purpose": "locations",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "b9de67ffe5bc8a0f51319b861654e7105981ed3d61d224b8eaebebd792c00c53"
+    },
+    {
+     "key": "chartvps-alpha-js",
+     "url": "https://chartvps.com/alpha",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "ee607ada988e401effba79b78d6cf006e3a122279620ba24a0960234bde48416"
+    }
+   ]
+  },
+  {
+   "entity_slug": "cheap-forex-vps",
+   "entity_name": "Cheap Forex VPS",
+   "homepage": "https://cheapforexvps.com/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "cheapforexvps-home",
+     "url": "https://cheapforexvps.com/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "0c79691b29766a4da67dc91b2eb592aa588592e289552a1d9c753ee11b18c829"
+    },
+    {
+     "key": "cheapforexvps-hosting",
+     "url": "https://cheapforexvps.com/forex-vps-hosting/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "908d10a3bb8d30f73d76c5678fa6775c44a3c01e08b26fdce86e1075179c2479"
+    },
+    {
+     "key": "cheapforexvps-terms",
+     "url": "https://cheapforexvps.com/terms-conditions/",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "c00ede978a8747fcffe872c5f8f94d43ddfbc4b91563522095ca3b770ea70f37"
+    }
+   ]
+  },
+  {
+   "entity_slug": "crosstrade-vps",
+   "entity_name": "CrossTrade VPS",
+   "homepage": "https://crosstrade.io/vps",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "crosstradevps-page",
+     "url": "https://crosstrade.io/vps",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "ab2ef8175f5a029741eeae2101a8b5d54a7b053be606cfa166ece223c7ba30f5"
+    },
+    {
+     "key": "crosstradevps-terms",
+     "url": "https://crosstrade.io/legal/vps-terms-of-service",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "20af5e7e7a8e230643e970ac848cd4675651f5bfddf9625159fff5b4c34bbfab"
+    },
+    {
+     "key": "crosstradevps-refund",
+     "url": "https://crosstrade.io/legal/refund-policy",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "ee23a8ddbfa0fda9ac20e83e879eeae90ae5d0305f9ca704e56e9a6028dd9543"
     }
    ]
   },
@@ -37,8 +244,196 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
-     "sha256": "737700213ea5d8b24aa6c30597b70f55610bd508f67cdb130c33742c0e97aa5f"
+     "checked_at": "2026-12-25",
+     "sha256": "6d4d98f4727e18dbb56ba35f7689e5845962834b1cca079832050caf85fd15aa"
+    },
+    {
+     "key": "forexvps-hosting",
+     "url": "https://www.forexvps.net/forex-vps-hosting",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "7821f99fe7f171d197d0711927a3bab73170fc4fd1ba65d731ca441d04280a2f"
+    },
+    {
+     "key": "forexvps-terms",
+     "url": "https://www.forexvps.net/terms",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "7ec8a39f3d62fa0c9987f40eb95115ae866cc0a0fd17c5afbfc0735d736cc240"
+    },
+    {
+     "key": "forexvps-cancel",
+     "url": "https://www.forexvps.net/knowledge-base/how-to-cancel-your-forex-vps-subscription/",
+     "purpose": "cancel",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "22ed9f41b300db5abb8c2253e9db763b9d68171365487f33602f5afc83aebc8d"
+    },
+    {
+     "key": "forexvps-billing",
+     "url": "https://www.forexvps.net/knowledge-base/vps-billing-cycle-forexvps/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "24265c0f1a93286f511571b41edac63d4cb856070f86e952097e4c1a97273dcf"
+    },
+    {
+     "key": "forexvps-ninja",
+     "url": "https://www.forexvps.net/trading-platforms/ninjatrader",
+     "purpose": "platforms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "d5e5b8b6f198ec9916e7d6c02e5e29210b38aef52a3794958480fa261b65c51d"
+    },
+    {
+     "key": "forexvps-latency",
+     "url": "https://www.forexvps.net/forex-broker-latency",
+     "purpose": "locations",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "9d28576d7785490261405cd39527461923f7fdeef638fb3c223c226ccf092854"
+    },
+    {
+     "key": "forexvps-copier",
+     "url": "https://www.forexvps.net/trade-copier",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "60c9ab25995bbc4d5dd39ab7f707f1f3f3d0afc5066f0b6c64e6382bed79a3db"
+    },
+    {
+     "key": "forexvps-plans-js",
+     "url": "https://www.forexvps.net/forex-vps-hosting",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "608747cd8421fbf2eea7940c1839815fefb1935373a31746f7c41fe33beb8181"
+    }
+   ]
+  },
+  {
+   "entity_slug": "nycservers",
+   "entity_name": "New York City Servers",
+   "homepage": "https://newyorkcityservers.com/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "nycs-home",
+     "url": "https://newyorkcityservers.com/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "081806d4008738337b274e1b9e3769bd53cd8f448fe1ac70cab6e48522bf2bca"
+    },
+    {
+     "key": "nycs-forex",
+     "url": "https://newyorkcityservers.com/forex-vps",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "b50b2962f9478a4dbe70bc656e5aae569e25e1cff3081544581e5dd7544a183e"
+    },
+    {
+     "key": "nycs-ninja",
+     "url": "https://newyorkcityservers.com/ninjatrader-vps",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "94860ef7d5372a55350676b95628347c521391b95169e22f26ad66a493892501"
+    },
+    {
+     "key": "nycs-refund",
+     "url": "https://newyorkcityservers.com/refund-policy",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "05628976a666b8b7abb7aba6efa02df9f249cb8edabc53fd70d7fe35037198d5"
+    },
+    {
+     "key": "nycs-terms",
+     "url": "https://newyorkcityservers.com/terms-of-service",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "2f57e0eaf8c3bef0e7d7ce62ccf99249a054659877640099d08a1fd360487da9"
+    }
+   ]
+  },
+  {
+   "entity_slug": "ninjamobiletrader",
+   "entity_name": "NinjaMobileTrader VPS",
+   "homepage": "https://ninjamobiletrader.com/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "ninjamobile-home",
+     "url": "https://ninjamobiletrader.com/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "c458660e7b73027e50d5e5be1600f73553fc16e4acf03f56b7ee45f358a2683a"
+    },
+    {
+     "key": "ninjamobile-ninja",
+     "url": "https://ninjamobiletrader.com/blog/ninjatrader-vps/",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "370e9662e22138b6e771a50608c265fb439920495a64124623358134345e7a14"
+    },
+    {
+     "key": "ninjamobile-lowlat",
+     "url": "https://ninjamobiletrader.com/blog/low-latency-futures-vps/",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "2193a9728069c456d308dbadd67137a2b661e3acf3f54365e367cf2c575a4f99"
+    },
+    {
+     "key": "ninjamobile-terms",
+     "url": "https://ninjamobiletrader.com/terms-of-service",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "19619989f1585ebec25d064ecb3542ebe065a9601d79f8381818b1fc6996e6d4"
     }
    ]
   },
@@ -56,7 +451,7 @@
      "outcome": "blocked",
      "http_status": "429",
      "note": "HTTP 429; not retried",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": ""
     }
    ]
@@ -75,8 +470,127 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
-     "sha256": "88cf68eadc5cf69b553d7d29406ae057f8ee569f04a186706e71d9c6569115ac"
+     "checked_at": "2026-12-25",
+     "sha256": "ca811ff706d3dceca94850257dc0d88da0a5a45c20640e364d2032649198adbd"
+    },
+    {
+     "key": "tradingfxvps-cme",
+     "url": "https://tradingfxvps.com/cme-aurora-vps/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "889af9c1876656d7dd981fdbbdae1e690528943b7a558c383a131769299a0538"
+    },
+    {
+     "key": "tradingfxvps-cme2",
+     "url": "https://tradingfxvps.com/services-cme-aurora-vps-futures-hosting/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "7876e8d57661a8a26f01b4bffe02929075c46cf80e80d2674ca7d3e57ad2e841"
+    },
+    {
+     "key": "tradingfxvps-planguide",
+     "url": "https://tradingfxvps.com/a-guide-in-choosing-the-right-trading-fx-vps-plan-for-you/",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "bed1ad21ebf7c8915cee702349a324e0f955142708bd4561785dacae7a49e233"
+    },
+    {
+     "key": "tradingfxvps-plans",
+     "url": "https://tradingfxvps.com/services/forex-vps-plan/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "cbd8621d496370d0388905058d091c6f7336e5ebced2584d3264b2a61ff9b404"
+    },
+    {
+     "key": "tradingfxvps-futures",
+     "url": "https://tradingfxvps.com/services/cme-aurora-vps-futures-hosting/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "1d1b7779f1978f90906c97df768bf3efb321a62edf1c11e6255fa1bead8dc002"
+    },
+    {
+     "key": "tradingfxvps-faq",
+     "url": "https://tradingfxvps.com/faq/",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "fb3cc48eee747a3b8fb6750fd787444999f4e6a9b57a004386481d443832f578"
+    },
+    {
+     "key": "tradingfxvps-terms",
+     "url": "https://tradingfxvps.com/legal/terms-and-conditions/",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "818ffcf3cee58c85d2025fb02e073baef4d605cc0c51fafb758ae43d7d63af78"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tradingvps",
+   "entity_name": "TradingVPS",
+   "homepage": "https://tradingvps.io/",
+   "affiliate_programme": "No active affiliate link on TradingLookup",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "tradingvps-home",
+     "url": "https://tradingvps.io/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "14e5ea8a93bb241f1d5f14ad1b466509504a274b6a6e6be40cc388eb9c2f77a3"
+    },
+    {
+     "key": "tradingvps-chicago",
+     "url": "https://tradingvps.io/chicago-vps/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "b66147c973b450c8f9c5ce1ce9fe76524a52c5ce464fb3f4fc24ebd93d1dec15"
+    },
+    {
+     "key": "tradingvps-ninja",
+     "url": "https://tradingvps.io/platforms/ninjatrader-vps/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "0d26918a5390817e61afd53b8f9efc6a3c16d17bc38dc4c5fcc3df56a4b98c8a"
+    },
+    {
+     "key": "tradingvps-terms",
+     "url": "https://tradingvps.io/terms-conditions/",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "8a1dcb933c64624bfce199dea3547e977c46ffa233dac991727af3be03ae3360"
     }
    ]
   }
@@ -86,10 +600,10 @@
   "network_note": "Fetched from a cloud network outside the UK; vendors' own pages only"
  },
  "counts": {
-  "claims": 21,
-  "measured": 20,
-  "unverified": 1,
-  "pages_ok": 3,
-  "pages_total": 4
+  "claims": 215,
+  "measured": 213,
+  "unverified": 2,
+  "pages_ok": 49,
+  "pages_total": 50
  }
 }

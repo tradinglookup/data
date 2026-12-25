@@ -3,7 +3,7 @@
   "name": "cfd-loss-rates",
   "title": "CFD loss-rate series: share of retail accounts losing money, by provider",
   "version": "1.0.0",
-  "created": "2026-10-06",
+  "created": "2026-12-25",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -136,6 +136,95 @@
       }
     },
     {
+      "name": "cfd-loss-rates-not-confirmed",
+      "path": "cfd-loss-rates-not-confirmed.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "slug"
+        ],
+        "fields": [
+          {
+            "name": "broker",
+            "type": "string",
+            "description": "broker"
+          },
+          {
+            "name": "slug",
+            "type": "string",
+            "description": "slug"
+          },
+          {
+            "name": "entity",
+            "type": "string",
+            "description": "entity"
+          },
+          {
+            "name": "regulator",
+            "type": "string",
+            "description": "regulator"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "status"
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "description": "conflict: the firm's site and its newer app listing disagree; old: last read more than 90 days before the newest reading"
+          },
+          {
+            "name": "site_pct",
+            "type": "string",
+            "description": "% on the firm's own site, last time we could read it"
+          },
+          {
+            "name": "site_read_at",
+            "type": "string",
+            "description": "site read at"
+          },
+          {
+            "name": "site_url",
+            "type": "string",
+            "description": "site url"
+          },
+          {
+            "name": "site_warning_text",
+            "type": "string",
+            "description": "site warning text"
+          },
+          {
+            "name": "listing_pct",
+            "type": "string",
+            "description": "% on the firm's own UK app store listing"
+          },
+          {
+            "name": "listing_store",
+            "type": "string",
+            "description": "listing store"
+          },
+          {
+            "name": "listing_updated_at",
+            "type": "string",
+            "description": "listing updated at"
+          },
+          {
+            "name": "listing_read_at",
+            "type": "string",
+            "description": "listing read at"
+          },
+          {
+            "name": "listing_url",
+            "type": "string",
+            "description": "listing url"
+          }
+        ]
+      }
+    },
+    {
       "name": "cfd-loss-rates-history",
       "path": "cfd-loss-rates-history.csv",
       "profile": "tabular-data-resource",
@@ -155,7 +244,7 @@
           {
             "name": "slug",
             "type": "string",
-            "description": "URL-safe id, joins to the live file"
+            "description": "URL-safe id, joins to the live or the not-confirmed file"
           },
           {
             "name": "entity",
@@ -189,16 +278,7 @@
             "description": "The warning sentence on the archived page, verbatim"
           }
         ]
-      },
-      "foreignKeys": [
-        {
-          "fields": "slug",
-          "reference": {
-            "resource": "cfd-loss-rates-live",
-            "fields": "slug"
-          }
-        }
-      ]
+      }
     },
     {
       "name": "cfd-loss-rates-observations",
@@ -221,7 +301,7 @@
           {
             "name": "slug",
             "type": "string",
-            "description": "URL-safe id, joins to the live file"
+            "description": "URL-safe id, joins to the live or the not-confirmed file"
           },
           {
             "name": "observed_at",
@@ -251,7 +331,7 @@
           {
             "name": "read_type",
             "type": "string",
-            "description": "first_read (the published reading; '(superseded)' when corrected), uk_browser_read (published) for a corrected figure, or second_read (match/changed)"
+            "description": "first_read (the published reading; '(superseded)' when corrected), uk_browser_read (published) for the 13 October 2026 corrections, second_read (match/changed), or uk_read for each later read from the UK; the newest one is published"
           },
           {
             "name": "fetch_location",
@@ -269,16 +349,7 @@
             "description": "sha256 of the page text and, for second reads, the saved file"
           }
         ]
-      },
-      "foreignKeys": [
-        {
-          "fields": "slug",
-          "reference": {
-            "resource": "cfd-loss-rates-live",
-            "fields": "slug"
-          }
-        }
-      ]
+      }
     },
     {
       "name": "cfd-loss-rates-summary",

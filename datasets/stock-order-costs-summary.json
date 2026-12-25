@@ -1,0 +1,152 @@
+{
+  "title": "What a 1,000 order in US shares costs",
+  "as_of": "2026-12-24",
+  "order_size": 1000,
+  "formula": "total_cost = commission_amount + order_size x conversion_fee_pct / 100, in order_currency, for one buy order of 1,000. If the commission is a percent, commission_amount = order_size x commission_pct / 100.",
+  "basis": "The fees are quoted from each broker's own pages. The totals are our arithmetic.",
+  "not_included": [
+    "the bid-ask spread and the exchange rate itself",
+    "monthly plan fees and custody fees (see regular_fee_stated)",
+    "the second conversion and the fees passed on when you sell",
+    "taxes"
+  ],
+  "brokers_with_a_total": 20,
+  "accounts_with_a_total": 23,
+  "currencies": {
+    "CAD": {
+      "accounts": 1,
+      "lowest": "15.00",
+      "highest": "15.00"
+    },
+    "GBP": {
+      "accounts": 12,
+      "lowest": "1.00",
+      "highest": "16.85"
+    },
+    "USD": {
+      "accounts": 10,
+      "lowest": "0.00",
+      "highest": "0.00"
+    }
+  },
+  "statuses": {
+    "missing_input": "the pages we hold do not give a fee the sum needs",
+    "two_currencies": "both fees are stated, but in different currencies, so we show them without a total",
+    "not_read": "the page changed or was not read; we are re-checking it"
+  },
+  "left_out": [
+    {
+      "firm_slug": "degiro",
+      "firm_name": "DEGIRO",
+      "account": "UK account",
+      "order_currency": "GBP",
+      "why": "The commission is in euros and the order is in pounds. Adding them up would need an exchange rate, which the broker does not state.",
+      "status": "two_currencies",
+      "commission_amount": "2.00",
+      "commission_pct": "",
+      "conversion_needed": "yes",
+      "conversion_fee_pct": "0.25",
+      "commission_quote": "US Stocks COMMISSION €1 + HANDLING €1",
+      "commission_source_url": "https://www.degiro.com/uk/fees",
+      "commission_checked_at": "2026-12-24",
+      "conversion_quote": "Our fee for currency conversion is 0.25%",
+      "conversion_source_url": "https://www.degiro.com/uk/fees",
+      "conversion_checked_at": "2026-12-24",
+      "commission_currency": "EUR"
+    },
+    {
+      "firm_slug": "stake",
+      "firm_name": "Stake",
+      "account": "Stake Wall St",
+      "order_currency": "AUD",
+      "why": "The commission is in US dollars and the order is in Australian dollars. Adding them up would need an exchange rate, which the broker does not state.",
+      "status": "two_currencies",
+      "commission_amount": "3.00",
+      "commission_pct": "",
+      "conversion_needed": "yes",
+      "conversion_fee_pct": "0.55",
+      "commission_quote": "US$3 /trade",
+      "commission_source_url": "https://hellostake.com/au/pricing",
+      "commission_checked_at": "2026-12-24",
+      "conversion_quote": "Our FX fee of 55 bps",
+      "conversion_source_url": "https://hellostake.com/au/pricing",
+      "conversion_checked_at": "2026-12-24",
+      "commission_currency": "USD"
+    },
+    {
+      "firm_slug": "commsec",
+      "firm_name": "CommSec",
+      "account": "International Shares account",
+      "order_currency": "AUD",
+      "why": "The commission is in US dollars and the order is in Australian dollars. Adding them up would need an exchange rate, which the broker does not state.",
+      "status": "two_currencies",
+      "commission_amount": "5.00",
+      "commission_pct": "",
+      "conversion_needed": "yes",
+      "conversion_fee_pct": "0.55",
+      "commission_quote": "USD$5.00 or 0.12%",
+      "commission_source_url": "https://www.commsec.com.au/support/rates-and-fees.html",
+      "commission_checked_at": "2026-12-24",
+      "conversion_quote": "Foreign Exchange fee 0.55%",
+      "conversion_source_url": "https://www.commsec.com.au/support/rates-and-fees.html",
+      "conversion_checked_at": "2026-12-24",
+      "commission_currency": "USD"
+    },
+    {
+      "firm_slug": "interactive-brokers",
+      "firm_name": "Interactive Brokers",
+      "account": "IBKR Pro",
+      "order_currency": "USD",
+      "why": "Commission is charged per share, so the cost depends on the share price.",
+      "status": "missing_input"
+    },
+    {
+      "firm_slug": "tiger-brokers",
+      "firm_name": "Tiger Brokers",
+      "account": "Singapore account",
+      "order_currency": "SGD",
+      "why": "Commission and platform fee are charged per share in US dollars, so the cost depends on the share price and an exchange rate.",
+      "status": "missing_input"
+    },
+    {
+      "firm_slug": "etoro",
+      "firm_name": "eToro",
+      "account": "Investment account",
+      "order_currency": "USD",
+      "why": "The commission is $1 or $2 depending on your country, and the conversion fee depends on country, payment method and Club level.",
+      "status": "missing_input"
+    },
+    {
+      "firm_slug": "trade-republic",
+      "firm_name": "Trade Republic",
+      "account": "Securities account",
+      "order_currency": "EUR",
+      "why": "The page gives the €1 settlement fee but no conversion rate or fee.",
+      "status": "missing_input"
+    },
+    {
+      "firm_slug": "scalable-capital",
+      "firm_name": "Scalable Capital",
+      "account": "FREE and PRIME+",
+      "order_currency": "EUR",
+      "why": "The page prices trades on European exchanges. It gives no commission for a US exchange and no conversion fee.",
+      "status": "missing_input"
+    },
+    {
+      "firm_slug": "questrade",
+      "firm_name": "Questrade",
+      "account": "Self-directed",
+      "order_currency": "CAD",
+      "why": "Our reader is blocked and the page we last read gives no conversion fee as a percent.",
+      "status": "missing_input"
+    },
+    {
+      "firm_slug": "vanguard-uk",
+      "firm_name": "Vanguard Investor UK",
+      "account": "Personal investor",
+      "order_currency": "GBP",
+      "why": "The pages we hold list Vanguard funds, portfolios and ETFs and give no commission for US shares.",
+      "status": "missing_input"
+    }
+  ]
+}

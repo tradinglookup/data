@@ -1,26 +1,29 @@
 {
   "title": "UK Crypto Licence Tracker",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "release_status": "provisional",
-  "as_of": "2026-12-18",
-  "headline": "As of 18 December 2026, 3 of the 11 crypto exchanges we checked, out of 16 the FCA named in its 2025 consumer research, have a company on the FCA's register of cryptoasset firms: Coinbase, Crypto.com and Kraken. Across all 54 crypto platforms in our UK tracker, 26 are on that register and 28 are not; 8 have an FCA Warning List entry for their own name or website.",
-  "headline_short": "26 of 54 crypto platforms used in the UK are on the FCA cryptoasset register (18 December 2026).",
-  "count": 54,
-  "fca_registered": 26,
-  "not_on_fca_register": 28,
+  "as_of": "2026-12-25",
+  "headline": "As of 25 December 2026, 3 of the 11 crypto exchanges we checked, out of 16 the FCA named in its 2025 consumer research, have a company on the FCA's register of cryptoasset firms: Coinbase, Crypto.com and Kraken. Across all 57 crypto platforms in our UK tracker, 28 are on that register and 29 are not; 8 have an FCA Warning List entry for their own name or website.",
+  "headline_short": "28 of 57 crypto platforms used in the UK are on the FCA cryptoasset register (25 December 2026).",
+  "count": 57,
+  "fca_registered": 28,
+  "not_on_fca_register": 29,
   "fca_warning_list": 8,
+  "registered_no_closure_found": 25,
+  "registered_not_taking_new_uk_customers": 3,
   "registered_uk_exit_announced": 2,
   "not_registered_with_named_approver": 4,
   "via_registered_partner": 0,
   "said_applied_new_regime": 0,
   "said_intends_to_apply_new_regime": 1,
   "labels": {
-    "registered": 24,
-    "not_registered": 14,
+    "registered": 25,
+    "not_registered": 15,
     "not_registered_approver": 4,
     "warning": 8,
     "registered_exit": 2,
-    "no_uk": 2
+    "no_uk": 2,
+    "registered_no_new": 1
   },
   "fca_survey_subset": {
     "named": 16,
@@ -37,13 +40,547 @@
     "firms_on_list": 76,
     "currently_registered": 69,
     "formerly_registered": 7,
-    "url": "https://register.fca.org.uk/s/search?predefined=CA"
+    "url": "https://register.fca.org.uk/s/search?predefined=CA",
+    "firms": [
+      {
+        "name": "ABEX Capital UK Limited",
+        "frn": "933825",
+        "registered": true,
+        "since": "2022-04-07",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002YSStFQAX"
+      },
+      {
+        "name": "AGANT FINANCE LIMITED",
+        "frn": "1037671",
+        "registered": true,
+        "since": "2026-02-11",
+        "url": "https://register.fca.org.uk/s/firm?id=001Sk00000iIWcoIAG"
+      },
+      {
+        "name": "Archax Ltd",
+        "frn": "838656",
+        "registered": true,
+        "since": "2020-08-18",
+        "url": "https://register.fca.org.uk/s/firm?id=0010X00004QQYEvQAP"
+      },
+      {
+        "name": "ASSET REALITY LTD",
+        "frn": "1022133",
+        "registered": true,
+        "since": "2025-06-20",
+        "url": "https://register.fca.org.uk/s/firm?id=001Sk00000MWUkhIAH"
+      },
+      {
+        "name": "AVIAN LABS LTD",
+        "frn": "1035519",
+        "registered": true,
+        "since": "2025-12-23",
+        "url": "https://register.fca.org.uk/s/firm?id=001Sk00000fJPEQIA4"
+      },
+      {
+        "name": "Baillie Gifford & Co Limited",
+        "frn": "119179",
+        "registered": true,
+        "since": "2026-06-22",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000MfFJmAAN"
+      },
+      {
+        "name": "Bank of Scotland plc",
+        "frn": "169628",
+        "registered": true,
+        "since": "2026-12-04",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000MfGrKAAV"
+      },
+      {
+        "name": "BCP TECHNOLOGIES LTD",
+        "frn": "928840",
+        "registered": true,
+        "since": "2021-12-03",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002WMmlWQAT"
+      },
+      {
+        "name": "BITPANDA BROKER UK LTD",
+        "frn": "925234",
+        "registered": true,
+        "since": "2021-10-11",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002UyCuqQAF"
+      },
+      {
+        "name": "Bitpanda Custody Ltd",
+        "frn": "928556",
+        "registered": false,
+        "since": "2026-12-01",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002WLsFaQAL"
+      },
+      {
+        "name": "Bitstamp UK Limited",
+        "frn": "978690",
+        "registered": true,
+        "since": "2023-06-13",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002wQe9NQAS"
+      },
+      {
+        "name": "BlackRock International Limited",
+        "frn": "178638",
+        "registered": true,
+        "since": "2025-04-01",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000MfH8DAAV"
+      },
+      {
+        "name": "BLOCKCHAIN.COM OPERATIONS (UK) LIMITED",
+        "frn": "1036678",
+        "registered": true,
+        "since": "2026-02-10",
+        "url": "https://register.fca.org.uk/s/firm?id=001Sk00000gray1IAA"
+      },
+      {
+        "name": "BNXA UK VASP Limited",
+        "frn": "999863",
+        "registered": true,
+        "since": "2024-02-09",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00003BZWsGQAX"
+      },
+      {
+        "name": "Bottlepay Ltd",
+        "frn": "928607",
+        "registered": false,
+        "since": "2023-09-15",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002WLux3QAD"
+      },
+      {
+        "name": "BPX Markets Limited",
+        "frn": "1012912",
+        "registered": true,
+        "since": "2025-05-29",
+        "url": "https://register.fca.org.uk/s/firm?id=001Sk000007X1kVIAS"
+      },
+      {
+        "name": "CB Payments Ltd",
+        "frn": "900635",
+        "registered": true,
+        "since": "2025-02-03",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000003O1uMmAAJ"
+      },
+      {
+        "name": "CEX.IO Markets UK LTD",
+        "frn": "1007192",
+        "registered": true,
+        "since": "2026-03-11",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00003ECKpJQAX"
+      },
+      {
+        "name": "Clear Junction Digital Limited",
+        "frn": "900696",
+        "registered": true,
+        "since": "2021-12-20",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000003YAZFLAA5"
+      },
+      {
+        "name": "Cleartoken Depository Limited",
+        "frn": "1016940",
+        "registered": true,
+        "since": "2025-11-11",
+        "url": "https://register.fca.org.uk/s/firm?id=001Sk00000ELXP8IAP"
+      },
+      {
+        "name": "CMC Markets UK plc",
+        "frn": "173730",
+        "registered": true,
+        "since": "2026-11-25",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000MfH7rAAF"
+      },
+      {
+        "name": "CoinJar UK Limited",
+        "frn": "928767",
+        "registered": true,
+        "since": "2021-09-27",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002WMeCnQAL"
+      },
+      {
+        "name": "ComplyCrypto Depository Limited",
+        "frn": "1015150",
+        "registered": false,
+        "since": "2026-05-14",
+        "url": "https://register.fca.org.uk/s/firm?id=001Sk00000B7llRIAR"
+      },
+      {
+        "name": "Crypto Facilities Ltd",
+        "frn": "757895",
+        "registered": true,
+        "since": "2021-11-17",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000003Uc0DsAAJ"
+      },
+      {
+        "name": "Digivault Limited",
+        "frn": "927958",
+        "registered": false,
+        "since": "2023-04-24",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002WKZJRQA5"
+      },
+      {
+        "name": "DRW GLOBAL MARKETS LTD",
+        "frn": "746273",
+        "registered": true,
+        "since": "2022-06-07",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000003MwozQAAR"
+      },
+      {
+        "name": "Enigma Securities Ltd",
+        "frn": "930442",
+        "registered": true,
+        "since": "2021-12-24",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002WxdxmQAB"
+      },
+      {
+        "name": "ETORO (UK) LIMITED",
+        "frn": "583263",
+        "registered": true,
+        "since": "2022-01-14",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000NMkLXAA1"
+      },
+      {
+        "name": "Fibermode Limited",
+        "frn": "928786",
+        "registered": false,
+        "since": "2026-05-11",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002WMgzpQAD"
+      },
+      {
+        "name": "FIDELITY DIGITAL ASSETS, LTD",
+        "frn": "928554",
+        "registered": true,
+        "since": "2021-11-18",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002WLrzcQAD"
+      },
+      {
+        "name": "FORIS DAX UK LIMITED",
+        "frn": "941745",
+        "registered": true,
+        "since": "2022-08-16",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002antHVQAY"
+      },
+      {
+        "name": "Galaxy Digital UK Limited",
+        "frn": "928891",
+        "registered": true,
+        "since": "2021-11-25",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002WMq8YQAT"
+      },
+      {
+        "name": "GEMINI INTERGALACTIC UK, LTD",
+        "frn": "921817",
+        "registered": true,
+        "since": "2020-08-19",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002TqgE3QAJ"
+      },
+      {
+        "name": "Gemini Payments UK, LTD",
+        "frn": "900988",
+        "registered": true,
+        "since": "2020-08-19",
+        "url": "https://register.fca.org.uk/s/firm?id=0010X00004UAedyQAD"
+      },
+      {
+        "name": "Genesis Custody Limited",
+        "frn": "931277",
+        "registered": false,
+        "since": "2024-03-20",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002Wz1ZuQAJ"
+      },
+      {
+        "name": "GSR Markets UK Limited",
+        "frn": "1018980",
+        "registered": true,
+        "since": "2024-12-31",
+        "url": "https://register.fca.org.uk/s/firm?id=001Sk00000IBRvPIAX"
+      },
+      {
+        "name": "Hidden Road Partners CIV UK Ltd",
+        "frn": "828692",
+        "registered": true,
+        "since": "2022-12-20",
+        "url": "https://register.fca.org.uk/s/firm?id=0010X00004KPqjOQAT"
+      },
+      {
+        "name": "ICONOMI LTD",
+        "frn": "927859",
+        "registered": true,
+        "since": "2021-10-21",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002WKJyiQAH"
+      },
+      {
+        "name": "IG Digital Assets Limited",
+        "frn": "1035380",
+        "registered": true,
+        "since": "2025-09-30",
+        "url": "https://register.fca.org.uk/s/firm?id=001Sk00000ezXpdIAE"
+      },
+      {
+        "name": "Interactive Brokers (U.K.) Limited",
+        "frn": "208159",
+        "registered": true,
+        "since": "2023-06-12",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000MfKjCAAV"
+      },
+      {
+        "name": "Keyrock UK Limited",
+        "frn": "1021141",
+        "registered": true,
+        "since": "2025-06-25",
+        "url": "https://register.fca.org.uk/s/firm?id=001Sk00000LPepNIAT"
+      },
+      {
+        "name": "Komainu UK Limited",
+        "frn": "985974",
+        "registered": true,
+        "since": "2023-10-06",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G000032wN4IQAU"
+      },
+      {
+        "name": "Lloyds Bank Corporate Markets Plc",
+        "frn": "763256",
+        "registered": true,
+        "since": "2026-12-04",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000003YBGgoAAH"
+      },
+      {
+        "name": "Lloyds Bank PLC",
+        "frn": "119278",
+        "registered": true,
+        "since": "2026-12-04",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000MfFNkAAN"
+      },
+      {
+        "name": "MONAVATE ONCHAIN LTD",
+        "frn": "927401",
+        "registered": true,
+        "since": "2021-12-16",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002VplyOQAR"
+      },
+      {
+        "name": "Monee Financial Technologies Ltd.",
+        "frn": "1061477",
+        "registered": true,
+        "since": "2026-12-15",
+        "url": "https://register.fca.org.uk/s/firm?id=001Sk0000149b7FIAQ"
+      },
+      {
+        "name": "MoonPay (UK) Limited",
+        "frn": "944716",
+        "registered": true,
+        "since": "2022-12-09",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002bpd05QAA"
+      },
+      {
+        "name": "OANDA Coinpass Limited",
+        "frn": "921481",
+        "registered": true,
+        "since": "2021-08-26",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002Tq8OLQAZ"
+      },
+      {
+        "name": "Overchain Limited",
+        "frn": "1052897",
+        "registered": true,
+        "since": "2026-11-27",
+        "url": "https://register.fca.org.uk/s/firm?id=001Sk00000xONMVIA4"
+      },
+      {
+        "name": "Paypal UK Ltd",
+        "frn": "1000741",
+        "registered": true,
+        "since": "2023-10-31",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00003By3NiQAJ"
+      },
+      {
+        "name": "Paysafe Financial Services Limited",
+        "frn": "900015",
+        "registered": true,
+        "since": "2021-11-12",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000m4IWvAAM"
+      },
+      {
+        "name": "PAYWARD LTD.",
+        "frn": "928768",
+        "registered": true,
+        "since": "2021-11-23",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002WMeCoQAL"
+      },
+      {
+        "name": "Portofino Technologies UK Ltd",
+        "frn": "990940",
+        "registered": true,
+        "since": "2024-02-27",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G000037OoAYQA0"
+      },
+      {
+        "name": "Push Labs Limited",
+        "frn": "1031720",
+        "registered": true,
+        "since": "2026-05-12",
+        "url": "https://register.fca.org.uk/s/firm?id=001Sk00000Ze8KUIAZ"
+      },
+      {
+        "name": "Push Virtual Assets Limited",
+        "frn": "1031721",
+        "registered": true,
+        "since": "2026-05-12",
+        "url": "https://register.fca.org.uk/s/firm?id=001Sk00000Ze8KVIAZ"
+      },
+      {
+        "name": "Ramp Swaps Limited",
+        "frn": "928783",
+        "registered": true,
+        "since": "2021-07-20",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002WMgzmQAD"
+      },
+      {
+        "name": "Regulated Decentralised Finance Ltd",
+        "frn": "849446",
+        "registered": true,
+        "since": "2021-12-01",
+        "url": "https://register.fca.org.uk/s/firm?id=0010X00004hkcNeQAI"
+      },
+      {
+        "name": "Revolut Ltd",
+        "frn": "900562",
+        "registered": true,
+        "since": "2022-09-26",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000002zyAwNAAU"
+      },
+      {
+        "name": "RIPPLE MARKETS UK LTD",
+        "frn": "1028021",
+        "registered": true,
+        "since": "2026-01-09",
+        "url": "https://register.fca.org.uk/s/firm?id=001Sk00000VBHdCIAX"
+      },
+      {
+        "name": "Robinhood U.K. Ltd",
+        "frn": "823590",
+        "registered": true,
+        "since": "2026-07-31",
+        "url": "https://register.fca.org.uk/s/firm?id=0010X00004H8km8QAB"
+      },
+      {
+        "name": "Skrill Limited",
+        "frn": "900001",
+        "registered": true,
+        "since": "2021-11-12",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000m4IWjAAM"
+      },
+      {
+        "name": "Solidi Ltd",
+        "frn": "928852",
+        "registered": true,
+        "since": "2021-07-23",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002WMo9MQAT"
+      },
+      {
+        "name": "Spreadex Limited",
+        "frn": "190941",
+        "registered": true,
+        "since": "2026-11-16",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000MfHGSAA3"
+      },
+      {
+        "name": "Standard Chartered Bank",
+        "frn": "114276",
+        "registered": true,
+        "since": "2025-07-14",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000MfEOLAA3"
+      },
+      {
+        "name": "Strata Global Limited",
+        "frn": "563834",
+        "registered": true,
+        "since": "2026-03-27",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000NMUGvAAP"
+      },
+      {
+        "name": "The Bank of New York Mellon (International) Limited",
+        "frn": "183100",
+        "registered": true,
+        "since": "2026-06-22",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000MfHVbAAN"
+      },
+      {
+        "name": "TP ICAP E&C Limited",
+        "frn": "146880",
+        "registered": true,
+        "since": "2022-11-21",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000MfFhnAAF"
+      },
+      {
+        "name": "Transak Limited",
+        "frn": "928910",
+        "registered": true,
+        "since": "2022-01-04",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002WMs6zQAD"
+      },
+      {
+        "name": "Uphold Europe Limited",
+        "frn": "938277",
+        "registered": true,
+        "since": "2022-02-17",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002ZbmCSQAZ"
+      },
+      {
+        "name": "Wintermute Trading LTD",
+        "frn": "928764",
+        "registered": true,
+        "since": "2022-02-25",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002WMdhOQAT"
+      },
+      {
+        "name": "WISDOMTREE UK LIMITED",
+        "frn": "538634",
+        "registered": true,
+        "since": "2026-11-30",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000NMdN1AAL"
+      },
+      {
+        "name": "X Capital Group Limited",
+        "frn": "929098",
+        "registered": false,
+        "since": "2025-11-04",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002WN2QAQA1"
+      },
+      {
+        "name": "Ziglu Limited",
+        "frn": "900977",
+        "registered": true,
+        "since": "2020-09-01",
+        "url": "https://register.fca.org.uk/s/firm?id=0010X00004T5kuzQAB"
+      },
+      {
+        "name": "Zodia Custody Limited",
+        "frn": "928347",
+        "registered": true,
+        "since": "2021-07-15",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002WLWWUQA5"
+      },
+      {
+        "name": "Zodia Markets (UK) Limited",
+        "frn": "954558",
+        "registered": true,
+        "since": "2022-07-27",
+        "url": "https://register.fca.org.uk/s/firm?id=0014G00002nVjJSQA0"
+      },
+      {
+        "name": "Zumo Financial Services Limited",
+        "frn": "901033",
+        "registered": true,
+        "since": "2021-12-10",
+        "url": "https://register.fca.org.uk/s/firm?id=0010X00004dsjbwQAA"
+      }
+    ]
   },
   "regime": {
     "gateway_opened": "2026-09-30",
     "application_period_closes": "2027-02-28",
     "regime_starts": "2027-10-25",
-    "days_to_application_period_close": 72,
+    "days_to_application_period_close": 65,
     "note": "28 Feb 2027 is the end of the application period for firms already serving UK customers that want to keep operating while their application is assessed (FCA, 30 Sep 2026). New firms can still apply later.",
     "sources": {
       "fca-press-gateway-opens": "https://www.fca.org.uk/news/press-releases/fca-opens-gateway-regulated-crypto",
@@ -54,10 +591,11 @@
     }
   },
   "claims_checked": 42,
-  "claims_verified": 34,
-  "sources_fetched": 108,
-  "sources_ok": 99,
+  "claims_verified": 33,
+  "sources_fetched": 113,
+  "sources_ok": 104,
   "sources_blocked_or_failed": [
+    "fca-warning-hyperliquid",
     "site-btcc-agreement",
     "site-bybit",
     "site-etoro",
@@ -65,7 +603,6 @@
     "site-paypal",
     "site-paypal-terms",
     "site-pionex-terms",
-    "site-wirex",
     "site-ziglu"
   ],
   "licence": "CC BY 4.0",

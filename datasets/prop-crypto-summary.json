@@ -8,8 +8,8 @@
   "firms_not_read": [
     "Fundedbit"
   ],
-  "claims_checked": 3477,
-  "claims_verified": 3144,
+  "claims_checked": 5773,
+  "claims_verified": 5485,
   "claims_read_by_hand": 0,
   "sources_fetched": 366,
   "sources_ok": 323,
@@ -60,12 +60,12 @@
   ],
   "read_from": "United States network address, 2026-12-22",
   "licence": "CC BY 4.0",
-  "headline": "As of 22 December 2026, the median price of the cheapest $100K evaluation, across the 24 crypto prop firms whose own pages state one, is $524 without a promo code, at the prices shown on each firm's check date, between 11 and 22 December 2026 (including any activation fee). We read the pages of 27 of the 28 firms in the ledger; 1 blocked or did not answer our reader.",
+  "headline": "As of 24 December 2026, the median price of the cheapest $100K evaluation, across the 26 crypto prop firms whose own pages state one, is $479 without a promo code, at the prices shown on each firm's check date, between 11 and 24 December 2026 (including any activation fee). We read the pages of 27 of the 28 firms in the ledger; 1 blocked or did not answer our reader.",
   "headline_basis": "measured prices (each firm's own page, saved and hashed on the check date); the median is judged arithmetic over the cheapest stated price per firm at that account size, plus any activation fee the plan states. A price the firm's page ties to a promo code is replaced by the firm's own price without the code; where the page states none, that plan is left out",
   "headline_account_size_usd": "100000",
-  "median_cheapest_price_usd": 524.0,
+  "median_cheapest_price_usd": 479.0,
   "median_prices_read_from": "2026-12-11",
-  "median_prices_read_to": "2026-12-22",
+  "median_prices_read_to": "2026-12-24",
   "firms_with_measured_prices": [
     "Bitfunded",
     "Breakout",
@@ -99,25 +99,12 @@
     "Drift Fund",
     "HyperPNL"
   ],
-  "plan_rows": 263,
-  "plan_rows_with_price": 249,
+  "plan_rows": 526,
+  "plan_rows_with_price": 519,
   "plans_needing_code": 0,
   "firms_with_prices_needing_code": [],
   "firms_left_out_of_median_code_only": [],
   "cheapest_price_by_firm": [
-    {
-      "firm": "HUMBPROP",
-      "slug": "humbprop",
-      "plan": "2-Step Pay As You Progress 100K",
-      "account_size_usd": 100000.0,
-      "total_usd": 239.0,
-      "eval_price_usd": 239.0,
-      "needs_code": false,
-      "price_used_usd": 239.0,
-      "activation_fee_usd": null,
-      "eval_list_price_usd": null,
-      "source_url": "https://humbprop.com/"
-    },
     {
       "firm": "Fondeo",
       "slug": "fondeo",
@@ -134,7 +121,7 @@
     {
       "firm": "Carrot Funding",
       "slug": "carrot-funding",
-      "plan": "2-Phase 100K",
+      "plan": "Standard 2-Phase 100K",
       "account_size_usd": 100000.0,
       "total_usd": 309.0,
       "eval_price_usd": 309.0,
@@ -171,6 +158,19 @@
       "source_url": "https://www.hyrotrader.com/start-trading/"
     },
     {
+      "firm": "MyFundedPerps",
+      "slug": "myfundedperps",
+      "plan": "Select 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 360.0,
+      "eval_price_usd": 360.0,
+      "needs_code": false,
+      "price_used_usd": 360.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://myfundedperpetuals.com/"
+    },
+    {
       "firm": "Klein Funding",
       "slug": "klein-funding",
       "plan": "Flex 1-Step 100K",
@@ -197,6 +197,19 @@
       "source_url": "https://hydrafunding.io/"
     },
     {
+      "firm": "Solana Funded",
+      "slug": "solana-funded",
+      "plan": "Prediction Markets 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 399.0,
+      "eval_price_usd": 399.0,
+      "needs_code": false,
+      "price_used_usd": 399.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://solanafunded.com/table"
+    },
+    {
       "firm": "Hypernova",
       "slug": "hypernova",
       "plan": "1-Step Tight Risk 100K",
@@ -208,6 +221,19 @@
       "activation_fee_usd": null,
       "eval_list_price_usd": null,
       "source_url": "https://hypernova.xyz/docs/rulebook.md"
+    },
+    {
+      "firm": "Crypto Fund Trader",
+      "slug": "crypto-fund-trader",
+      "plan": "1-Phase Turbo 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 449.0,
+      "eval_price_usd": 449.0,
+      "needs_code": false,
+      "price_used_usd": 449.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://cryptofundtrader.com/terms-and-conditions/"
     },
     {
       "firm": "Drift Fund",
@@ -236,6 +262,19 @@
       "source_url": "https://www.propr.xyz/rules"
     },
     {
+      "firm": "Mubite",
+      "slug": "mubite",
+      "plan": "1-Step Lite 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 459.0,
+      "eval_price_usd": 459.0,
+      "needs_code": false,
+      "price_used_usd": 459.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://mubite.com/en/challenge-prices"
+    },
+    {
       "firm": "Bitfunded",
       "slug": "bitfunded",
       "plan": "1-Step Express 100K",
@@ -262,19 +301,6 @@
       "source_url": "https://www.sizeprop.com/"
     },
     {
-      "firm": "Crypto Fund Trader",
-      "slug": "crypto-fund-trader",
-      "plan": "Break 100K",
-      "account_size_usd": 100000.0,
-      "total_usd": 527.0,
-      "eval_price_usd": 199.0,
-      "needs_code": false,
-      "price_used_usd": 199.0,
-      "activation_fee_usd": 328.0,
-      "eval_list_price_usd": null,
-      "source_url": "https://cryptofundtrader.com/"
-    },
-    {
       "firm": "Dolvero",
       "slug": "dolvero",
       "plan": "Crypto 2-Step 100K",
@@ -288,6 +314,19 @@
       "source_url": "https://dolvero.com/crypto/"
     },
     {
+      "firm": "Vanta Trading",
+      "slug": "vanta-trading",
+      "plan": "Classic 100K (60/40 split, 3% daily)",
+      "account_size_usd": 100000.0,
+      "total_usd": 549.0,
+      "eval_price_usd": 549.0,
+      "needs_code": false,
+      "price_used_usd": 549.0,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": null,
+      "source_url": "https://www.vantatrading.io/rules"
+    },
+    {
       "firm": "Velotrade",
       "slug": "velotrade",
       "plan": "PRO 1-Step 100K",
@@ -299,6 +338,19 @@
       "activation_fee_usd": null,
       "eval_list_price_usd": null,
       "source_url": "https://velotrade.com/prop-firms/velotrade"
+    },
+    {
+      "firm": "Hash Hedge",
+      "slug": "hash-hedge",
+      "plan": "2-Stage 100K",
+      "account_size_usd": 100000.0,
+      "total_usd": 583.27,
+      "eval_price_usd": 583.27,
+      "needs_code": false,
+      "price_used_usd": 583.27,
+      "activation_fee_usd": null,
+      "eval_list_price_usd": 799.0,
+      "source_url": "https://www.hashhedge.com/"
     },
     {
       "firm": "WenCrypto",
@@ -340,32 +392,6 @@
       "source_url": "https://upscale.trade/faq"
     },
     {
-      "firm": "Mubite",
-      "slug": "mubite",
-      "plan": "2-Step 100K",
-      "account_size_usd": 100000.0,
-      "total_usd": 729.0,
-      "eval_price_usd": 729.0,
-      "needs_code": false,
-      "price_used_usd": 729.0,
-      "activation_fee_usd": null,
-      "eval_list_price_usd": null,
-      "source_url": "https://mubite.com/en/challenge-prices"
-    },
-    {
-      "firm": "Hash Hedge",
-      "slug": "hash-hedge",
-      "plan": "2-Stage 100K",
-      "account_size_usd": 100000.0,
-      "total_usd": 799.0,
-      "eval_price_usd": 799.0,
-      "needs_code": false,
-      "price_used_usd": 799.0,
-      "activation_fee_usd": null,
-      "eval_list_price_usd": null,
-      "source_url": "https://www.hashhedge.com/"
-    },
-    {
       "firm": "DojiFunded",
       "slug": "dojifunded",
       "plan": "2-Step Classic 100K",
@@ -392,30 +418,30 @@
       "source_url": "https://tradexprop.com/crypto-evaluation/"
     },
     {
-      "firm": "Solana Funded",
-      "slug": "solana-funded",
-      "plan": "2 Step 100K",
+      "firm": "HUMBPROP",
+      "slug": "humbprop",
+      "plan": "2-Step Pay As You Progress 100K",
       "account_size_usd": 100000.0,
-      "total_usd": 1018.0,
-      "eval_price_usd": 1018.0,
+      "total_usd": 900.0,
+      "eval_price_usd": 239.0,
       "needs_code": false,
-      "price_used_usd": 1018.0,
-      "activation_fee_usd": null,
+      "price_used_usd": 239.0,
+      "activation_fee_usd": 661.0,
       "eval_list_price_usd": null,
-      "source_url": "https://solanafunded.com/"
+      "source_url": "https://humbprop.com/"
     },
     {
-      "firm": "Vanta Trading",
-      "slug": "vanta-trading",
-      "plan": "Classic 100K (100/0 split, 3% daily)",
+      "firm": "Vest Markets",
+      "slug": "vest-markets",
+      "plan": "1-Step 100K",
       "account_size_usd": 100000.0,
-      "total_usd": 1099.0,
-      "eval_price_usd": 1099.0,
+      "total_usd": 1790.0,
+      "eval_price_usd": 1790.0,
       "needs_code": false,
-      "price_used_usd": 1099.0,
-      "activation_fee_usd": 0.0,
+      "price_used_usd": 1790.0,
+      "activation_fee_usd": null,
       "eval_list_price_usd": null,
-      "source_url": "https://www.vantatrading.io/pricing"
+      "source_url": "https://docs.vestmarkets.com/vest-capital/account-tiers.md"
     }
   ],
   "notes": [
