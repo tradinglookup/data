@@ -1,7 +1,7 @@
 {
  "dataset": "india-brokerage",
  "title": "India stockbroker brokerage and statutory charges",
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "version": "0.1.0",
  "entities": [
   {
@@ -16,7 +16,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "sha256": "66001f4c720f723f327b240b60d2a453039ac61161bbff12d5deaa7dcd3a2d3a"
     }
    ]
@@ -33,7 +33,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "sha256": "9cc6e2fbd60e71bce48b5a64fef3ad56121501eee7bd66ea39e97aa85e771e76"
     },
     {
@@ -43,7 +43,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "sha256": "fad6a0b7086e8f0696bff98bcd9d84de0d1a9c15db957cb393266307975fd525"
     }
    ]
@@ -60,7 +60,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "sha256": "ef042c3d41e1e666bc1f154b049e16659cc3df444790ebd7c30f699bfeffd4c2"
     }
    ]
@@ -77,8 +77,18 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "sha256": "ab9f0c881ad04c1f5171fbe44e96513acff2759c2dae3c08e67c72cc6bfbef0e"
+    },
+    {
+     "key": "upstox-nri",
+     "url": "https://upstox.com/nri-demat-account/",
+     "purpose": "NRI brokerage",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "1d4677a995858dea3736f883840dc3ac1dcc1631f2d65053821ef2c230942896"
     }
    ]
   },
@@ -94,7 +104,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "sha256": "328068d1d181c50a4eb52941889d0aa955f3f9aaf8b370cf25b63cd9e7cdfd91"
     }
    ]
@@ -111,8 +121,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-23",
-     "sha256": "fc7b2a18b295f2b030cdbb539596877911eb7f4f67e93eb20d3290b505609494"
+     "checked_at": "2026-12-24",
+     "sha256": "a52f20688df24df67999386dd1398075c32704500e4e92f68e46882c25cff0c2"
     },
     {
      "key": "fyers-charges-list",
@@ -121,8 +131,18 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "sha256": "0a5d3d840b0a765c1c179a7bf9fa7e290ec197cdd54397be8516b45076d1ba4c"
+    },
+    {
+     "key": "fyers-nri",
+     "url": "https://fyers.in/nri-account",
+     "purpose": "NRI brokerage",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "953a61589b3dc48810d266e8dcd2f8be0e764af206b49f4285ed9348f256504c"
     }
    ]
   },
@@ -132,14 +152,24 @@
    "homepage": "https://www.kotaksecurities.com/",
    "sources": [
     {
-     "key": "kotak-pricing",
-     "url": "https://www.kotakneo.com/pricing/",
-     "purpose": "brokerage charges",
+     "key": "kotak-trade-free-plan",
+     "url": "https://www.kotakneo.com/pricing/trade-free-plan/",
+     "purpose": "Demat charges on the Trade Free Plan, brokerage",
      "outcome": "ok",
      "http_status": "200",
-     "note": "blocked this week (blocked HTTP 403: HTTP 403; not retried); kept read of 2026-12-08",
-     "checked_at": "2026-12-08",
-     "sha256": "a9ff4c08017f649f1bcda88e1d0ea29b8d0c72156709dfe8c26f52999ff55ad3"
+     "note": "saved by hand in a browser by Claude (built-in browser on the Mac mini) on 2026-12-24; our reader is blocked (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2026-12-24",
+     "sha256": "cc1d574381850a9626d355281e525ed96cbc9468989fd826f00ce4ab2114a2c4"
+    },
+    {
+     "key": "kotak-pricing",
+     "url": "https://www.kotakneo.com/pricing/",
+     "purpose": "Pricing plans",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "saved by hand in a browser by Claude (built-in browser on the Mac mini) on 2026-12-24; our reader is blocked (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2026-12-24",
+     "sha256": "edfbb09abe15e5a4531f0c9f690c2eb339187ead54001007acae3a6ed5bde317"
     }
    ]
   },
@@ -155,8 +185,38 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-23",
-     "sha256": "48829d6022a5d0dd166e1b2f9f7b2009cf9f8575adb34753596a1fd902504477"
+     "checked_at": "2026-12-24",
+     "sha256": "7def419795582ad613affebc99fff9fc8611d05b5778bd28ba8498a0205415b3"
+    },
+    {
+     "key": "hdfcsky-demat",
+     "url": "https://hdfcsky.com/pricing/demat-account-charges",
+     "purpose": "Demat, AMC and pledge charges",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "67ef77d71931dfc07eee7465c954ae022cb7757bbfefaf51f9ec690fed317eda"
+    },
+    {
+     "key": "hdfcsky-mtf",
+     "url": "https://hdfcsky.com/pricing/margin-trading-charges",
+     "purpose": "MTF interest",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "f01b2800e5e52d23fa4c6fae371bad78e89e60ad2def8dd91a2f643ae56986ce"
+    },
+    {
+     "key": "hdfcsky-other",
+     "url": "https://hdfcsky.com/pricing/other-trading-charges",
+     "purpose": "Call and trade charge",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "bd22a954d122573426086135a2411c5b98a0792f9a851ce0060a42b60a816ed2"
     }
    ]
   },
@@ -172,7 +232,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "sha256": "35006f37639ba752d14ba31266d8f929abfdf70476c9864f3128284458dd5172"
     }
    ]
@@ -183,11 +243,11 @@
   "network_note": "Fetched from a cloud network outside India; brokers' own charges pages only"
  },
  "counts": {
-  "claims": 81,
-  "measured": 79,
-  "unverified": 2,
-  "pages_ok": 11,
-  "pages_total": 11
+  "claims": 195,
+  "measured": 195,
+  "unverified": 0,
+  "pages_ok": 17,
+  "pages_total": 17
  },
  "statutory": {
   "stt": {
@@ -231,7 +291,7 @@
     "field": "stt_buy_pct",
     "quote": "STT/CTT (From 1st April 2026) 0.1% on buy & sell 0.025% on the sell side 0.05% on sell-side 0.15% on sell side (on premium)",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": ""
    },
    {
@@ -239,7 +299,7 @@
     "field": "stt_sell_pct",
     "quote": "STT/CTT (From 1st April 2026) 0.1% on buy & sell 0.025% on the sell side 0.05% on sell-side 0.15% on sell side (on premium)",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": "Rates from 1 April 2026, as the page labels them"
    },
    {
@@ -247,7 +307,7 @@
     "field": "stt_sell_pct",
     "quote": "STT/CTT (From 1st April 2026) 0.1% on buy & sell 0.025% on the sell side 0.05% on sell-side 0.15% on sell side (on premium)",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": "Rates from 1 April 2026, as the page labels them"
    },
    {
@@ -255,7 +315,7 @@
     "field": "stt_sell_pct",
     "quote": "STT/CTT (From 1st April 2026) 0.1% on buy & sell 0.025% on the sell side 0.05% on sell-side 0.15% on sell side (on premium)",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": "Rates from 1 April 2026, as the page labels them"
    },
    {
@@ -263,7 +323,7 @@
     "field": "stt_sell_pct",
     "quote": "STT/CTT (From 1st April 2026) 0.1% on buy & sell 0.025% on the sell side 0.05% on sell-side 0.15% on sell side (on premium)",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": "Rates from 1 April 2026, as the page labels them"
    },
    {
@@ -271,7 +331,7 @@
     "field": "stamp_buy_pct",
     "quote": "Stamp Duty 0.015% or ₹1500 / crore on buy side 0.003% or ₹300 / crore on buy side 0.002% or ₹200 / crore on buy side 0.003% or ₹300 / crore on buy side",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": ""
    },
    {
@@ -279,7 +339,7 @@
     "field": "stamp_buy_pct",
     "quote": "Stamp Duty 0.015% or ₹1500 / crore on buy side 0.003% or ₹300 / crore on buy side 0.002% or ₹200 / crore on buy side 0.003% or ₹300 / crore on buy side",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": ""
    },
    {
@@ -287,7 +347,7 @@
     "field": "stamp_buy_pct",
     "quote": "Stamp Duty 0.015% or ₹1500 / crore on buy side 0.003% or ₹300 / crore on buy side 0.002% or ₹200 / crore on buy side 0.003% or ₹300 / crore on buy side",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": ""
    },
    {
@@ -295,7 +355,7 @@
     "field": "stamp_buy_pct",
     "quote": "Stamp Duty 0.015% or ₹1500 / crore on buy side 0.003% or ₹300 / crore on buy side 0.002% or ₹200 / crore on buy side 0.003% or ₹300 / crore on buy side",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": ""
    },
    {
@@ -303,7 +363,7 @@
     "field": "txn_nse_pct",
     "quote": "Transaction charges (From 1st March 2026) NSE: 0.00307% per trade on buy & sell. BSE: charges vary as per the scrip group NSE: 0.00307% per trade on buy & sell. BSE: charges vary as per the scrip group NSE: 0.00183% per trade on buy & sell. BSE: Nil NSE: 0.03553% (on premium)",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": "NSE rate from 1 March 2026, as the page labels it"
    },
    {
@@ -311,7 +371,7 @@
     "field": "txn_nse_pct",
     "quote": "Transaction charges (From 1st March 2026) NSE: 0.00307% per trade on buy & sell. BSE: charges vary as per the scrip group NSE: 0.00307% per trade on buy & sell. BSE: charges vary as per the scrip group NSE: 0.00183% per trade on buy & sell. BSE: Nil NSE: 0.03553% (on premium)",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": "NSE rate from 1 March 2026, as the page labels it"
    },
    {
@@ -319,7 +379,7 @@
     "field": "txn_nse_pct",
     "quote": "Transaction charges (From 1st March 2026) NSE: 0.00307% per trade on buy & sell. BSE: charges vary as per the scrip group NSE: 0.00307% per trade on buy & sell. BSE: charges vary as per the scrip group NSE: 0.00183% per trade on buy & sell. BSE: Nil NSE: 0.03553% (on premium)",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": "NSE rate from 1 March 2026, as the page labels it"
    },
    {
@@ -327,7 +387,7 @@
     "field": "txn_nse_pct",
     "quote": "Transaction charges (From 1st March 2026) NSE: 0.00307% per trade on buy & sell. BSE: charges vary as per the scrip group NSE: 0.00307% per trade on buy & sell. BSE: charges vary as per the scrip group NSE: 0.00183% per trade on buy & sell. BSE: Nil NSE: 0.03553% (on premium)",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": "NSE rate from 1 March 2026, as the page labels it"
    },
    {
@@ -335,7 +395,7 @@
     "field": "sebi_per_crore",
     "quote": "SEBI Charges Charged at ₹10 per crore",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": ""
    },
    {
@@ -343,7 +403,7 @@
     "field": "ipft_nse_pct",
     "quote": "IPFT charges for NSE trades ₹0.10/lakh for Equity & Futures, ₹0.50/lakh on Equity Options premium",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": "₹0.10 per lakh = 0.0001%; ₹0.50 per lakh = 0.0005%"
    },
    {
@@ -351,7 +411,7 @@
     "field": "ipft_nse_pct",
     "quote": "IPFT charges for NSE trades ₹0.10/lakh for Equity & Futures, ₹0.50/lakh on Equity Options premium",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": "₹0.10 per lakh = 0.0001%; ₹0.50 per lakh = 0.0005%"
    },
    {
@@ -359,7 +419,7 @@
     "field": "ipft_nse_pct",
     "quote": "IPFT charges for NSE trades ₹0.10/lakh for Equity & Futures, ₹0.50/lakh on Equity Options premium",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": "₹0.10 per lakh = 0.0001%; ₹0.50 per lakh = 0.0005%"
    },
    {
@@ -367,7 +427,7 @@
     "field": "ipft_nse_pct",
     "quote": "IPFT charges for NSE trades ₹0.10/lakh for Equity & Futures, ₹0.50/lakh on Equity Options premium",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": "₹0.10 per lakh = 0.0001%; ₹0.50 per lakh = 0.0005%"
    },
    {
@@ -375,7 +435,7 @@
     "field": "gst_pct",
     "quote": "GST 18% (on brokerage + transaction + demat charges + IPFT charges) 18% (on brokerage + transaction charges + IPFT charges)",
     "url": "https://upstox.com/brokerage-charges/",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "note": "We apply GST to brokerage, exchange, SEBI and IPFT charges (Zerodha's page also lists SEBI charges in the GST base)"
    }
   ]
@@ -386,8 +446,12 @@
    "name": "5paisa",
    "homepage": "https://www.5paisa.com/",
    "brokerage": {
-    "delivery": {},
-    "intraday": {},
+    "delivery": {
+     "flat": 20
+    },
+    "intraday": {
+     "flat": 20
+    },
     "futures": {
      "flat": 20
     },
@@ -395,14 +459,128 @@
      "flat": 20
     }
    },
-   "dp": null,
+   "dp": {
+    "amount": 20,
+    "gstIncluded": false
+   },
+   "extras": [],
+   "fees": {
+    "account_opening": {
+     "label": "Account opening",
+     "status": "stated",
+     "text": "₹0",
+     "amount": 0,
+     "unit": "inr",
+     "plusGst": null,
+     "quote": "₹ 0 Account Opening Fee",
+     "url": "https://www.5paisa.com/brokerage-charges",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "amc": {
+     "label": "Annual maintenance (AMC)",
+     "status": "stated",
+     "text": "₹25 + GST a month (₹300 a year) on a standard account, billed quarterly. A basic (BSDA) account pays ₹0 up to ₹4 lakh held and ₹8.33 + GST a month from ₹4 lakh to ₹10 lakh",
+     "amount": 300,
+     "unit": "inr_per_year",
+     "plusGst": true,
+     "quote": "₹0 /month Holding value up to ₹4,00,000 (billed quarterly) ₹8.33 + 18% GST/month Holding value is between ₹4,00,000 to ₹10,00,000 (billed quarterly) … ₹25 + GST/ month Individual, HUF and partnership firms (billed quarterly)",
+     "url": "https://www.5paisa.com/brokerage-charges",
+     "checked_at": "2026-12-24",
+     "note": "₹25 a month x 12 = ₹300 a year: our arithmetic"
+    },
+    "mtf_interest": {
+     "label": "MTF interest",
+     "status": "stated",
+     "text": "0.041% a day (14.99% a year) up to ₹1 crore borrowed; 0.038% a day (13.99%) above",
+     "amount": 14.99,
+     "unit": "pct_per_year",
+     "plusGst": null,
+     "quote": "0.041% per day (14.99% annually) For Funded Amount <= 1 Cr 0.038% per day (13.99% annually) For Funded Amount > 1 Cr",
+     "url": "https://www.5paisa.com/brokerage-charges",
+     "checked_at": "2026-12-24",
+     "note": "The page advertises 0% for the first 30 days"
+    },
+    "mtf_brokerage": {
+     "label": "MTF brokerage",
+     "status": "stated",
+     "text": "₹20 per order, the same as delivery",
+     "amount": null,
+     "unit": "",
+     "plusGst": null,
+     "quote": "MTF Brokerage Same flat ₹20 per order as regular equity delivery trades.",
+     "url": "https://www.5paisa.com/brokerage-charges",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "pledge": {
+     "label": "Pledge charge",
+     "status": "stated",
+     "text": "₹20 + GST per ISIN to pledge, unpledge or invoke; for portfolios above ₹5 lakh the page shows ₹0 for margin and MTF pledges",
+     "amount": 20,
+     "unit": "inr_per_request",
+     "plusGst": true,
+     "quote": "₹20 + Applicable GST is applied for MTF pledge / Unpledge / Invocation Charges … ₹ 0 Pledge & unpledge charges, for portfolios above ₹5L",
+     "url": "https://www.5paisa.com/brokerage-charges",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "call_and_trade": {
+     "label": "Call and trade",
+     "status": "stated",
+     "text": "₹20 + GST extra per order",
+     "amount": 20,
+     "unit": "inr_per_order",
+     "plusGst": true,
+     "quote": "Call & Trade charges Additional ₹20 + GST per order",
+     "url": "https://www.5paisa.com/brokerage-charges",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "auto_square_off": {
+     "label": "Auto square-off",
+     "status": "stated",
+     "text": "₹20 + GST extra per order",
+     "amount": 20,
+     "unit": "inr_per_order",
+     "plusGst": true,
+     "quote": "Auto Square - off charges Additional ₹20 + GST per order",
+     "url": "https://www.5paisa.com/brokerage-charges",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "nri_brokerage": {
+     "label": "NRI brokerage",
+     "status": "not_stated",
+     "text": "",
+     "amount": null,
+     "checked_at": "2026-12-24",
+     "why": "NRI accounts are not mentioned on the charges page"
+    }
+   },
    "receipts": [
+    {
+     "plan": "delivery",
+     "field": "brokerage_flat",
+     "quote": "DELIVERY INTRADAY Brokerage ₹20 per order ₹20 per order",
+     "url": "https://www.5paisa.com/brokerage-charges",
+     "checked_at": "2026-12-24",
+     "note": "Charges table: first column delivery, second intraday; ignores 'ZERO Brokerage for first 30 days' promo"
+    },
+    {
+     "plan": "intraday",
+     "field": "brokerage_flat",
+     "quote": "DELIVERY INTRADAY Brokerage ₹20 per order ₹20 per order",
+     "url": "https://www.5paisa.com/brokerage-charges",
+     "checked_at": "2026-12-24",
+     "note": "Charges table: first column delivery, second intraday; ignores 'ZERO Brokerage for first 30 days' promo"
+    },
     {
      "plan": "futures",
      "field": "brokerage_flat",
      "quote": "The brokerage charges for Futures and Options is flat ₹20.00 for every order.",
      "url": "https://www.5paisa.com/brokerage-charges",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "One line covers futures and options; Ignores 'ZERO Brokerage for first 30 days' promo"
     },
     {
@@ -410,16 +588,21 @@
      "field": "brokerage_flat",
      "quote": "The brokerage charges for Futures and Options is flat ₹20.00 for every order.",
      "url": "https://www.5paisa.com/brokerage-charges",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "One line covers futures and options; Ignores 'ZERO Brokerage for first 30 days' promo"
+    },
+    {
+     "plan": "delivery",
+     "field": "dp_charge",
+     "quote": "DP charges per ISIN debit ₹20 + GST per scrip ₹3.5 (CDSL) + ₹16.5 (5paisa)",
+     "url": "https://www.5paisa.com/brokerage-charges",
+     "checked_at": "2026-12-24",
+     "note": "Plus GST; women also ₹20 (₹3.25 CDSL + ₹16.75 5paisa)"
     }
    ],
-   "missing": [
-    "delivery brokerage",
-    "intraday brokerage",
-    "DP charge"
-   ],
-   "checked_at": "2026-12-23"
+   "missing": [],
+   "gaps": [],
+   "checked_at": "2026-12-24"
   },
   {
    "slug": "angelone",
@@ -447,13 +630,108 @@
     "amount": 20,
     "gstIncluded": false
    },
+   "extras": [],
+   "fees": {
+    "account_opening": {
+     "label": "Account opening",
+     "status": "stated",
+     "text": "₹0 for residents; about ₹500 for an NRI account",
+     "amount": 0,
+     "unit": "inr",
+     "plusGst": null,
+     "quote": "Account opening charge with Angel One is 'zero'. For NRI's it is ₹450 + ₹50 + applicable GST and education cess, approx comes to ₹500 every year",
+     "url": "https://www.angelone.in/exchange-transaction-charges",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "amc": {
+     "label": "Annual maintenance (AMC)",
+     "status": "stated",
+     "text": "₹0 in the first year; then ₹60 + GST a quarter (₹240 a year), charged after the first trade of the quarter. A basic (BSDA) account pays ₹0 up to ₹4 lakh held and ₹100 + GST a year from ₹4 lakh to ₹10 lakh",
+     "amount": 240,
+     "unit": "inr_per_year",
+     "plusGst": true,
+     "quote": "Account Maintenance Charges (free for 1st year) For BSDA (Basic Services Demat Account) Clients: * Value of holdings in Demat account upto Rs. 4 Lakh - NIL * Value of holdings in Demat account between Rs. 4 Lakh to Rs. 10 Lakh - Rs. 100 + GST / Year For non-BSDA clients : ₹60 + GST per quarter (Charged after your first trade each quarter)",
+     "url": "https://www.angelone.in/exchange-transaction-charges",
+     "checked_at": "2026-12-24",
+     "note": "₹60 a quarter x 4 = ₹240 a year: our arithmetic, if you trade in every quarter"
+    },
+    "mtf_interest": {
+     "label": "MTF interest",
+     "status": "stated",
+     "text": "0.041% a day on the borrowed amount",
+     "amount": 0.041,
+     "unit": "pct_per_day",
+     "plusGst": null,
+     "quote": "MTF borrowings 0.041% per day for borrowing",
+     "url": "https://www.angelone.in/exchange-transaction-charges",
+     "checked_at": "2026-12-24",
+     "note": "The same page also gives 14.99% a year"
+    },
+    "mtf_brokerage": {
+     "label": "MTF brokerage",
+     "status": "not_stated",
+     "text": "",
+     "amount": null,
+     "checked_at": "2026-12-24",
+     "why": "no separate MTF brokerage line"
+    },
+    "pledge": {
+     "label": "Pledge charge",
+     "status": "stated",
+     "text": "₹20 + GST per ISIN to pledge, unpledge or invoke",
+     "amount": 20,
+     "unit": "inr_per_request",
+     "plusGst": true,
+     "quote": "Margin pledge/unpledge/invoke ₹5 + GST ₹15 + GST MTF pledge/unpledge/invoke ₹12 + GST ₹8 + GST",
+     "url": "https://www.angelone.in/exchange-transaction-charges",
+     "checked_at": "2026-12-24",
+     "note": "CDSL ₹5 + Angel One ₹15 for margin; CDSL ₹12 + Angel One ₹8 for MTF: both ₹20"
+    },
+    "call_and_trade": {
+     "label": "Call and trade",
+     "status": "stated",
+     "text": "₹20 per order",
+     "amount": 20,
+     "unit": "inr_per_order",
+     "plusGst": null,
+     "quote": "Call & Trade ₹20 / Order",
+     "url": "https://www.angelone.in/exchange-transaction-charges",
+     "checked_at": "2026-12-24",
+     "note": "The page does not say here whether GST is added"
+    },
+    "auto_square_off": {
+     "label": "Auto square-off",
+     "status": "stated",
+     "text": "No extra charge beyond the usual brokerage",
+     "amount": 0,
+     "unit": "inr_per_order",
+     "plusGst": null,
+     "quote": "Same as brokerage charges. No additional penalty",
+     "url": "https://www.angelone.in/exchange-transaction-charges",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "nri_brokerage": {
+     "label": "NRI brokerage",
+     "status": "stated",
+     "text": "Equity delivery: 0.50% per executed order or ₹0.05 per unit, whichever is lower",
+     "amount": null,
+     "unit": "",
+     "plusGst": null,
+     "quote": "Equity Delivery Charges --> 0.50% per executed order or 0.05 per unit whichever is lower.",
+     "url": "https://www.angelone.in/exchange-transaction-charges",
+     "checked_at": "2026-12-24",
+     "note": "The page prints \"0.05 per unit\" with no currency sign; we read it as rupees"
+    }
+   },
    "receipts": [
     {
      "plan": "delivery",
      "field": "brokerage_flat",
      "quote": "Stock Investments Intraday Trading Futures & Options --> Brokerage ₹0 brokerage upto ₹500 for first 30 days* Then lower of ₹20 or 0.1% per executed order, minimum ₹5",
      "url": "https://www.angelone.in/exchange-transaction-charges",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Lower of ₹20 or 0.1%, min ₹5; after first-30-days ₹0-up-to-₹500 promo"
     },
     {
@@ -461,7 +739,7 @@
      "field": "brokerage_pct",
      "quote": "Stock Investments Intraday Trading Futures & Options --> Brokerage ₹0 brokerage upto ₹500 for first 30 days* Then lower of ₹20 or 0.1% per executed order, minimum ₹5",
      "url": "https://www.angelone.in/exchange-transaction-charges",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Lower of ₹20 or 0.1%, min ₹5; after first-30-days ₹0-up-to-₹500 promo"
     },
     {
@@ -469,7 +747,7 @@
      "field": "brokerage_min",
      "quote": "Stock Investments Intraday Trading Futures & Options --> Brokerage ₹0 brokerage upto ₹500 for first 30 days* Then lower of ₹20 or 0.1% per executed order, minimum ₹5",
      "url": "https://www.angelone.in/exchange-transaction-charges",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Lower of ₹20 or 0.1%, min ₹5; after first-30-days ₹0-up-to-₹500 promo"
     },
     {
@@ -477,7 +755,7 @@
      "field": "brokerage_flat",
      "quote": "Stock Investments Intraday Trading Futures & Options … Then lower of ₹20 or 0.1%, minimum ₹5",
      "url": "https://www.angelone.in/exchange-transaction-charges",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Intraday column: lower of ₹20 or 0.1%, min ₹5; after first-30-days promo"
     },
     {
@@ -485,7 +763,7 @@
      "field": "brokerage_pct",
      "quote": "Stock Investments Intraday Trading Futures & Options … Then lower of ₹20 or 0.1%, minimum ₹5",
      "url": "https://www.angelone.in/exchange-transaction-charges",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Intraday column: lower of ₹20 or 0.1%, min ₹5; after first-30-days promo"
     },
     {
@@ -493,7 +771,7 @@
      "field": "brokerage_min",
      "quote": "Stock Investments Intraday Trading Futures & Options … Then lower of ₹20 or 0.1%, minimum ₹5",
      "url": "https://www.angelone.in/exchange-transaction-charges",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Intraday column: lower of ₹20 or 0.1%, min ₹5; after first-30-days promo"
     },
     {
@@ -501,7 +779,7 @@
      "field": "brokerage_flat",
      "quote": "Stock Investments Intraday Trading Futures & Options … Then, ₹20 per executed order --> *Brokerage up to ₹500 will not be charged",
      "url": "https://www.angelone.in/exchange-transaction-charges",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "One 'Futures & Options' column covers futures and options; after first-30-days promo"
     },
     {
@@ -509,7 +787,7 @@
      "field": "brokerage_flat",
      "quote": "Stock Investments Intraday Trading Futures & Options … Then, ₹20 per executed order --> *Brokerage up to ₹500 will not be charged",
      "url": "https://www.angelone.in/exchange-transaction-charges",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "One 'Futures & Options' column covers futures and options; after first-30-days promo"
     },
     {
@@ -517,12 +795,13 @@
      "field": "dp_charge",
      "quote": "Equity ISINs: INR 20 + GST Male - INR 3.5 (CDSL) + INR 16.5 (Angel One Charge) Female - INR 3.25 (CDSL) + INR 16.75 (Angel One Charge)",
      "url": "https://www.angelone.in/exchange-transaction-charges",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Plus GST; female total also ₹20 (₹3.25 CDSL + ₹16.75 Angel One)"
     }
    ],
    "missing": [],
-   "checked_at": "2026-12-23"
+   "gaps": [],
+   "checked_at": "2026-12-24"
   },
   {
    "slug": "dhan",
@@ -547,13 +826,108 @@
     "amount": 12.5,
     "gstIncluded": false
    },
+   "extras": [],
+   "fees": {
+    "account_opening": {
+     "label": "Account opening",
+     "status": "stated",
+     "text": "₹0 for individuals and HUFs",
+     "amount": 0,
+     "unit": "inr",
+     "plusGst": null,
+     "quote": "₹ 0 account opening charges for Individuals & HUFs.",
+     "url": "https://dhan.co/pricing/",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "amc": {
+     "label": "Annual maintenance (AMC)",
+     "status": "stated",
+     "text": "₹0 for individuals and HUFs; ₹800 + GST for NRI, company, LLP, partnership and trust accounts",
+     "amount": 0,
+     "unit": "inr_per_year",
+     "plusGst": null,
+     "quote": "₹ 0 AMC for Individuals & HUFs. ₹ 800 + GST for NRIs, Corporates, LLPs, Partnership Firms & Trusts accounts",
+     "url": "https://dhan.co/pricing/",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "mtf_interest": {
+     "label": "MTF interest",
+     "status": "stated",
+     "text": "12.49% a year up to ₹5 lakh borrowed, 13.49% to ₹10 lakh, 14.49% to ₹25 lakh, 15.49% above",
+     "amount": 12.49,
+     "unit": "pct_per_year",
+     "plusGst": null,
+     "quote": "MTF Interest Rates Upto ₹ 5,00,000 12.49% p.a. ₹ 5,00,000.01 to ₹ 10,00,000 13.49% p.a. ₹ 10,00,000.01 to ₹ 25,00,000 14.49% p.a. ₹ 25,00,000.01 to ₹ 5,00,00,000 15.49% p.a.",
+     "url": "https://dhan.co/pricing/",
+     "checked_at": "2026-12-24",
+     "note": "The amount is the rate on ₹1 lakh borrowed"
+    },
+    "mtf_brokerage": {
+     "label": "MTF brokerage",
+     "status": "stated",
+     "text": "₹20 or 0.03% per executed order, whichever is lower",
+     "amount": null,
+     "unit": "",
+     "plusGst": null,
+     "quote": "For Equity & ETFs Intraday and MTF ₹20 or 0.03% of trade value per executed order, whichever is lower.",
+     "url": "https://dhan.co/pricing/",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "pledge": {
+     "label": "Pledge charge",
+     "status": "stated",
+     "text": "₹15 + GST per ISIN to pledge, unpledge or invoke",
+     "amount": 15,
+     "unit": "inr_per_request",
+     "plusGst": true,
+     "quote": "₹ 15 / transaction / ISIN + GST. Involves all requests including pledge, unpledge and invocation.",
+     "url": "https://dhan.co/pricing/",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "call_and_trade": {
+     "label": "Call and trade",
+     "status": "stated",
+     "text": "₹50 + GST per order",
+     "amount": 50,
+     "unit": "inr_per_order",
+     "plusGst": true,
+     "quote": "₹ 50 / order + GST. For every order placed through our trade desk.",
+     "url": "https://dhan.co/pricing/",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "auto_square_off": {
+     "label": "Auto square-off",
+     "status": "stated",
+     "text": "₹20 + GST per order",
+     "amount": 20,
+     "unit": "inr_per_order",
+     "plusGst": true,
+     "quote": "₹ 20 / order + GST. For intraday order automatically squared by our team before market closure.",
+     "url": "https://dhan.co/pricing/",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "nri_brokerage": {
+     "label": "NRI brokerage",
+     "status": "not_stated",
+     "text": "",
+     "amount": null,
+     "checked_at": "2026-12-24",
+     "why": "the page says only that NRI charges \"will be different from the ones mentioned\""
+    }
+   },
    "receipts": [
     {
      "plan": "delivery",
      "field": "brokerage_flat",
      "quote": "Equity (Delivery) Equity (Intraday) Equity (MTF) Brokerage ₹ 0 (Zero Brokerage)",
      "url": "https://dhan.co/pricing/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": ""
     },
     {
@@ -561,7 +935,7 @@
      "field": "brokerage_flat",
      "quote": "For Equity & ETFs Intraday and MTF ₹20 or 0.03% of trade value per executed order, whichever is lower.",
      "url": "https://dhan.co/pricing/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Whichever is lower"
     },
     {
@@ -569,7 +943,7 @@
      "field": "brokerage_pct",
      "quote": "For Equity & ETFs Intraday and MTF ₹20 or 0.03% of trade value per executed order, whichever is lower.",
      "url": "https://dhan.co/pricing/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Whichever is lower"
     },
     {
@@ -577,7 +951,7 @@
      "field": "brokerage_flat",
      "quote": "For All Segment Options & Futures ₹20 per executed order for equity & commodity F&O.",
      "url": "https://dhan.co/pricing/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "One line covers futures and options (F&O tab not in saved text)"
     },
     {
@@ -585,7 +959,7 @@
      "field": "brokerage_flat",
      "quote": "For All Segment Options & Futures ₹20 per executed order for equity & commodity F&O.",
      "url": "https://dhan.co/pricing/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "One line covers futures and options (F&O tab not in saved text)"
     },
     {
@@ -593,12 +967,13 @@
      "field": "dp_charge",
      "quote": "DP Transaction Charges ₹ 12.50 / instruction / ISIN + GST.",
      "url": "https://dhan.co/pricing/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Plus GST; page says per instruction per ISIN, not explicitly per sell"
     }
    ],
    "missing": [],
-   "checked_at": "2026-12-23"
+   "gaps": [],
+   "checked_at": "2026-12-24"
   },
   {
    "slug": "fyers",
@@ -625,13 +1000,122 @@
     "amount": 12.5,
     "gstIncluded": false
    },
+   "extras": [
+    {
+     "key": "clearing",
+     "label": "Clearing charge (FYERS)",
+     "pct": {
+      "futures": 0.0005,
+      "options": 0.009
+     },
+     "gst": true
+    }
+   ],
+   "fees": {
+    "account_opening": {
+     "label": "Account opening",
+     "status": "stated",
+     "text": "₹0",
+     "amount": 0,
+     "unit": "inr",
+     "plusGst": null,
+     "quote": "Account Opening ₹ 0 Demat Annual Maintenance Charges (AMC) ₹ 0",
+     "url": "https://fyers.in/charges-list",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "amc": {
+     "label": "Annual maintenance (AMC)",
+     "status": "stated",
+     "text": "₹0",
+     "amount": 0,
+     "unit": "inr_per_year",
+     "plusGst": null,
+     "quote": "Account Opening ₹ 0 Demat Annual Maintenance Charges (AMC) ₹ 0",
+     "url": "https://fyers.in/charges-list",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "mtf_interest": {
+     "label": "MTF interest",
+     "status": "stated",
+     "text": "0% up to ₹1,000 borrowed, 16.49% a year to ₹1 lakh, 15.49% to ₹10 lakh, 14.49% to ₹25 lakh, 12.49% above",
+     "amount": 16.49,
+     "unit": "pct_per_year",
+     "plusGst": null,
+     "quote": "Interest on MTF 0% p.a. for funding up to ₹1,000 12.49% p.a. for funding ₹25,00,000.01 and above 14.49% p.a. for funding ₹10,00,000.01 to ₹25,00,000 15.49% p.a. for funding ₹1,00,000.01 to ₹10,00,000 16.49% p.a. for funding ₹1,000.01 to ₹1,00,000",
+     "url": "https://fyers.in/charges-list",
+     "checked_at": "2026-12-24",
+     "note": "The amount is the rate on ₹1 lakh borrowed"
+    },
+    "mtf_brokerage": {
+     "label": "MTF brokerage",
+     "status": "stated",
+     "text": "₹20 or 0.3% per executed order, whichever is lower",
+     "amount": null,
+     "unit": "",
+     "plusGst": null,
+     "quote": "₹20 or 0.3% per executed order for Delivery, ETF & MTF (whichever is lower).",
+     "url": "https://fyers.in/charges-list",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "pledge": {
+     "label": "Pledge charge",
+     "status": "stated",
+     "text": "₹5 + GST to pledge for margin, ₹0 to unpledge; for MTF shares, ₹12 + GST each way",
+     "amount": 5,
+     "unit": "inr_per_request",
+     "plusGst": true,
+     "quote": "Margin Pledge Request ₹ 5 + GST Margin Unpledge Request ₹ 0 … MTF Pledge Request ₹ 12 + GST MTF Unpledge Request ₹ 12 + GST",
+     "url": "https://fyers.in/charges-list",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "call_and_trade": {
+     "label": "Call and trade",
+     "status": "stated",
+     "text": "₹50 + GST per executed order",
+     "amount": 50,
+     "unit": "inr_per_order",
+     "plusGst": true,
+     "quote": "Call & Trade Services ₹ 50 + GST per executed order",
+     "url": "https://fyers.in/charges-list",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "auto_square_off": {
+     "label": "Auto square-off",
+     "status": "stated",
+     "text": "₹50 + GST per executed order",
+     "amount": 50,
+     "unit": "inr_per_order",
+     "plusGst": true,
+     "quote": "Admin Square Off Charges ₹ 50 + GST per executed order",
+     "url": "https://fyers.in/charges-list",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "nri_brokerage": {
+     "label": "NRI brokerage",
+     "status": "stated",
+     "text": "Equity delivery: ₹50 or 0.5%, whichever is lower. F&O (NRO account only): ₹50 per executed order",
+     "amount": null,
+     "unit": "",
+     "plusGst": null,
+     "quote": "Equity Delivery Brokerage ₹50 or 0.5% (whichever is lower) ₹50 or 0.5% (whichever is lower) F&O Brokerage Not Applicable ₹50 per executed order",
+     "url": "https://fyers.in/nri-account",
+     "checked_at": "2026-12-24",
+     "note": ""
+    }
+   },
    "receipts": [
     {
      "plan": "delivery",
      "field": "brokerage_flat",
      "quote": "Delivery, ETFs & MTF: ₹20 or 0.3% per executed order, whichever is lower.",
      "url": "https://fyers.in/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Standard (default) tier; Prime members (₹4,990/yr or ₹499/mo) pay ₹15; ignores first-month zero-brokerage promo"
     },
     {
@@ -639,7 +1123,7 @@
      "field": "brokerage_pct",
      "quote": "Delivery, ETFs & MTF: ₹20 or 0.3% per executed order, whichever is lower.",
      "url": "https://fyers.in/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Standard (default) tier; Prime members (₹4,990/yr or ₹499/mo) pay ₹15; ignores first-month zero-brokerage promo; 0.3% as printed"
     },
     {
@@ -647,7 +1131,7 @@
      "field": "brokerage_flat",
      "quote": "What is FYERS equity pricing? Intraday: ₹20 or 0.03% per executed order, whichever is lower.",
      "url": "https://fyers.in/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Standard (default) tier; Prime members (₹4,990/yr or ₹499/mo) pay ₹15; ignores first-month zero-brokerage promo"
     },
     {
@@ -655,7 +1139,7 @@
      "field": "brokerage_pct",
      "quote": "What is FYERS equity pricing? Intraday: ₹20 or 0.03% per executed order, whichever is lower.",
      "url": "https://fyers.in/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Standard (default) tier; Prime members (₹4,990/yr or ₹499/mo) pay ₹15; ignores first-month zero-brokerage promo"
     },
     {
@@ -663,7 +1147,7 @@
      "field": "brokerage_flat",
      "quote": "FYERS charges ₹20 or 0.03% per executed order, whichever is lower, for Futures",
      "url": "https://fyers.in/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Standard (default) tier; Prime members (₹4,990/yr or ₹499/mo) pay ₹15; ignores first-month zero-brokerage promo"
     },
     {
@@ -671,7 +1155,7 @@
      "field": "brokerage_pct",
      "quote": "FYERS charges ₹20 or 0.03% per executed order, whichever is lower, for Futures",
      "url": "https://fyers.in/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Standard (default) tier; Prime members (₹4,990/yr or ₹499/mo) pay ₹15; ignores first-month zero-brokerage promo"
     },
     {
@@ -679,7 +1163,7 @@
      "field": "brokerage_flat",
      "quote": "a flat ₹20 per executed order for Options",
      "url": "https://fyers.in/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Standard (default) tier; Prime members (₹4,990/yr or ₹499/mo) pay ₹15; ignores first-month zero-brokerage promo"
     },
     {
@@ -687,12 +1171,29 @@
      "field": "dp_charge",
      "quote": "Debit Charges (Sell) ₹12.5 + GST per scrip [₹3.5(CDSL Fee) + ₹9(FYERS Fee) + GST per scrip]",
      "url": "https://fyers.in/charges-list",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Plus GST; per scrip on a sell; buys are free"
+    },
+    {
+     "plan": "futures",
+     "field": "clearing_pct",
+     "quote": "Clearing Charges 0 0 0.0005% 0.009%",
+     "url": "https://fyers.in/charges-list",
+     "checked_at": "2026-12-24",
+     "note": "Charged on turnover on top of brokerage; in the GST base"
+    },
+    {
+     "plan": "options",
+     "field": "clearing_pct",
+     "quote": "Clearing Charges 0 0 0.0005% 0.009%",
+     "url": "https://fyers.in/charges-list",
+     "checked_at": "2026-12-24",
+     "note": "Charged on premium turnover on top of brokerage; in the GST base"
     }
    ],
    "missing": [],
-   "checked_at": "2026-12-23"
+   "gaps": [],
+   "checked_at": "2026-12-24"
   },
   {
    "slug": "groww",
@@ -720,13 +1221,108 @@
     "amount": 20,
     "gstIncluded": false
    },
+   "extras": [],
+   "fees": {
+    "account_opening": {
+     "label": "Account opening",
+     "status": "stated",
+     "text": "₹0 for the trading and demat account",
+     "amount": 0,
+     "unit": "inr",
+     "plusGst": null,
+     "quote": "Account Opening ₹ 0 trading & demat opening",
+     "url": "https://groww.in/pricing",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "amc": {
+     "label": "Annual maintenance (AMC)",
+     "status": "stated",
+     "text": "₹0",
+     "amount": 0,
+     "unit": "inr_per_year",
+     "plusGst": null,
+     "quote": "Account Maintenance Charges ₹ 0 maintenance charges",
+     "url": "https://groww.in/pricing",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "mtf_interest": {
+     "label": "MTF interest",
+     "status": "stated",
+     "text": "14.95% a year on the borrowed amount",
+     "amount": 14.95,
+     "unit": "pct_per_year",
+     "plusGst": null,
+     "quote": "Brokerage - 0.1% per order of the order value | Interest charges - 14.95% per annum on the funded amount",
+     "url": "https://groww.in/pricing",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "mtf_brokerage": {
+     "label": "MTF brokerage",
+     "status": "stated",
+     "text": "0.1% of the order value per order",
+     "amount": null,
+     "unit": "",
+     "plusGst": null,
+     "quote": "Brokerage - 0.1% per order of the order value | Interest charges - 14.95% per annum on the funded amount",
+     "url": "https://groww.in/pricing",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "pledge": {
+     "label": "Pledge charge",
+     "status": "stated",
+     "text": "₹20 per ISIN for each pledge or unpledge order",
+     "amount": 20,
+     "unit": "inr_per_request",
+     "plusGst": null,
+     "quote": "₹20 per ISIN, for Pledge/Unpledge order",
+     "url": "https://groww.in/pricing",
+     "checked_at": "2026-12-24",
+     "note": "The GST line on the page does not list pledge charges"
+    },
+    "call_and_trade": {
+     "label": "Call and trade",
+     "status": "not_stated",
+     "text": "",
+     "amount": null,
+     "checked_at": "2026-12-24",
+     "why": "no line for orders placed by phone"
+    },
+    "auto_square_off": {
+     "label": "Auto square-off",
+     "status": "stated",
+     "text": "₹50 + GST per open intraday position squared off by the system",
+     "amount": 50,
+     "unit": "inr_per_position",
+     "plusGst": true,
+     "quote": "for open intraday positions by system ₹50 per position … KYC modification request charges, API charges and Auto Square-Off charges",
+     "url": "https://groww.in/pricing",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "nri_brokerage": {
+     "label": "NRI brokerage",
+     "status": "stated",
+     "text": "Equity: 0.10% per order, minimum ₹100. F&O: ₹50 per order",
+     "amount": null,
+     "unit": "",
+     "plusGst": null,
+     "quote": "Equity (Delivery and Intraday) brokerage: 0.10% with min ₹ 100 per order | F&O: ₹50/order",
+     "url": "https://groww.in/pricing",
+     "checked_at": "2026-12-24",
+     "note": ""
+    }
+   },
    "receipts": [
     {
      "plan": "delivery",
      "field": "brokerage_flat",
      "quote": "Equity Brokerage ₹ 20 0.1% per executed order whichever is lower, minimum ₹5",
      "url": "https://groww.in/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "One 'Equity' brokerage line covers delivery and intraday; whichever is lower, min ₹5"
     },
     {
@@ -734,7 +1330,7 @@
      "field": "brokerage_pct",
      "quote": "Equity Brokerage ₹ 20 0.1% per executed order whichever is lower, minimum ₹5",
      "url": "https://groww.in/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "One 'Equity' brokerage line covers delivery and intraday; whichever is lower, min ₹5"
     },
     {
@@ -742,7 +1338,7 @@
      "field": "brokerage_min",
      "quote": "Equity Brokerage ₹ 20 0.1% per executed order whichever is lower, minimum ₹5",
      "url": "https://groww.in/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "One 'Equity' brokerage line covers delivery and intraday; whichever is lower, min ₹5"
     },
     {
@@ -750,7 +1346,7 @@
      "field": "brokerage_flat",
      "quote": "Equity Brokerage ₹ 20 0.1% per executed order whichever is lower, minimum ₹5",
      "url": "https://groww.in/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "One 'Equity' brokerage line covers delivery and intraday; whichever is lower, min ₹5"
     },
     {
@@ -758,7 +1354,7 @@
      "field": "brokerage_pct",
      "quote": "Equity Brokerage ₹ 20 0.1% per executed order whichever is lower, minimum ₹5",
      "url": "https://groww.in/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "One 'Equity' brokerage line covers delivery and intraday; whichever is lower, min ₹5"
     },
     {
@@ -766,7 +1362,7 @@
      "field": "brokerage_min",
      "quote": "Equity Brokerage ₹ 20 0.1% per executed order whichever is lower, minimum ₹5",
      "url": "https://groww.in/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "One 'Equity' brokerage line covers delivery and intraday; whichever is lower, min ₹5"
     },
     {
@@ -774,7 +1370,7 @@
      "field": "dp_charge",
      "quote": "DP charges (per sell transaction) ₹0 BUY SELL Depository: ₹3.5 (male) and ₹3.25 (female) Groww: ₹16.5 … 18% GST On Brokerage, DP charges",
      "url": "https://groww.in/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Male/default: ₹3.5 depository + ₹16.5 Groww = ₹20 + 18% GST; female ₹19.75 + GST"
     },
     {
@@ -782,7 +1378,7 @@
      "field": "brokerage_flat",
      "quote": "Futures & Options Brokerage ₹ 20 per executed order (Equity/Commodity F&O)",
      "url": "https://groww.in/pricing/futures-and-options",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "One F&O line covers futures and options"
     },
     {
@@ -790,12 +1386,13 @@
      "field": "brokerage_flat",
      "quote": "Futures & Options Brokerage ₹ 20 per executed order (Equity/Commodity F&O)",
      "url": "https://groww.in/pricing/futures-and-options",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "One F&O line covers futures and options"
     }
    ],
    "missing": [],
-   "checked_at": "2026-12-23"
+   "gaps": [],
+   "checked_at": "2026-12-24"
   },
   {
    "slug": "hdfc-sky",
@@ -818,14 +1415,108 @@
      "flat": 20
     }
    },
-   "dp": null,
+   "dp": {
+    "amount": 20,
+    "gstIncluded": null
+   },
+   "extras": [],
+   "fees": {
+    "account_opening": {
+     "label": "Account opening",
+     "status": "stated",
+     "text": "₹0",
+     "amount": 0,
+     "unit": "inr",
+     "plusGst": null,
+     "quote": "Account Opening Charges FREE AMC ₹0 for 1Yr",
+     "url": "https://hdfcsky.com/pricing",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "amc": {
+     "label": "Annual maintenance (AMC)",
+     "status": "stated",
+     "text": "₹0 in the first year; then ₹240 a year (₹20 a month)",
+     "amount": 240,
+     "unit": "inr_per_year",
+     "plusGst": null,
+     "quote": "AMC: ₹0 for the first year, then ₹240 a year (₹20 per month)",
+     "url": "https://hdfcsky.com/pricing",
+     "checked_at": "2026-12-24",
+     "note": "The page does not say here whether GST is added"
+    },
+    "mtf_interest": {
+     "label": "MTF interest",
+     "status": "stated",
+     "text": "12% a year (1% a month) on the borrowed amount",
+     "amount": 12,
+     "unit": "pct_per_year",
+     "plusGst": null,
+     "quote": "Interest on MTF product 12% … The interest rate for Margin Trading Facility ( MTF ) products is 12%, applied to the amount used for margin trading. … Interest on MTF at just 1% Per Month",
+     "url": "https://hdfcsky.com/pricing/margin-trading-charges",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "mtf_brokerage": {
+     "label": "MTF brokerage",
+     "status": "not_stated",
+     "text": "",
+     "amount": null,
+     "checked_at": "2026-12-24",
+     "why": "no separate MTF brokerage line"
+    },
+    "pledge": {
+     "label": "Pledge charge",
+     "status": "stated",
+     "text": "₹20 per transaction to pledge",
+     "amount": 20,
+     "unit": "inr_per_request",
+     "plusGst": null,
+     "quote": "For pledge creation, the charge is ₹20 per transaction.",
+     "url": "https://hdfcsky.com/pricing/demat-account-charges",
+     "checked_at": "2026-12-24",
+     "note": "The page does not say whether GST is added"
+    },
+    "call_and_trade": {
+     "label": "Call and trade",
+     "status": "stated",
+     "text": "₹20 per call",
+     "amount": 20,
+     "unit": "inr_per_order",
+     "plusGst": null,
+     "quote": "Call & Trade Charges ₹20 / Call",
+     "url": "https://hdfcsky.com/pricing/other-trading-charges",
+     "checked_at": "2026-12-24",
+     "note": "The page does not say whether GST is added"
+    },
+    "auto_square_off": {
+     "label": "Auto square-off",
+     "status": "stated",
+     "text": "₹50 + GST per squared-off position, by the page's FAQ; its charges table says ₹20 or 2.5% extra, whichever is lower",
+     "amount": 50,
+     "unit": "inr_per_position",
+     "plusGst": true,
+     "quote": "Square-off charges are ₹50 plus 18% GST for each squared-off position. … RMS Sq up (Additional) ₹20 or 2.5% (whichever is lower)",
+     "url": "https://hdfcsky.com/pricing",
+     "checked_at": "2026-12-24",
+     "note": "The page gives two different figures"
+    },
+    "nri_brokerage": {
+     "label": "NRI brokerage",
+     "status": "not_stated",
+     "text": "",
+     "amount": null,
+     "checked_at": "2026-12-24",
+     "why": "NRI accounts are not mentioned on the pricing pages"
+    }
+   },
    "receipts": [
     {
      "plan": "delivery",
      "field": "brokerage_flat",
      "quote": "Brokerage Equity Delivery Order ₹20 or 2.5% (Whichever is Lower)",
      "url": "https://hdfcsky.com/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Whichever is lower"
     },
     {
@@ -833,7 +1524,7 @@
      "field": "brokerage_pct",
      "quote": "Brokerage Equity Delivery Order ₹20 or 2.5% (Whichever is Lower)",
      "url": "https://hdfcsky.com/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Whichever is lower"
     },
     {
@@ -841,7 +1532,7 @@
      "field": "brokerage_flat",
      "quote": "Intraday Order ₹20 or 2.5% (Whichever is Lower) Brokerage Derivatives",
      "url": "https://hdfcsky.com/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Whichever is lower"
     },
     {
@@ -849,7 +1540,7 @@
      "field": "brokerage_pct",
      "quote": "Intraday Order ₹20 or 2.5% (Whichever is Lower) Brokerage Derivatives",
      "url": "https://hdfcsky.com/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Whichever is lower"
     },
     {
@@ -857,7 +1548,7 @@
      "field": "brokerage_flat",
      "quote": "Derivatives Futures Intraday ₹20 or 2.5% (whichever is lower) Derivative Futures Carry Forward ₹20 or 2.5% (whichever is lower)",
      "url": "https://hdfcsky.com/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Same for intraday and carry-forward futures; whichever is lower"
     },
     {
@@ -865,7 +1556,7 @@
      "field": "brokerage_pct",
      "quote": "Derivatives Futures Intraday ₹20 or 2.5% (whichever is lower) Derivative Futures Carry Forward ₹20 or 2.5% (whichever is lower)",
      "url": "https://hdfcsky.com/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Same for intraday and carry-forward futures; whichever is lower"
     },
     {
@@ -873,14 +1564,21 @@
      "field": "brokerage_flat",
      "quote": "Derivative Options Intraday ₹20 / Order Derivative Options Carry Forward ₹20 / Order",
      "url": "https://hdfcsky.com/pricing",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Same for intraday and carry-forward options"
+    },
+    {
+     "plan": "delivery",
+     "field": "dp_charge",
+     "quote": "Demat Transaction Charges ₹20 … Each Demat transaction incurs a charge of ₹20.",
+     "url": "https://hdfcsky.com/pricing/demat-account-charges",
+     "checked_at": "2026-12-24",
+     "note": "The page does not say whether GST is added"
     }
    ],
-   "missing": [
-    "DP charge"
-   ],
-   "checked_at": "2026-12-23"
+   "missing": [],
+   "gaps": [],
+   "checked_at": "2026-12-24"
   },
   {
    "slug": "kotak-neo",
@@ -901,53 +1599,147 @@
      "flat": 10
     }
    },
-   "dp": null,
+   "dp": {
+    "pct": 0.04,
+    "gstIncluded": null,
+    "min": 20
+   },
+   "extras": [],
+   "fees": {
+    "account_opening": {
+     "label": "Account opening",
+     "status": "stated",
+     "text": "₹0 on the Trade Free Plan; ₹99 on Trade Free Youth",
+     "amount": 0,
+     "unit": "inr",
+     "plusGst": null,
+     "quote": "₹0 Brokerage for the first 30 days ₹0 A/C opening fee … ₹99 A/C opening fee",
+     "url": "https://www.kotakneo.com/pricing/",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "amc": {
+     "label": "Annual maintenance (AMC)",
+     "status": "not_read",
+     "text": "",
+     "amount": null,
+     "checked_at": "2026-12-24",
+     "why": "not in the pages we saved"
+    },
+    "mtf_interest": {
+     "label": "MTF interest",
+     "status": "stated",
+     "text": "9.99% a year on the Trade Free Pro plan (₹249 a month); the pages we saved do not show the rate for the free plan",
+     "amount": null,
+     "unit": "",
+     "plusGst": null,
+     "quote": "Trade Free Pro Plan ₹249 For pro MTF traders Per month Avail MTF at 9.99% interest p.a.",
+     "url": "https://www.kotakneo.com/pricing/",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "mtf_brokerage": {
+     "label": "MTF brokerage",
+     "status": "not_read",
+     "text": "",
+     "amount": null,
+     "checked_at": "2026-12-24",
+     "why": "not in the pages we saved"
+    },
+    "pledge": {
+     "label": "Pledge charge",
+     "status": "not_read",
+     "text": "",
+     "amount": null,
+     "checked_at": "2026-12-24",
+     "why": "not in the pages we saved"
+    },
+    "call_and_trade": {
+     "label": "Call and trade",
+     "status": "not_read",
+     "text": "",
+     "amount": null,
+     "checked_at": "2026-12-24",
+     "why": "not in the pages we saved"
+    },
+    "auto_square_off": {
+     "label": "Auto square-off",
+     "status": "not_read",
+     "text": "",
+     "amount": null,
+     "checked_at": "2026-12-24",
+     "why": "not in the pages we saved"
+    },
+    "nri_brokerage": {
+     "label": "NRI brokerage",
+     "status": "not_read",
+     "text": "",
+     "amount": null,
+     "checked_at": "2026-12-24",
+     "why": "not in the pages we saved"
+    }
+   },
    "receipts": [
     {
      "plan": "delivery",
      "field": "brokerage_pct",
-     "quote": "Trade Free Plan FREE For active traders For lifetime … ₹0 A/C opening fee 0.20% delivery brokerage",
-     "url": "https://www.kotakneo.com/pricing/",
-     "checked_at": "2026-12-08",
+     "quote": "Stock Delivery ₹0 Brokerage for the first 30 days. Thereafter, 0.20% per executed order.",
+     "url": "https://www.kotakneo.com/pricing/trade-free-plan/",
+     "checked_at": "2026-12-24",
      "note": "Trade Free Plan (free, lifetime); Youth plan ₹99 one-time has ₹0 delivery; Pro ₹249/mo has 0.10% delivery; ignores first-30-days ₹0 promo"
     },
     {
      "plan": "intraday",
      "field": "brokerage_flat",
-     "quote": "Trade Free Plan FREE For active traders For lifetime ₹10 brokerage on Intraday, F&O trades … 0.20% delivery brokerage ₹10 or 0.05% intraday brokerage, whichever is lower",
-     "url": "https://www.kotakneo.com/pricing/",
-     "checked_at": "2026-12-08",
+     "quote": "Equity Intraday ₹0 Brokerage for the first 30 days. Thereafter, ₹10 or 0.05% per executed order, whichever is lower.",
+     "url": "https://www.kotakneo.com/pricing/trade-free-plan/",
+     "checked_at": "2026-12-24",
      "note": "Whichever is lower; Trade Free Plan (free, lifetime); Youth plan ₹99 one-time has ₹0 delivery; Pro ₹249/mo has 0.10% delivery; ignores first-30-days ₹0 promo"
     },
     {
      "plan": "intraday",
      "field": "brokerage_pct",
-     "quote": "Trade Free Plan FREE For active traders For lifetime ₹10 brokerage on Intraday, F&O trades … 0.20% delivery brokerage ₹10 or 0.05% intraday brokerage, whichever is lower",
-     "url": "https://www.kotakneo.com/pricing/",
-     "checked_at": "2026-12-08",
+     "quote": "Equity Intraday ₹0 Brokerage for the first 30 days. Thereafter, ₹10 or 0.05% per executed order, whichever is lower.",
+     "url": "https://www.kotakneo.com/pricing/trade-free-plan/",
+     "checked_at": "2026-12-24",
      "note": "Whichever is lower; Trade Free Plan (free, lifetime); Youth plan ₹99 one-time has ₹0 delivery; Pro ₹249/mo has 0.10% delivery; ignores first-30-days ₹0 promo"
     },
     {
      "plan": "futures",
      "field": "brokerage_flat",
-     "quote": "Trade Free Plan FREE For active traders For lifetime ₹10 brokerage on Intraday, F&O trades … 0.20% delivery brokerage ₹10 or 0.05% intraday brokerage, whichever is lower ₹10 F&O (carry forward) brokerage",
-     "url": "https://www.kotakneo.com/pricing/",
-     "checked_at": "2026-12-08",
+     "quote": "Futures & Options (Intraday & Carry Forward) ₹0 Brokerage for the first 30 days. Thereafter, ₹10 per executed order.",
+     "url": "https://www.kotakneo.com/pricing/trade-free-plan/",
+     "checked_at": "2026-12-24",
      "note": "One F&O line covers futures and options; Trade Free Plan (free, lifetime); Youth plan ₹99 one-time has ₹0 delivery; Pro ₹249/mo has 0.10% delivery; ignores first-30-days ₹0 promo"
     },
     {
      "plan": "options",
      "field": "brokerage_flat",
-     "quote": "Trade Free Plan FREE For active traders For lifetime ₹10 brokerage on Intraday, F&O trades … 0.20% delivery brokerage ₹10 or 0.05% intraday brokerage, whichever is lower ₹10 F&O (carry forward) brokerage",
-     "url": "https://www.kotakneo.com/pricing/",
-     "checked_at": "2026-12-08",
+     "quote": "Futures & Options (Intraday & Carry Forward) ₹0 Brokerage for the first 30 days. Thereafter, ₹10 per executed order.",
+     "url": "https://www.kotakneo.com/pricing/trade-free-plan/",
+     "checked_at": "2026-12-24",
      "note": "One F&O line covers futures and options; Trade Free Plan (free, lifetime); Youth plan ₹99 one-time has ₹0 delivery; Pro ₹249/mo has 0.10% delivery; ignores first-30-days ₹0 promo"
+    },
+    {
+     "plan": "delivery",
+     "field": "dp_charge",
+     "quote": "Debit transactions (sell) Per debit in demat account Equity : 0.04% of the value of securities (subject to minimum of ₹20)",
+     "url": "https://www.kotakneo.com/pricing/trade-free-plan/",
+     "checked_at": "2026-12-24",
+     "note": "A share of the value sold, minimum ₹20 per debit; the page does not say whether GST is added; mutual funds and ETFs ₹0"
+    },
+    {
+     "plan": "delivery",
+     "field": "dp_charge_min",
+     "quote": "Debit transactions (sell) Per debit in demat account Equity : 0.04% of the value of securities (subject to minimum of ₹20)",
+     "url": "https://www.kotakneo.com/pricing/trade-free-plan/",
+     "checked_at": "2026-12-24",
+     "note": "A share of the value sold, minimum ₹20 per debit; the page does not say whether GST is added; mutual funds and ETFs ₹0"
     }
    ],
-   "missing": [
-    "DP charge"
-   ],
-   "checked_at": "2026-12-08"
+   "missing": [],
+   "gaps": [],
+   "checked_at": "2026-12-24"
   },
   {
    "slug": "upstox",
@@ -973,13 +1765,112 @@
     "amount": 20,
     "gstIncluded": false
    },
+   "extras": [],
+   "fees": {
+    "account_opening": {
+     "label": "Account opening",
+     "status": "stated",
+     "text": "₹0",
+     "amount": 0,
+     "unit": "inr",
+     "plusGst": null,
+     "quote": "Account Opening Fees Free",
+     "url": "https://upstox.com/brokerage-charges/",
+     "checked_at": "2026-12-24",
+     "note": "The page also says an account processing fee may be charged during onboarding"
+    },
+    "amc": {
+     "label": "Annual maintenance (AMC)",
+     "status": "stated",
+     "text": "₹0 in the first year; then ₹300 + GST a year on a standard (non-BSDA) account",
+     "amount": 300,
+     "unit": "inr_per_year",
+     "plusGst": true,
+     "quote": "ZERO AMC is applicable for newly onboarded customers in the first year Non-BSDA users: AMC of ₹ 300 + GST",
+     "url": "https://upstox.com/brokerage-charges/",
+     "checked_at": "2026-12-24",
+     "note": "BSDA terms are on a separate Upstox page we have not read; the page does not print \"a year\" beside the ₹300, which it calls account maintenance charges"
+    },
+    "mtf_interest": {
+     "label": "MTF interest",
+     "status": "stated",
+     "text": "₹20 a day for every ₹40,000 slab borrowed (0.05% a day on a full slab)",
+     "amount": 0.05,
+     "unit": "pct_per_day",
+     "plusGst": null,
+     "quote": "Interest ₹20/day for every slab of ₹40,000 taken as MTF",
+     "url": "https://upstox.com/brokerage-charges/",
+     "checked_at": "2026-12-24",
+     "note": "₹20 / ₹40,000 = 0.05% a day on a full slab: our arithmetic. A part-used slab costs more"
+    },
+    "mtf_brokerage": {
+     "label": "MTF brokerage",
+     "status": "stated",
+     "text": "The usual equity brokerage, with interest and pledging on top",
+     "amount": null,
+     "unit": "",
+     "plusGst": null,
+     "quote": "the following charges are applicable on MTF orders over and above regular brokerage",
+     "url": "https://upstox.com/brokerage-charges/",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "pledge": {
+     "label": "Pledge charge",
+     "status": "stated",
+     "text": "₹20 + GST per scrip to pledge, and again to unpledge",
+     "amount": 20,
+     "unit": "inr_per_request",
+     "plusGst": true,
+     "quote": "The cost of pledging, as well as unpledging, is ₹20 + GST per scrip.",
+     "url": "https://upstox.com/brokerage-charges/",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "call_and_trade": {
+     "label": "Call and trade",
+     "status": "stated",
+     "text": "₹75 + GST",
+     "amount": 75,
+     "unit": "inr_per_order",
+     "plusGst": true,
+     "quote": "Call & Trade ₹75 + GST",
+     "url": "https://upstox.com/brokerage-charges/",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "auto_square_off": {
+     "label": "Auto square-off",
+     "status": "stated",
+     "text": "₹75 + GST",
+     "amount": 75,
+     "unit": "inr_per_order",
+     "plusGst": true,
+     "quote": "Auto Square-off ₹75 + GST",
+     "url": "https://upstox.com/brokerage-charges/",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "nri_brokerage": {
+     "label": "NRI brokerage",
+     "status": "stated",
+     "text": "Equity delivery: 0.5% or ₹200 on an NRE account, 0.5% or ₹50 on an NRO account. F&O (NRO only): ₹50",
+     "amount": null,
+     "unit": "",
+     "plusGst": null,
+     "quote": "Equity Delivery Brokerage 0.5% or ₹200 … Equity Delivery Brokerage 0.5% or ₹50 … F&O Brokerage ₹50",
+     "url": "https://upstox.com/nri-demat-account/",
+     "checked_at": "2026-12-24",
+     "note": "The FAQ on the same page contradicts the table: it says delivery is zero brokerage and F&O is ₹20 or 0.05%"
+    }
+   },
    "receipts": [
     {
      "plan": "delivery",
      "field": "brokerage_flat",
      "quote": "Brokerage Equity Delivery ₹20 per executed order Equity Intraday",
      "url": "https://upstox.com/brokerage-charges/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Upstox Plus plan: up to ₹30/order"
     },
     {
@@ -987,7 +1878,7 @@
      "field": "brokerage_flat",
      "quote": "Equity Intraday ₹20 per executed order or 0.1% (whichever is lower)",
      "url": "https://upstox.com/brokerage-charges/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Whichever is lower"
     },
     {
@@ -995,7 +1886,7 @@
      "field": "brokerage_pct",
      "quote": "Equity Intraday ₹20 per executed order or 0.1% (whichever is lower)",
      "url": "https://upstox.com/brokerage-charges/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Whichever is lower"
     },
     {
@@ -1003,7 +1894,7 @@
      "field": "brokerage_flat",
      "quote": "Equity Futures ₹20 per executed order or 0.05% (whichever is lower)",
      "url": "https://upstox.com/brokerage-charges/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Whichever is lower"
     },
     {
@@ -1011,7 +1902,7 @@
      "field": "brokerage_pct",
      "quote": "Equity Futures ₹20 per executed order or 0.05% (whichever is lower)",
      "url": "https://upstox.com/brokerage-charges/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Whichever is lower"
     },
     {
@@ -1019,7 +1910,7 @@
      "field": "brokerage_flat",
      "quote": "Equity Options Flat ₹20 per executed order.",
      "url": "https://upstox.com/brokerage-charges/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": ""
     },
     {
@@ -1027,12 +1918,13 @@
      "field": "dp_charge",
      "quote": "DP (Depository participant) charges Male CDSL: ₹3.5 Upstox: ₹16.5 Total: ₹20.0 + GST Female CDSL: ₹3.25 Upstox: ₹16.75 Total: ₹20.0 + GST",
      "url": "https://upstox.com/brokerage-charges/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Plus GST; female total also ₹20.0 + GST"
     }
    ],
    "missing": [],
-   "checked_at": "2026-12-23"
+   "gaps": [],
+   "checked_at": "2026-12-24"
   },
   {
    "slug": "zerodha",
@@ -1058,13 +1950,112 @@
     "amount": 15.34,
     "gstIncluded": true
    },
+   "extras": [],
+   "fees": {
+    "account_opening": {
+     "label": "Account opening",
+     "status": "stated",
+     "text": "₹0 for an individual or minor account; ₹500 for an NRI account",
+     "amount": 0,
+     "unit": "inr",
+     "plusGst": null,
+     "quote": "Individual account free Minor account free NRI account ₹ 500",
+     "url": "https://zerodha.com/charges/",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "amc": {
+     "label": "Annual maintenance (AMC)",
+     "status": "stated",
+     "text": "₹0 in the first year; then ₹300 a year + GST, charged quarterly. A basic (BSDA) account pays ₹0 up to ₹4 lakh held and ₹100 a year + GST from ₹4 lakh to ₹10 lakh",
+     "amount": 300,
+     "unit": "inr_per_year",
+     "plusGst": true,
+     "quote": "Free for first year* … Up to ₹4 lakh free ₹4 lakh - ₹10 lakh ₹100 per year + 18% GST, charged quarterly … For a non-BSDA account, AMC is ₹300 per year + 18% GST, regardless of holdings value, charged quarterly.",
+     "url": "https://zerodha.com/charges/",
+     "checked_at": "2026-12-24",
+     "note": "Resident individual accounts; the amount is the yearly charge from year two on a standard (non-BSDA) account"
+    },
+    "mtf_interest": {
+     "label": "MTF interest",
+     "status": "stated",
+     "text": "0.04% a day on the borrowed amount (₹40 per lakh)",
+     "amount": 0.04,
+     "unit": "pct_per_day",
+     "plusGst": null,
+     "quote": "MTF Interest: 0.04% per day (₹40 per lakh) on the funded amount.",
+     "url": "https://zerodha.com/charges/",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "mtf_brokerage": {
+     "label": "MTF brokerage",
+     "status": "stated",
+     "text": "₹20 or 0.3% per executed order, whichever is lower",
+     "amount": null,
+     "unit": "",
+     "plusGst": null,
+     "quote": "MTF Brokerage: 0.3% or Rs. 20/executed order, whichever is lower.",
+     "url": "https://zerodha.com/charges/",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "pledge": {
+     "label": "Pledge charge",
+     "status": "stated",
+     "text": "₹30 + GST per pledge request per ISIN; for MTF shares, ₹15 + GST per pledge and unpledge",
+     "amount": 30,
+     "unit": "inr_per_request",
+     "plusGst": true,
+     "quote": "₹30 + GST per pledge request per ISIN. … MTF pledge charge: ₹15 + GST per pledge and unpledge request per ISIN.",
+     "url": "https://zerodha.com/charges/",
+     "checked_at": "2026-12-24",
+     "note": ""
+    },
+    "call_and_trade": {
+     "label": "Call and trade",
+     "status": "stated",
+     "text": "₹50 extra per order placed through a dealer",
+     "amount": 50,
+     "unit": "inr_per_order",
+     "plusGst": null,
+     "quote": "Additional charges of ₹50 per order for orders placed through a dealer at Zerodha including auto square off orders.",
+     "url": "https://zerodha.com/charges/",
+     "checked_at": "2026-12-24",
+     "note": "The page does not say here whether GST is added"
+    },
+    "auto_square_off": {
+     "label": "Auto square-off",
+     "status": "stated",
+     "text": "₹50 extra per order",
+     "amount": 50,
+     "unit": "inr_per_order",
+     "plusGst": null,
+     "quote": "Additional charges of ₹50 per order for orders placed through a dealer at Zerodha including auto square off orders.",
+     "url": "https://zerodha.com/charges/",
+     "checked_at": "2026-12-24",
+     "note": "The page does not say here whether GST is added"
+    },
+    "nri_brokerage": {
+     "label": "NRI brokerage",
+     "status": "stated",
+     "text": "Non-PIS account: ₹50 or 0.5% per executed order for equity and F&O, whichever is lower. PIS account: ₹200 or 0.5% for equity, whichever is lower. NRI AMC is ₹500 + GST a year",
+     "amount": null,
+     "unit": "",
+     "plusGst": null,
+     "quote": "For a non-PIS account, 0.5% or ₹50 per executed order for equity and F&O (whichever is lower). For a PIS account, 0.5% or ₹200 per executed order for equity (whichever is lower). ₹500 + GST as yearly account maintenance charges (AMC) charges.",
+     "url": "https://zerodha.com/charges/",
+     "checked_at": "2026-12-24",
+     "note": ""
+    }
+   },
    "receipts": [
     {
      "plan": "delivery",
      "field": "brokerage_flat",
      "quote": "All equity delivery investments (NSE, BSE), are absolutely free - ₹ 0 brokerage.",
      "url": "https://zerodha.com/charges/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": ""
     },
     {
@@ -1072,7 +2063,7 @@
      "field": "brokerage_flat",
      "quote": "Flat ₹ 20 or 0.03% (whichever is lower) per executed order on intraday trades",
      "url": "https://zerodha.com/charges/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Whichever is lower"
     },
     {
@@ -1080,7 +2071,7 @@
      "field": "brokerage_pct",
      "quote": "Flat ₹ 20 or 0.03% (whichever is lower) per executed order on intraday trades",
      "url": "https://zerodha.com/charges/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Whichever is lower"
     },
     {
@@ -1088,7 +2079,7 @@
      "field": "brokerage_flat",
      "quote": "F&O F&O - Futures F&O - Options Brokerage 0.03% or Rs. 20/executed order whichever is lower Flat Rs. 20 per executed order",
      "url": "https://zerodha.com/charges/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "F&O table: first column (Futures) is 0.03% or Rs. 20 whichever is lower"
     },
     {
@@ -1096,7 +2087,7 @@
      "field": "brokerage_pct",
      "quote": "F&O F&O - Futures F&O - Options Brokerage 0.03% or Rs. 20/executed order whichever is lower Flat Rs. 20 per executed order",
      "url": "https://zerodha.com/charges/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "F&O table: first column (Futures) is 0.03% or Rs. 20 whichever is lower"
     },
     {
@@ -1104,7 +2095,7 @@
      "field": "brokerage_flat",
      "quote": "Flat ₹20 on all option trades.",
      "url": "https://zerodha.com/charges/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": ""
     },
     {
@@ -1112,12 +2103,294 @@
      "field": "dp_charge",
      "quote": "₹15.34 per scrip (₹3.5 CDSL fee + ₹9.5 Zerodha fee + ₹2.34 GST) is charged on the trading account ledger when stocks are sold",
      "url": "https://zerodha.com/charges/",
-     "checked_at": "2026-12-23",
+     "checked_at": "2026-12-24",
      "note": "Female first holders get ₹0.25 off the CDSL fee"
     }
    ],
    "missing": [],
-   "checked_at": "2026-12-23"
+   "gaps": [],
+   "checked_at": "2026-12-24"
   }
- ]
+ ],
+ "trades": [
+  {
+   "key": "intraday-100",
+   "segment": "intraday",
+   "buy": 1000,
+   "sell": 1010,
+   "qty": 100,
+   "totals": [
+    {
+     "slug": "kotak-neo",
+     "total": 59.37,
+     "rank": 1
+    },
+    {
+     "slug": "5paisa",
+     "total": 82.97,
+     "rank": 2
+    },
+    {
+     "slug": "angelone",
+     "total": 82.97,
+     "rank": 2
+    },
+    {
+     "slug": "dhan",
+     "total": 82.97,
+     "rank": 2
+    },
+    {
+     "slug": "fyers",
+     "total": 82.97,
+     "rank": 2
+    },
+    {
+     "slug": "groww",
+     "total": 82.97,
+     "rank": 2
+    },
+    {
+     "slug": "hdfc-sky",
+     "total": 82.97,
+     "rank": 2
+    },
+    {
+     "slug": "upstox",
+     "total": 82.97,
+     "rank": 2
+    },
+    {
+     "slug": "zerodha",
+     "total": 82.97,
+     "rank": 2
+    }
+   ],
+   "left_out": []
+  },
+  {
+   "key": "intraday-10",
+   "segment": "intraday",
+   "buy": 1000,
+   "sell": 1010,
+   "qty": 10,
+   "totals": [
+    {
+     "slug": "dhan",
+     "total": 10.69,
+     "rank": 1
+    },
+    {
+     "slug": "fyers",
+     "total": 10.69,
+     "rank": 1
+    },
+    {
+     "slug": "zerodha",
+     "total": 10.69,
+     "rank": 1
+    },
+    {
+     "slug": "kotak-neo",
+     "total": 15.44,
+     "rank": 4
+    },
+    {
+     "slug": "angelone",
+     "total": 27.29,
+     "rank": 5
+    },
+    {
+     "slug": "groww",
+     "total": 27.29,
+     "rank": 5
+    },
+    {
+     "slug": "upstox",
+     "total": 27.29,
+     "rank": 5
+    },
+    {
+     "slug": "5paisa",
+     "total": 50.78,
+     "rank": 8
+    },
+    {
+     "slug": "hdfc-sky",
+     "total": 50.78,
+     "rank": 8
+    }
+   ],
+   "left_out": []
+  },
+  {
+   "key": "delivery-50",
+   "segment": "delivery",
+   "buy": 500,
+   "sell": 520,
+   "qty": 50,
+   "totals": [
+    {
+     "slug": "dhan",
+     "total": 71.41,
+     "rank": 1
+    },
+    {
+     "slug": "zerodha",
+     "total": 72.0,
+     "rank": 2
+    },
+    {
+     "slug": "fyers",
+     "total": 118.61,
+     "rank": 3
+    },
+    {
+     "slug": "hdfc-sky",
+     "total": 123.86,
+     "rank": 4
+    },
+    {
+     "slug": "5paisa",
+     "total": 127.46,
+     "rank": 5
+    },
+    {
+     "slug": "angelone",
+     "total": 127.46,
+     "rank": 5
+    },
+    {
+     "slug": "groww",
+     "total": 127.46,
+     "rank": 5
+    },
+    {
+     "slug": "upstox",
+     "total": 127.46,
+     "rank": 5
+    },
+    {
+     "slug": "kotak-neo",
+     "total": 197.02,
+     "rank": 9
+    }
+   ],
+   "left_out": []
+  },
+  {
+   "key": "delivery-10",
+   "segment": "delivery",
+   "buy": 500,
+   "sell": 520,
+   "qty": 10,
+   "totals": [
+    {
+     "slug": "dhan",
+     "total": 26.08,
+     "rank": 1
+    },
+    {
+     "slug": "zerodha",
+     "total": 26.67,
+     "rank": 2
+    },
+    {
+     "slug": "angelone",
+     "total": 46.97,
+     "rank": 3
+    },
+    {
+     "slug": "groww",
+     "total": 46.97,
+     "rank": 3
+    },
+    {
+     "slug": "kotak-neo",
+     "total": 55.4,
+     "rank": 5
+    },
+    {
+     "slug": "fyers",
+     "total": 62.19,
+     "rank": 6
+    },
+    {
+     "slug": "hdfc-sky",
+     "total": 78.53,
+     "rank": 7
+    },
+    {
+     "slug": "5paisa",
+     "total": 82.13,
+     "rank": 8
+    },
+    {
+     "slug": "upstox",
+     "total": 82.13,
+     "rank": 8
+    }
+   ],
+   "left_out": []
+  },
+  {
+   "key": "options-75",
+   "segment": "options",
+   "buy": 100,
+   "sell": 120,
+   "qty": 75,
+   "totals": [
+    {
+     "slug": "kotak-neo",
+     "total": 44.26,
+     "rank": 1
+    },
+    {
+     "slug": "5paisa",
+     "total": 67.86,
+     "rank": 2
+    },
+    {
+     "slug": "angelone",
+     "total": 67.86,
+     "rank": 2
+    },
+    {
+     "slug": "dhan",
+     "total": 67.86,
+     "rank": 2
+    },
+    {
+     "slug": "groww",
+     "total": 67.86,
+     "rank": 2
+    },
+    {
+     "slug": "hdfc-sky",
+     "total": 67.86,
+     "rank": 2
+    },
+    {
+     "slug": "upstox",
+     "total": 67.86,
+     "rank": 2
+    },
+    {
+     "slug": "zerodha",
+     "total": 67.86,
+     "rank": 2
+    },
+    {
+     "slug": "fyers",
+     "total": 69.61,
+     "rank": 9
+    }
+   ],
+   "left_out": []
+  }
+ ],
+ "gap_statuses": {
+  "not_stated": "We searched the broker's pages and they do not say.",
+  "not_read": "We have no current reading. This is our gap, not the broker's silence."
+ }
 }

@@ -74,6 +74,16 @@
      "note": "saved by hand in a browser by Alex on 2026-10-15; our reader is blocked (decisions/2026-10-06-respect-bot-walls.md)",
      "checked_at": "2026-10-15",
      "sha256": "8891916e9d29f1e1893588e6c201af54caa24d364d87f41f9f8b8b6e36495157"
+    },
+    {
+     "key": "cme-holidays-2026-12-24",
+     "url": "https://www.cmegroup.com/trading-hours",
+     "purpose": "CME Globex holiday trading hours (Christmas 2026, New Year and Martin Luther King Day 2027)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "saved by hand in a browser by Claude (built-in browser on the Mac mini) on 2026-12-24; our reader is blocked (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2026-12-24",
+     "sha256": "6295f384b37927e110685e104651797254d2055b5f255c47f39c5bcbf345e59c"
     }
    ]
   },
@@ -139,6 +149,27 @@
      "sha256": "ab22b21b479748764c85469e7de647c6d5dd9dfd2235c0eee6c25f361d319f36"
     }
    ]
+  },
+  {
+   "entity_slug": "cme-fx",
+   "entity_name": "CME Globex FX futures",
+   "short": "CME FX",
+   "country": "US",
+   "tz": "America/Chicago",
+   "homepage": "https://www.cmegroup.com/",
+   "market": "futures",
+   "sources": [
+    {
+     "key": "cme-fx-holidays-2026-12-24",
+     "url": "https://www.cmegroup.com/trading-hours",
+     "purpose": "CME Globex holiday trading hours for FX futures (Christmas 2026 and New Year 2027)",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "saved by hand in a browser by Claude (built-in browser on the Mac mini) on 2026-12-24; our reader is blocked (decisions/2026-10-06-respect-bot-walls.md)",
+     "checked_at": "2026-12-24",
+     "sha256": "6295f384b37927e110685e104651797254d2055b5f255c47f39c5bcbf345e59c"
+    }
+   ]
   }
  ],
  "fetcher": {
@@ -146,11 +177,11 @@
   "network_note": "Official pages only (OPM, SIFMA, CME); robots.txt respected"
  },
  "counts": {
-  "claims": 109,
-  "measured": 109,
+  "claims": 116,
+  "measured": 116,
   "unverified": 0,
-  "pages_ok": 6,
-  "pages_total": 7
+  "pages_ok": 8,
+  "pages_total": 9
  },
- "days": 106
+ "days": 113
 }

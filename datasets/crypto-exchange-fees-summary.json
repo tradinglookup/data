@@ -2,21 +2,20 @@
   "title": "Crypto Exchange Fees Ledger",
   "version": "0.1.0",
   "release_status": "provisional (v0, not yet human-checked)",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-24",
   "firms_in_ledger": 55,
-  "firms_read": 50,
+  "firms_read": 51,
   "firms_not_read": [
     "AscendEX",
     "Bybit",
     "Fidelity Crypto",
-    "Gate",
     "Strike"
   ],
-  "claims_checked": 207,
-  "claims_verified": 207,
+  "claims_checked": 227,
+  "claims_verified": 227,
   "claims_read_by_hand": 0,
-  "sources_fetched": 193,
-  "sources_ok": 173,
+  "sources_fetched": 207,
+  "sources_ok": 187,
   "sources_blocked_or_failed": [
     "ascendex-fees",
     "bitfinex-k-buy-instantly",
@@ -39,9 +38,9 @@
     "whitebit-k-help-fees",
     "whitebit-k-wbt-benefits"
   ],
-  "read_from": "UK network address for pages read up to 2026-10-25; later pages read from a cloud machine in the United States, for: BTSE, Binance, Binance.US, BingX, Bit2Me, BitMart, Bitfinex, Bitget, Bitpanda, Bitrue, Bitso, Bitstamp, Bitunix, BloFin, Cash App (bitcoin), CoinJar, Coinbase, Coinmama, Coinpass, Coins.ph, Crypto.com, Foxbit, Gemini, HTX, ICONOMI, Kraken, KuCoin, LBank, Luno, MEXC, MoonPay, Nexo, OKX, OKX US, Phemex, Pionex, Poloniex, Revolut, River, Robinhood, Solidi, Toobit, Uphold, WEEX, WOO X, Webull (crypto via Webull Pay), WhiteBIT, XT.COM, eToro",
+  "read_from": "183 pages read from a United States network address on 24 December 2026; 2 pages our reader could not open that day keep the read of 8 December 2026 from a United States network address (Bitstamp, Coinbase); 2 pages our reader could not open that day keep the read of 25 October 2026 from a UK network address (PayPal (crypto))",
   "licence": "CC BY 4.0",
-  "headline": "As of 8 December 2026, the lowest base-tier spot taker fee stated by the 30 exchanges whose own fee pages give one is 0% (Bitfinex, Toobit); the median is 0.1%. We read the pages of 50 of the 55 exchanges and apps in the ledger; 5 blocked or did not answer our reader.",
+  "headline": "As of 24 December 2026, the lowest base-tier spot taker fee stated by the 35 exchanges whose own fee pages give one is 0% (Bitfinex, Toobit); the median is 0.1%. We read the pages of 51 of the 55 exchanges and apps in the ledger; 4 blocked or did not answer our reader.",
   "headline_basis": "measured fees (each exchange's own fee page, saved and hashed on the check date); the lowest and the median are judged arithmetic over the first percentage each base-tier value states",
   "median_spot_taker_fee_pct": 0.1,
   "lowest_spot_taker_fee_pct": 0.0,
@@ -99,6 +98,11 @@
       "taker_fee_pct": 0.1
     },
     {
+      "exchange": "BingX",
+      "slug": "bingx",
+      "taker_fee_pct": 0.1
+    },
+    {
       "exchange": "BitMart",
       "slug": "bitmart",
       "taker_fee_pct": 0.1
@@ -116,6 +120,16 @@
     {
       "exchange": "CoinJar",
       "slug": "coinjar",
+      "taker_fee_pct": 0.1
+    },
+    {
+      "exchange": "Gate",
+      "slug": "gate",
+      "taker_fee_pct": 0.1
+    },
+    {
+      "exchange": "KuCoin",
+      "slug": "kucoin",
       "taker_fee_pct": 0.1
     },
     {
@@ -174,11 +188,6 @@
       "taker_fee_pct": 0.4
     },
     {
-      "exchange": "Coinbase",
-      "slug": "coinbase",
-      "taker_fee_pct": 0.5
-    },
-    {
       "exchange": "Crypto.com",
       "slug": "crypto-com",
       "taker_fee_pct": 0.5
@@ -194,6 +203,11 @@
       "taker_fee_pct": 0.6
     },
     {
+      "exchange": "Luno",
+      "slug": "luno",
+      "taker_fee_pct": 0.6
+    },
+    {
       "exchange": "Bitso",
       "slug": "bitso",
       "taker_fee_pct": 0.78
@@ -202,6 +216,16 @@
       "exchange": "Kraken",
       "slug": "kraken",
       "taker_fee_pct": 0.8
+    },
+    {
+      "exchange": "Coinbase",
+      "slug": "coinbase",
+      "taker_fee_pct": 0.9
+    },
+    {
+      "exchange": "Robinhood",
+      "slug": "robinhood",
+      "taker_fee_pct": 0.95
     },
     {
       "exchange": "Gemini",
@@ -266,6 +290,11 @@
       "maker_fee_pct": 0.1
     },
     {
+      "exchange": "BingX",
+      "slug": "bingx",
+      "maker_fee_pct": 0.1
+    },
+    {
       "exchange": "BitMart",
       "slug": "bitmart",
       "maker_fee_pct": 0.1
@@ -283,6 +312,16 @@
     {
       "exchange": "Coins.ph",
       "slug": "coins-ph",
+      "maker_fee_pct": 0.1
+    },
+    {
+      "exchange": "Gate",
+      "slug": "gate",
+      "maker_fee_pct": 0.1
+    },
+    {
+      "exchange": "KuCoin",
+      "slug": "kucoin",
       "maker_fee_pct": 0.1
     },
     {
@@ -321,11 +360,6 @@
       "maker_fee_pct": 0.2
     },
     {
-      "exchange": "Coinbase",
-      "slug": "coinbase",
-      "maker_fee_pct": 0.25
-    },
-    {
       "exchange": "Crypto.com",
       "slug": "crypto-com",
       "maker_fee_pct": 0.25
@@ -341,6 +375,11 @@
       "maker_fee_pct": 0.3
     },
     {
+      "exchange": "Luno",
+      "slug": "luno",
+      "maker_fee_pct": 0.35
+    },
+    {
       "exchange": "Kraken",
       "slug": "kraken",
       "maker_fee_pct": 0.4
@@ -348,6 +387,16 @@
     {
       "exchange": "Bit2Me",
       "slug": "bit2me",
+      "maker_fee_pct": 0.5
+    },
+    {
+      "exchange": "Coinbase",
+      "slug": "coinbase",
+      "maker_fee_pct": 0.5
+    },
+    {
+      "exchange": "Robinhood",
+      "slug": "robinhood",
       "maker_fee_pct": 0.5
     },
     {

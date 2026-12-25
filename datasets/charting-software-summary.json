@@ -1,0 +1,948 @@
+{
+ "dataset": "charting-software",
+ "title": "Charting and order flow software",
+ "as_of": "2026-12-24",
+ "version": "0.1.0",
+ "entities": [
+  {
+   "entity_slug": "atas",
+   "entity_name": "ATAS",
+   "homepage": "https://atas.net/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "atas-pricing",
+     "url": "https://atas.net/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "d48afa1242d317cdacf627f277007b14e84ed32904d8a7377d8802ed505c1901"
+    },
+    {
+     "key": "atas-home",
+     "url": "https://atas.net/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "72fa67c4afb2186dbbe71856e63eedfc7484db99a18fe2b1270dba0be9b17579"
+    },
+    {
+     "key": "atas-pricing-static",
+     "url": "https://atas.net/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "134768d64a875476e123741f7f9f1ac7e384bdb0627ef1101a9669b96cc95c80"
+    },
+    {
+     "key": "atas-connectors",
+     "url": "https://atas.net/connections/connectors/",
+     "purpose": "connections",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "b24bf8c613d2c0f913c39a5054960133e391d7e8f7be077c599c70f4be8211c0"
+    },
+    {
+     "key": "atas-brokers",
+     "url": "https://atas.net/connections/brokers/",
+     "purpose": "connections",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "26b9711c1011c0df89e8c4edb883db5be871949ca3118ae6bfe2d33dd9b21763"
+    },
+    {
+     "key": "atas-prop",
+     "url": "https://atas.net/connections/prop-firms/",
+     "purpose": "prop firms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "7459b6b1135ae2b404b4c77abe8468a735e5b0f2ded99bf3a6d2a728aa6032a1"
+    },
+    {
+     "key": "atas-licence",
+     "url": "https://atas.net/license-agreement/",
+     "purpose": "terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "cf4ad3ca6ca42fcf215d9e424904240074a74a77bee55c27b831f88c1f6ceab9"
+    },
+    {
+     "key": "atas-payments",
+     "url": "https://atas.net/regular-payments-offer/",
+     "purpose": "auto-renewal",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "1a8efbc28ee08ed794e43b3552f5398d797fa5327cd9dea9eac03cb061d89879"
+    },
+    {
+     "key": "atas-pricing-tabs",
+     "url": "https://atas.net/pricing/",
+     "purpose": "pricing by billing period",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "text of each billing-period tab, saved one after another",
+     "checked_at": "2026-12-24",
+     "sha256": "49965b64ccc3f7c076c89bf5348de76b58f77f8d0290ef593b83d134d3652f7f"
+    },
+    {
+     "key": "atas-pricing-compare",
+     "url": "https://atas.net/pricing/",
+     "purpose": "plan table opened",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "plan comparison table opened",
+     "checked_at": "2026-12-24",
+     "sha256": "50141c3187f2bfa33fcc880d8ca3fbeb7f0d6c14bcee4c4fa27bf8c3217d658e"
+    }
+   ]
+  },
+  {
+   "entity_slug": "trendspider",
+   "entity_name": "TrendSpider",
+   "homepage": "https://trendspider.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "trendspider-pricing",
+     "url": "https://trendspider.com/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "b066b54d90a143815dd9e8f461f5969b25eac82d26ac66362b2c0070a60241bb"
+    },
+    {
+     "key": "trendspider-refund",
+     "url": "https://trendspider.com/refund-policy/",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "9c4ec1c7c65e30c65911206c1cc0e33494ecf53599ed3735ea97ae0ece38f0af"
+    },
+    {
+     "key": "trendspider-marketdata",
+     "url": "https://trendspider.com/marketdata/",
+     "purpose": "data",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "8b974570842f1c06b5639c50d1488612d6bc73f7dbf327570b3c8b02ba9ed6d7"
+    },
+    {
+     "key": "trendspider-pricing-static",
+     "url": "https://trendspider.com/pricing/",
+     "purpose": "faq",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "70276ee8f7381ddb8326ad055be962d970e0dcfeabff6ede81aea3c543816f36"
+    },
+    {
+     "key": "trendspider-signup-standard",
+     "url": "https://trendspider.com/pricing/signup/standard-ind/",
+     "purpose": "plan terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "ee5719346a49693e832ea1771789a4f4360c7b2d44e29229df08b81fc9457a8e"
+    },
+    {
+     "key": "trendspider-signup-premium",
+     "url": "https://trendspider.com/pricing/signup/premium-ind/",
+     "purpose": "plan terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "99af967bdee1b1d00509be32438241681495ebd773cbb89ba6138a8069ad5f7d"
+    },
+    {
+     "key": "trendspider-signup-enhanced",
+     "url": "https://trendspider.com/pricing/signup/enhanced-ind/",
+     "purpose": "plan terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "4e98ff52dea3e23a41892d5bb7149312784ea09896ed35cdb43388638372f306"
+    },
+    {
+     "key": "trendspider-signup-advanced",
+     "url": "https://trendspider.com/pricing/signup/advanced-ent/",
+     "purpose": "plan terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "186d90ed3be2cbfe209315646a9a001bea621bdf0068bd4f6513b56f5c3a87cb"
+    },
+    {
+     "key": "trendspider-futures",
+     "url": "https://trendspider.com/enterprise-solutions/usecases/futures-trading/",
+     "purpose": "futures",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "1fbe8ee417353f0ec033a2b3478913f5db526e7dc2778c4ed7f8ffcb7686d4a0"
+    },
+    {
+     "key": "trendspider-brokers",
+     "url": "https://trendspider.com/brokers/",
+     "purpose": "brokers",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "d812cfebd12954fdf77374f2c09c57cfd294465e6e60aa4b51b417e869b11bad"
+    }
+   ]
+  },
+  {
+   "entity_slug": "jigsaw-trading",
+   "entity_name": "Jigsaw Trading (daytradr)",
+   "homepage": "https://www.jigsawtrading.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "jigsaw-pricing",
+     "url": "https://www.jigsawtrading.com/daytradr-professional-order-flow-platform/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "42d65a460d9504cadebaebb2f8ce5eaf4048ea36de03b587f2c49540484f5327"
+    },
+    {
+     "key": "jigsaw-terms",
+     "url": "https://www.jigsawtrading.com/jigsaws-terms-and-conditions/",
+     "purpose": "terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "07e9e55095af32e74d226eb2caa9919f08bf2a124b01351edca67e2e4b3c3a88"
+    }
+   ]
+  },
+  {
+   "entity_slug": "deepcharts",
+   "entity_name": "DeepCharts",
+   "homepage": "https://www.deepcharts.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "deepcharts-home",
+     "url": "https://www.deepcharts.com/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "c90eb61dc8b2e42da8c4176a3e9e13662bc5b62162ef01f8eba6bef3453541f0"
+    },
+    {
+     "key": "deepcharts-pricing-deepchart",
+     "url": "https://www.deepcharts.com/pricing/deepchart",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "710f6b6ba2720232c04fcdf4ded135aaef310c00a934baf3f853342a24f22c2a"
+    },
+    {
+     "key": "deepcharts-pricing-deepdom",
+     "url": "https://www.deepcharts.com/pricing/deepdom",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "ba829f90da68c28aa2192b63a4a1a32e9f4d8a425000aaad6a65493a0e05c30e"
+    },
+    {
+     "key": "deepcharts-datafeeds",
+     "url": "https://www.deepcharts.com/datafeeds",
+     "purpose": "data feeds",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "2c2af4b04ae4de1513deb3013c8aea0240e00808e684cc47bc31089f2cc74928"
+    },
+    {
+     "key": "deepcharts-refund",
+     "url": "https://www.deepcharts.com/refund-policy",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "41dd613169daa85f8b6dc21e888ab408e2009b95a2ff622b4102d5d8075fcef5"
+    },
+    {
+     "key": "deepcharts-help",
+     "url": "https://www.deepcharts.com/helpcenter",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "07f758b023108aa4f7c43cf42adf71fa38744e2d99a844a98cb4aff57c9464b5"
+    },
+    {
+     "key": "deepcharts-terms",
+     "url": "https://www.deepcharts.com/terms-and-conditions",
+     "purpose": "terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "e6df53151fcbd4c21404baf73957eedcd4e78c224df3fa76f50cbcbd1734ba66"
+    },
+    {
+     "key": "deepcharts-deepchart-tabs",
+     "url": "https://www.deepcharts.com/pricing/deepchart",
+     "purpose": "pricing by billing period",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "text of each billing-period tab, saved one after another",
+     "checked_at": "2026-12-24",
+     "sha256": "01d1423f6686c071136a0a861a19b4118105b9e12668472bc72fb9e97bd23cb7"
+    },
+    {
+     "key": "deepcharts-deepdom-tabs",
+     "url": "https://www.deepcharts.com/pricing/deepdom",
+     "purpose": "pricing by billing period",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "text of each billing-period tab, saved one after another",
+     "checked_at": "2026-12-24",
+     "sha256": "02ac2680ef95d4a0b8e6c689b8526d55be2366322a276ffcce9621a10c3f7362"
+    },
+    {
+     "key": "deepcharts-prop-dxfeed",
+     "url": "https://www.deepcharts.com/helpcenter/article/dxfeed-prop-firm-connection-guide",
+     "purpose": "prop firms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "fac8c34833ec1223145331c6c05f0ff2218d2100a042f7491970dba531261a4a"
+    },
+    {
+     "key": "deepcharts-prop-rithmic",
+     "url": "https://www.deepcharts.com/helpcenter/article/how-to-connect-your-prop-firm-rithmic-account-to-deepchart",
+     "purpose": "prop firms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "e353ef6e69102e1f4d0e6cc16bc6d2847b65ba234a453c18a3b9ebce5bf9fc7c"
+    }
+   ]
+  },
+  {
+   "entity_slug": "bookmap",
+   "entity_name": "Bookmap",
+   "homepage": "https://bookmap.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "bookmap-pricing",
+     "url": "https://bookmap.com/en/packages-comparison",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "aca1321fdcbfff24e6263b8925637cce1e08d1e7f003b195ebc4904dda8e1d6e"
+    },
+    {
+     "key": "bookmap-faq",
+     "url": "https://bookmap.com/faq/",
+     "purpose": "faq",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "7d6a92ba067ff23ce81cf6ed00dda8541987d77ae55552869e026954c5ef46e3"
+    },
+    {
+     "key": "bookmap-bmdata",
+     "url": "https://bookmap.com/en/bmdata",
+     "purpose": "data",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "717e7654bc89d6da642cb01e13eadf0f8a7c1355a7469b76277bd1ba2d3b8c87"
+    },
+    {
+     "key": "bookmap-connect",
+     "url": "https://bookmap.com/knowledgebase/docs/KB-IntroductionToBookmap-Connectivity",
+     "purpose": "connections",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "f03124d4b77f560f79e68f5a7f58d00631b2bb03ddad3924874982045a26edd0"
+    },
+    {
+     "key": "bookmap-pricing-ticks",
+     "url": "https://bookmap.com/en/packages-comparison",
+     "purpose": "plan table with ticks written out",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "tick and cross icons in the plan table written out as [tick] and [cross]",
+     "checked_at": "2026-12-24",
+     "sha256": "63be53931e303965ae3a0a9b646928a58aaa39cb5b17c1d1ef908f3696d857f9"
+    },
+    {
+     "key": "bookmap-pricing-static",
+     "url": "https://bookmap.com/en/packages-comparison",
+     "purpose": "pricing table and faq",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "ba6c803370d75679d5bdba0e17bd49c05c2b9a3508db4377eff9c55b1f56b192"
+    },
+    {
+     "key": "bookmap-bmdata-static",
+     "url": "https://bookmap.com/en/bmdata",
+     "purpose": "data faq",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "20ced132baa291a720e051e012d0e117de82da93261cc4e8fb2d585fda1a7e24"
+    },
+    {
+     "key": "bookmap-subscribe",
+     "url": "https://bookmap.com/knowledgebase/docs/KB-GettingStarted-SubscribeDownload",
+     "purpose": "subscribe and cancel",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "0224a3845cf4de685dd81900e3fd6b1f115f0ea7aeb5118df2fbdd4e9ede0760"
+    }
+   ]
+  },
+  {
+   "entity_slug": "quantower",
+   "entity_name": "Quantower",
+   "homepage": "https://www.quantower.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "quantower-pricing",
+     "url": "https://www.quantower.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "2dee575377ad6df55dd61b565682401d3b4bdf364ff4435f7ab77c2ec2d0f4ee"
+    },
+    {
+     "key": "quantower-pricing-static",
+     "url": "https://www.quantower.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "eff1841024071048df8a56ecc51e0024b31ea9dc1a06849e81c2e135d8ece923"
+    },
+    {
+     "key": "quantower-connections",
+     "url": "https://www.quantower.com/connections",
+     "purpose": "connections",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "e060edbb90bba87e71e9777d315656ccdc9e9f4a937814945916f0ebaf347c0b"
+    },
+    {
+     "key": "quantower-compare",
+     "url": "https://help.quantower.com/quantower/getting-started/account-and-licensing/license-comparison",
+     "purpose": "licence comparison",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "2e021b136aea51e61d8a1ed4d8e2cc42925687004fa393fe4e393623c2a1d2ee"
+    },
+    {
+     "key": "quantower-faq",
+     "url": "https://www.quantower.com/faq",
+     "purpose": "faq",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "32619a34dbdcb1e6bdd128c3dfa9ae43f93f8ebbd05a5c3669abc9ef0619445f"
+    },
+    {
+     "key": "quantower-pricing-tabs",
+     "url": "https://www.quantower.com/pricing",
+     "purpose": "pricing by billing period",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "text of each billing-period tab, saved one after another",
+     "checked_at": "2026-12-24",
+     "sha256": "4021f38e137fdf10c2294a2bdbac70a34da7d60bb8a2d1233f7d3234694349b6"
+    },
+    {
+     "key": "quantower-connections-help",
+     "url": "https://help.quantower.com/quantower/connections",
+     "purpose": "connections",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "3f4a2f279f895788f3c308114b70e013291c58dfd5baa51cd186e716a624e3bb"
+    },
+    {
+     "key": "quantower-topstep",
+     "url": "https://help.quantower.com/quantower/connections/connection-to-topstep",
+     "purpose": "prop firm",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "7de052f0566a3e4f2727afe691226678d0cf6dbca7a213ad42ab1c99cc4f2512"
+    },
+    {
+     "key": "quantower-amp",
+     "url": "https://help.quantower.com/quantower/connections/connection-to-cqg-amp-futures",
+     "purpose": "free licence with AMP",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "aaaccd2f6b24a1c0f395c4b3b29ed22b6b629aad5b0ed1490f26a2c0b494ffb2"
+    },
+    {
+     "key": "quantower-projectx",
+     "url": "https://help.quantower.com/quantower/connections/connecting-to-projectx",
+     "purpose": "prop firms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "c33cd8e7edeb48cdb482fe0862cc07cefa555db0b91e594211659c6713edcfd9"
+    }
+   ]
+  },
+  {
+   "entity_slug": "sierra-chart",
+   "entity_name": "Sierra Chart",
+   "homepage": "https://www.sierrachart.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "sierra-packages",
+     "url": "https://www.sierrachart.com/index.php?page=doc/Packages.php",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "28f5f96add40157c5c2a36969ce05c5c13231a92d41243ffd2e55164034fcba3"
+    },
+    {
+     "key": "sierra-services",
+     "url": "https://www.sierrachart.com/index.php?page=doc/SupportedDataAndTradingServices.php",
+     "purpose": "connections",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "b9fb09b2092e59da806795da8675deab83e51d6cdb5c91596f61109b32ac6f09"
+    },
+    {
+     "key": "sierra-denali",
+     "url": "https://www.sierrachart.com/index.php?page=doc/DenaliExchangeDataFeed.php",
+     "purpose": "data",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "fd0b0d0c1aa575c63e14e03fbfd30304028b3ba37654572b865f86ef621174d7"
+    },
+    {
+     "key": "sierra-purchase",
+     "url": "https://www.sierrachart.com/index.php?page=doc/PurchaseInformation.php",
+     "purpose": "purchase",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "5bc6b5f9cda3f95e3d44340aabef53cc6c2fa90c3590035d9c2367a8c92bc99d"
+    },
+    {
+     "key": "sierra-trial",
+     "url": "https://www.sierrachart.com/index.php?page=doc/helpdetails59.php",
+     "purpose": "trial",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "83e5640f4dd896adf12beedd0e2f687a2994883eeee0ad12929c9161a6b24df0"
+    },
+    {
+     "key": "sierra-download",
+     "url": "https://www.sierrachart.com/index.php?page=doc/SoftwareDownload.php",
+     "purpose": "system requirements",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "b567f3350c5ca822bfb38ed308fa5112d5364e4e097f910bef98be02a22509b4"
+    },
+    {
+     "key": "sierra-features",
+     "url": "https://www.sierrachart.com/index.php?page=doc/Features.php",
+     "purpose": "features",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "95028ea2fefd0c45e4821ed95dc0c7bf23f29c12103d3f108d9447c545a3aab3"
+    }
+   ]
+  },
+  {
+   "entity_slug": "ninjatrader",
+   "entity_name": "NinjaTrader",
+   "homepage": "https://ninjatrader.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "ninjatrader-pricing",
+     "url": "https://ninjatrader.com/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "c4000a8502108b47318977bede4eef824315baa235263836f80bc478483132db"
+    },
+    {
+     "key": "ninjatrader-platform",
+     "url": "https://ninjatrader.com/trading-platform/",
+     "purpose": "platform",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "3fc97d249408674ca716132567d1b7e4b152fad5a60759aaa5129c668abc90c8"
+    },
+    {
+     "key": "ninjatrader-data",
+     "url": "https://ninjatrader.com/trading-platform/customize/market-data-brokerage-options/",
+     "purpose": "data",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "ebda9861016542df83fef8f5e6d6bcc983b987fe3da0ad2e4cb3e0c010544803"
+    },
+    {
+     "key": "ninjatrader-orderflow",
+     "url": "https://ninjatrader.com/trading-platform/free-trading-charts/order-flow-trading/",
+     "purpose": "order flow",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "c03fa8aa8675ac8f796390631f68055baee73582d5f9052c8b9884f41df770bf"
+    },
+    {
+     "key": "ninjatrader-fees",
+     "url": "https://ninjatrader.com/pricing/account-fees/",
+     "purpose": "fees",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "f8280b9bdcdc680776487114d274f823bd66cf859c85c652a23480924537004b"
+    },
+    {
+     "key": "ninjatrader-desktop",
+     "url": "https://ninjatrader.com/trading-platform/desktop-trading/",
+     "purpose": "desktop",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "64af455a4efb3305b781fb49dd9ec01a3cbaad75a8e7618c548ea51084f27a73"
+    },
+    {
+     "key": "ninjatrader-prop",
+     "url": "https://prop.ninjatrader.com/",
+     "purpose": "prop",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "84c2be2639396d54b51ea5e6847f2ab5f96ea11885695c0ade9b809b14f806a1"
+    },
+    {
+     "key": "ninjatrader-prop-connect",
+     "url": "https://prop.ninjatrader.com/guides/connect-ninjatrader-to-prop-firm/",
+     "purpose": "prop connection",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "18ddcf7aaef75d2afbd2f8ec5d022552f389b22f8454c30ec51811051f7367ec"
+    },
+    {
+     "key": "ninjatrader-prop-firms",
+     "url": "https://prop.ninjatrader.com/find-a-prop-firm/",
+     "purpose": "prop firms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "75804c6142a4dd77fa13ea6f51f9c93a94ee8c32d24c3df2dd52b2ed9e5ee19b"
+    },
+    {
+     "key": "ninjatrader-orderflow-blog",
+     "url": "https://ninjatrader.com/futures/blogs/ninjatrader-order-flow/",
+     "purpose": "order flow",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "836a00c26882f684e606c9ce166efb8c5f85a8d943e2f10441355f31d2e342e4"
+    },
+    {
+     "key": "ninjatrader-orderflow-help",
+     "url": "https://static.ninjatrader.com/support/helpGuides/nt8/order_flow_plus.htm",
+     "purpose": "order flow",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "d979b73ec83238bd39853f38a3dcc1327372aa3a132e9c6b78aff0f5d5edac06"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tradingview",
+   "entity_name": "TradingView",
+   "homepage": "https://www.tradingview.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "tradingview-pricing",
+     "url": "https://www.tradingview.com/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "a81a3a709fa0b0bc8a44c5ad0a77b859e5a0f90912bcf99618fc3e68bf64da71"
+    },
+    {
+     "key": "tradingview-pricing-static",
+     "url": "https://www.tradingview.com/pricing/",
+     "purpose": "plan table and faq",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "4c09a1b0bf582c0f36bd75a5b2366798717fd7183784d306e63259dcb71b0534"
+    }
+   ]
+  },
+  {
+   "entity_slug": "motivewave",
+   "entity_name": "MotiveWave",
+   "homepage": "https://www.motivewave.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "motivewave-home",
+     "url": "https://www.motivewave.com/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "b870cb60abedbf7a6c7689b862a3fc90bafcd115037617c29f320db210e7a8c3"
+    },
+    {
+     "key": "motivewave-connections",
+     "url": "https://www.motivewave.com/connections.htm",
+     "purpose": "connections",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "0531270e56f14f36ff47c5930e34160b6c61c1865188cec46eb713f664e21dfa"
+    },
+    {
+     "key": "motivewave-refund",
+     "url": "https://www.motivewave.com/refund_policy.htm",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "df83cde579e6018091abc469e7b7146c332c7716b04eca35485dc4934e684725"
+    },
+    {
+     "key": "motivewave-pricing",
+     "url": "https://www.motivewave.com/products.htm",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "3f03229a0d0cb871131f8d534bf2cf48a2e00ff9349c387fd9466f71dfba6d99"
+    },
+    {
+     "key": "motivewave-pricing-tabs",
+     "url": "https://www.motivewave.com/products.htm",
+     "purpose": "pricing by billing period",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "text of each billing-period tab, saved one after another",
+     "checked_at": "2026-12-24",
+     "sha256": "1cad3413995078be87375fdbc0c93849fb0c9691af09f0187aa348757f5ae0b0"
+    }
+   ]
+  },
+  {
+   "entity_slug": "gocharting",
+   "entity_name": "GoCharting",
+   "homepage": "https://gocharting.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "gocharting-pricing",
+     "url": "https://gocharting.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "713366534eaba55dd081a65f918bc8a0b9f7bdb2b63edf2a9d5b725837730804"
+    },
+    {
+     "key": "gocharting-faq",
+     "url": "https://gocharting.com/faq",
+     "purpose": "faq",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "b072052f5b8ad40a346b7d7c71adee5a9e26e8c8b87e28b886337e7c65274d72"
+    },
+    {
+     "key": "gocharting-refund",
+     "url": "https://gocharting.com/legal/refund",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "a703100cd03101c80762397e5a1217c0f27791f1b7e3b1c785fc68104852423c"
+    },
+    {
+     "key": "gocharting-pricing-tabs",
+     "url": "https://gocharting.com/pricing",
+     "purpose": "pricing by billing period",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "text of each billing-period tab, saved one after another",
+     "checked_at": "2026-12-24",
+     "sha256": "04f06b6396e639562b253490f1b4b0f7e2f6a21a9f862aeb6c829ab6452314d6"
+    },
+    {
+     "key": "gocharting-pricing-static",
+     "url": "https://gocharting.com/pricing",
+     "purpose": "faq",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "5c41ade2e38b9d3fc9a4198851a5fddf143d7ae54a94508668610afe8ee354e2"
+    },
+    {
+     "key": "gocharting-brokers",
+     "url": "https://gocharting.com/trading/brokers",
+     "purpose": "brokers",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "fa9e45d28b3c7f3d688fd2b6c4b5c76501bebd248c34bab6794dd651bc7ed517"
+    },
+    {
+     "key": "gocharting-cme",
+     "url": "https://gocharting.com/trading/market-data/cme",
+     "purpose": "data",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "f250321f203561c556b2fca3c3a3829f697e8ffad57c47fb05ac7ff23def9144"
+    }
+   ]
+  }
+ ],
+ "fetcher": {
+  "user_agent": "TradingLookupBot/0.1 (honest UA, robots.txt respected, no bot-wall bypass)",
+  "network_note": "Fetched from a cloud network outside the UK; vendors' own pages only"
+ },
+ "counts": {
+  "claims": 285,
+  "measured": 285,
+  "unverified": 0,
+  "pages_ok": 84,
+  "pages_total": 87
+ }
+}

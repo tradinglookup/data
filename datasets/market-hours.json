@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-18",
+ "as_of": "2026-12-25",
  "exchanges": [
   {
    "slug": "nyse",
@@ -165,6 +165,56 @@
      "date": "2028-12-25",
      "name": "Christmas Day",
      "claim": "c167"
+    },
+    {
+     "date": "2029-01-01",
+     "name": "New Year's Day",
+     "claim": "c496"
+    },
+    {
+     "date": "2029-01-15",
+     "name": "Martin Luther King, Jr. Day",
+     "claim": "c497"
+    },
+    {
+     "date": "2029-02-19",
+     "name": "Washington's Birthday",
+     "claim": "c498"
+    },
+    {
+     "date": "2029-03-30",
+     "name": "Good Friday",
+     "claim": "c499"
+    },
+    {
+     "date": "2029-05-28",
+     "name": "Memorial Day",
+     "claim": "c500"
+    },
+    {
+     "date": "2029-06-19",
+     "name": "Juneteenth National Independence Day",
+     "claim": "c501"
+    },
+    {
+     "date": "2029-07-04",
+     "name": "Independence Day",
+     "claim": "c502"
+    },
+    {
+     "date": "2029-09-03",
+     "name": "Labor Day",
+     "claim": "c503"
+    },
+    {
+     "date": "2029-11-22",
+     "name": "Thanksgiving Day",
+     "claim": "c504"
+    },
+    {
+     "date": "2029-12-25",
+     "name": "Christmas Day",
+     "claim": "c505"
     }
    ],
    "early_closes": [
@@ -197,9 +247,34 @@
      "close": "13:00",
      "name": "Day after Thanksgiving",
      "claim": "c168"
+    },
+    {
+     "date": "2029-07-03",
+     "close": "13:00",
+     "name": "Day before Independence Day",
+     "claim": "c506"
+    },
+    {
+     "date": "2029-11-23",
+     "close": "13:00",
+     "name": "Day after Thanksgiving",
+     "claim": "c507"
+    },
+    {
+     "date": "2029-12-24",
+     "close": "13:00",
+     "name": "Christmas Eve",
+     "claim": "c508"
     }
    ],
-   "special_sessions": []
+   "special_sessions": [],
+   "facts": [
+    {
+     "label": "Late trading on early-close days",
+     "value": "Ends at 17:00 ET on NYSE Arca, American, National and Texas",
+     "claim": "c516"
+    }
+   ]
   },
   {
    "slug": "nasdaq",
@@ -302,7 +377,37 @@
      "claim": "c031"
     }
    ],
-   "special_sessions": []
+   "special_sessions": [],
+   "phases": [
+    {
+     "name": "Pre-market",
+     "from": "04:00",
+     "to": "09:30",
+     "scope": "",
+     "claim": "c510"
+    },
+    {
+     "name": "After-hours",
+     "from": "16:00",
+     "to": "20:00",
+     "scope": "",
+     "claim": "c511"
+    },
+    {
+     "name": "Night session",
+     "from": "21:00",
+     "to": "04:00",
+     "scope": "Sunday to Thursday nights, before a trading day",
+     "claim": "c509"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Night session since",
+     "value": "6 December 2026",
+     "claim": "c512"
+    }
+   ]
   },
   {
    "slug": "lse",

@@ -1,0 +1,266 @@
+firm_slug,market,tier,min_volume_usd,condition,maker_pct,taker_pct,region,quote,source_url,checked_at
+aster,perp,Base rate (standard crypto pairs),0,,0,0.04,,Crypto General perpetual pairs follow the standard VIP fee schedule. || Maker Fee: 0 % || Taker Fee: 0.04%,https://docs.asterdexcorp.com/trading/perpetuals/fees-and-specs/fees,2026-12-24
+binance,perp,Regular User,0,,0.0200,0.0500,,"Regular User < 5,000,000 USD or ≥ 0 BNB 0.0200%/0.0500%",https://www.binance.com/en/fee/futureFee,2026-12-24
+binance,perp,VIP 1,5000000,and at least 5 BNB held,0.0180,0.0500,,"VIP 1 ≥ 5,000,000 USD and ≥ 5 BNB 0.0180%/0.0500%",https://www.binance.com/en/fee/futureFee,2026-12-24
+binance,perp,VIP 2,10000000,and at least 25 BNB held,0.0160,0.0400,,"VIP 2 ≥ 10,000,000 USD and ≥ 25 BNB 0.0160%/0.0400%",https://www.binance.com/en/fee/futureFee,2026-12-24
+binance,perp,VIP 3,50000000,and at least 100 BNB held,0.0120,0.0320,,"VIP 3 ≥ 50,000,000 USD and ≥ 100 BNB 0.0120%/0.0320%",https://www.binance.com/en/fee/futureFee,2026-12-24
+binance,spot,Regular User,0,,0.100,0.100,,"Regular User < 1,000,000 USD or ≥ 0 BNB 0.100% / 0.100%",https://www.binance.com/en/fee/trading,2026-12-24
+binance,spot,VIP 1,1000000,and at least 5 BNB held,0.090,0.100,,"VIP 1 ≥ 1,000,000 USD and ≥ 5 BNB 0.090% / 0.100%",https://www.binance.com/en/fee/trading,2026-12-24
+binance,spot,VIP 2,5000000,and at least 25 BNB held,0.080,0.100,,"VIP 2 ≥ 5,000,000 USD and ≥ 25 BNB 0.080% / 0.100%",https://www.binance.com/en/fee/trading,2026-12-24
+binance,spot,VIP 3,20000000,and at least 100 BNB held,0.040,0.060,,"VIP 3 ≥ 20,000,000 USD and ≥ 100 BNB 0.040% / 0.060%",https://www.binance.com/en/fee/trading,2026-12-24
+binance,spot,VIP 4,75000000,and at least 500 BNB held,0.040,0.052,,"VIP 4 ≥ 75,000,000 USD and ≥ 500 BNB 0.040% / 0.052%",https://www.binance.com/en/fee/trading,2026-12-24
+binance-us,spot,All pairs except BNB/USD,0,,0,0.02,US,0% maker and 0.02% taker on all other pairs. The 0.02% taker rate lowers to 0.01% once your 30-day trading volume hits $500 million or more.,https://www.binance.us/fees,2026-12-24
+binance-us,spot,Tier 0 pair (BNB/USD),0,,0,0.01,US,Binance.US charges a flat 0% maker and 0.01% taker fee on the Tier 0 pair (currently BNB/USD only),https://www.binance.us/fees,2026-12-24
+bingx,perp,VIP 0,0,,0.02,0.05,,Taker (filled instantly): 0.05% Maker (pending orders): 0.02%,https://bingx.com/en/support/articles/360046487573-perpetual-futures-fee-schedule,2026-12-24
+bingx,perp,Elite,5000000,,0.018,0.045,,"Futures Elite >= 5,000,000 USDT || Futures 0.018% 0.045%",https://bingx.com/en/support/articles/16455102764943,2026-12-24
+bingx,perp,VIP 1,10000000,"or 50,000 USDT in assets",0.014,0.04,,"VIP 1 ≥ 10,000,000 ≥ 50,000 0.0060% 0.0475% 0.0140% 0.0400%",https://bingx.com/en/support/articles/23996776295449,2026-12-24
+bingx,perp,VIP 2,20000000,"or 200,000 USDT in assets",0.012,0.0375,,"VIP 2 ≥ 20,000,000 ≥ 200,000 0.0040% 0.0425% 0.0120% 0.0375%",https://bingx.com/en/support/articles/23996776295449,2026-12-24
+bingx,perp,VIP 3,50000000,"or 1,000,000 USDT in assets",0.01,0.035,,"VIP 3 ≥ 50,000,000 ≥ 1,000,000 0.0020% 0.0400% 0.0100% 0.0350%",https://bingx.com/en/support/articles/23996776295449,2026-12-24
+bingx,perp,VIP 4,100000000,"or 2,000,000 USDT in assets; API volume at most 20%",0.008,0.0315,,"VIP 4 ≥ 100,000,000 (API Trading Volume ≤ 20%) ≥ 2,000,000 0.0020% 0.0375% 0.0080% 0.0315%",https://bingx.com/en/support/articles/23996776295449,2026-12-24
+bingx,spot,VIP 0,0,,0.1,0.1,,Level Taker Maker VIP 0 0.1000% 0.1000%,https://bingx.com/en/support/costs,2026-12-24
+bingx,spot,Elite,500000,,0.05,0.08,,"Spot Elite >= 500,000 USDT || Spot 0.05% 0.08%",https://bingx.com/en/support/articles/16455102764943,2026-12-24
+bingx,spot,VIP 1,1000000,"or 10,000,000 USDT 30-day futures volume, or 50,000 USDT in assets",0.035,0.06,,"VIP 1 ≥ 1,000,000 ≥ 10,000,000 ≥ 50,000 || VIP 1 0.035% 0.060%",https://bingx.com/en/support/articles/25350281497369-bingx-vip-club-launch-unveiling-exclusive-perks-and-privileges,2026-12-24
+bingx,spot,VIP 2,2000000,"or 20,000,000 USDT 30-day futures volume, or 200,000 USDT in assets",0.02,0.05,,"VIP 2 ≥ 2,000,000 ≥ 20,000,000 ≥ 200,000 || VIP 2 0.020% 0.050%",https://bingx.com/en/support/articles/25350281497369-bingx-vip-club-launch-unveiling-exclusive-perks-and-privileges,2026-12-24
+bingx,spot,VIP 3,4000000,"or 50,000,000 USDT 30-day futures volume, or 1,000,000 USDT in assets",0.015,0.045,,"VIP 3 ≥ 4,000,000 ≥ 50,000,000 ≥ 1,000,000 || VIP 3 0.015% 0.045%",https://bingx.com/en/support/articles/25350281497369-bingx-vip-club-launch-unveiling-exclusive-perks-and-privileges,2026-12-24
+bingx,spot,VIP 4,6000000,"or 100,000,000 USDT 30-day futures volume, or 2,000,000 USDT in assets; API volume at most 20%",0.0125,0.0375,,"VIP 4 ≥ 6,000,000 (API Trading Volume ≤ 20%) ≥ 100,000,000 (API Trading Volume ≤ 20%) ≥ 2,000,000 || VIP 4 0.0125% 0.0375%",https://bingx.com/en/support/articles/25350281497369-bingx-vip-club-launch-unveiling-exclusive-perks-and-privileges,2026-12-24
+bingx,spot,VIP 5,8000000,"or 200,000,000 USDT 30-day futures volume, or 3,000,000 USDT in assets; API volume at most 20%",0.01,0.0325,,"VIP 5 ≥ 8,000,000 (API Trading Volume ≤ 20%) ≥ 200,000,000 (API Trading Volume ≤ 20%) ≥ 3,000,000 || VIP 5 0.0100% 0.0325%",https://bingx.com/en/support/articles/25350281497369-bingx-vip-club-launch-unveiling-exclusive-perks-and-privileges,2026-12-24
+bingx,spot,Supreme VIP,15000000,API volume at most 20%; a futures volume route also exists,0.005,0.02,,"Supreme VIP ≥ 15,000,000 (API Trading Volume ≤ 20%) || Supreme VIP 0.005% 0.02%",https://bingx.com/en/support/articles/25350281497369-bingx-vip-club-launch-unveiling-exclusive-perks-and-privileges,2026-12-24
+bitfinex,perp,All customers,0,"No volume, token or tier test",0,0,,Derivatives Trades MAKER FEES Zero TAKER FEES Zero,https://www.bitfinex.com/fees/,2026-12-24
+bitfinex,spot,All customers,0,"No volume, token or tier test",0,0,,Spot and Margin trades MAKER FEES Zero TAKER FEES Zero,https://www.bitfinex.com/fees/,2026-12-24
+bitget,perp,VIP 0,0,,0.02,0.06,,"VIP0 ≥0 ≥0 ≥0 ≥0 || Futures fee rates || VIP0 0.1000% 0.1000% 0.0200% 0.0600% 3,000,000",https://www.bitget.com/support/articles/12560603830277,2026-12-24
+bitget,perp,VIP 1,5000000,"or 30,000 USDT in assets, or a BGB holding that Bitget resets every two weeks",0.019,0.06,,"VIP1 ≥500,000 ≥5,000,000 ≥30,000 ≥30,000 || Futures fee rates || VIP1 0.0800% 0.0800% 0.0190% 0.0600% 4,000,000",https://www.bitget.com/support/articles/12560603830277,2026-12-24
+bitget,perp,VIP 2,10000000,"or 50,000 USDT in assets, or a BGB holding that Bitget resets every two weeks",0.016,0.04,,"VIP2 ≥2,000,000 ≥10,000,000 ≥50,000 ≥50,000 || Futures fee rates || VIP2 0.0650% 0.0700% 0.0160% 0.0400% 6,000,000",https://www.bitget.com/support/articles/12560603830277,2026-12-24
+bitget,perp,VIP 3,20000000,"or 250,000 USDT in assets, or a BGB holding that Bitget resets every two weeks",0.014,0.0375,,"VIP3 ≥8,000,000 ≥20,000,000 ≥250,000 ≥250,000 || Futures fee rates || VIP3 0.0500% 0.0600% 0.0140% 0.0375% 8,000,000",https://www.bitget.com/support/articles/12560603830277,2026-12-24
+bitget,perp,VIP 4,50000000,"or 750,000 USDT in assets, or a BGB holding that Bitget resets every two weeks",0.012,0.035,,"VIP4 ≥30,000,000 ≥50,000,000 ≥750,000 ≥750,000 || Futures fee rates || VIP4 0.0400% 0.0500% 0.0120% 0.0350% 10,000,000",https://www.bitget.com/support/articles/12560603830277,2026-12-24
+bitget,perp,VIP 5,100000000,"or 2,000,000 USDT in assets, or a BGB holding that Bitget resets every two weeks",0.01,0.032,,"VIP5 ≥50,000,000 ≥100,000,000 ≥2,000,000 ≥2,000,000 || Futures fee rates || VIP5 0.0300% 0.0400% 0.0100% 0.0320% 12,000,000",https://www.bitget.com/support/articles/12560603830277,2026-12-24
+bitget,spot,VIP 0,0,,0.1,0.1,,30D spot trading volume (USDT) || ≥ 0 ≥ 0 ≥ 0 ≥ 0 0.1% / 0.1% 0.08% / 0.08%,https://www.bitget.com/fee,2026-12-24
+bitget,spot,VIP 1,500000,"or 30,000 USDT in assets, or 19,050 BGB held (30-day average)",0.08,0.08,,"30D spot trading volume (USDT) || ≥ 500,000 ≥ 30,000 ≥ 30,000 ≥ 19,050 0.08% / 0.08% 0.064% / 0.064%",https://www.bitget.com/fee,2026-12-24
+bitget,spot,VIP 2,2000000,"or 50,000 USDT in assets, or 31,751 BGB held (30-day average)",0.065,0.07,,"30D spot trading volume (USDT) || ≥ 2,000,000 ≥ 50,000 ≥ 50,000 ≥ 31,751 0.065% / 0.07% 0.052% / 0.056%",https://www.bitget.com/fee,2026-12-24
+bitget,spot,VIP 3,8000000,"or 250,000 USDT in assets, or 158,755 BGB held (30-day average)",0.05,0.06,,"30D spot trading volume (USDT) || ≥ 8,000,000 ≥ 250,000 ≥ 250,000 ≥ 158,755 0.05% / 0.06% 0.04% / 0.048%",https://www.bitget.com/fee,2026-12-24
+bitget,spot,VIP 4,30000000,"or 750,000 USDT in assets, or 476,266 BGB held (30-day average)",0.04,0.05,,"30D spot trading volume (USDT) || ≥ 30,000,000 ≥ 750,000 ≥ 750,000 ≥ 476,266 0.04% / 0.05% 0.032% / 0.04%",https://www.bitget.com/fee,2026-12-24
+bitget,spot,VIP 5,50000000,"or 2,000,000 USDT in assets, or 1,270,042 BGB held (30-day average)",0.03,0.04,,"30D spot trading volume (USDT) || ≥ 50,000,000 ≥ 2,000,000 ≥ 2,000,000 ≥ 1,270,042 0.03% / 0.04% 0.024% / 0.032%",https://www.bitget.com/fee,2026-12-24
+bitget,spot,VIP 6,75000000,"or 5,000,000 USDT in assets, or 3,175,107 BGB held (30-day average)",0.02,0.035,,"30D spot trading volume (USDT) || ≥ 75,000,000 ≥ 5,000,000 ≥ 5,000,000 ≥ 3,175,107 0.02% / 0.035% 0.016% / 0.028%",https://www.bitget.com/fee,2026-12-24
+bitget,spot,VIP 7,100000000,"or 10,000,000 USDT in assets, or 6,350,214 BGB held (30-day average)",0,0.03,,"30D spot trading volume (USDT) || ≥ 100,000,000 ≥ 10,000,000 ≥ 10,000,000 ≥ 6,350,214 0% / 0.03% 0% / 0.024%",https://www.bitget.com/fee,2026-12-24
+bitso,perp,All volume,0,Hyperliquid's own trading fee is charged as well,0.05,0.05,,MAKER %TAKER %0.05%0.05%Bitso's fee on each perps trade. Hyperliquid also charges its own trading fee,https://bitso.com/fees,2026-12-24
+bitso,spot,"MXN markets: < MXN 20,000",0,,0.600,0.780,,"0.600% 0.780% < 20,000",https://bitso.com/fees,2026-12-24
+bitso,spot,"MXN markets: > MXN 20,000",,,0.590,0.760,,"0.590% 0.760% > 20,000",https://bitso.com/fees,2026-12-24
+bitso,spot,"MXN markets: > MXN 100,000",,,0.570,0.741,,"0.570% 0.741% > 100,000",https://bitso.com/fees,2026-12-24
+bitso,spot,"MXN markets: > MXN 500,000",,,0.560,0.728,,"0.560% 0.728% > 500,000",https://bitso.com/fees,2026-12-24
+bitso,spot,"MXN markets: > MXN 1,000,000",,,0.550,0.715,,"0.550% 0.715% > 1,000,000",https://bitso.com/fees,2026-12-24
+bitso,spot,"MXN markets: > MXN 1,500,000",,,0.500,0.650,,"0.500% 0.650% > 1,500,000",https://bitso.com/fees,2026-12-24
+bitso,spot,"MXN markets: > MXN 5,000,000",,,0.450,0.585,,"0.450% 0.585% > 5,000,000",https://bitso.com/fees,2026-12-24
+bitso,spot,"MXN markets: > MXN 50,000,000",,,0.200,0.260,,"0.200% 0.260% > 50,000,000",https://bitso.com/fees,2026-12-24
+bitso,spot,"MXN markets: > MXN 150,000,000",,,0.100,0.130,,"0.100% 0.130% > 150,000,000",https://bitso.com/fees,2026-12-24
+bitso,spot,"USDC markets: < USD 1,000",0,,0.300,0.360,,"0.300%0.360%< 1,0000.239%",https://bitso.com/fees,2026-12-24
+bitso,spot,"ARS markets: < ARS 1,625,000",0,,0.450,0.600,,"0.450%0.600%< 1,625,0000.410%",https://bitso.com/fees,2026-12-24
+bitso,spot,"ARS markets: > ARS 1,625,000",,,0.410,0.550,,"0.410%0.550%> 1,625,0000.370%",https://bitso.com/fees,2026-12-24
+bitso,spot,"ARS markets: > ARS 8,125,000",,,0.370,0.500,,"0.370%0.500%> 8,125,0000.320%",https://bitso.com/fees,2026-12-24
+bitso,spot,"ARS markets: > ARS 24,375,000",,,0.320,0.450,,"0.320%0.450%> 24,375,0000.280%",https://bitso.com/fees,2026-12-24
+bitso,spot,"ARS markets: > ARS 81,250,000",,,0.280,0.400,,"0.280%0.400%> 81,250,0000.250%",https://bitso.com/fees,2026-12-24
+bitso,spot,"ARS markets: > ARS 243,750,000",,,0.250,0.350,,"0.250%0.350%> 243,750,0000.220%",https://bitso.com/fees,2026-12-24
+bitso,spot,"ARS markets: > ARS 568,750,000",,,0.220,0.300,,"0.220%0.300%> 568,750,0000.170%",https://bitso.com/fees,2026-12-24
+bitso,spot,"ARS markets: > ARS 1,218,750,000",,,0.170,0.250,,"0.170%0.250%> 1,218,750,0000.140%",https://bitso.com/fees,2026-12-24
+bitso,spot,"ARS markets: > ARS 2,437,500,000",,,0.140,0.200,,"0.140%0.200%> 2,437,500,0000.100%",https://bitso.com/fees,2026-12-24
+bitso,spot,"ARS markets: > ARS 4,875,000,000",,,0.100,0.150,,"0.100%0.150%> 4,875,000,000",https://bitso.com/fees,2026-12-24
+bitso,spot,"COP markets: < COP 15,000,000",0,,0.500,0.650,,"0.500%0.650%< 15,000,0000.480%",https://bitso.com/fees,2026-12-24
+bitso,spot,"COP markets: > COP 15,000,000",,,0.480,0.620,,"0.480%0.620%> 15,000,0000.450%",https://bitso.com/fees,2026-12-24
+bitso,spot,"COP markets: > COP 30,000,000",,,0.450,0.590,,"0.450%0.590%> 30,000,0000.360%",https://bitso.com/fees,2026-12-24
+bitso,spot,"COP markets: > COP 75,000,000",,,0.360,0.470,,"0.360%0.470%> 75,000,0000.340%",https://bitso.com/fees,2026-12-24
+bitso,spot,"COP markets: > COP 150,000,000",,,0.340,0.450,,"0.340%0.450%> 150,000,0000.330%",https://bitso.com/fees,2026-12-24
+bitso,spot,"COP markets: > COP 300,000,000",,,0.330,0.420,,"0.330%0.420%> 300,000,0000.260%",https://bitso.com/fees,2026-12-24
+bitso,spot,"COP markets: > COP 750,000,000",,,0.260,0.340,,"0.260%0.340%> 750,000,0000.250%",https://bitso.com/fees,2026-12-24
+bitso,spot,"COP markets: > COP 2,500,000,000",,,0.250,0.320,,"0.250%0.320%> 2,500,000,0000.240%",https://bitso.com/fees,2026-12-24
+bitso,spot,"COP markets: > COP 6,000,000,000",,,0.240,0.310,,"0.240%0.310%> 6,000,000,0000.150%",https://bitso.com/fees,2026-12-24
+bitso,spot,"COP markets: > COP 30,000,000,000",,,0.150,0.200,,"0.150%0.200%> 30,000,000,0000.140%",https://bitso.com/fees,2026-12-24
+bitso,spot,"COP markets: > COP 85,000,000,000",,,0.140,0.190,,"0.140%0.190%> 85,000,000,0000.130%",https://bitso.com/fees,2026-12-24
+bitso,spot,"COP markets: > COP 120,000,000,000",,,0.130,0.180,,"0.130%0.180%> 120,000,000,0000.120%",https://bitso.com/fees,2026-12-24
+bitso,spot,"COP markets: > COP 190,000,000,000",,,0.120,0.170,,"0.120%0.170%> 190,000,000,000",https://bitso.com/fees,2026-12-24
+bitso,spot,"USDC markets: > USD 1,000",1000,,0.239,0.333,,"0.239%0.333%> 1,0000.205%",https://bitso.com/fees,2026-12-24
+bitso,spot,"USDC markets: > USD 5,000",5000,,0.205,0.282,,"0.205%0.282%> 5,0000.171%",https://bitso.com/fees,2026-12-24
+bitso,spot,"USDC markets: > USD 10,000",10000,,0.171,0.243,,"0.171%0.243%> 10,0000.137%",https://bitso.com/fees,2026-12-24
+bitso,spot,"USDC markets: > USD 50,000",50000,,0.137,0.205,,"0.137%0.205%> 50,0000.114%",https://bitso.com/fees,2026-12-24
+bitso,spot,"USDC markets: > USD 100,000",100000,,0.114,0.154,,"0.114%0.154%> 100,0000.085%",https://bitso.com/fees,2026-12-24
+bitso,spot,"USDC markets: > USD 1,000,000",1000000,,0.085,0.095,,"0.085%0.095%> 1,000,0000.072%",https://bitso.com/fees,2026-12-24
+bitso,spot,"USDC markets: > USD 5,000,000",5000000,,0.072,0.082,,"0.072%0.082%> 5,000,0000.060%",https://bitso.com/fees,2026-12-24
+bitso,spot,"USDC markets: > USD 10,000,000",10000000,,0.060,0.069,,"0.060%0.069%> 10,000,0000.050%",https://bitso.com/fees,2026-12-24
+bitso,spot,"USDC markets: > USD 20,000,000",20000000,,0.050,0.060,,"0.050%0.060%> 20,000,0000.040%",https://bitso.com/fees,2026-12-24
+bitso,spot,"USDC markets: > USD 30,000,000",30000000,,0.040,0.050,,"0.040%0.050%> 30,000,000",https://bitso.com/fees,2026-12-24
+coinbase,spot,Intro,0,,0.5000,0.9000,US,Intro ≥ $0 ≥ $0 ≥ $0 0.5000% 0.9000%,https://www.coinbase.com/advanced-vip,2026-12-24
+coinbase,spot,Pro 1,10000,"or $100K futures volume, or $500K USDC balance",0.3500,0.7500,US,Pro 1 $10K $100K $500K 0.3500% 0.7500%,https://www.coinbase.com/advanced-vip,2026-12-24
+coinbase,spot,Pro 2,50000,"or $500K futures volume, or $1M USDC balance",0.1500,0.3000,US,Pro 2 $50K $500K $1M 0.1500% 0.3000%,https://www.coinbase.com/advanced-vip,2026-12-24
+coinbase,spot,Pro 3,250000,"or $2.5M futures volume, or $5M USDC balance",0.1000,0.1500,US,Pro 3 $250K $2.5M $5M 0.1000% 0.1500%,https://www.coinbase.com/advanced-vip,2026-12-24
+coinbase,spot,VIP 1,1000000,"or $10M futures volume, or $10M USDC balance",0.0600,0.1000,US,VIP 1 $1M $10M $10M 0.0600% 0.1000%,https://www.coinbase.com/advanced-vip,2026-12-24
+coinbase,spot,VIP 2,5000000,"or $25M futures volume, or $15M USDC balance",0.0400,0.0600,US,VIP 2 $5M $25M $15M 0.0400% 0.0600%,https://www.coinbase.com/advanced-vip,2026-12-24
+coinbase,spot,VIP 3,20000000,or $100M futures volume,0.0100,0.0500,US,VIP 3 $20M $100M -- 0.0100% 0.0500%,https://www.coinbase.com/advanced-vip,2026-12-24
+coinbase,spot,VIP 4,50000000,or $250M futures volume,0.0000,0.0400,US,VIP 4 $50M $250M -- 0.0000% 0.0400%,https://www.coinbase.com/advanced-vip,2026-12-24
+coinbase,spot,VIP 5,100000000,or $500M futures volume,0.0000,0.0300,US,VIP 5 $100M $500M -- 0.0000% 0.0300%,https://www.coinbase.com/advanced-vip,2026-12-24
+coinjar,spot,"$0 - $100,000",0,"CoinJar Exchange, not the app; AUD, USD and GBP pairs",0.10,0.10,Australia,"$0 - $100,000 0.10% 0.10%",https://www.coinjar.com/au/fees,2026-12-24
+coinjar,spot,"$100,000 - $1m",,"CoinJar Exchange, not the app; AUD, USD and GBP pairs",0.08,0.10,Australia,"$100,000 - $1m 0.10% 0.08%",https://www.coinjar.com/au/fees,2026-12-24
+coinjar,spot,$1m - $10m,,"CoinJar Exchange, not the app; AUD, USD and GBP pairs",0.04,0.08,Australia,$1m - $10m 0.08% 0.04%,https://www.coinjar.com/au/fees,2026-12-24
+coinjar,spot,$10m+,,"CoinJar Exchange, not the app; AUD, USD and GBP pairs",0.02,0.06,Australia,$10m+ 0.06% 0.02%,https://www.coinjar.com/au/fees,2026-12-24
+coinjar,spot,"£0-£50,000",0,"CoinJar Exchange, not the app; GBP pairs",0.10,0.10,UK,"£0-£50,000 0.10% 0.10%",https://www.coinjar.com/uk/fees,2026-12-24
+coinjar,spot,"£50,000-£500,000",,"CoinJar Exchange, not the app; GBP pairs",0.08,0.10,UK,"£50,000-£500,000 0.10% 0.08%",https://www.coinjar.com/uk/fees,2026-12-24
+coinjar,spot,"£500,000-£5m",,"CoinJar Exchange, not the app; GBP pairs",0.04,0.08,UK,"£500,000-£5m 0.08% 0.04%",https://www.coinjar.com/uk/fees,2026-12-24
+coinjar,spot,£5m+,,"CoinJar Exchange, not the app; GBP pairs",0.02,0.06,UK,£5m+ 0.06% 0.02%,https://www.coinjar.com/uk/fees,2026-12-24
+coinjar,spot,"$0 - $60,000",0,"CoinJar Exchange, not the app; USD pairs",0.10,0.10,US,"$0 - $60,000 0.10% 0.10%",https://www.coinjar.com/fees,2026-12-24
+coinjar,spot,"$60,000 - $600,000",60000,"CoinJar Exchange, not the app; USD pairs",0.08,0.10,US,"$60,000 - $600,000 0.10% 0.08%",https://www.coinjar.com/fees,2026-12-24
+coinjar,spot,"$600,000 - $6m",600000,"CoinJar Exchange, not the app; USD pairs",0.04,0.08,US,"$600,000 - $6m 0.08% 0.04%",https://www.coinjar.com/fees,2026-12-24
+coinjar,spot,$6m+,6000000,"CoinJar Exchange, not the app; USD pairs",0.02,0.06,US,$6m+ 0.06% 0.02%,https://www.coinjar.com/fees,2026-12-24
+crypto-com,perp,Exchange Level 1,0,"Crypto.com Exchange, not the App; a fixed fee per contract is added",0.065,0.12,US,Level Maker Taker Level 1 0.065% 0.120%,https://help.crypto.com/en/articles/17741688-perpetual-trading-in-the-us,2026-12-24
+crypto-com,spot,Exchange Level 1,0,"Crypto.com Exchange, not the App",0.25,0.5,US,"Level 1 < 10,000 0.250% 0.500%",https://crypto.com/exchange/document/fees-limits,2026-12-24
+crypto-com,spot,Exchange Level 2,10000,"Crypto.com Exchange, not the App",0.2,0.4,US,"Level 2 ≥ 10,000 0.200% 0.400%",https://crypto.com/exchange/document/fees-limits,2026-12-24
+crypto-com,spot,Exchange Level 3,50000,"Crypto.com Exchange, not the App",0.15,0.25,US,"Level 3 ≥ 50,000 0.150% 0.250%",https://crypto.com/exchange/document/fees-limits,2026-12-24
+crypto-com,spot,Exchange Level 4,250000,"Crypto.com Exchange, not the App",0.1,0.2,US,"Level 4 ≥ 250,000 0.100% 0.200%",https://crypto.com/exchange/document/fees-limits,2026-12-24
+crypto-com,spot,Exchange Level 5,500000,"Crypto.com Exchange, not the App",0.08,0.18,US,"Level 5 ≥ 500,000 0.080% 0.180%",https://crypto.com/exchange/document/fees-limits,2026-12-24
+edgex,perp,Regular User,0,Volume is counted over 14 days,0.0400,0.0450,,"Regular User <1,000 0.0400% / 0.0450%",https://pro.edgex.exchange/en-US/vip,2026-12-24
+edgex,perp,VIP 1,10000000,"or 50,000 EDGE staked; Volume is counted over 14 days",0.0380,0.0430,,"VIP 1 >= $10,000,000 / >=50,000 0.0380% / 0.0430%",https://pro.edgex.exchange/en-US/vip,2026-12-24
+edgex,perp,VIP 2,25000000,"or 100,000 EDGE staked; Volume is counted over 14 days",0.0350,0.0400,,"VIP 2 >= $25,000,000 / >=100,000 0.0350% / 0.0400%",https://pro.edgex.exchange/en-US/vip,2026-12-24
+edgex,perp,VIP 3,100000000,"or 500,000 EDGE staked; Volume is counted over 14 days",0.0300,0.0350,,"VIP 3 >= $100,000,000 / >=500,000 0.0300% / 0.0350%",https://pro.edgex.exchange/en-US/vip,2026-12-24
+extended,perp,1,0,,0.0000,0.0350,,1 Under $5M 0.0350% 0.0150% 0.0550% 0.0000%,https://docs.extended.exchange/trading/trading-fees-and-rebates,2026-12-24
+extended,perp,2,5000000,,0.0000,0.0300,,2 From $5M 0.0300% 0.0120% 0.0450% 0.0000%,https://docs.extended.exchange/trading/trading-fees-and-rebates,2026-12-24
+extended,perp,3,25000000,,0.0000,0.0270,,3 From $25M 0.0270% 0.0100% 0.0400% 0.0000%,https://docs.extended.exchange/trading/trading-fees-and-rebates,2026-12-24
+extended,perp,4,100000000,,0.0000,0.0250,,4 From $100M 0.0250% 0.0095% 0.0350% 0.0000%,https://docs.extended.exchange/trading/trading-fees-and-rebates,2026-12-24
+gate,perp,VIP 0,0,,0.02,0.05,,The base rate for VIP0 is 0.020% for makers and 0.050% for takers.,https://www.gate.com/futures,2026-12-24
+gate,spot,VIP 0,0,,0.1,0.1,,Adjusted VIP Fee (Maker / Taker) || VIP 0 0.100% / 0.100% 0.0900% / 0.0900% 0.100% / 0.100% 0.0900% / 0.0900%,https://www.gate.com/announcements/article/50390,2026-12-24
+gemini,perp,Base tier,0,,0.02,0.07,,$0 0.02% 0.07%,https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gemini,perp,"$10,000 tier",10000,,0.02,0.06,,"≥ $10,000 0.02% 0.06%",https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gemini,perp,"$50,000 tier",50000,,0.02,0.05,,"≥ $50,000 0.02% 0.05%",https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gemini,perp,"$5,000,000 tier",5000000,,0.01,0.04,,"≥ $5,000,000 0.01% 0.04%",https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gemini,perp,"$10,000,000 tier",10000000,,0.00,0.04,,"≥ $10,000,000 0.00% 0.04%",https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gemini,perp,"$50,000,000 tier",50000000,,-0.01,0.04,,"≥ $50,000,000 -0.01% 0.04%",https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gemini,perp,"$100,000,000 tier",100000000,,-0.01,0.03,,"≥ $100,000,000 -0.01% 0.03%",https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gemini,spot,Base tier,0,,0.600,1.200,,0.600% 1.200% ≥ $0 ≥ $0,https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gemini,spot,$10K tier,10000,or $1M asset balance,0.400,0.800,,0.400% 0.800% $10K $1M,https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gemini,spot,$25K tier,25000,or $5M asset balance,0.250,0.500,,0.250% 0.500% $25K $5M,https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gemini,spot,$75K tier,75000,or $15M asset balance,0.125,0.250,,0.125% 0.250% $75K $15M,https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gemini,spot,$250K tier,250000,or $25M asset balance,0.075,0.150,,0.075% 0.150% $250K $25M,https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gemini,spot,$500K tier,500000,,0.060,0.125,,0.060% 0.125% $500K N/A,https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gemini,spot,$1M tier,1000000,,0.050,0.100,,0.050% 0.100% $1M N/A,https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gemini,spot,$5M tier,5000000,,0.040,0.085,,0.040% 0.085% $5M N/A,https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gemini,spot,$10M tier,10000000,,0.025,0.065,,0.025% 0.065% $10M N/A,https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gemini,spot,$20M tier,20000000,,0.010,0.050,,0.010% 0.050% $20M N/A,https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gemini,spot,$50M tier,50000000,,0.000,0.035,,0.000% 0.035% $50M N/A,https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gemini,spot,$100M tier,100000000,,0.000,0.025,,0.000% 0.025% $100M N/A,https://www.gemini.com/fees/activetrader-fee-schedule,2026-12-24
+gmx,perp,Trade reduces the long/short imbalance,0,No volume tiers: the fee depends on market balance,,0.04,,The position fee is 0.04% or 0.06% of the position size. || 0.04% — your trade reduces the absolute difference between long and short open interest,https://docs.gmx.io/docs/trading/fees/,2026-12-24
+gmx,perp,Trade increases the long/short imbalance,0,No volume tiers: the fee depends on market balance,,0.06,,The position fee is 0.04% or 0.06% of the position size. || 0.06% — your trade increases the absolute difference between long and short open interest,https://docs.gmx.io/docs/trading/fees/,2026-12-24
+htx,spot,Prime0,0,,0.2,0.2,,"Prime0 < 30,000 / < 300,000 / < 5,000 USDT / < 1,000 USDT || Prime0 0.2000% 0.2000%",https://www.htx.com/fee/,2026-12-24
+htx,spot,Prime1,30000,"or 300,000 USDT 30-day futures volume, or 5,000 USDT total assets, or 1,000 USDT in HTX tokens",0.16,0.17,,"Prime1 ≥ 30,000 / ≥ 300,000 / ≥ 5,000 USDT / ≥ 1,000 USDT || Prime1 0.1600% 0.1700%",https://www.htx.com/fee/,2026-12-24
+htx,spot,Prime2,120000,"or 5,000,000 USDT 30-day futures volume, or 20,000 USDT total assets, or 4,000 USDT in HTX tokens",0.14,0.15,,"Prime2 ≥ 120,000 / ≥ 5,000,000 / ≥ 20,000 USDT / ≥ 4,000 USDT || Prime2 0.1400% 0.1500%",https://www.htx.com/fee/,2026-12-24
+htx,spot,Prime3,600000,"or 10,000,000 USDT 30-day futures volume, or 60,000 USDT total assets, or 12,000 USDT in HTX tokens",0.1,0.1,,"Prime3 ≥ 600,000 / ≥ 10,000,000 / ≥ 60,000 USDT / ≥ 12,000 USDT || Prime3 0.1000% 0.1000%",https://www.htx.com/fee/,2026-12-24
+htx,spot,Prime4,3000000,"or 20,000,000 USDT 30-day futures volume, or 100,000 USDT total assets, or 20,000 USDT in HTX tokens",0.08,0.1,,"Prime4 ≥ 3,000,000 / ≥ 20,000,000 / ≥ 100,000 USDT / ≥ 20,000 USDT || Prime4 0.0800% 0.1000%",https://www.htx.com/fee/,2026-12-24
+htx,spot,Prime5,12000000,"or 100,000,000 USDT 30-day futures volume, or 150,000 USDT total assets, or 30,000 USDT in HTX tokens",0.06,0.09,,"Prime5 ≥ 12,000,000 / ≥ 100,000,000 / ≥ 150,000 USDT / ≥ 30,000 USDT || Prime5 0.0600% 0.0900%",https://www.htx.com/fee/,2026-12-24
+htx,spot,Prime6,40000000,"or 300,000,000 USDT 30-day futures volume, or 300,000 USDT total assets, or 60,000 USDT in HTX tokens",0.05,0.07,,"Prime6 ≥ 40,000,000 / ≥ 300,000,000 / ≥ 300,000 USDT / ≥ 60,000 USDT || Prime6 0.0500% 0.0700%",https://www.htx.com/fee/,2026-12-24
+htx,spot,Prime7,80000000,"or 500,000,000 USDT 30-day futures volume, or 600,000 USDT total assets, or 120,000 USDT in HTX tokens",0.04,0.05,,"Prime7 ≥ 80,000,000 / ≥ 500,000,000 / ≥ 600,000 USDT / ≥ 120,000 USDT || Prime7 0.0400% 0.0500%",https://www.htx.com/fee/,2026-12-24
+hyperliquid,perp,0,0,"Volume is counted over 14 days, with spot counted double",0.015,0.045,,Perps fee tiers || Fees are based on your rolling 14 day volume || 0 0.045% 0.015%,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees,2026-12-24
+hyperliquid,perp,1,5000000,"Volume is counted over 14 days, with spot counted double",0.012,0.040,,Perps fee tiers || Fees are based on your rolling 14 day volume || 1 >5M 0.040% 0.012%,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees,2026-12-24
+hyperliquid,perp,2,25000000,"Volume is counted over 14 days, with spot counted double",0.008,0.035,,Perps fee tiers || Fees are based on your rolling 14 day volume || 2 >25M 0.035% 0.008%,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees,2026-12-24
+hyperliquid,perp,3,100000000,"Volume is counted over 14 days, with spot counted double",0.004,0.030,,Perps fee tiers || Fees are based on your rolling 14 day volume || 3 >100M 0.030% 0.004%,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees,2026-12-24
+hyperliquid,spot,0,0,"Volume is counted over 14 days, with spot counted double",0.040,0.070,,Spot fee tiers || Fees are based on your rolling 14 day volume || 0 0.070% 0.040%,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees,2026-12-24
+hyperliquid,spot,1,5000000,"Volume is counted over 14 days, with spot counted double",0.030,0.060,,Spot fee tiers || Fees are based on your rolling 14 day volume || 1 >5M 0.060% 0.030%,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees,2026-12-24
+hyperliquid,spot,2,25000000,"Volume is counted over 14 days, with spot counted double",0.020,0.050,,Spot fee tiers || Fees are based on your rolling 14 day volume || 2 >25M 0.050% 0.020%,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees,2026-12-24
+hyperliquid,spot,3,100000000,"Volume is counted over 14 days, with spot counted double",0.010,0.040,,Spot fee tiers || Fees are based on your rolling 14 day volume || 3 >100M 0.040% 0.010%,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees,2026-12-24
+jupiter,perp,"JLP markets (SOL, ETH, BTC)",0,No volume tiers,,0.06,,A flat fee of 0.06% is charged on the trade size when opening or closing a position.,https://docs.jup.ag/user-docs/trade/perps/fees,2026-12-24
+jupiter,perp,Beta markets,0,No volume tiers,0.005,0.035,,"0.005% of the order value (0.5 bps), on limit orders that rest on the book || 0.035% of the order value (3.5 bps), on market orders and on limit orders that execute immediately",https://docs.jup.ag/user-docs/trade/perps/beta-markets,2026-12-24
+kraken,perp,Tier 1,0,,0.02,0.05,,1 $0+ $0+ — 0.40% 0.80% 0.02% 0.05%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,perp,Tier 2,5000000,or $2.5K+ spot volume,0.0175,0.045,,2 $2.5K+ $5M+ — 0.30% 0.60% 0.0175% 0.045%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,perp,Tier 3,10000000,"or $10K+ spot volume, or $20K+ assets held",0.015,0.04,,3 $10K+ $10M+ $20K+ 0.22% 0.38% 0.015% 0.04%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,perp,Tier 4,15000000,"or $25K+ spot volume, or $50K+ assets held",0.0125,0.035,,4 $25K+ $15M+ $50K+ 0.20% 0.35% 0.0125% 0.035%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,perp,Tier 5,25000000,"or $50K+ spot volume, or $100K+ assets held",0.01,0.03,,5 $50K+ $25M+ $100K+ 0.15% 0.30% 0.01% 0.03%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,perp,Tier 6,40000000,"or $100K+ spot volume, or $200K+ assets held",0.0075,0.0275,,6 $100K+ $40M+ $200K+ 0.12% 0.25% 0.0075% 0.0275%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,perp,Tier 7,50000000,"or $250K+ spot volume, or $400K+ assets held",0.005,0.025,,7 $250K+ $50M+ $400K+ 0.10% 0.22% 0.005% 0.025%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,perp,Tier 8,75000000,"or $500K+ spot volume, or $600K+ assets held",0.005,0.0225,,8 $500K+ $75M+ $600K+ 0.08% 0.20% 0.005% 0.0225%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,perp,Tier 9,100000000,"or $1M+ spot volume, or $1M+ assets held",0.00,0.02,,9 $1M+ $100M+ $1M+ 0.06% 0.18% 0.00% 0.02%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,spot,Tier 1,0,,0.40,0.80,,1 $0+ $0+ — 0.40% 0.80% 0.02% 0.05%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,spot,Tier 2,2500,or $5M+ futures volume,0.30,0.60,,2 $2.5K+ $5M+ — 0.30% 0.60% 0.0175% 0.045%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,spot,Tier 3,10000,"or $10M+ futures volume, or $20K+ assets held",0.22,0.38,,3 $10K+ $10M+ $20K+ 0.22% 0.38% 0.015% 0.04%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,spot,Tier 4,25000,"or $15M+ futures volume, or $50K+ assets held",0.20,0.35,,4 $25K+ $15M+ $50K+ 0.20% 0.35% 0.0125% 0.035%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,spot,Tier 5,50000,"or $25M+ futures volume, or $100K+ assets held",0.15,0.30,,5 $50K+ $25M+ $100K+ 0.15% 0.30% 0.01% 0.03%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,spot,Tier 6,100000,"or $40M+ futures volume, or $200K+ assets held",0.12,0.25,,6 $100K+ $40M+ $200K+ 0.12% 0.25% 0.0075% 0.0275%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,spot,Tier 7,250000,"or $50M+ futures volume, or $400K+ assets held",0.10,0.22,,7 $250K+ $50M+ $400K+ 0.10% 0.22% 0.005% 0.025%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,spot,Tier 8,500000,"or $75M+ futures volume, or $600K+ assets held",0.08,0.20,,8 $500K+ $75M+ $600K+ 0.08% 0.20% 0.005% 0.0225%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,spot,Tier 9,1000000,"or $100M+ futures volume, or $1M+ assets held",0.06,0.18,,9 $1M+ $100M+ $1M+ 0.06% 0.18% 0.00% 0.02%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,spot,Tier 10,2500000,"or $150M+ futures volume, or $2.5M+ assets held",0.04,0.15,,10 $2.5M+ $150M+ $2.5M+ 0.04% 0.15% 0.00% 0.018%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,spot,Tier 11,5000000,"or $250M+ futures volume, or $5M+ assets held",0.02,0.12,,11 $5M+ $250M+ $5M+ 0.02% 0.12% −0.003% 0.0175%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,spot,Tier 12,10000000,"or $300M+ futures volume, or $10M+ assets held",0.00,0.10,,12 $10M+ $300M+ $10M+ 0.00% 0.10% −0.003% 0.017%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,spot,Tier 13,50000000,"or $400M+ futures volume, or $20M+ assets held",0.00,0.09,,13 $50M+ $400M+ $20M+ 0.00% 0.09% −0.003% 0.016%,https://www.kraken.com/pro/fees,2026-12-24
+kraken,spot,Tier 14,100000000,"or $500M+ futures volume, or $25M+ assets held",0.00,0.08,,14 $100M+ $500M+ $25M+ 0.00% 0.08% −0.005% 0.015%,https://www.kraken.com/pro/fees,2026-12-24
+kucoin,perp,VIP 0,0,,0.02,0.06,,Futures Maker/Taker || VIP 0 0.1%/0.1% 0.2%/0.2% 0.3%/0.3% 20% 0.5%~2% 0.02%/0.06%,https://www.kucoin.com/support/48142946141635,2026-12-24
+kucoin,perp,VIP 1,5000000,"or 1,000 KCS held",0.018,0.06,,Futures Maker/Taker || VIP 1 0.095%/0.1% 0.19%/0.2% 0.285%/0.3% 20% 0.5%~2% 0.018%/0.06%,https://www.kucoin.com/support/48142946141635,2026-12-24
+kucoin,perp,VIP 2,8000000,"or 10,000 KCS held",0.015,0.06,,Futures Maker/Taker || VIP 2 0.09%/0.1% 0.18%/0.2% 0.27%/0.3% 20% 0.5%~2% 0.015%/0.06%,https://www.kucoin.com/support/48142946141635,2026-12-24
+kucoin,perp,VIP 3,16000000,"or 20,000 KCS held",0.01,0.06,,Futures Maker/Taker || VIP 3 0.075%/0.09% 0.15%/0.18% 0.225%/0.27% 20% 0.5%~2% 0.01%/0.06%,https://www.kucoin.com/support/48142946141635,2026-12-24
+kucoin,perp,VIP 4,40000000,"or 30,000 KCS held",0.008,0.053,,Futures Maker/Taker || VIP 4 0.055%/0.075% 0.11%/0.15% 0.165%/0.225% 20% 0.5%~2% 0.008%/0.053%,https://www.kucoin.com/support/48142946141635,2026-12-24
+kucoin,perp,VIP 5,60000000,"or 40,000 KCS held, or 1,000,000 USDT in account assets",0.006,0.048,,Futures Maker/Taker || VIP 5 0.035%/0.055% 0.07%/0.11% 0.105%/0.165% 20% 0.5%~2% 0.006%/0.048%,https://www.kucoin.com/support/48142946141635,2026-12-24
+kucoin,spot,VIP 0,0,,0.1,0.1,,Spot Class A Maker/Taker || VIP 0 0.1%/0.1% 0.2%/0.2% 0.3%/0.3% 20% 0.5%~2% 0.02%/0.06%,https://www.kucoin.com/support/48142946141635,2026-12-24
+kucoin,spot,VIP 1,1000000,"or 1,000 KCS held",0.095,0.1,,Spot Class A Maker/Taker || VIP 1 0.095%/0.1% 0.19%/0.2% 0.285%/0.3% 20% 0.5%~2% 0.018%/0.06%,https://www.kucoin.com/support/48142946141635,2026-12-24
+kucoin,spot,VIP 2,3000000,"or 10,000 KCS held",0.09,0.1,,Spot Class A Maker/Taker || VIP 2 0.09%/0.1% 0.18%/0.2% 0.27%/0.3% 20% 0.5%~2% 0.015%/0.06%,https://www.kucoin.com/support/48142946141635,2026-12-24
+kucoin,spot,VIP 3,6000000,"or 20,000 KCS held",0.075,0.09,,Spot Class A Maker/Taker || VIP 3 0.075%/0.09% 0.15%/0.18% 0.225%/0.27% 20% 0.5%~2% 0.01%/0.06%,https://www.kucoin.com/support/48142946141635,2026-12-24
+kucoin,spot,VIP 4,18000000,"or 30,000 KCS held",0.055,0.075,,Spot Class A Maker/Taker || VIP 4 0.055%/0.075% 0.11%/0.15% 0.165%/0.225% 20% 0.5%~2% 0.008%/0.053%,https://www.kucoin.com/support/48142946141635,2026-12-24
+kucoin,spot,VIP 5,55000000,"or 40,000 KCS held, or 1,000,000 USDT in account assets",0.035,0.055,,Spot Class A Maker/Taker || VIP 5 0.035%/0.055% 0.07%/0.11% 0.105%/0.165% 20% 0.5%~2% 0.006%/0.048%,https://www.kucoin.com/support/48142946141635,2026-12-24
+kucoin,spot,VIP 6,100000000,"or 50,000 KCS held; KuCoin's VIP page shows 0.05% taker for this tier",0.025,0.045,,Spot Class A Maker/Taker || VIP 6 0.025%/0.045% 0.05%/0.09% 0.075%/0.135% 20% 0.5%~2% 0.004%/0.043%,https://www.kucoin.com/support/48142946141635,2026-12-24
+lighter,perp,Standard account,0,,0,0,,Fees: 0 maker / 0 taker on regular perpetual and spot orders; 1 bp on TWAP/advanced orders and RFQ,https://docs.lighter.xyz/trading/trading-fees,2026-12-24
+luno,spot,"RM 0 - RM 5,000",0,Luno Exchange,0.35,0.60,Malaysia,"1 RM 0 - RM 5,000 0.60% 0.35%",https://guide.luno.com/hc/en-gb/articles/14581451031709-Luno-fees-and-limits-in-Malaysia,2026-12-24
+luno,spot,"RM 5,000 - RM 200,000",,Luno Exchange,0.25,0.50,Malaysia,"2 RM 5,000 - RM 200,000 0.50% 0.25%",https://guide.luno.com/hc/en-gb/articles/14581451031709-Luno-fees-and-limits-in-Malaysia,2026-12-24
+luno,spot,"RM 200,000 - RM 400,000",,Luno Exchange,0.20,0.45,Malaysia,"3 RM 200,000 - RM 400,000 0.45% 0.20%",https://guide.luno.com/hc/en-gb/articles/14581451031709-Luno-fees-and-limits-in-Malaysia,2026-12-24
+luno,spot,"RM 400,000 - RM 1,000,000",,Luno Exchange,0.10,0.40,Malaysia,"4 RM 400,000 - RM 1,000,000 0.40% 0.10%",https://guide.luno.com/hc/en-gb/articles/14581451031709-Luno-fees-and-limits-in-Malaysia,2026-12-24
+luno,spot,"RM 1,000,000 - RM 2,000,000",,Luno Exchange,0,0.35,Malaysia,"5 RM 1,000,000 - RM 2,000,000 0.35% 0%",https://guide.luno.com/hc/en-gb/articles/14581451031709-Luno-fees-and-limits-in-Malaysia,2026-12-24
+luno,spot,"RM 2,000,000 - RM 4,000,000",,Luno Exchange,0,0.30,Malaysia,"6 RM 2,000,000 - RM 4,000,000 0.30% 0%",https://guide.luno.com/hc/en-gb/articles/14581451031709-Luno-fees-and-limits-in-Malaysia,2026-12-24
+luno,spot,"RM 4,000,000 - RM 8,000,000",,Luno Exchange,0,0.25,Malaysia,"7 RM 4,000,000 - RM 8,000,000 0.25% 0%",https://guide.luno.com/hc/en-gb/articles/14581451031709-Luno-fees-and-limits-in-Malaysia,2026-12-24
+luno,spot,"RM 8,000,000 - RM14,000,000",,Luno Exchange,0,0.15,Malaysia,"8 RM 8,000,000 - RM14,000,000 0.15% 0%",https://guide.luno.com/hc/en-gb/articles/14581451031709-Luno-fees-and-limits-in-Malaysia,2026-12-24
+luno,spot,"> RM14,000,000",,Luno Exchange,0,0.13,Malaysia,"9 > RM14,000,000 0.13% 0%",https://guide.luno.com/hc/en-gb/articles/14581451031709-Luno-fees-and-limits-in-Malaysia,2026-12-24
+luno,spot,"₦0 – ₦1,500,000",0,Luno Exchange; USDT/NGN and USDC/NGN have their own maker rate,0.10,0.10,Nigeria,"₦0 – ₦1,500,000 0.10% -0.01% 0.10%",https://guide.luno.com/hc/en-gb/articles/14962563616157-Luno-fees-and-limits-in-Nigeria,2026-12-24
+luno,spot,"₦1,500,001 – ₦15,000,000",,Luno Exchange; USDT/NGN and USDC/NGN have their own maker rate,0.10,0.10,Nigeria,"₦1,500,001 – ₦15,000,000 0.10% -0.01% 0.10%",https://guide.luno.com/hc/en-gb/articles/14962563616157-Luno-fees-and-limits-in-Nigeria,2026-12-24
+luno,spot,"₦15,000,001 – ₦75,000,000",,Luno Exchange; USDT/NGN and USDC/NGN have their own maker rate,0.10,0.10,Nigeria,"₦15,000,001 – ₦75,000,000 0.10% -0.01% 0.10%",https://guide.luno.com/hc/en-gb/articles/14962563616157-Luno-fees-and-limits-in-Nigeria,2026-12-24
+luno,spot,"₦75,000,001 – ₦150,000,000",,Luno Exchange; USDT/NGN and USDC/NGN have their own maker rate,0.10,0.10,Nigeria,"₦75,000,001 – ₦150,000,000 0.10% -0.01% 0.10%",https://guide.luno.com/hc/en-gb/articles/14962563616157-Luno-fees-and-limits-in-Nigeria,2026-12-24
+luno,spot,"₦150,000,001 – ₦450,000,000",,Luno Exchange; USDT/NGN and USDC/NGN have their own maker rate,0.10,0.10,Nigeria,"₦150,000,001 – ₦450,000,000 0.10% -0.01% 0.10%",https://guide.luno.com/hc/en-gb/articles/14962563616157-Luno-fees-and-limits-in-Nigeria,2026-12-24
+luno,spot,"₦450,000,001 – ₦750,000,000",,Luno Exchange; USDT/NGN and USDC/NGN have their own maker rate,0.00,0.10,Nigeria,"₦450,000,001 – ₦750,000,000 0.10% -0.01% 0.00%",https://guide.luno.com/hc/en-gb/articles/14962563616157-Luno-fees-and-limits-in-Nigeria,2026-12-24
+luno,spot,"₦750,000,001 – ₦1,500,000,000",,Luno Exchange; USDT/NGN and USDC/NGN have their own maker rate,-0.01,0.09,Nigeria,"₦750,000,001 – ₦1,500,000,000 0.09% -0.01% -0.01%",https://guide.luno.com/hc/en-gb/articles/14962563616157-Luno-fees-and-limits-in-Nigeria,2026-12-24
+luno,spot,"₦1,500,000,001 – ₦3,000,000,000",,Luno Exchange; USDT/NGN and USDC/NGN have their own maker rate,-0.01,0.08,Nigeria,"₦1,500,000,001 – ₦3,000,000,000 0.08% -0.01% -0.01%",https://guide.luno.com/hc/en-gb/articles/14962563616157-Luno-fees-and-limits-in-Nigeria,2026-12-24
+luno,spot,"₦3,000,000,001 – ₦7,500,000,000",,Luno Exchange; USDT/NGN and USDC/NGN have their own maker rate,-0.01,0.07,Nigeria,"₦3,000,000,001 – ₦7,500,000,000 0.07% -0.01% -0.01%",https://guide.luno.com/hc/en-gb/articles/14962563616157-Luno-fees-and-limits-in-Nigeria,2026-12-24
+luno,spot,"₦7,500,000,001 – ₦15,000,000,000",,Luno Exchange; USDT/NGN and USDC/NGN have their own maker rate,-0.02,0.06,Nigeria,"₦7,500,000,001 – ₦15,000,000,000 0.06% -0.02% -0.02%",https://guide.luno.com/hc/en-gb/articles/14962563616157-Luno-fees-and-limits-in-Nigeria,2026-12-24
+luno,spot,"₦15,000,000,001+",,Luno Exchange; USDT/NGN and USDC/NGN have their own maker rate,-0.02,0.05,Nigeria,"₦15,000,000,001+ 0.05% -0.02% -0.02%",https://guide.luno.com/hc/en-gb/articles/14962563616157-Luno-fees-and-limits-in-Nigeria,2026-12-24
+luno,spot,"Tier 1: R0 - R20,000",0,Luno Exchange; rand pairs other than USDT and USDC,0.40,0.60,South Africa,"1 R0 - R20,000 0.20% 0.60% 0.10% || 1 R0 - R20,000 -0.01% 0.40% 0.08%",https://guide.luno.com/hc/en-gb/articles/14158595648541-Luno-fees-and-limits-in-South-Africa,2026-12-24
+luno,spot,"Tier 2: R20,000 - R200,000",,Luno Exchange; rand pairs other than USDT and USDC,0.30,0.50,South Africa,"2 R20,000 - R200,000 0.20% 0.50% 0.10% || 2 R20,000 - R200,000 -0.01% 0.30% 0.07%",https://guide.luno.com/hc/en-gb/articles/14158595648541-Luno-fees-and-limits-in-South-Africa,2026-12-24
+luno,spot,"Tier 3: R200,000 - R1,000,000",,Luno Exchange; rand pairs other than USDT and USDC,0.20,0.40,South Africa,"3 R200,000 - R1,000,000 0.20% 0.40% 0.10% || 3 R200,000 - R1,000,000 -0.01% 0.20% 0.06%",https://guide.luno.com/hc/en-gb/articles/14158595648541-Luno-fees-and-limits-in-South-Africa,2026-12-24
+luno,spot,"Tier 4: R1,000,000 - R2,000,000",,Luno Exchange; rand pairs other than USDT and USDC,0.10,0.30,South Africa,"4 R1,000,000 - R2,000,000 0.20% 0.30% 0.09% || 4 R1,000,000 - R2,000,000 -0.01% 0.10% 0.05%",https://guide.luno.com/hc/en-gb/articles/14158595648541-Luno-fees-and-limits-in-South-Africa,2026-12-24
+luno,spot,"Tier 5: R2,000,000 - R5,000,000",,Luno Exchange; rand pairs other than USDT and USDC,0.08,0.20,South Africa,"5 R2,000,000 - R5,000,000 0.20% 0.20% 0.08% || 5 R2,000,000 - R5,000,000 -0.01% 0.08% 0.04%",https://guide.luno.com/hc/en-gb/articles/14158595648541-Luno-fees-and-limits-in-South-Africa,2026-12-24
+luno,spot,"Tier 6: R5,000,000 - R10,000,000",,Luno Exchange; rand pairs other than USDT and USDC,0.06,0.15,South Africa,"6 R5,000,000 - R10,000,000 0.10% 0.15% 0.07% || 6 R5,000,000 - R10,000,000 -0.01% 0.06% 0.03%",https://guide.luno.com/hc/en-gb/articles/14158595648541-Luno-fees-and-limits-in-South-Africa,2026-12-24
+luno,spot,"Tier 7: R10,000,000 - R20,000,000",,Luno Exchange; rand pairs other than USDT and USDC,0,0.10,South Africa,"7 R10,000,000 - R20,000,000 0.10% 0.10% 0.06% || 7 R10,000,000 - R20,000,000 -0.01% 0% 0.02%",https://guide.luno.com/hc/en-gb/articles/14158595648541-Luno-fees-and-limits-in-South-Africa,2026-12-24
+luno,spot,"Tier 8: R20,000,000 - R40,000,000",,Luno Exchange; rand pairs other than USDT and USDC,0,0.09,South Africa,"8 R20,000,000 - R40,000,000 0.09% 0.09% 0.06% || 8 R20,000,000 - R40,000,000 -0.01% 0% 0.01%",https://guide.luno.com/hc/en-gb/articles/14158595648541-Luno-fees-and-limits-in-South-Africa,2026-12-24
+luno,spot,"Tier 9: R40,000,000 - R80,000,000",,Luno Exchange; rand pairs other than USDT and USDC,-0.01,0.08,South Africa,"9 R40,000,000 - R80,000,000 0.08% 0.08% 0.06% || 9 R40,000,000 - R80,000,000 -0.01% -0.01% 0.01%",https://guide.luno.com/hc/en-gb/articles/14158595648541-Luno-fees-and-limits-in-South-Africa,2026-12-24
+luno,spot,"Tier 10: R80,000,000 - R120,000,000",,Luno Exchange; rand pairs other than USDT and USDC,-0.01,0.07,South Africa,"10 R80,000,000 - R120,000,000 0.07% 0.07% 0.05% || 10 R80,000,000 - R120,000,000 -0.01% -0.01% 0.01%",https://guide.luno.com/hc/en-gb/articles/14158595648541-Luno-fees-and-limits-in-South-Africa,2026-12-24
+luno,spot,"Tier 11: R120,000,000 - R160,000,000",,Luno Exchange; rand pairs other than USDT and USDC,-0.02,0.06,South Africa,"11 R120,000,000 - R160,000,000 0.06% 0.06% 0.05% || 11 R120,000,000 - R160,000,000 -0.02% -0.02% 0.01%",https://guide.luno.com/hc/en-gb/articles/14158595648541-Luno-fees-and-limits-in-South-Africa,2026-12-24
+luno,spot,"Tier 12: R160,000,000 - R300,000,000",,Luno Exchange; rand pairs other than USDT and USDC,-0.02,0.05,South Africa,"12 R160,000,000 - R300,000,000 0.05% 0.05% 0.04% || 12 R160,000,000 - R300,000,000 -0.02% -0.02% 0.01%",https://guide.luno.com/hc/en-gb/articles/14158595648541-Luno-fees-and-limits-in-South-Africa,2026-12-24
+luno,spot,"Tier 13: Over R300,000,000",,Luno Exchange; rand pairs other than USDT and USDC,-0.02,0.05,South Africa,"13 Over R300,000,000 0.05% 0.05% 0.03% || 13 Over R300,000,000 -0.02% -0.02% 0.01%",https://guide.luno.com/hc/en-gb/articles/14158595648541-Luno-fees-and-limits-in-South-Africa,2026-12-24
+mexc,perp,BTCUSDT,0,BTCUSDT contract; web and app orders; API orders pay 0.06% maker and 0.08% taker,0,0.02,,"BTCUSDT costs 0.000% maker and 0.020% taker, ETHUSDT 0.000% and 0.010%, standard-tier contracts 0.010% and 0.040%",https://www.mexc.com/learn/article/mexc-fees-explained-complete-trading-futures-withdrawal-fees-guide/1,2026-12-24
+mexc,perp,ETHUSDT,0,ETHUSDT contract; web and app orders; API orders pay 0.06% maker and 0.08% taker,0,0.01,,"BTCUSDT costs 0.000% maker and 0.020% taker, ETHUSDT 0.000% and 0.010%, standard-tier contracts 0.010% and 0.040%",https://www.mexc.com/learn/article/mexc-fees-explained-complete-trading-futures-withdrawal-fees-guide/1,2026-12-24
+mexc,perp,Standard-tier contracts,0,Standard-tier contracts such as ZECUSDT; web and app orders; API orders pay 0.06% maker and 0.08% taker,0.01,0.04,,"BTCUSDT costs 0.000% maker and 0.020% taker, ETHUSDT 0.000% and 0.010%, standard-tier contracts 0.010% and 0.040%",https://www.mexc.com/learn/article/mexc-fees-explained-complete-trading-futures-withdrawal-fees-guide/1,2026-12-24
+mexc,spot,Standard pairs,0,Standard pairs such as BTC/USDT,0,0.05,,the standard spot rates are 0.0000% for Maker orders and 0.0500% for Taker orders,https://www.mexc.com/learn/article/mexc-fees-explained-complete-trading-futures-withdrawal-fees-guide/1,2026-12-24
+okx,perp,Regular user,0,,0.02,0.05,,"Futures Maker fee Futures Taker fee || Regular <100,000 / <5,000,000 0.0200% 0.0500%",https://www.okx.com/en-gb/help/important-notice-consolidation-token-pairs,2026-12-24
+okx,perp,VIP 1,5000000,"or 100,000 USD in assets",0.016,0.045,,"Futures Maker fee Futures Taker fee || VIP 1 ≥100,000 / ≥5,000,000 0.0160% 0.0450%",https://www.okx.com/en-gb/help/important-notice-consolidation-token-pairs,2026-12-24
+okx,perp,VIP 2,10000000,"or 200,000 USD in assets",0.015,0.036,,"Futures Maker fee Futures Taker fee || VIP 2 ≥200,000 / ≥10,000,000 0.0150% 0.0360%",https://www.okx.com/en-gb/help/important-notice-consolidation-token-pairs,2026-12-24
+okx,perp,VIP 3,50000000,"or 2,000,000 USD in assets",0.01,0.028,,"Futures Maker fee Futures Taker fee || VIP 3 ≥2,000,000 / ≥50,000,000 0.0100% 0.0280%",https://www.okx.com/en-gb/help/important-notice-consolidation-token-pairs,2026-12-24
+okx,spot,Regular user,0,,0.08,0.1,,"Maker fee Taker fee || Regular user < 100,000 / < 1,000,000 0.0800% 0.1000%",https://www.okx.com/en-gb/fees,2026-12-24
+okx,spot,VIP 1,1000000,"or 100,000 USD in assets",0.0675,0.08,,"Maker fee Taker fee || VIP 1 ≥ 100,000 / ≥ 1,000,000 0.0675% 0.0800%",https://www.okx.com/en-gb/fees,2026-12-24
+okx,spot,VIP 2,5000000,"or 200,000 USD in assets",0.06,0.07,,"Maker fee Taker fee || VIP 2 ≥ 200,000 / ≥ 5,000,000 0.0600% 0.0700%",https://www.okx.com/en-gb/fees,2026-12-24
+okx,spot,VIP 3,10000000,"or 2,000,000 USD in assets",0.055,0.065,,"Maker fee Taker fee || VIP 3 ≥ 2,000,000 / ≥ 10,000,000 0.0550% 0.0650%",https://www.okx.com/en-gb/fees,2026-12-24
+okx,spot,VIP 4,20000000,"or 5,000,000 USD in assets",0.03,0.045,,"Maker fee Taker fee || VIP 4 ≥ 5,000,000 / ≥ 20,000,000 0.0300% 0.0450%",https://www.okx.com/en-gb/fees,2026-12-24
+okx,spot,VIP 5,100000000,"or 20,000,000 USD in assets",0.025,0.035,,"Maker fee Taker fee || VIP 5 ≥ 20,000,000 / ≥ 100,000,000 0.0250% 0.0350%",https://www.okx.com/en-gb/fees,2026-12-24
+okx-us,spot,Regular user,0,,0.2,0.35,US,"Maker fee Taker fee || Regular user 0 - 100,000 / 0 - 100,000 0.2000% 0.3500%",https://www.okx.com/en-us/fees,2026-12-24
+okx-us,spot,VIP 1,100001,"or 100,001 USD in assets",0.1,0.2,US,"Maker fee Taker fee || VIP 1 100,001 - 200,000 / 100,001 - 250,000 0.1000% 0.2000%",https://www.okx.com/en-us/fees,2026-12-24
+okx-us,spot,VIP 2,250001,"or 200,001 USD in assets",0.075,0.15,US,"Maker fee Taker fee || VIP 2 200,001 - 2,000,000 / 250,001 - 500,000 0.0750% 0.1500%",https://www.okx.com/en-us/fees,2026-12-24
+okx-us,spot,VIP 3,500001,"or 2,000,001 USD in assets",0.06,0.125,US,"Maker fee Taker fee || VIP 3 2,000,001 - 5,000,000 / 500,001 - 1,000,000 0.0600% 0.1250%",https://www.okx.com/en-us/fees,2026-12-24
+okx-us,spot,VIP 4,1000001,"or 5,000,001 USD in assets",0.05,0.1,US,"Maker fee Taker fee || VIP 4 5,000,001 - 20,000,000 / 1,000,001 - 2,500,000 0.0500% 0.1000%",https://www.okx.com/en-us/fees,2026-12-24
+okx-us,spot,VIP 5,2500001,"or 20,000,001 USD in assets",0.045,0.08,US,"Maker fee Taker fee || VIP 5 20,000,001 - 50,000,000 / 2,500,001 - 5,000,000 0.0450% 0.0800%",https://www.okx.com/en-us/fees,2026-12-24
+okx-us,spot,VIP 6,5000001,"or 50,000,001 USD in assets",0.04,0.07,US,"Maker fee Taker fee || VIP 6 50,000,001 - 100,000,000 / 5,000,001 - 25,000,000 0.0400% 0.0700%",https://www.okx.com/en-us/fees,2026-12-24
+okx-us,spot,VIP 7,25000001,"or 100,000,001 USD in assets",-0.001,0.023,US,"Maker fee Taker fee || VIP 7 100,000,001 - 250,000,000 / 25,000,001 - 50,000,000 -0.0010% 0.0230%",https://www.okx.com/en-us/fees,2026-12-24
+okx-us,spot,VIP 8,50000001,"or 250,000,001 USD in assets",-0.0025,0.02,US,"Maker fee Taker fee || VIP 8 250,000,001 - 500,000,000 / 50,000,001 - 90,000,000 -0.0025% 0.0200%",https://www.okx.com/en-us/fees,2026-12-24
+okx-us,spot,VIP 9,90000001,"or 500,000,001 USD in assets",-0.005,0.015,US,"Maker fee Taker fee || VIP 9 500,000,001+ / 90,000,001+ -0.0050% 0.0150%",https://www.okx.com/en-us/fees,2026-12-24
+paradex,perp,Retail,0,Retail account,0,0,,Retail Perps Spot Taker 0% 0% Maker 0% 0%,https://docs.paradex.trade/trading/trading-fees,2026-12-24
+paradex,perp,Pro 0,0,Pro account; volume is counted over 14 days,0.005,0.045,,Flat 0.005% (0.5 bps) fee on all Perps and Spot maker orders. || Pro 0 — 0.045%,https://docs.paradex.trade/trading/trading-fees,2026-12-24
+paradex,perp,Pro 1,1000000,Pro account; volume is counted over 14 days,0.005,0.042,,Flat 0.005% (0.5 bps) fee on all Perps and Spot maker orders. || Pro 1 ≥ 1M 0.042%,https://docs.paradex.trade/trading/trading-fees,2026-12-24
+paradex,perp,Pro 2,5000000,Pro account; volume is counted over 14 days,0.005,0.039,,Flat 0.005% (0.5 bps) fee on all Perps and Spot maker orders. || Pro 2 ≥ 5M 0.039%,https://docs.paradex.trade/trading/trading-fees,2026-12-24
+paradex,perp,Pro 3,10000000,Pro account; volume is counted over 14 days,0.005,0.037,,Flat 0.005% (0.5 bps) fee on all Perps and Spot maker orders. || Pro 3 ≥ 10M 0.037%,https://docs.paradex.trade/trading/trading-fees,2026-12-24
+paradex,perp,Pro 4,25000000,Pro account; volume is counted over 14 days,0.005,0.035,,Flat 0.005% (0.5 bps) fee on all Perps and Spot maker orders. || Pro 4 ≥ 25M 0.035%,https://docs.paradex.trade/trading/trading-fees,2026-12-24
+robinhood,spot,Tier 1,0,Orders placed with exchange routing,0.50,0.95,US,"in Tier 1, where the reduced fee is 0.50% and the standard fee is 0.95%",https://robinhood.com/us/en/support/articles/crypto-fee-tiers/,2026-12-24
+whitebit,perp,Standard,0,Some pairs differ; never above 0.055%,0.01,0.055,,but it never exceeds 0.055% 0.055% Taker 0.01% Maker,https://whitebit.com/trading-data/trading-fees,2026-12-24
+whitebit,spot,Standard,0,Some pairs differ,0.1,0.1,,Spot trading fees. Please note that the trading fees can vary for some pairs. 0.1% Taker 0.1% Maker,https://whitebit.com/trading-data/trading-fees,2026-12-24

@@ -2,8 +2,8 @@
   "title": "Prop firm pass and payout rates, in the firms' own words",
   "version": "0.1.0",
   "release_status": "provisional (v0, read by our script, not yet re-read by a person)",
-  "as_of": "2026-12-18",
-  "headline": "Of the 9 prop firms we found that publish a pass rate on their own site, the main pass rate each one states ranges from 7.35% (FunderPro, inception to date) to 36.22% (Take Profit Trader, 2025), read 18 December 2026. The 4 that also publish a payout figure say between 18.04% (Earn2Trade, 2025) and 39.2% (MyFundedFutures, period not stated) of their funded traders or accounts received at least one payout. Periods and definitions differ, so the firms cannot be ranked against each other.",
+  "as_of": "2026-12-24",
+  "headline": "Of the 13 prop firms we found that publish a pass rate on their own site, the main pass rate each one states ranges from 7.35% (FunderPro, inception to date) to 36.22% (Take Profit Trader, 2025), read 24 December 2026. The 5 that also publish a payout figure say between 18.04% (Earn2Trade, 2025) and 39.2% (MyFundedFutures, period not stated) of their funded traders or accounts received at least one payout. Periods and definitions differ, so the firms cannot be ranked against each other.",
   "headline_basis": "measured: every percentage is quoted from the firm's own page, saved and hashed on the check date. The pass range is the lowest and highest of each firm's main pass figure (one per firm); the payout range covers every payout figure printed. No figure is adjusted, averaged or converted to a common base.",
   "firms_publishing": [
     "DayTraders.com",
@@ -11,18 +11,22 @@
     "Earn2Trade",
     "FunderPro",
     "Hola Prime",
+    "Hypernova",
     "MyFundedFutures",
     "Take Profit Trader",
+    "The Futures Desk",
     "Topstep",
+    "TradeDay",
     "Tradeify",
-    "UProfit"
+    "UProfit",
+    "Winbance"
   ],
-  "firms_publishing_count": 10,
+  "firms_publishing_count": 14,
   "pass_rate_range_pct": [
     7.35,
     36.22
   ],
-  "pass_rate_firms": 9,
+  "pass_rate_firms": 13,
   "pass_rate_low": {
     "firm": "FunderPro",
     "value_pct": "7.35",
@@ -41,13 +45,13 @@
     18.04,
     39.2
   ],
-  "payout_rate_firms": 4,
+  "payout_rate_firms": 5,
   "payout_rate_low": {
     "firm": "Earn2Trade",
     "value_pct": "18.04",
     "period": "2025",
     "base": "accounts (Live)",
-    "source_url": "https://www.earn2trade.com/non-us"
+    "source_url": "https://www.earn2trade.com/"
   },
   "payout_rate_high": {
     "firm": "MyFundedFutures",
@@ -56,54 +60,53 @@
     "base": "people who reached the simulated Funded Stage",
     "source_url": "https://myfundedfutures.com/"
   },
-  "firms_checked": 53,
-  "firms_read": 35,
+  "firms_checked": 56,
+  "firms_read": 54,
   "firms_read_none_found": [
     "ATFunded",
     "Alpha Capital Group",
+    "Alpha Futures",
+    "Apex Trader Funding",
+    "Aqua Futures",
     "AquaFunded",
     "Audacity Capital",
+    "BluSky Trading",
     "Blue Guardian",
     "Blueberry Funded",
     "Breakout",
     "BrightFunded",
+    "Bulenox",
     "City Traders Imperium",
     "Crypto Fund Trader",
+    "Elite Trader Funding",
     "FTMO",
     "FTUK",
     "FXIFY",
     "Fintokei",
+    "Funded Futures Network",
     "Funded Trading Plus",
     "FundedNext",
+    "FundedNext Futures",
     "FundingTicks",
     "Goat Funded Trader",
     "Instant Funding",
     "Lark Funding",
-    "Lux Trading Firm",
-    "Maven Trading",
-    "PipFarm",
-    "The5ers",
-    "Think Capital"
-  ],
-  "firms_not_read": [
-    "Alpha Futures",
-    "Apex Trader Funding",
-    "Aqua Futures",
-    "BluSky Trading",
-    "Bulenox",
-    "Elite Trader Funding",
-    "Funded Futures Network",
-    "FundedNext Futures",
-    "FundingPips",
     "Leeloo Trading",
     "Lucid Trading",
+    "Lux Trading Firm",
+    "Maven Trading",
     "OneUp Trader",
     "Phidias",
+    "PipFarm",
     "Purdia Capital",
-    "Seacrest Funding",
     "The Trading Pit (futures)",
-    "Top One Futures",
-    "TradeDay"
+    "The5ers",
+    "Think Capital",
+    "Top One Futures"
+  ],
+  "firms_not_read": [
+    "FundingPips",
+    "Seacrest Funding"
   ],
   "coverage": [
     {
@@ -117,7 +120,8 @@
         "https://www.topstep.com/topstep-prop"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -131,7 +135,8 @@
         "https://tradeify.co/select-plan"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -145,7 +150,8 @@
         "https://myfundedfutures.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -159,7 +165,8 @@
         "https://takeprofittrader.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -170,10 +177,11 @@
       "pages_read": 1,
       "pages_blocked_or_failed": 0,
       "pages_read_urls": [
-        "https://www.earn2trade.com/non-us"
+        "https://www.earn2trade.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -187,7 +195,8 @@
         "https://uprofit.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -201,7 +210,8 @@
         "https://daytraders.com/help/articles/17697925-moving-from-pro-or-s2f-to-live"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -217,7 +227,8 @@
         "https://www.holaprime.com/risk-control/success-not-gambling/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -231,7 +242,8 @@
         "https://e8markets.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -245,7 +257,8 @@
         "https://funderpro.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -263,7 +276,8 @@
         "https://ftmo.com/en/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": "Pages show average reward amounts per account size, not a pass or payout rate."
     },
     {
@@ -280,7 +294,8 @@
         "https://fundednext.com/risk-disclosure"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": "Monthly payout report (Feb 2026) gives processing times and amounts, not a pass rate or share of traders paid."
     },
     {
@@ -296,7 +311,8 @@
       "pages_not_read": [
         "https://wp.the5ers.com/weekly-trading-statistics-september-29-october-07-2026/ (robots)"
       ],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": "Weekly trading statistics posts are on wp.the5ers.com, which robots.txt disallows for our user-agent; not read."
     },
     {
@@ -310,7 +326,8 @@
       "pages_not_read": [
         "https://fundingpips.com/ (blocked HTTP 429)"
       ],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": "Homepage returned HTTP 429; not retried."
     },
     {
@@ -324,7 +341,8 @@
         "https://www.goatfundedtrader.com/transparency"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": "Transparency dashboard text we saved shows totals (amount rewarded, average reward, active traders), not rates."
     },
     {
@@ -339,7 +357,8 @@
         "https://instantfunding.com/volatility-boosts-one-phase-challenge-pass-rates-by-20/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": "A blog post says its One-Phase pass rate 'surged by 20%': a change, not a rate, so not recorded."
     },
     {
@@ -353,7 +372,8 @@
         "https://audacity.capital/trading-guides/prop-firm-pass-rate/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": "Its pass-rate guide quotes third-party industry figures, not its own."
     },
     {
@@ -367,7 +387,8 @@
         "https://blueguardian.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -381,7 +402,8 @@
         "https://fxify.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -395,7 +417,8 @@
         "https://brightfunded.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -409,7 +432,8 @@
         "https://alphacapitalgroup.uk/#"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": "HTTP 403; not retried."
     },
     {
@@ -423,7 +447,8 @@
         "https://maventrading.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": "HTTP 502."
     },
     {
@@ -437,7 +462,8 @@
         "https://www.fundedtradingplus.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": "HTTP 403; not retried."
     },
     {
@@ -451,7 +477,8 @@
         "https://larkfunding.com/?program=beta"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -465,7 +492,8 @@
         "https://www.fintokei.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -479,7 +507,8 @@
         "https://citytradersimperium.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -493,7 +522,8 @@
         "https://ftuk.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -507,7 +537,8 @@
         "https://luxtradingfirm.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -521,7 +552,8 @@
         "https://www.aquafunded.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -535,7 +567,8 @@
         "https://www.breakoutprop.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": "HTTP 403; not retried."
     },
     {
@@ -549,7 +582,8 @@
         "https://cryptofundtrader.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -563,7 +597,8 @@
         "https://atfunded.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": "Its site says operations are paused."
     },
     {
@@ -577,7 +612,8 @@
         "https://pipfarm.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -591,7 +627,8 @@
         "https://www.thinkcapital.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -605,7 +642,8 @@
         "https://blueberryfunded.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -619,7 +657,8 @@
         "https://www.fundingticks.com/"
       ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": ""
     },
     {
@@ -633,207 +672,542 @@
       "pages_not_read": [
         "https://seacrestfunding.com/ (robots)"
       ],
-      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-18",
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
       "note": "robots.txt could not be read, so treated as disallowed."
     },
     {
       "firm": "Apex Trader Funding",
       "firm_slug": "apex",
       "market": "futures",
-      "status": "not_read",
-      "pages_read": 0,
-      "pages_blocked_or_failed": 0,
-      "pages_read_urls": [],
-      "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-18",
-      "note": "Searched every page read for the US Futures Prop Access Ledger on the same day."
+      "status": "none_found",
+      "pages_read": 8,
+      "pages_blocked_or_failed": 1,
+      "pages_read_urls": [
+        "https://apextraderfunding.com/help-center/performance-accounts-pa/how-many-paid-funded-accounts-am-i-allowed-to-have/",
+        "https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/",
+        "https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/",
+        "https://apextraderfunding.com/help-center/",
+        "https://apextraderfunding.com/",
+        "https://apextraderfunding.com/",
+        "https://apextraderfunding.com/",
+        "https://apextraderfunding.com/help-center/getting-started/restricted-countries/"
+      ],
+      "pages_not_read": [
+        "https://support.apextraderfunding.com/hc/en-us (blocked HTTP 403)"
+      ],
+      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-22",
+      "read_on": "2026-12-22",
+      "note": "Searched every page read for the US Futures Prop Access Ledger on the latest read before this one."
     },
     {
       "firm": "Lucid Trading",
       "firm_slug": "lucid",
       "market": "futures",
-      "status": "not_read",
-      "pages_read": 0,
+      "status": "none_found",
+      "pages_read": 20,
       "pages_blocked_or_failed": 0,
-      "pages_read_urls": [],
+      "pages_read_urls": [
+        "https://support.lucidtrading.com/en/articles/11404617-maximum-number-of-accounts",
+        "https://support.lucidtrading.com/en/articles/11404636-restricted-countries",
+        "https://lucidtrading.com/general-faq/",
+        "https://support.lucidtrading.com/en/articles/11404620-simulated-account-fees",
+        "https://support.lucidtrading.com/en/collections/16781120-fees-payments-and-payouts",
+        "https://support.lucidtrading.com/en/articles/12945805-lucidflex-consistency-percentage",
+        "https://support.lucidtrading.com/en/articles/12945815-lucidflex-drawdown",
+        "https://support.lucidtrading.com/en/articles/12945790-lucidflex-evaluation-account",
+        "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+        "https://support.lucidtrading.com/en/articles/11404734-prohibited-hedging",
+        "https://lucidtrading.com/",
+        "https://lucidtrading.com/",
+        "https://support.lucidtrading.com/en/articles/11404732-trade-with-integrity",
+        "https://support.lucidtrading.com/en/articles/11404742-prohibited-microscalping",
+        "https://support.lucidtrading.com/en/articles/11404728-other-trading-activities",
+        "https://support.lucidtrading.com/en/articles/11404628-accepted-payments-methods",
+        "https://support.lucidtrading.com/en/articles/12890325-payout-methods",
+        "https://support.lucidtrading.com/en/articles/11404614-lucid-trading-supported-platforms",
+        "https://support.lucidtrading.com/en/articles/11508978-approved-products-and-commissions",
+        "https://support.lucidtrading.com/en/articles/11404729-allowed-trading-times"
+      ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-18",
-      "note": "Searched every page read for the US Futures Prop Access Ledger on the same day."
+      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-22",
+      "read_on": "2026-12-22",
+      "note": "Searched every page read for the US Futures Prop Access Ledger on the latest read before this one."
     },
     {
       "firm": "Bulenox",
       "firm_slug": "bulenox",
       "market": "futures",
-      "status": "not_read",
-      "pages_read": 0,
+      "status": "none_found",
+      "pages_read": 12,
       "pages_blocked_or_failed": 0,
-      "pages_read_urls": [],
+      "pages_read_urls": [
+        "https://bulenox.com/faq",
+        "https://bulenox.com/faq",
+        "https://bulenox.com/faq",
+        "https://bulenox.com/help-center/fast-track",
+        "https://bulenox.com/help-center/master",
+        "https://bulenox.com/help-center/master",
+        "https://bulenox.com/help-center/subscription",
+        "https://bulenox.com/help-center/qualification",
+        "https://bulenox.com/help-center/master",
+        "https://bulenox.com/",
+        "https://bulenox.com/help-center/momentum",
+        "https://bulenox.com/accounts-pricing"
+      ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-18",
-      "note": "Searched every page read for the US Futures Prop Access Ledger on the same day."
+      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-22",
+      "read_on": "2026-12-22",
+      "note": "Searched every page read for the US Futures Prop Access Ledger on the latest read before this one."
     },
     {
       "firm": "FundedNext Futures",
       "firm_slug": "fundednext-futures",
       "market": "futures",
-      "status": "not_read",
-      "pages_read": 0,
+      "status": "none_found",
+      "pages_read": 13,
       "pages_blocked_or_failed": 0,
-      "pages_read_urls": [],
+      "pages_read_urls": [
+        "https://helpfutures.fundednext.com/en/articles/17225812-how-many-accounts-can-i-hold-with-fundednext-futures-and-what-is-the-maximum-allocation-available",
+        "https://fundednext.com/futures/direct",
+        "https://helpfutures.fundednext.com/en/articles/17225788-fundednext-futures-most-frequently-asked-questions",
+        "https://fundednext.com/futures/flex",
+        "https://fundednext.com/futures",
+        "https://fundednext.com/futures-challenge-terms",
+        "https://helpfutures.fundednext.com/en/",
+        "https://helpfutures.fundednext.com/en/articles/17228875-what-is-the-difference-between-level-1-and-level-2-market-data-in-futures",
+        "https://helpfutures.fundednext.com/en/articles/17242085-what-methods-are-available-for-performance-reward-withdrawal-in-fundednext-futures",
+        "https://fundednext.com/general-rules/futures/trading-platforms",
+        "https://fundednext.com/futures/rapid",
+        "https://fundednext.com/",
+        "https://helpfutures.fundednext.com/en/articles/17242064-how-can-i-withdraw-my-performance-reward"
+      ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-18",
-      "note": "Searched every page read for the US Futures Prop Access Ledger on the same day."
+      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-22",
+      "read_on": "2026-12-22",
+      "note": "Searched every page read for the US Futures Prop Access Ledger on the latest read before this one."
     },
     {
       "firm": "The Trading Pit (futures)",
       "firm_slug": "tradingpit",
       "market": "futures",
-      "status": "not_read",
-      "pages_read": 0,
+      "status": "none_found",
+      "pages_read": 15,
       "pages_blocked_or_failed": 0,
-      "pages_read_urls": [],
+      "pages_read_urls": [
+        "https://www.thetradingpit.com/about-us",
+        "https://support.thetradingpit.com/ms/articles/836071-peraturan-futures-prime",
+        "https://support.thetradingpit.com/en/articles/835065-eligibility-requirements",
+        "https://support.thetradingpit.com/en/articles/835093-cfd-prime-swing-rewards",
+        "https://support.thetradingpit.com/en/articles/836080-futures-prime-platforms-conditions",
+        "https://www.thetradingpit.com/futures",
+        "https://support.thetradingpit.com/en/articles/857316-futures-instant-rules",
+        "https://support.thetradingpit.com/en/articles/857320-futures-instant-rewards",
+        "https://support.thetradingpit.com/en/articles/836071-futures-prime-rules",
+        "https://support.thetradingpit.com/en/articles/835066-costs-fees-extras",
+        "https://support.thetradingpit.com/en/articles/835064-how-it-works-getting-started",
+        "https://support.thetradingpit.com/en/articles/836079-futures-prime-rewards",
+        "https://support.thetradingpit.com/en/articles/836068-futures-prime-how-it-works",
+        "https://www.thetradingpit.com/general-terms-and-conditions",
+        "https://support.thetradingpit.com/en/articles/835065-eligibility-requirements"
+      ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-18",
-      "note": "Searched every page read for the US Futures Prop Access Ledger on the same day."
+      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-22",
+      "read_on": "2026-12-22",
+      "note": "Searched every page read for the US Futures Prop Access Ledger on the latest read before this one."
     },
     {
       "firm": "Alpha Futures",
       "firm_slug": "alpha-futures",
       "market": "futures",
-      "status": "not_read",
-      "pages_read": 0,
-      "pages_blocked_or_failed": 0,
-      "pages_read_urls": [],
-      "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-18",
-      "note": "Searched every page read for the US Futures Prop Access Ledger on the same day."
+      "status": "none_found",
+      "pages_read": 16,
+      "pages_blocked_or_failed": 1,
+      "pages_read_urls": [
+        "https://help.alpha-futures.com/en/articles/9492088-maximum-allocation",
+        "https://alpha-futures.com/product/advanced",
+        "https://help.alpha-futures.com/en/articles/9492048-consistency-rule",
+        "https://help.alpha-futures.com/en/articles/9523389-countries-with-limitations",
+        "https://help.alpha-futures.com/en/articles/15838742-direct-account-overview",
+        "https://alpha-futures.com/product/direct",
+        "https://help.alpha-futures.com/en/articles/9491999-maximum-loss-limit-mll",
+        "https://alpha-futures.com/",
+        "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+        "https://help.alpha-futures.com/en/articles/10443600-payout-methods",
+        "https://help.alpha-futures.com/en/articles/10525305-trading-platforms",
+        "https://help.alpha-futures.com/en/articles/9508585-prohibited-trading-practices",
+        "https://help.alpha-futures.com/en/articles/9492077-reset",
+        "https://alpha-futures.com/product/standard",
+        "https://alpha-futures.com/terms-and-conditions",
+        "https://alpha-futures.com/product/zero"
+      ],
+      "pages_not_read": [
+        "https://help.alpha-futures.com/en/articles/9492083-activation-fee (http_error HTTP 404)"
+      ],
+      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-22",
+      "read_on": "2026-12-22",
+      "note": "Searched every page read for the US Futures Prop Access Ledger on the latest read before this one."
     },
     {
       "firm": "TradeDay",
       "firm_slug": "tradeday",
       "market": "futures",
-      "status": "not_read",
-      "pages_read": 0,
+      "status": "publishes",
+      "pages_read": 2,
       "pages_blocked_or_failed": 0,
-      "pages_read_urls": [],
+      "pages_read_urls": [
+        "https://www.tradeday.com/",
+        "https://www.tradeday.com/rules-and-fees"
+      ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-18",
-      "note": "Searched every page read for the US Futures Prop Access Ledger on the same day."
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
+      "note": ""
     },
     {
       "firm": "Elite Trader Funding",
       "firm_slug": "elite",
       "market": "futures",
-      "status": "not_read",
-      "pages_read": 0,
+      "status": "none_found",
+      "pages_read": 19,
       "pages_blocked_or_failed": 0,
-      "pages_read_urls": [],
+      "pages_read_urls": [
+        "https://elitetraderfunding.app/1-step-evaluation",
+        "https://elitetraderfunding.app/help/consistency-rule-and-active-trade-days-atd-explained",
+        "https://elitetraderfunding.app/trade-copier-disclaimer",
+        "https://elitetraderfunding.app/cost-to-get-funded-calculator",
+        "https://elitetraderfunding.app/help/countries-restricted-and-supported",
+        "https://elitetraderfunding.app/direct-to-funded",
+        "https://elitetraderfunding.app/help/trading-major-economic-releases",
+        "https://elitetraderfunding.app/help/how-the-end-of-day-plan-works",
+        "https://elitetraderfunding.app/evaluations",
+        "https://elitetraderfunding.app/help/what-are-the-elite-funded-account-fees",
+        "https://elitetraderfunding.app/help/how-the-revamped-fast-track-plan-works",
+        "https://elitetraderfunding.app/",
+        "https://elitetraderfunding.app/help/what-instruments-can-i-trade",
+        "https://elitetraderfunding.app/help/payout-withdrawal-options",
+        "https://elitetraderfunding.app/help/how-do-payouts-work",
+        "https://elitetraderfunding.app/help/supported-platforms-and-data-feed",
+        "https://elitetraderfunding.app/static-drawdown",
+        "https://elitetraderfunding.app/terms-of-service",
+        "https://elitetraderfunding.app/help/restrictions-on-who-can-join-etf"
+      ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-18",
-      "note": "Searched every page read for the US Futures Prop Access Ledger on the same day."
+      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-22",
+      "read_on": "2026-12-22",
+      "note": "Searched every page read for the US Futures Prop Access Ledger on the latest read before this one."
     },
     {
       "firm": "Funded Futures Network",
       "firm_slug": "ffn",
       "market": "futures",
-      "status": "not_read",
-      "pages_read": 0,
+      "status": "none_found",
+      "pages_read": 25,
       "pages_blocked_or_failed": 0,
-      "pages_read_urls": [],
+      "pages_read_urls": [
+        "https://fundedfuturesnetwork.com/accounts",
+        "https://fundedfuturesnetwork.com/faq",
+        "https://fundedfuturesnetwork.com/",
+        "https://fundedfuturesnetwork.com/",
+        "https://fundedfuturesnetwork.com/",
+        "https://app.termly.io/policy-viewer/policy.html?policyUUID=3feb5a44-ccde-4ae9-855a-3f29a1ed005a",
+        "https://app.termly.io/policy-viewer/policy.html?policyUUID=86b8dd0c-7edf-4da3-bd88-df380c3c7573",
+        "https://app.termly.io/policy-viewer/policy.html?policyUUID=fb76d3c3-5faa-4e01-99e0-ba7b7033df92",
+        "https://fundedfuturesnetwork.com/payouts",
+        "https://fundedfuturesnetwork.com/preferred-platforms",
+        "https://app.fundedfuturesnetwork.com/nexus/rules/article-11-1-rules-cheat-sheet-all-account-types",
+        "https://app.fundedfuturesnetwork.com/nexus/rules/article-12-1-country-restrictions-and-product-list",
+        "https://app.fundedfuturesnetwork.com/nexus/rules/ffn-frequently-asked-questions",
+        "https://app.fundedfuturesnetwork.com/nexus/rules/article-1-4-fees-at-a-glance",
+        "https://app.fundedfuturesnetwork.com/nexus/rules/3-8-high-frequency-trading-hft-policy",
+        "https://app.fundedfuturesnetwork.com/nexus/rules/article-3-4-permitted-trading-hours-and-position-closing-rules",
+        "https://app.fundedfuturesnetwork.com/nexus/rules/article-6-5-account-inactivity-policy",
+        "https://app.fundedfuturesnetwork.com/nexus/rules/3-7-independent-trading-rules",
+        "https://app.fundedfuturesnetwork.com/nexus/rules/article-2-3-standard-max-accounts-full-specifications",
+        "https://app.fundedfuturesnetwork.com/nexus/rules/article-1-3-account-sizes-and-monthly-costs",
+        "https://app.fundedfuturesnetwork.com/nexus/rules/article-6-3-common-rule-violations-and-consequences",
+        "https://app.fundedfuturesnetwork.com/nexus/rules",
+        "https://app.fundedfuturesnetwork.com/nexus/rules/article-2-6-skip-the-eval",
+        "https://app.fundedfuturesnetwork.com/nexus/rules/article-2-5-steady-account",
+        "https://fundedfuturesnetwork.com/why"
+      ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-18",
-      "note": "Searched every page read for the US Futures Prop Access Ledger on the same day."
+      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-22",
+      "read_on": "2026-12-22",
+      "note": "Searched every page read for the US Futures Prop Access Ledger on the latest read before this one."
     },
     {
       "firm": "Phidias",
       "firm_slug": "phidias",
       "market": "futures",
-      "status": "not_read",
-      "pages_read": 0,
+      "status": "none_found",
+      "pages_read": 9,
       "pages_blocked_or_failed": 0,
-      "pages_read_urls": [],
+      "pages_read_urls": [
+        "https://phidiaspropfirm.com/about-us",
+        "https://phidiaspropfirm.com/accounts",
+        "https://helpcenter.phidiaspropfirm.com/faq?locale=en",
+        "https://helpcenter.phidiaspropfirm.com/help",
+        "https://phidiaspropfirm.com/",
+        "https://phidiaspropfirm.com/education/are-prop-firms-legal-in-us",
+        "https://phidiaspropfirm.com/accounts",
+        "https://phidiaspropfirm.com/rules",
+        "https://helpcenter.phidiaspropfirm.com/help/regles?locale=en"
+      ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-18",
-      "note": "Searched every page read for the US Futures Prop Access Ledger on the same day."
+      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-22",
+      "read_on": "2026-12-22",
+      "note": "Searched every page read for the US Futures Prop Access Ledger on the latest read before this one."
     },
     {
       "firm": "Leeloo Trading",
       "firm_slug": "leeloo",
       "market": "futures",
-      "status": "not_read",
-      "pages_read": 0,
-      "pages_blocked_or_failed": 0,
-      "pages_read_urls": [],
-      "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-18",
-      "note": "Searched every page read for the US Futures Prop Access Ledger on the same day."
+      "status": "none_found",
+      "pages_read": 3,
+      "pages_blocked_or_failed": 2,
+      "pages_read_urls": [
+        "https://www.leelootrading.com/",
+        "https://support.leelootrading.com/kb/root.aspx",
+        "https://www.leelootrading.com/terms-conditions"
+      ],
+      "pages_not_read": [
+        "https://leelootrading.com/account (http_error HTTP 404)",
+        "https://leelootrading.com/le-trading-products (http_error HTTP 404)"
+      ],
+      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-22",
+      "read_on": "2026-12-22",
+      "note": "Searched every page read for the US Futures Prop Access Ledger on the latest read before this one."
     },
     {
       "firm": "Top One Futures",
       "firm_slug": "topone",
       "market": "futures",
-      "status": "not_read",
-      "pages_read": 0,
+      "status": "none_found",
+      "pages_read": 18,
       "pages_blocked_or_failed": 0,
-      "pages_read_urls": [],
+      "pages_read_urls": [
+        "https://help.toponefutures.com/en/articles/14595016-elite-access-accounts-overview",
+        "https://help.toponefutures.com/en/articles/10907463-what-is-the-maximum-number-of-accounts-i-can-trade",
+        "https://help.toponefutures.com/en/articles/16150794-elite-access-activation-fees-explained",
+        "https://help.toponefutures.com/en/articles/14595151-elite-access-funded-consistency-rule-40",
+        "https://help.toponefutures.com/en/articles/11021644-countries-with-limitations-and-restrictions",
+        "https://help.toponefutures.com/en/articles/10907134-understanding-the-drawdown-in-elite-accounts",
+        "https://help.toponefutures.com/en/articles/12829687-top-one-futures-commissions-and-fees",
+        "https://www.toponefutures.com/",
+        "https://help.toponefutures.com/en/articles/11532971-what-is-the-limit-for-funded-accounts-per-household",
+        "https://help.toponefutures.com/en/articles/10907367-maximum-payout-until-live-explained",
+        "https://help.toponefutures.com/en/articles/10907901-can-i-hold-trades-overnight",
+        "https://help.toponefutures.com/en/articles/11024317-what-are-the-payout-platforms",
+        "https://help.toponefutures.com/en/articles/14595161-elite-access-payout-requirements",
+        "https://www.toponefutures.com/",
+        "https://help.toponefutures.com/en/articles/14623577-elite-access-reset-fees",
+        "https://help.toponefutures.com/en/articles/10907430-understanding-the-profit-split-on-sim-funded-accounts",
+        "https://help.toponefutures.com/en/articles/11021027-how-do-subscriptions-work-on-top-one-futures",
+        "https://www.toponefutures.com/terms-and-conditions"
+      ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-18",
-      "note": "Searched every page read for the US Futures Prop Access Ledger on the same day."
+      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-22",
+      "read_on": "2026-12-22",
+      "note": "Searched every page read for the US Futures Prop Access Ledger on the latest read before this one."
     },
     {
       "firm": "Aqua Futures",
       "firm_slug": "aqua-futures",
       "market": "futures",
-      "status": "not_read",
-      "pages_read": 0,
+      "status": "none_found",
+      "pages_read": 20,
       "pages_blocked_or_failed": 0,
-      "pages_read_urls": [],
+      "pages_read_urls": [
+        "https://help.aquafunded.com/en/articles/9251037-how-many-accounts-can-i-trade",
+        "https://help.aquafunded.com/en/articles/9251052-are-there-any-countries-we-cannot-trade-from",
+        "https://intercom.help/aquafutures-help-center/en/articles/15863787-how-many-funded-accounts-am-i-allowed-at-once",
+        "https://intercom.help/aquafutures-help-center/en/articles/18596814-bolt",
+        "https://intercom.help/aquafutures-help-center/en/articles/15692106-can-i-use-someone-else-s-card",
+        "https://intercom.help/aquafutures-help-center/en/articles/15692184-restricted-territories",
+        "https://intercom.help/aquafutures-help-center/en/articles/18596076-daily",
+        "https://intercom.help/aquafutures-help-center/en/articles/15892637-deepcharts-faq",
+        "https://intercom.help/aquafutures-help-center/en/articles/18597529-flex-daily-loss",
+        "https://intercom.help/aquafutures-help-center/en/articles/18597515-flex-no-daily-loss",
+        "https://intercom.help/aquafutures-help-center/en/articles/15692209-trading-hours",
+        "https://intercom.help/aquafutures-help-center/en/articles/18597930-instant",
+        "https://intercom.help/aquafutures-help-center/en/articles/15692102-futures-instrument-list-codes",
+        "https://intercom.help/aquafutures-help-center/en/articles/16941660-payout-policy",
+        "https://intercom.help/aquafutures-help-center/en/articles/15892633-aquafutures-platform-overview",
+        "https://intercom.help/aquafutures-help-center/en/articles/15863742-prohibited-trading-strategies",
+        "https://www.aquafunded.com/futures",
+        "https://help.aquafunded.com/en/articles/9250960-what-platforms-are-available",
+        "https://help.aquafunded.com/en/articles/9250919-what-is-the-profit-split",
+        "https://www.aquafunded.com/legal/terms-and-conditions"
+      ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-18",
-      "note": "Searched every page read for the US Futures Prop Access Ledger on the same day."
+      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-22",
+      "read_on": "2026-12-22",
+      "note": "Searched every page read for the US Futures Prop Access Ledger on the latest read before this one."
     },
     {
       "firm": "OneUp Trader",
       "firm_slug": "oneup",
       "market": "futures",
-      "status": "not_read",
-      "pages_read": 0,
+      "status": "none_found",
+      "pages_read": 8,
       "pages_blocked_or_failed": 0,
-      "pages_read_urls": [],
+      "pages_read_urls": [
+        "https://help.oneuptrader.com/article/387-what-are-the-rules-of-the-evaluation",
+        "https://help.oneuptrader.com/article/372-funded-trader-rules",
+        "https://help.oneuptrader.com/article/363-is-there-a-geographical-restriction",
+        "https://www.oneuptrader.com/",
+        "https://help.oneuptrader.com/article/380-supported-platforms",
+        "https://help.oneuptrader.com/article/376-profit-info",
+        "https://help.oneuptrader.com/article/389-rules-definitions",
+        "https://www.oneuptrader.com/terms-conditions/"
+      ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-18",
-      "note": "Searched every page read for the US Futures Prop Access Ledger on the same day."
+      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-22",
+      "read_on": "2026-12-22",
+      "note": "Searched every page read for the US Futures Prop Access Ledger on the latest read before this one."
     },
     {
       "firm": "Purdia Capital",
       "firm_slug": "purdia",
       "market": "futures",
-      "status": "not_read",
-      "pages_read": 0,
+      "status": "none_found",
+      "pages_read": 14,
       "pages_blocked_or_failed": 0,
-      "pages_read_urls": [],
+      "pages_read_urls": [
+        "https://purdia.com/",
+        "https://purdia.com/knowledgebase/general/policies-and-compliance/prohibited-countries",
+        "https://purdia.com/knowledgebase/general/account-types/eod-evaluations",
+        "https://purdia.com/knowledgebase/general/account-types/eod-instant-funded-accounts/",
+        "https://purdia.com/knowledgebase/general/payouts-global/payout-processing-and-methods",
+        "https://purdia.com/knowledgebase/general/account-types/pro-evaluation/",
+        "https://purdia.com/knowledgebase/general/account-types/static-instant-funded-accounts/",
+        "https://purdia.com/knowledgebase/general/rules-and-risk-management/what-and-when-can-i-trade",
+        "https://purdia.com/payouts",
+        "https://purdia.com/knowledgebase/general/purdia-pilot/pilot-001-pioneer/",
+        "https://purdia.com/programs",
+        "https://purdia.com/rules",
+        "https://purdia.com/terms",
+        "https://purdia.com/trading-policy"
+      ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-18",
-      "note": "Searched every page read for the US Futures Prop Access Ledger on the same day."
+      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-22",
+      "read_on": "2026-12-22",
+      "note": "Searched every page read for the US Futures Prop Access Ledger on the latest read before this one."
     },
     {
       "firm": "BluSky Trading",
       "firm_slug": "blusky",
       "market": "futures",
-      "status": "not_read",
-      "pages_read": 0,
+      "status": "none_found",
+      "pages_read": 18,
+      "pages_blocked_or_failed": 1,
+      "pages_read_urls": [
+        "https://help.blusky.pro/en/articles/12433943-multiple-accounts-copy-trading",
+        "https://help.blusky.pro/en/articles/12434108-billing",
+        "https://blusky.pro/",
+        "https://help.blusky.pro/en/articles/12069208-ethical-trading-conduct-policy-blusky-trading-company",
+        "https://help.blusky.pro/en/articles/12434004-list-of-countries-we-cannot-offer-services-to-can-i-trade-with-blusky",
+        "https://help.blusky.pro/en/articles/12434059-evaluation-rules",
+        "https://blusky.pro/faq/",
+        "https://blusky.pro/",
+        "https://help.blusky.pro/en/articles/16300869-instant-funding-direct-to-funded-and-instant-sim-funded",
+        "https://help.blusky.pro/en/articles/16300846-launch-plans-phases-rules-and-costs",
+        "https://help.blusky.pro/en/articles/17115915-markets-symbols-commissions",
+        "https://help.blusky.pro/en/articles/16300866-orbit-plans-two-phases-faster-payouts",
+        "https://blusky.pro/find-your-plan/",
+        "https://help.blusky.pro/en/articles/16300862-propel-plans-phases-rules-and-costs",
+        "https://help.blusky.pro/en/articles/12292284-sim-funded-payout-rewards",
+        "https://help.blusky.pro/en/articles/12907060-blusky-risk-disclosure",
+        "https://blusky.pro/terms-and-conditions/",
+        "https://help.blusky.pro/en/articles/12433870-what-to-expect"
+      ],
+      "pages_not_read": [
+        "https://help.blusky.pro/en/articles/12434429-payouts (http_error HTTP 404)"
+      ],
+      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-22",
+      "read_on": "2026-12-22",
+      "note": "Searched every page read for the US Futures Prop Access Ledger on the latest read before this one."
+    },
+    {
+      "firm": "Winbance",
+      "firm_slug": "winbance",
+      "market": "futures",
+      "status": "publishes",
+      "pages_read": 29,
       "pages_blocked_or_failed": 0,
-      "pages_read_urls": [],
+      "pages_read_urls": [
+        "https://winbance.featurebase.app/en/help/articles/11172633-how-many-challenge-accounts-can-i-have",
+        "https://winbance.featurebase.app/en/help/articles/15706882-which-accounts-require-the-consistency-rule",
+        "https://winbance.featurebase.app/en/help/articles/11164533-what-are-the-banned-countries",
+        "https://winbance.featurebase.app/en/help/articles/11164443-what-is-drawdown-max-loss-limet-and-how-does-it",
+        "https://winbance.featurebase.app/en/help/articles/11164469-is-the-use-of-expert-advisors-or-automated-trading-allowed",
+        "https://www.winbance.com/",
+        "https://winbance.featurebase.app/en/help/articles/11172904-what-is-a-livex-funded-account",
+        "https://winbance.featurebase.app/en/help/articles/11173002-how-many-livex-funded-accounts-can-i-have",
+        "https://winbance.featurebase.app/en/help/articles/11164634-is-it-possible-to-trade-during-news-events",
+        "https://winbance.featurebase.app/en/help/articles/11165234-are-there-any-fees-for-using-trading-platforms",
+        "https://winbance.featurebase.app/en/help/articles/11164640-what-strategies-and-practices-are-prohibited-at-winbance",
+        "https://winbance.featurebase.app/en/help/articles/11172637-can-a-challenge-account-be-reset",
+        "https://winbance.featurebase.app/en/help/articles/11173037-what-are-the-eligibility-requirements-for-requesting-a-reward-from",
+        "https://winbance.featurebase.app/en/help/articles/11172932-how-often-can-i-request-a-reward-from-my-livex",
+        "https://winbance.featurebase.app/en/help/articles/11172998-how-do-i-choose-my-reward-performance-plan",
+        "https://winbance.featurebase.app/en/help/articles/13217001-is-scalping-allowed",
+        "https://www.winbance.com/terms",
+        "https://winbance.featurebase.app/en/help/articles/11172721-is-there-a-time-limit-to-complete-a-challenge-account",
+        "https://winbance.featurebase.app/en/help/articles/11625323-winbance-market-commission-overview",
+        "https://winbance.featurebase.app/en/help/articles/11543307-responsible-use-of-contracts",
+        "https://winbance.featurebase.app/en/help/articles/11164365-what-is-the-daily-loss-limit",
+        "https://winbance.featurebase.app/en/help/articles/11180641-what-are-the-rules-for-trading-in-a-direct-pass",
+        "https://winbance.featurebase.app/en/help/articles/11164513-is-trading-allowed-during-holidays",
+        "https://winbance.featurebase.app/en/help/articles/11180494-what-are-the-minimum-and-maximum-reward-payout-limits",
+        "https://winbance.featurebase.app/en/help/articles/11652622-mandatory-order-management-rule",
+        "https://winbance.featurebase.app/en/help/articles/11180347-what-reward-payment-methods-are-available",
+        "https://winbance.featurebase.app/en/help/articles/11165294-why-are-my-trade-requests-being-rejected",
+        "https://winbance.featurebase.app/en/help/articles/11190237-how-much-reward-do-i-receive-when-i-request-a",
+        "https://winbance.featurebase.app/en/help/articles/13432183-what-are-the-withdrawal-fees-by-payout-method"
+      ],
       "pages_not_read": [],
-      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-18",
-      "note": "Searched every page read for the US Futures Prop Access Ledger on the same day."
+      "evidence_archive": "data/raw/evidence-archive/futures-prop/2026-12-22",
+      "read_on": "2026-12-22",
+      "note": "Searched every page read for the US Futures Prop Access Ledger on the latest read before this one."
+    },
+    {
+      "firm": "The Futures Desk",
+      "firm_slug": "futures-desk",
+      "market": "futures",
+      "status": "publishes",
+      "pages_read": 1,
+      "pages_blocked_or_failed": 0,
+      "pages_read_urls": [
+        "https://www.thefuturesdesk.com/"
+      ],
+      "pages_not_read": [],
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
+      "note": ""
+    },
+    {
+      "firm": "Hypernova",
+      "firm_slug": "hypernova",
+      "market": "crypto",
+      "status": "publishes",
+      "pages_read": 1,
+      "pages_blocked_or_failed": 0,
+      "pages_read_urls": [
+        "https://hypernova.xyz/stats"
+      ],
+      "pages_not_read": [],
+      "evidence_archive": "data/raw/evidence-archive/prop-rates/2026-12-24",
+      "read_on": "2026-12-24",
+      "note": ""
     }
   ],
-  "metrics": 24,
-  "sources_fetched": 48,
-  "sources_ok": 45,
-  "evidence_dir": "data/raw/evidence-archive/prop-rates/2026-12-18",
-  "read_from": "United States network address (Google Cloud), 2026-12-18",
+  "metrics": 30,
+  "sources_fetched": 52,
+  "sources_ok": 49,
+  "evidence_dir": "data/raw/evidence-archive/prop-rates/2026-12-24",
+  "read_from": "United States network address (Google Cloud), 2026-12-24",
   "licence": "CC BY 4.0",
   "licence_scope": "CC BY 4.0 covers only TradingLookup's own counts and ranges. Each pass or payout rate is the firm's own disclosed statement and remains the firm's; we quote it with its source page and read date.",
   "notes": [

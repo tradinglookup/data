@@ -1,75 +1,129 @@
 firm_slug,firm_name,plan,phases,targets_pct,daily_loss_pct,max_loss_pct,drawdown,pass_pct,failed_on_daily_loss_pct,median_days_to_pass,failed_on_max_loss_pct,ran_out_of_days_pct,pass_pct_risk_1000,failed_on_daily_loss_pct_risk_1000,pass_pct_risk_2000,failed_on_daily_loss_pct_risk_2000,checked_at
+alpha-capital-group,Alpha Capital Group,Alpha 99 100K,1,5,1,3,"trailing (end of day, judged)",4.6,95.4,5,0,0,8.2,91.8,20.3,79.7,2026-10-19
 alpha-capital-group,Alpha Capital Group,Alpha One 10% 100K,1,10,4,6,"trailing (end of day, judged)",21.2,0,36,78.9,0,24.2,0,19.7,73.8,2026-10-19
 alpha-capital-group,Alpha Capital Group,Alpha Pro 6% 100K,2,6+6,3,6,static,24.4,0,59,75.6,0.1,6,93.7,13.1,85,2026-10-19
+aquafunded,AquaFunded,1-Step Flex 100K,1,10,3,12,static,50.7,0,69,41.3,8,10.3,89.7,19.8,80.2,2026-12-08
+aquafunded,AquaFunded,1-Step Turbo 100K,1,9,4,6,"trailing (end of day, judged)",24.8,0,32,75.2,0,28,0,23.6,70,2026-12-08
+aquafunded,AquaFunded,2-Step Pro 100K,2,10+5,5,10,"trailing (end of day, judged)",23.4,0,89,76.3,0.3,24.5,0,15.1,83.5,2026-12-08
 aquafunded,AquaFunded,2-Step Standard 100K,2,8+5,5,8,static,29.8,0,80,69.5,0.7,29.8,0,18.7,76.3,2026-12-08
 aquafunded,AquaFunded,Pay After Pass 100K,1,3,,5,"trailing (end of day, judged)",57.1,0,8,42.9,0,58.9,0,63.5,0,2026-12-08
 atlas-funded,Atlas Funded,1-Step 100K,1,10,4,7,static,40.7,0,58,58.2,1.2,40.7,0,19.8,79,2026-12-22
+atlas-funded,Atlas Funded,1-Step Pro 100K,1,8,4,6,static,42.4,0,39,57.4,0.1,42.7,0,27.3,68.3,2026-12-22
 atlas-funded,Atlas Funded,2-Step 100K,2,8+5,5,10,static,36,0,87,61.8,2.2,35.6,0,18.8,80.3,2026-12-22
+atlas-funded,Atlas Funded,2-Step Pro 100K,2,7+4,4,8,static,34.9,0,63,64.7,0.4,33.9,0,14.3,85.2,2026-12-22
+atlas-funded,Atlas Funded,Access 100K,1,3,5,10,"trailing (end of day, judged)",73.9,0,12,26.1,0,74.2,0,66.7,32.9,2026-12-22
 atmos-funded,Atmos Funded,2-Step 100K,2,10+5,5,10,static,31.9,0,108,63.7,4.4,31.8,0,15.1,84,2026-12-22
+atmos-funded,Atmos Funded,Nova 100K,1,5,4,8,"trailing (end of day, judged)",54.5,0,20,45.5,0,56.3,0,39.4,60.2,2026-12-22
 audacity-capital,Audacity Capital,Ability Challenge (2 steps) 100K,2,10+5,7.5+5,15+10,static,35.4,0,112,50.5,14.1,38.4,0,29.5,29.7,2026-12-22
 bem-funding,BEM Funding,BEM Classic 100K,2,9+4.5,4.5,9,static,32.2,0,88,65.6,2.2,32,0,17,81.9,2026-12-22
+bem-funding,BEM Funding,BEM Classic Swing 100K,2,9+4.5,4.5,9,static,32.2,0,88,65.6,2.2,32,0,17,81.9,2026-12-22
 bem-funding,BEM Funding,BEM One 100K,1,9,3,6,"trailing (end of day, judged)",24.8,0,32,75.2,0,12.4,86.9,23.6,74.4,2026-12-22
+bem-funding,BEM Funding,BEM One Only 100K,1,6,3,6,"trailing (end of day, judged)",39.2,0,20,60.9,0,24.4,75,36.6,61.9,2026-12-22
+blue-guardian,Blue Guardian,1 Step Nano 100K,1,10,4,6,"trailing (end of day, judged)",21.2,0,36,78.9,0,24.2,0,19.7,73.8,2026-12-22
+blue-guardian,Blue Guardian,1 Step Standard 100K,1,9,4,6,"trailing (end of day, judged)",24.8,0,32,75.2,0,28,0,23.6,70,2026-12-22
+blue-guardian,Blue Guardian,2 Step Nano 100K,2,8+5,3,10,static,36,0,87,61.8,2.2,4.4,95.6,10.5,89.5,2026-12-22
 blue-guardian,Blue Guardian,2 Step Standard 100K,2,8+4,4,8,static,32.6,0,72,66.7,0.7,31.8,0,12.4,87.1,2026-12-22
 blue-guardian,Blue Guardian,Buy Now Pay Later 100K,1,4,4,8,"trailing (end of day, judged)",61.4,0,16,38.6,0,62.1,0,47,52.6,2026-12-22
 blueberry-funded,Blueberry Funded,1-Step 100K,1,10,4,6,static,37,0,53,62.3,0.6,37.4,0,19.7,75.9,2026-10-19
-blueberry-funded,Blueberry Funded,Classic 1-Step 100K,1,10,4,6,static,37,0,53,62.3,0.6,37.4,0,19.7,75.9,2026-10-19
 blueberry-funded,Blueberry Funded,Flex 1 Step 100K,1,12,3,12,static,44.3,0,86,43.8,11.9,6.5,93.5,15.5,84.5,2026-10-19
+brightfunded,BrightFunded,1-Step Daily 100K,1,10,3,6,"trailing (end of day, judged)",21.2,0,36,78.9,0,10.2,88.8,19.7,78.4,2026-12-22
 brightfunded,BrightFunded,2-Step Bright 100K,2,8+5,4,8,static,29.8,0,80,69.5,0.7,29.8,0,10.5,89,2026-12-22
-brightfunded,BrightFunded,2-Step Classic 100K,2,10+5,5,10,static,31.9,0,108,63.7,4.4,31.8,0,15.1,84,2026-12-22
 city-traders-imperium,City Traders Imperium,1-Step Challenge 100K,1,8,,5,"trailing (end of day, judged)",23.4,0,25,76.6,0,26.6,0,33.1,0,2026-12-22
 city-traders-imperium,City Traders Imperium,2-Step Challenge 100K,2,10+5,5,10,static,31.9,0,108,63.7,4.4,31.8,0,15.1,84,2026-12-22
+e8-markets,E8 Markets,E8 Pro 10% 100K,1,10,2.5,10,static,47.9,0,65,47.7,4.4,10.3,89.7,19.8,80.2,2026-12-22
+e8-markets,E8 Markets,E8 Pro 6% 100K,1,6,2.5,6,static,49.2,0,25,50.8,0,24.4,75.4,36.6,62.9,2026-12-22
+e8-markets,E8 Markets,E8 Pro 8% 100K,1,8,2.5,8,static,49.5,0,45,49.7,0.7,15.7,84.3,27.3,72.6,2026-12-22
 eightcap-challenges,Eightcap Challenges,One Phase,1,10,4,8,static,43.5,0,60,54.5,2,43.8,0,19.8,79.8,2026-12-22
 eightcap-challenges,Eightcap Challenges,Two Phase,2,9+5,5,10,static,33.8,0,96,63.1,3.1,33.8,0,17.1,82,2026-12-22
+elites-funding,Elites Funding,Evaluation 100K,2,9+5,5,10,static,33.8,0,96,63.1,3.1,33.8,0,17.1,82,2026-12-08
 elites-funding,Elites Funding,Express 100K,1,10,3,6,static,37,0,53,62.3,0.6,10.3,89.3,19.7,79,2026-12-08
-elites-funding,Elites Funding,Standard 2-Step 100K,2,9+5,5,10,static,33.8,0,96,63.1,3.1,33.8,0,17.1,82,2026-12-08
 everfunded,EverFunded,1-Step 100K,1,10,3,6,static,37,0,53,62.3,0.6,10.3,89.3,19.7,79,2026-12-22
+everfunded,EverFunded,1-Step Daily 100K,1,10,3,6,static,37,0,53,62.3,0.6,10.3,89.3,19.7,79,2026-12-22
+everfunded,EverFunded,Flash 100K,1,2,,5,static,70.3,0,5,29.7,0,68.1,0,66.3,0,2026-12-22
 falcon-funded,Falcon Funded,Knockout 1-Step 100K,1,10,3,6,static,37,0,53,62.3,0.6,10.3,89.3,19.7,79,2026-12-22
 falcon-funded,Falcon Funded,Regular 2-Step 100K,2,7.5+6,4,11,static,37.4,0,97.5,59.6,3,36.8,0,9.7,90.3,2026-12-22
+finotive-funding,Finotive Funding,1-Step Challenge 100K,1,10,4,7.5,static,42.2,0,58,56.3,1.5,42.4,0,19.8,79.8,2026-12-22
+finotive-funding,Finotive Funding,1-Step Pro 100K,1,10,4,8,static,43.5,0,60,54.5,2,43.8,0,19.8,79.8,2026-12-22
 finotive-funding,Finotive Funding,2-Step Challenge 100K,2,7.5+5,4.5,9,static,34.6,0,80,64.4,1,33.7,0,18.8,80,2026-12-22
+finotive-funding,Finotive Funding,2-Step Pro 100K,2,7.5+5,5,10,static,37.2,0,82,61.2,1.6,36.5,0,18.8,80.3,2026-12-22
 finotive-funding,Finotive Funding,2-Step Solo 100K,2,10+5,5,10,static,31.9,0,108,63.7,4.4,31.8,0,15.1,84,2026-12-22
 for-traders,For Traders,Classic 2-Step 100K,2,8+5,4,8,static,29.8,0,80,69.5,0.7,29.8,0,10.5,89,2026-12-22
 for-traders,For Traders,Fast 1-Step 100K,1,9,3,6,"trailing (end of day, judged)",24.8,0,32,75.2,0,12.4,86.9,23.6,74.4,2026-12-22
+for-traders,For Traders,Fast Static 1-Step 100K,1,10,3,6,static,37,0,53,62.3,0.6,10.3,89.3,19.7,79,2026-12-22
+for-traders,For Traders,Pay After Pass 100K,1,2,3,6,"trailing (end of day, judged)",72.3,0,5,27.7,0,57.7,42.1,58.1,41.5,2026-12-22
 ftmo,FTMO,2-Step 100K,2,10+5,5,10,static,31.9,0,108,63.7,4.4,31.8,0,15.1,84,2026-12-22
 ftuk,FTUK,Flex Challenge 100K,1,2,5,6,"trailing (end of day, judged)",72.3,0,5,27.7,0,71.4,0,68.3,21.2,2026-12-22
+funded-academy,Funded Academy,1 Step,1,10,4,8,"trailing (end of day, judged)",31.1,0,47,68.9,0,33.1,0,19.8,79.6,2026-12-22
+funded-academy,Funded Academy,2 Step Pro Flex,2,7+5,5,10,static,38.3,0,80,60.1,1.6,37.4,0,21,78.1,2026-12-22
 funded-academy,Funded Academy,2 Step Standard,2,7+5,5,10,static,38.3,0,80,60.1,1.6,37.4,0,21,78.1,2026-12-22
 funded-trader-markets,Funded Trader Markets,1-Step Nitro 100K,1,10,4,6,"trailing (end of day, judged)",21.2,0,36,78.9,0,24.2,0,19.7,73.8,2026-12-08
+funded-trader-network,Funded Trader Network,Crypto One Step 100K,1,9,3,6,static,39.3,0,46,60.3,0.4,12.4,87.4,23.7,74.9,2026-12-22
+funded-trader-network,Funded Trader Network,Crypto Two Step 100K,2,6+9,3,9,static,28.9,0,99,69.3,1.8,3,97,8.4,91.5,2026-12-22
 funded-trader-network,Funded Trader Network,One Step 100K,1,10,5,6,static,37,0,53,62.3,0.6,37.4,0,29,50.8,2026-12-22
 funded-trader-network,Funded Trader Network,Two Step 100K,2,8+5,5,8,static,29.8,0,80,69.5,0.7,29.8,0,18.7,76.3,2026-12-22
 funded-traders-global,Funded Traders Global,1-Step 100K,1,10,5,6,"trailing (end of day, judged)",21.2,0,36,78.9,0,24.2,0,28.2,39,2026-12-22
 funded-traders-global,Funded Traders Global,2-Step 100K,2,10+5,4,8,static,26.7,0,95,71.2,2.1,26.4,0,7.5,92,2026-12-22
 funded-traders-global,Funded Traders Global,3-Step 100K,3,5+5+5,,5,static,12.2,0,63,87.8,0,12,0,11.4,0,2026-12-22
 funded-trading-plus,Funded Trading Plus,1-Step Express 100K,1,10,4,6,"trailing (end of day, judged)",21.2,0,36,78.9,0,24.2,0,19.7,73.8,2026-10-19
+funded7,Funded7,One Phase 100K,1,10,4,8,"trailing (end of day, judged)",31.1,0,47,68.9,0,33.1,0,19.8,79.6,2026-12-22
+funded7,Funded7,PAYG 100K,2,8+6,5,10,static,33.9,0,96,63.8,2.3,33.4,0,17.6,81.6,2026-12-22
 funded7,Funded7,Two Phase 100K,2,8+6,5,10,static,33.9,0,96,63.8,2.3,33.4,0,17.6,81.6,2026-12-22
+funded7,Funded7,Two Phase NEO 100K,2,8+6,5,10,static,33.9,0,96,63.8,2.3,33.4,0,17.6,81.6,2026-12-22
 fundedelite,FundedElite,2-Step Challenge + Free Retry 100K,2,8+5,5,8,static,29.8,0,80,69.5,0.7,29.8,0,18.7,76.3,2026-12-22
 fundedelite,FundedElite,Atom 1-Step 100K,1,8,4,6,"trailing (end of day, judged)",29,0,28,71,0,32.2,0,27.2,66.4,2026-12-22
 fundedelite,FundedElite,Atom 2-Step 100K,2,8+5,3,10,static,36,0,87,61.8,2.2,4.4,95.6,10.5,89.5,2026-12-22
+fundedelite,FundedElite,Flash Activation 100K,1,6,3,6,static,49.2,0,25,50.8,0,24.4,75.3,36.6,62,2026-12-22
 fundedfirm,FundedFirm,1-Step,1,10,3,6,static,37,0,53,62.3,0.6,10.3,89.3,19.7,79,2026-12-22
 fundedfirm,FundedFirm,2-Step,2,8+5,5,10,static,36,0,87,61.8,2.2,35.6,0,18.8,80.3,2026-12-22
+fundedhive,FundedHive,2-Step Classic NewBee 100K,2,8+6,5,10,static,33.9,0,96,63.8,2.3,33.4,0,17.6,81.6,2026-12-22
+fundedhive,FundedHive,2-Step Classic QueenBee 100K,2,8+6,3,10,static,33.9,0,96,63.8,2.3,3.7,96.3,9.7,90.3,2026-12-22
+fundedhive,FundedHive,2-Step Classic WorkerBee 100K,2,8+6,4,10,static,33.9,0,96,63.8,2.3,33.4,0,9.7,90.3,2026-12-22
 fundedhive,FundedHive,Pay After You Pass 1-Step Bee 100K,1,10,5,10,static,47.9,0,65,47.7,4.4,49.2,0,30,69.3,2026-12-22
+fundedhive,FundedHive,Pay From Profits 2-Step 100K,2,8+6,5,10,static,33.9,0,96,63.8,2.3,33.4,0,17.6,81.6,2026-12-22
 fundednext,FundedNext,Stellar 1-Step 100K,1,10,3,6,static,37,0,53,62.3,0.6,10.3,89.3,19.7,79,2026-12-14
 fundednext,FundedNext,Stellar 2-Step 100K,2,8+5,5,10,static,36,0,87,61.8,2.2,35.6,0,18.8,80.3,2026-12-14
 fundednext,FundedNext,Stellar Lite 100K,2,8+4,4,8,static,32.6,0,72,66.7,0.7,31.8,0,12.4,87.1,2026-12-14
 funderpro,FunderPro,Classic 100K,2,10+5,5,10,static,31.9,0,108,63.7,4.4,31.8,0,15.1,84,2026-12-22
+funderpro,FunderPro,One Phase 100K,1,10,3,6,static,37,0,53,62.3,0.6,10.3,89.3,19.7,79,2026-12-22
+funderpro,FunderPro,Pro 100K,2,10+8,5,10,static,25.9,0,132,68.8,5.4,26.4,0,11,88.2,2026-12-22
 funding-traders,Funding Traders,1-Step Pro 100K,1,10,3,10,"trailing (end of day, judged)",38.6,0,55,61.2,0.3,10.3,89.7,19.8,80.2,2026-12-22
 funding-traders,Funding Traders,2-Step Pro10 100K,2,10+5,5,10,static,31.9,0,108,63.7,4.4,31.8,0,15.1,84,2026-12-22
 fundingpips,FundingPips,2-Step Flex 100K,2,10+8,4,12,static,29.5,0,143,61,9.5,31.8,0,5.3,94.7,2026-10-19
 fundingpips,FundingPips,2-Step Standard 100K,2,8+5,3,10,static,36,0,87,61.8,2.2,4.4,95.6,10.5,89.5,2026-10-19
 fundingrock,FundingRock,1-Step 100K,1,10,3,6,"trailing (end of day, judged)",21.2,0,36,78.9,0,10.2,88.8,19.7,78.4,2026-12-22
 fundingrock,FundingRock,2-Step 100K,2,6+6,3,6,static,24.4,0,59,75.6,0.1,6,93.7,13.1,85,2026-12-22
+fundingrock,FundingRock,Pay After You Pass 100K,1,3,,8,"trailing (end of day, judged)",68.8,0,10,31.2,0,69.7,0,71.4,0,2026-12-22
 fundyourfx,FundYourFX,1-Step Classic,1,10,4,6,static,37,0,53,62.3,0.6,37.4,0,19.7,75.9,2026-12-22
 fundyourfx,FundYourFX,2-Step Classic,2,8+5,4,8,static,29.8,0,80,69.5,0.7,29.8,0,10.5,89,2026-12-22
 fundyourfx,FundYourFX,Pay After Pass,1,12,4,6,static,32.6,0,68,65.6,1.8,33.2,0,15.5,80,2026-12-22
+fx2-funding,FX2 Funding,1-Step 100K,1,10,4,6,"trailing (end of day, judged)",21.2,0,36,78.9,0,24.2,0,19.7,73.8,2026-12-22
 fx2-funding,FX2 Funding,2-Step 100K,2,8+5,4,10,static,36,0,87,61.8,2.2,35.6,0,10.5,89.4,2026-12-22
+fxify,FXIFY,One Phase 100K,1,10,3,6,"trailing (end of day, judged)",21.2,0,36,78.9,0,10.2,88.8,19.7,78.4,2026-12-22
+fxify,FXIFY,Three Phase 100K,3,5+5+5,5,5,static,12.2,0,63,87.8,0,12,0,9.9,14.4,2026-12-22
+fxify,FXIFY,Two Phase Classic 100K,2,5+5,4,10,static,43.6,0,62,56,0.4,42.6,0,15.3,84.7,2026-12-22
 goat-funded-trader,Goat Funded Trader,1-Step 100K,1,10,3,6,static,37,0,53,62.3,0.6,10.3,89.3,19.7,79,2026-12-22
-goat-funded-trader,Goat Funded Trader,2-Step Standard 100K,2,10+5,5,10,static,31.9,0,108,63.7,4.4,31.8,0,15.1,84,2026-12-22
+goat-funded-trader,Goat Funded Trader,2-Step GOAT 100K,2,8+6,4,10,static,33.9,0,96,63.8,2.3,33.4,0,9.7,90.3,2026-12-22
+goat-funded-trader,Goat Funded Trader,2-Step Premium 100K,2,10+5,4,10,static,31.9,0,108,63.7,4.4,31.8,0,7.5,92.5,2026-12-22
+goat-funded-trader,Goat Funded Trader,2-Step Promo 100K,2,10+5,3,8,static,26.7,0,95,71.2,2.1,2.9,97.1,7.5,92.4,2026-12-22
 goat-funded-trader,Goat Funded Trader,Pay Later 100K,1,3,,8,"trailing (end of day, judged)",68.8,0,10,31.2,0,69.7,0,71.4,0,2026-12-22
 hola-prime,Hola Prime,1-Step Prime 100K,1,10,3,6,static,37,0,53,62.3,0.6,10.3,89.3,19.7,79,2026-11-11
 icfunded,IC Funded,2-Step Professional 100K,2,10+5,5,10,static,31.9,0,108,63.7,4.4,31.8,0,15.1,84,2026-12-08
+instant-funding,Instant Funding,One-Phase Pro 100K,1,10,3,8,static,43.5,0,60,54.5,2,10.3,89.7,19.8,80.1,2026-12-22
 legionfunding,LegionFunding,1-Step 100K,1,10,3,6,static,37,0,53,62.3,0.6,10.3,89.3,19.7,79,2026-12-22
 legionfunding,LegionFunding,2-Step 100K,2,8+5,4,10,static,36,0,87,61.8,2.2,35.6,0,10.5,89.4,2026-12-22
 leveraged,Leveraged,ONE 1-Step 100K,1,6,3,6,"trailing (end of day, judged)",39.2,0,20,60.9,0,24.4,75,36.6,61.9,2026-12-08
+leveraged,Leveraged,Turbo Trade 100K,1,6,3,6,"trailing (end of day, judged)",39.2,0,20,60.9,0,24.4,75,36.6,61.9,2026-12-08
+neom-funded,NEOM Funded,NEO ACCESS 100K,1,3,5,7,static,68.7,0,10,31.3,0,68.3,0,66.3,28.3,2026-12-22
+neom-funded,NEOM Funded,NEO DUO 100K,2,8+5,5,8,static,29.8,0,80,69.5,0.7,29.8,0,18.7,76.3,2026-12-22
 next-level-funded,Next Level Funded,1 Step,1,10,2.5,5,static,33.1,0,50,66.7,0.3,10.2,88.9,19.6,78.7,2026-12-22
 orion-funded,Orion Funded,1-Step 100K,1,2,4,8,"trailing (end of day, judged)",77.4,0,6,22.6,0,76.5,0,58.2,41.7,2026-12-22
+orion-funded,Orion Funded,2-Step Swing 100K,2,8+5,5,8,static,29.8,0,80,69.5,0.7,29.8,0,18.7,76.3,2026-12-22
+papaya-funding,Papaya Funding,Papaya One 100K,1,12,3,9,static,39.9,0,80,53.9,6.2,6.5,93.5,15.5,84.5,2026-12-22
+papaya-funding,Papaya Funding,Papaya Signature 100K,1,9,3,3,static,25,0,35,75,0,12.4,44.7,21.7,21.7,2026-12-22
+papaya-funding,Papaya Funding,Papaya Two 100K,2,10+5,3,8,static,26.7,0,95,71.2,2.1,2.9,97.1,7.5,92.4,2026-12-22
+pipstone-capital,Pipstone Capital,1-Step 100K,1,10,4,10,static,47.9,0,65,47.7,4.4,49.2,0,19.8,80.2,2026-12-22
+pipstone-capital,Pipstone Capital,2-Step 100K,2,8+5,5,12,static,40.3,0,96,54.8,4.9,40.5,0,18.8,81,2026-12-22
+sabiotrade,SabioTrade,Advanced 100K,1,10,5,6,"trailing (end of day, judged)",21.2,0,36,78.9,0,24.2,0,28.2,39,2026-12-22
 sure-leverage-funding,Sure Leverage Funding,2-Step Evaluation 100K,2,8+5,4,8,static,29.8,0,80,69.5,0.7,29.8,0,10.5,89,2026-12-22
 sway-funded,Sway Funded,Rapid Challenge 100K,1,15,5,10,"trailing (end of day, judged)",23.6,0,87,75.9,0.6,25.5,0,17.7,80.8,2026-12-08
 sway-funded,Sway Funded,Regular Challenge 100K,2,10+8,5,10,"trailing (end of day, judged)",18.1,0,107,81.6,0.3,18.8,0,11,87.6,2026-12-08
@@ -82,11 +136,18 @@ texaris,Texaris,1-Step,1,10,4,6,static,37,0,53,62.3,0.6,37.4,0,19.7,75.9,2026-12
 texaris,Texaris,2-Step,2,8+5,5,10,static,36,0,87,61.8,2.2,35.6,0,18.8,80.3,2026-12-22
 the-concept-trading,The Concept Trading,EMPIRE INCA 100K,1,10,,10,static,47.9,0,65,47.7,4.4,49.2,0,49.1,0,2026-12-08
 the-concept-trading,The Concept Trading,XTREME GOAT 100K,1,6,,3,static,33.2,0,18,66.9,0,32.8,0,36.6,0,2026-12-08
-top-one-trader,Top One Trader,2-Step Pro V2 100K,2,8+5,4,9,static,33.6,0,82,65.1,1.4,32.6,0,10.5,89.3,2026-12-22
+tigerfunded,TigerFunded,1 Step Elite 100K,1,10,3,6,static,37,0,53,62.3,0.6,10.3,89.3,19.7,79,2026-12-22
+tigerfunded,TigerFunded,1 Step Standard 100K,1,10,3,8,static,43.5,0,60,54.5,2,10.3,89.7,19.8,80.1,2026-12-22
+tigerfunded,TigerFunded,2 Step Elite 100K,2,8+5,5,10,static,36,0,87,61.8,2.2,35.6,0,18.8,80.3,2026-12-22
+tigerfunded,TigerFunded,2 Step Standard 100K,2,8+5,5,15,static,44.3,0,107,44.9,10.8,47.2,0,18.9,81.1,2026-12-22
 top-one-trader,Top One Trader,Nova 100K,1,5,,6,"trailing (end of day, judged)",45.6,0,17,54.4,0,47.9,0,49.5,0,2026-12-22
 top-one-trader,Top One Trader,One-Step Flash 100K,1,10,4,7,"trailing (end of day, judged)",26.3,0,42,73.7,0,29.3,0,19.8,78.4,2026-12-22
+top-one-trader,Top One Trader,Two-Step Pro 100K,2,8+5,4,9,static,33.6,0,82,65.1,1.4,32.6,0,10.5,89.3,2026-12-22
+top-one-trader,Top One Trader,X-1-Step-DAILY 100K,1,10,3,5,"trailing (end of day, judged)",16.3,0,30,83.7,0,10.2,86.5,19.5,73.6,2026-12-22
+tradeify-fx,Tradeify FX,2-Step Lite,2,8+5,,4,static,14.4,0,52,85.6,0,14.5,0,13.3,0,2026-12-22
 tradeify-fx,Tradeify FX,Classic (2-Step),2,5+10,3,10,static,31.5,0,105,64.9,3.6,3,97,7.7,92.3,2026-12-22
 tradeify-fx,Tradeify FX,Daily (1-Step),1,10,,4,static,28.2,0,45,71.6,0.1,29.1,0,28.6,0,2026-12-22
 wall-street-funded,Wall Street Funded,1-Step 100K,1,10,4,6,static,37,0,53,62.3,0.6,37.4,0,19.7,75.9,2026-12-22
-wall-street-funded,Wall Street Funded,Classic 100K,2,8+5,5,8,static,29.8,0,80,69.5,0.7,29.8,0,18.7,76.3,2026-12-22
+wall-street-funded,Wall Street Funded,2-Step Classic 100K,2,8+5,5,8,static,29.8,0,80,69.5,0.7,29.8,0,18.7,76.3,2026-12-22
+wall-street-funded,Wall Street Funded,2-Step Ultra 100K,2,10+5,5,10,static,31.9,0,108,63.7,4.4,31.8,0,15.1,84,2026-12-22
 wall-street-funded,Wall Street Funded,Flash 100K,1,2,1,1,static,26.8,20.1,2,53.1,0,28.6,0.9,40.8,0,2026-12-22

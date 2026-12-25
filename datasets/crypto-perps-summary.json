@@ -2,15 +2,15 @@
   "title": "Crypto Perps Ledger",
   "version": "0.1.0",
   "release_status": "provisional (v0, not yet human-checked)",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-25",
   "firms_in_ledger": 53,
   "firms_read": 53,
   "firms_not_read": [],
-  "claims_checked": 522,
-  "claims_verified": 409,
+  "claims_checked": 534,
+  "claims_verified": 523,
   "claims_read_by_hand": 0,
-  "sources_fetched": 320,
-  "sources_ok": 313,
+  "sources_fetched": 361,
+  "sources_ok": 354,
   "sources_blocked_or_failed": [
     "bybit-fees",
     "bybit-terms",
@@ -20,14 +20,18 @@
     "toobit-k-fee-calc",
     "tradexyz-about"
   ],
-  "read_from": "United States network address, 2026-12-18",
+  "read_from": "332 pages read from a United States network address on 25 December 2026; 21 pages our reader could not open that day keep the read of 24 December 2026 from a United States network address (BitMart, Bitrue, BloFin, Coinbase, Deribit, WOO X); 1 page our reader could not open that day keeps the read of 19 December 2026 from a UK network address (Gate)",
   "licence": "CC BY 4.0",
-  "headline": "As of 18 December 2026, the median entry-tier taker fee on perpetual futures, across the 36 venues whose own pages state one, is 0.05% of the trade's value. We read the pages of 53 of the 53 venues in the ledger; 0 blocked or did not answer our reader.",
+  "headline": "As of 25 December 2026, the median entry-tier taker fee on perpetual futures, across the 46 venues whose own pages state one, is 0.05% of the trade's value. We read the pages of 53 of the 53 venues in the ledger; 0 blocked or did not answer our reader.",
   "headline_basis": "measured fees (each venue's own fee page, saved and hashed on the check date); the median is judged arithmetic over the stated entry-tier taker fee",
   "median_taker_fee_pct": 0.05,
   "taker_fee_by_venue": [
     {
       "venue": "Bitfinex (derivatives)",
+      "taker_fee_pct": 0.0
+    },
+    {
+      "venue": "Lighter",
       "taker_fee_pct": 0.0
     },
     {
@@ -39,11 +43,23 @@
       "taker_fee_pct": 0.0
     },
     {
+      "venue": "MEXC",
+      "taker_fee_pct": 0.02
+    },
+    {
       "venue": "Derive",
       "taker_fee_pct": 0.03
     },
     {
+      "venue": "Reya",
+      "taker_fee_pct": 0.03
+    },
+    {
       "venue": "Deribit",
+      "taker_fee_pct": 0.035
+    },
+    {
+      "venue": "Extended",
       "taker_fee_pct": 0.035
     },
     {
@@ -99,6 +115,14 @@
       "taker_fee_pct": 0.05
     },
     {
+      "venue": "Binance",
+      "taker_fee_pct": 0.05
+    },
+    {
+      "venue": "BingX",
+      "taker_fee_pct": 0.05
+    },
+    {
       "venue": "Gate",
       "taker_fee_pct": 0.05
     },
@@ -147,6 +171,10 @@
       "taker_fee_pct": 0.06
     },
     {
+      "venue": "BloFin",
+      "taker_fee_pct": 0.06
+    },
+    {
       "venue": "GMX",
       "taker_fee_pct": 0.06
     },
@@ -167,8 +195,20 @@
       "taker_fee_pct": 0.065
     },
     {
+      "venue": "Toobit",
+      "taker_fee_pct": 0.08
+    },
+    {
       "venue": "WEEX",
       "taker_fee_pct": 0.08
+    },
+    {
+      "venue": "trade.xyz (trade[XYZ])",
+      "taker_fee_pct": 0.09
+    },
+    {
+      "venue": "Ostium",
+      "taker_fee_pct": 0.1
     }
   ],
   "notes": [

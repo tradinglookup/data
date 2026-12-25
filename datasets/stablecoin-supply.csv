@@ -125,3 +125,39 @@ date,token,issuer,chain,contract,supply,block,symbol_read,rpc
 2026-12-14,USDT,Tether,Solana,Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB,3839902552.42,slot 481412239,,https://api.mainnet-beta.solana.com
 2026-12-14,USDT,Tether,Tron,0xa614f803b6fd780986a42c78ec9c7f77e6ded13c,94171371018.19,88859070,USDT,https://tron-rpc.publicnode.com/jsonrpc
 2026-12-14,USDe,Ethena,Ethereum,0x4c9EDD5852cd905f086C759E8383e09bff1E68B3,4759021345.28,26628569,USDe,https://ethereum-rpc.publicnode.com
+2026-12-24,DAI,Sky,Ethereum,0x6B175474E89094C44Da98b954EedeAC495271d0F,4218025278.17,26700759,DAI,https://ethereum-rpc.publicnode.com
+2026-12-24,FDUSD,First Digital,BNB Chain,0xc5f0f7b66764F6ec8C8Dff7BA683102295E16409,53933394.15,141230751,FDUSD,https://bsc-rpc.publicnode.com
+2026-12-24,FDUSD,First Digital,Ethereum,0xc5f0f7b66764F6ec8C8Dff7BA683102295E16409,187442599.18,26700759,FDUSD,https://ethereum-rpc.publicnode.com
+2026-12-24,PYUSD,Paxos (for PayPal),Ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1510171592.25,26700759,PYUSD,https://ethereum-rpc.publicnode.com
+2026-12-24,PYUSD,Paxos (for PayPal),Solana,2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo,674733011.38,slot 485427370,,https://api.mainnet-beta.solana.com
+2026-12-24,RLUSD,Ripple,Ethereum,0x8292Bb45bf1Ee4d140127049757C2E0fF06317eD,2407516742.86,26700759,RLUSD,https://ethereum-rpc.publicnode.com
+2026-12-24,USDC,Circle,Arbitrum,0xaf88d065e77c8cC2239327C5EDb3A432268e5831,1956368093.92,536306209,USDC,https://arbitrum-one-rpc.publicnode.com
+2026-12-24,USDC,Circle,Avalanche,0xB97EF9Ef8734C71904D8002F8b6Bc66Dd9c48a6E,211315376.71,103981172,USDC,https://avalanche-c-chain-rpc.publicnode.com
+2026-12-24,USDC,Circle,Base,0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913,4215000827.69,74656353,USDC,https://base-rpc.publicnode.com
+2026-12-24,USDC,Circle,Ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46161193527.8,26700759,USDC,https://ethereum-rpc.publicnode.com
+2026-12-24,USDC,Circle,Polygon,0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359,577169914.22,99610745,USDC,https://polygon-bor-rpc.publicnode.com
+2026-12-24,USDC,Circle,Solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,7939250965.78,slot 485427351,,https://api.mainnet-beta.solana.com
+2026-12-24,USDS,Sky,Ethereum,0xdC035D45d973E3EC169d2276DDab16f1e407384F,4510587454.95,26700759,USDS,https://ethereum-rpc.publicnode.com
+2026-12-24,USDT,Tether,Avalanche,0x9702230A8Ea53601f5cD2dc00fDBc13d4dF4A8c7,847205574.05,103981168,USDt,https://avalanche-c-chain-rpc.publicnode.com
+2026-12-24,USDT,Tether,Ethereum,0xdAC17F958D2ee523a2206206994597C13D831ec7,80279376348.63,26700759,USDT,https://ethereum-rpc.publicnode.com
+2026-12-24,USDT,Tether,Solana,Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB,3839902474.69,slot 485427345,,https://api.mainnet-beta.solana.com
+2026-12-24,USDT,Tether,Tron,0xa614f803b6fd780986a42c78ec9c7f77e6ded13c,91178109622.66,89148881,USDT,https://tron-rpc.publicnode.com/jsonrpc
+2026-12-24,USDe,Ethena,Ethereum,0x4c9EDD5852cd905f086C759E8383e09bff1E68B3,5056885065.31,26700759,USDe,https://ethereum-rpc.publicnode.com
+2026-12-25,DAI,Sky,Ethereum,0x6B175474E89094C44Da98b954EedeAC495271d0F,4256070243.65,26707062,DAI,https://ethereum-rpc.publicnode.com
+2026-12-25,FDUSD,First Digital,BNB Chain,0xc5f0f7b66764F6ec8C8Dff7BA683102295E16409,53933394.15,141400087,FDUSD,https://bsc-rpc.publicnode.com
+2026-12-25,FDUSD,First Digital,Ethereum,0xc5f0f7b66764F6ec8C8Dff7BA683102295E16409,187442599.18,26707062,FDUSD,https://ethereum-rpc.publicnode.com
+2026-12-25,PYUSD,Paxos (for PayPal),Ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1507892276.0,26707062,PYUSD,https://ethereum-rpc.publicnode.com
+2026-12-25,PYUSD,Paxos (for PayPal),Solana,2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo,703981255.14,slot 485779557,,https://api.mainnet-beta.solana.com
+2026-12-25,RLUSD,Ripple,Ethereum,0x8292Bb45bf1Ee4d140127049757C2E0fF06317eD,2441417286.75,26707062,RLUSD,https://ethereum-rpc.publicnode.com
+2026-12-25,USDC,Circle,Arbitrum,0xaf88d065e77c8cC2239327C5EDb3A432268e5831,1946311422.85,536569589,USDC,https://arbitrum-one-rpc.publicnode.com
+2026-12-25,USDC,Circle,Avalanche,0xB97EF9Ef8734C71904D8002F8b6Bc66Dd9c48a6E,220609901.39,104056960,USDC,https://avalanche-c-chain-rpc.publicnode.com
+2026-12-25,USDC,Circle,Base,0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913,4226382753.8,75037594,USDC,https://base-rpc.publicnode.com
+2026-12-25,USDC,Circle,Ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46820378409.48,26707062,USDC,https://ethereum-rpc.publicnode.com
+2026-12-25,USDC,Circle,Polygon,0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359,584311795.65,99661574,USDC,https://polygon-bor-rpc.publicnode.com
+2026-12-25,USDC,Circle,Solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,7783397820.32,slot 485779539,,https://api.mainnet-beta.solana.com
+2026-12-25,USDS,Sky,Ethereum,0xdC035D45d973E3EC169d2276DDab16f1e407384F,4536343463.5,26707062,USDS,https://ethereum-rpc.publicnode.com
+2026-12-25,USDT,Tether,Avalanche,0x9702230A8Ea53601f5cD2dc00fDBc13d4dF4A8c7,847205574.05,104056958,USDt,https://avalanche-c-chain-rpc.publicnode.com
+2026-12-25,USDT,Tether,Ethereum,0xdAC17F958D2ee523a2206206994597C13D831ec7,80279376348.63,26707062,USDT,https://ethereum-rpc.publicnode.com
+2026-12-25,USDT,Tether,Solana,Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB,3839902474.64,slot 485779535,,https://api.mainnet-beta.solana.com
+2026-12-25,USDT,Tether,Tron,0xa614f803b6fd780986a42c78ec9c7f77e6ded13c,91178109622.66,89174291,USDT,https://tron-rpc.publicnode.com/jsonrpc
+2026-12-25,USDe,Ethena,Ethereum,0x4c9EDD5852cd905f086C759E8383e09bff1E68B3,5060285446.3,26707062,USDe,https://ethereum-rpc.publicnode.com

@@ -1,23 +1,23 @@
 {
   "dataset": "Prop Firm Terms Tracker",
-  "as_of": "2026-12-22",
-  "firms": 130,
-  "pages_read": 205,
+  "as_of": "2026-12-25",
+  "firms": 131,
+  "pages_read": 210,
   "clauses": [
     {
       "clause": "payout_denial",
       "label": "Payouts can be denied or profits voided",
-      "firms_found": 59
+      "firms_found": 77
     },
     {
       "clause": "refunds",
       "label": "Refunds",
-      "firms_found": 116
+      "firms_found": 118
     },
     {
       "clause": "inactivity",
       "label": "Inactivity",
-      "firms_found": 45
+      "firms_found": 46
     },
     {
       "clause": "kyc",
@@ -27,32 +27,32 @@
     {
       "clause": "vpn_ip",
       "label": "VPN, VPS and IP address",
-      "firms_found": 47
+      "firms_found": 48
     },
     {
       "clause": "account_termination",
       "label": "Account closure or termination",
-      "firms_found": 105
+      "firms_found": 111
     },
     {
       "clause": "prohibited_strategies",
       "label": "Prohibited trading practices",
-      "firms_found": 82
+      "firms_found": 85
     },
     {
       "clause": "rule_changes",
       "label": "The firm can change its terms",
-      "firms_found": 70
+      "firms_found": 119
     },
     {
       "clause": "governing_law",
       "label": "Governing law",
-      "firms_found": 75
+      "firms_found": 104
     },
     {
       "clause": "arbitration",
       "label": "Disputes go to arbitration",
-      "firms_found": 60
+      "firms_found": 54
     }
   ],
   "changed_since_previous_read": 47,

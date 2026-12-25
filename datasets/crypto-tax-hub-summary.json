@@ -1,7 +1,7 @@
 {
  "dataset": "crypto-tax-hub",
  "title": "Crypto tax software",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-25",
  "version": "0.1.0",
  "entities": [
   {
@@ -18,7 +18,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "0b779264ab62cdf1e3a4725205f24d14382c830af636aa82b7143473fa40e1a8"
     },
     {
@@ -28,7 +28,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "537eace515893ed4d012afa923eed93e634aa3d8d396342b72729aae55fac267"
     },
     {
@@ -38,7 +38,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "eae0a782ac135a316d74c6d9734d8b388cf3cc37d7922c351a18a35d6141c2dd"
     },
     {
@@ -48,8 +48,18 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "d18239472491e19389339b633dcc2a2eb76f5509d1a6febfbb5ee75ce568a069"
+    },
+    {
+     "key": "blockpit-uk-guide",
+     "url": "https://www.blockpit.io/tax-guides/crypto-tax-united-kingdom-hmrc",
+     "purpose": "uk-guide",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "a51f58fa80f9441781800cdc1f308aefd9d10f8de2f246ecdbcca31bf0805c17"
     }
    ]
   },
@@ -67,8 +77,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
-     "sha256": "77df0d5d28ea655494177e711bd8feb8e3be144f314d2dbd1bb0678ee388a284"
+     "checked_at": "2026-12-25",
+     "sha256": "65137c91715da6374003e326fdfb32ef28cb5dfa3b5ed7ac359c95c4d6916b15"
     },
     {
      "key": "coinledger-uk",
@@ -77,7 +87,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "4e834207888c5134ffdfb9f130736d7dbd9e1c5f37dad2d63c356987d653298b"
     },
     {
@@ -87,7 +97,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "5fc71d53a1f6048791f528af6110f88a302d9e6c31f688fbd9df3074d5318e40"
     },
     {
@@ -97,8 +107,28 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "f1d6e72612a93e00a4745feec5a4a8b878e70cb76d6e4f164145bbc829b3f9ce"
+    },
+    {
+     "key": "coinledger-pricing-help",
+     "url": "https://help.coinledger.io/en/articles/5915548-pricing-your-questions-answered",
+     "purpose": "pricing-help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "f2641e7fd2b18013f1af2b38151b15a3632591ffda2c592a986e82caab6c92c2"
+    },
+    {
+     "key": "coinledger-refund",
+     "url": "https://help.coinledger.io/en/articles/7039157-what-is-the-refund-policy",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "2fdb9980c1885b83105b774ace0d68ecdb5f73fbbf0dbaced2e68de298fdbc2d"
     }
    ]
   },
@@ -116,8 +146,68 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "f87e10ab32390fb5886e1b00f17958adab9ede543c92bcce73233504d22ea35a"
+    },
+    {
+     "key": "coinpanda-pricing-help",
+     "url": "https://help.coinpanda.io/en/articles/5011400-coinpanda-pricing",
+     "purpose": "pricing-help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "9276af97504d898620746de15af0ce30b01b70db7f99a48ea8dd8e5a3f7b6754"
+    },
+    {
+     "key": "coinpanda-start",
+     "url": "https://help.coinpanda.io/en/articles/3795404-getting-started-with-coinpanda",
+     "purpose": "free-plan",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "911099edb1e9203da1d9a3133e49efe9931e1f089820a35541b51cc41b08bf6f"
+    },
+    {
+     "key": "coinpanda-refund",
+     "url": "https://help.coinpanda.io/en/articles/3841380-can-i-get-a-refund",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "937c50f8d7fc8c2bb8acadc0d4d0b874d4628bf41f36d279bbfd257a8e9a0712"
+    },
+    {
+     "key": "coinpanda-reports",
+     "url": "https://help.coinpanda.io/en/articles/3841393-which-tax-reports-can-i-download",
+     "purpose": "reports",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "5c7984fe934f845b73512f6e0daf08bb01ba9cc0eac0cecc9cae4abacfc2b868"
+    },
+    {
+     "key": "coinpanda-1099da",
+     "url": "https://help.coinpanda.io/en/articles/16880226-how-to-reconcile-your-form-1099-da",
+     "purpose": "1099da",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "949c6a0520c2bf42dc6dbc0e5dbe3b76066bb9f9f413e1f90dbf67746c3d4587"
+    },
+    {
+     "key": "coinpanda-integrations",
+     "url": "https://coinpanda.io/integrations",
+     "purpose": "integrations",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "0cad49c64df75cffe4c0f75eb19feae574d7b830fdad20818f58f0f6461c2c76"
     }
    ]
   },
@@ -132,31 +222,31 @@
      "key": "cointracker-pricing",
      "url": "https://www.cointracker.com/pricing",
      "purpose": "pricing",
-     "outcome": "blocked",
-     "http_status": "403",
-     "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-22",
-     "sha256": ""
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "3d87dde08d131e091530d32bcc960eef100761b60b3a60952d904d37fd5f2dfb"
     },
     {
      "key": "cointracker-pricing-help",
      "url": "https://support.cointracker.com/hc/en-us/articles/4413049695249-CoinTracker-Personal-plan-pricing",
      "purpose": "pricing-help",
-     "outcome": "blocked",
-     "http_status": "403",
-     "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-22",
-     "sha256": ""
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "3d2552236c4781400ea02d930c1580873e51ca3e3fb0103cfb2fae632921eaa3"
     },
     {
      "key": "cointracker-uk",
      "url": "https://www.cointracker.com/uk",
      "purpose": "uk",
-     "outcome": "blocked",
-     "http_status": "403",
-     "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-22",
-     "sha256": ""
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "1ab4009dad8b6624089bbde9473ed22ffcce083b207d2f61c07687071aa10092"
     }
    ]
   },
@@ -174,8 +264,48 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
-     "sha256": "41f6c9079dc5c9fbe6fd05dfdec3245b6c41e0955ef962e95d6cb347ad59978b"
+     "checked_at": "2026-12-25",
+     "sha256": "d702b75e2c0917b2d0328962747a33cb7225488433a8b8db8323bb031e67d044"
+    },
+    {
+     "key": "cointracking-limits",
+     "url": "https://cointracking.freshdesk.com/en/support/solutions/articles/29000018154-transaction-limits-in-cointracking",
+     "purpose": "limits",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "4f28723477c873327f32ef3c1c599ccbb7d3919c26afd770f372d5f055a5973b"
+    },
+    {
+     "key": "cointracking-plans",
+     "url": "https://cointracking.freshdesk.com/en/support/solutions/articles/29000047436-cointracking-membership-plans",
+     "purpose": "plans",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "d75b7bfd1bf135660ab6697c1ee414f89aab89b3d68fafa0c8ae6d325d5dbfbe"
+    },
+    {
+     "key": "cointracking-uk-guide",
+     "url": "https://cointracking.info/tax-guides/united-kingdom/guide/",
+     "purpose": "uk-guide",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "75fe5970857fc9140420412156450d8e022ec18c96a7168911871d5b1de2d16e"
+    },
+    {
+     "key": "cointracking-us-guide",
+     "url": "https://cointracking.info/tax-guides/united-states/guide/",
+     "purpose": "us-guide",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "2cdc35fb6a7012c66c3db69134ab4ef608ee235e5e2b29455c20bc9f74f091aa"
     }
    ]
   },
@@ -193,8 +323,58 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "70aba15dca1f698decdfc77e5e115657e8d3fcb0de57c62aefb60574ff358d39"
+    },
+    {
+     "key": "divly-reports",
+     "url": "https://help.divly.com/en/articles/8247023-which-tax-reports-can-divly-generate",
+     "purpose": "reports",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "54f81fb5741de5ee6080d846267ed0f31cd9666c2911e14d71ad120e8a45949f"
+    },
+    {
+     "key": "divly-uk-guide",
+     "url": "https://divly.com/en/guides/UK-crypto-tax-guide",
+     "purpose": "uk-guide",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "18f793d0df16ea09826507ed1d2860daaf65e78d26821e5cf800e707e9a7f2f1"
+    },
+    {
+     "key": "divly-refund",
+     "url": "https://help.divly.com/en/articles/8233489-can-i-request-a-refund",
+     "purpose": "refund",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "d112a38a225fc83d9cb12f9e0cfdea10e40605d9bf15c4acf36512a6336820f1"
+    },
+    {
+     "key": "divly-price-list",
+     "url": "https://divly.com/en/guides/divly-comparison-finland",
+     "purpose": "pricing-tiers",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "723b5936e7bbcc36c0a48f10cb18fbb305aacc9e64e6f9849e2a00ae5ec5c850"
+    },
+    {
+     "key": "divly-home",
+     "url": "https://divly.com/en/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "aba96becd13f54ef4d135c1b309c5620f1860ca2d879b218e030275b605a1d83"
     }
    ]
   },
@@ -212,7 +392,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "c183f4c6c98293e230440969bf55985764720cdb1b19a05aff42695e3dcad35f"
     },
     {
@@ -222,18 +402,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "b11977fd9affc955aac96406817c17bcc0fe950647d856e263b6bc2fdcd8b81f"
-    },
-    {
-     "key": "koinly-us",
-     "url": "https://koinly.io/us/",
-     "purpose": "us",
-     "outcome": "http_error",
-     "http_status": "404",
-     "note": "HTTP 404; not retried",
-     "checked_at": "2026-12-22",
-     "sha256": ""
     },
     {
      "key": "koinly-free-plan",
@@ -242,7 +412,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "4e48ff8526fd4215725f3c00bcea0f5af37c1b946e9a9745e4086f239ebf354d"
     },
     {
@@ -252,7 +422,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "0ede40f805481aab423b4d6e327ce72ff5f8b6b1a3d1d3f4517e52db791c7355"
     },
     {
@@ -262,8 +432,38 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "5aca2bdd01f4325456d782eb4fa8275d37d4cc345002fb46c91986401d1f6d60"
+    },
+    {
+     "key": "koinly-plans",
+     "url": "https://support.koinly.io/en/articles/9856841-tax-plans",
+     "purpose": "plans",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "7034081253a2b2353520a1f96fdb08ab1e8d73df580300b55b44536d8def009f"
+    },
+    {
+     "key": "koinly-integrations",
+     "url": "https://koinly.io/integrations/",
+     "purpose": "integrations",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "70e7d42811a1e6d948e068f2100c37f67847d51daf08881f5c2d9e5702f70bde"
+    },
+    {
+     "key": "koinly-us-guide",
+     "url": "https://koinly.io/guides/crypto-taxes/",
+     "purpose": "us-guide",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "0dcee208edfee08097d98e9475b136c93ac6da5708396efa6ea3747f1faecb2e"
     }
    ]
   },
@@ -281,7 +481,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "34441dcac86fab10959d8be5a147b6517ceb4c392c55f7fff5966da3440c3a74"
     },
     {
@@ -291,7 +491,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "381b0c4ea79d404b153776cdd637466cde2dcdfb785d98d8a524e607576f8ec4"
     }
    ]
@@ -310,7 +510,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "125f5ad5a6193253d75d27ae9faf19d9805c137d46cc54a06b40bb7c848888f9"
     },
     {
@@ -320,8 +520,38 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "abbb936a1752a226966dd7eba7ee4c9441af55096b7fdf5daf085274aabaf1f5"
+    },
+    {
+     "key": "summ-us-home",
+     "url": "https://summ.com/us",
+     "purpose": "us-home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "a43bfddbf0f75cf467cc2a28116d1dcc49dd7cc8695c7bf6280293106695604a"
+    },
+    {
+     "key": "summ-terms",
+     "url": "https://summ.com/terms-of-service",
+     "purpose": "terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "2445a20627f0cbea9fdf43fd8407c38b023cf2ac88aad758bf44f85ec98ac832"
+    },
+    {
+     "key": "summ-integrations",
+     "url": "https://summ.com/integrations",
+     "purpose": "integrations",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-25",
+     "sha256": "399f4cea1d3234890f829b716ed4d265f1000fe7d95c77c1b3a4dbab3ab29e3a"
     }
    ]
   },
@@ -339,7 +569,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "72422d8c4ff598290e45d12fec894253a66f40673cc90fa9dfbe3deb26fa013b"
     },
     {
@@ -349,7 +579,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "8e8d1369794c02e1c72a201f14eded93ad188258b7be313ef940acc90163a00e"
     }
    ]
@@ -368,7 +598,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "3f5f7d723ceec9c5685bf78e4f15c297319f577d72273709f788c807b2fb0468"
     },
     {
@@ -378,7 +608,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "255aede5f3e1b31105cdaa47138f977ffb520435c818fccdd2a351ae0b9d7ac1"
     },
     {
@@ -388,7 +618,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-22",
+     "checked_at": "2026-12-25",
      "sha256": "ad3f8b49dce6eda4df3abfa1fc304e1b254a57b9a4579ac28b6c0c2b0f3a5fc3"
     }
    ]
@@ -399,10 +629,10 @@
   "network_note": "Fetched from a cloud network outside the UK; vendors' own pages and gov.uk only"
  },
  "counts": {
-  "claims": 140,
-  "measured": 119,
-  "unverified": 21,
-  "pages_ok": 29,
-  "pages_total": 33
+  "claims": 227,
+  "measured": 221,
+  "unverified": 6,
+  "pages_ok": 59,
+  "pages_total": 59
  }
 }

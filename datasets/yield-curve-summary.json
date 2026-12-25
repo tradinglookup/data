@@ -1,19 +1,19 @@
 {
  "method_version": "0.1",
- "built": "2026-12-14T12:36Z",
+ "built": "2026-12-25T11:24Z",
  "yields": {
-  "date": "2026-12-10",
-  "dgs3mo": 4.36,
-  "dgs2": 4.78,
-  "dgs10": 4.93
+  "date": "2026-12-22",
+  "dgs3mo": 4.45,
+  "dgs2": 4.85,
+  "dgs10": 5.02
  },
  "10y2y": {
   "spread": "10-year minus 2-year",
-  "date": "2026-12-10",
-  "value_pp": 0.15,
+  "date": "2026-12-22",
+  "value_pp": 0.17,
   "inverted": false,
   "current_streak_days": 0,
-  "trading_days_since_last_inversion": 564,
+  "trading_days_since_last_inversion": 572,
   "last_inversion": {
    "start": "2024-09-05",
    "end": "2024-09-05",
@@ -106,11 +106,11 @@
  },
  "10y3m": {
   "spread": "10-year minus 3-month",
-  "date": "2026-12-10",
+  "date": "2026-12-22",
   "value_pp": 0.57,
   "inverted": false,
   "current_streak_days": 0,
-  "trading_days_since_last_inversion": 287,
+  "trading_days_since_last_inversion": 295,
   "last_inversion": {
    "start": "2025-10-16",
    "end": "2025-10-16",

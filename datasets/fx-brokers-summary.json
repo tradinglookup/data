@@ -2,7 +2,7 @@
   "title": "Forex and CFD Broker Ledger",
   "version": "0.1.0",
   "release_status": "provisional (v0, not yet human-checked)",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-24",
   "firms_in_ledger": 33,
   "firms_read": 26,
   "firms_not_read": [
@@ -15,14 +15,13 @@
     "XM"
   ],
   "claims_checked": 300,
-  "claims_verified": 300,
+  "claims_verified": 299,
   "claims_read_by_hand": 0,
   "sources_fetched": 160,
-  "sources_ok": 139,
+  "sources_ok": 140,
   "sources_blocked_or_failed": [
     "avatrade-accounts",
     "avatrade-home",
-    "capital-com-help-deposits",
     "deriv-k-academy-api",
     "deriv-k-specs",
     "exness-accounts",
@@ -42,9 +41,9 @@
     "xm-accounts",
     "xm-home"
   ],
-  "read_from": "United States network address, 2026-12-08",
+  "read_from": "United States network address, 2026-12-24",
   "licence": "CC BY 4.0",
-  "headline": "As of 8 December 2026, 19 of the 33 forex and CFD brokers in the ledger state a minimum deposit on their own pages, and 19 state a maximum retail leverage. We read the pages of 26; 7 blocked or did not answer our reader.",
+  "headline": "As of 24 December 2026, 19 of the 33 forex and CFD brokers in the ledger state a minimum deposit on their own pages, and 19 state a maximum retail leverage. We read the pages of 26; 7 blocked or did not answer our reader.",
   "headline_basis": "measured (each broker's own pages, saved and hashed on the check date); counts are judged arithmetic over those rows",
   "brokers_min_deposit_stated": [
     "Admirals",
@@ -116,6 +115,7 @@
     "Global Prime",
     "IC Markets",
     "IG",
+    "JustMarkets",
     "M4Markets",
     "OANDA",
     "Pepperstone",

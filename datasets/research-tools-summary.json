@@ -1,0 +1,1262 @@
+{
+ "dataset": "research-tools",
+ "title": "Stock screeners, market data and hardware wallets",
+ "as_of": "2026-12-24",
+ "version": "0.1.0",
+ "entities": [
+  {
+   "entity_slug": "finviz",
+   "entity_name": "Finviz Elite",
+   "homepage": "https://finviz.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "finviz-elite",
+     "url": "https://finviz.com/elite",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "0169f6f5f258e57c5e88640c9ce9ec5f916f9e7c7caa1b9c0f9aef4e401c0ee4"
+    }
+   ]
+  },
+  {
+   "entity_slug": "scanz",
+   "entity_name": "Scanz",
+   "homepage": "https://scanz.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "scanz-pricing",
+     "url": "https://scanz.com/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "d8a60c394d3494f6d56d5b938cbec8ec6f2ea9e7ba057d297bacdfcf6da0bf2b"
+    },
+    {
+     "key": "scanz-home",
+     "url": "https://scanz.com/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "f5c8ac0c96c86cbad29f7a6464aa9e2c3f1fed1219ea29f335054ec3428b48c3"
+    },
+    {
+     "key": "scanz-refund",
+     "url": "https://scanz.com/refund-policy/",
+     "purpose": "refund terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "4f6f0c0f00a9b84ab7a38c80faf6fa5beeb723657b5cfe981370cc821d96588a"
+    },
+    {
+     "key": "scanz-terms",
+     "url": "https://scanz.com/terms/",
+     "purpose": "terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "849239adfb48fe61bfd4a442c051871323c3ec092f3891e43b99b2e4503757f9"
+    }
+   ]
+  },
+  {
+   "entity_slug": "danelfin",
+   "entity_name": "Danelfin",
+   "homepage": "https://danelfin.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "danelfin-pricing",
+     "url": "https://danelfin.com/pricing",
+     "purpose": "pricing",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "bot wall / HTTP block; stopped, not retried",
+     "checked_at": "2026-12-24",
+     "sha256": ""
+    },
+    {
+     "key": "danelfin-home",
+     "url": "https://danelfin.com/",
+     "purpose": "home",
+     "outcome": "blocked",
+     "http_status": "403",
+     "note": "HTTP 403; not retried",
+     "checked_at": "2026-12-24",
+     "sha256": ""
+    }
+   ]
+  },
+  {
+   "entity_slug": "kavout",
+   "entity_name": "Kavout",
+   "homepage": "https://www.kavout.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "kavout-pricing",
+     "url": "https://www.kavout.com/pricing-plans",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "cbf925958e3be6f1576c6082127492d548e60242d7b9619066dd8edd4b45da01"
+    },
+    {
+     "key": "kavout-terms",
+     "url": "https://www.kavout.com/terms-of-use",
+     "purpose": "terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "db39eed9dd02b604526b175a853f512ca3d01f92975e6b2fd3a3bd77249297fb"
+    }
+   ]
+  },
+  {
+   "entity_slug": "trade-ideas",
+   "entity_name": "Trade Ideas",
+   "homepage": "https://www.trade-ideas.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "tradeideas-pricing",
+     "url": "https://www.trade-ideas.com/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "e8d4ea9b8a43a3943b7c9af9a6fb82d729968740383664a499cbb329ab7c9679"
+    },
+    {
+     "key": "tradeideas-home",
+     "url": "https://www.trade-ideas.com/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "92e8a3901a21ee2a1ce88177d9510d187b8acd4e3c6b7cd2ce13f39e092a03d6"
+    },
+    {
+     "key": "tradeideas-pricing-text",
+     "url": "https://www.trade-ideas.com/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "40328eccde16ac0acba1c758b6357db226c832a7c259e6c86ef49ebd4e1c98cc"
+    },
+    {
+     "key": "tradeideas-billing",
+     "url": "https://www.trade-ideas.com/billing-policies/",
+     "purpose": "refund terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "1aa477a63697cce1f81889abf81397f74af8b046596b0bbb5f12b58180ea046e"
+    }
+   ]
+  },
+  {
+   "entity_slug": "koyfin",
+   "entity_name": "Koyfin",
+   "homepage": "https://www.koyfin.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "koyfin-pricing",
+     "url": "https://www.koyfin.com/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "4b89b83b1cf8938d6338242b8ca10dcd2bdc7bc3ea7e4bffb726f8c68ecee06a"
+    },
+    {
+     "key": "koyfin-plans",
+     "url": "https://www.koyfin.com/pricing/plans-comparison/",
+     "purpose": "plan comparison",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "830bd38584b3647f42ca45220273e180699475a4e32678acd1aba0f268291594"
+    },
+    {
+     "key": "koyfin-pricing-text",
+     "url": "https://www.koyfin.com/pricing/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "90b77b8045adc244df3ac07036a73512e07f7e4007835cdba200fb177739c5da"
+    },
+    {
+     "key": "koyfin-data",
+     "url": "https://www.koyfin.com/data-coverage/",
+     "purpose": "data coverage",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "79462d4fd2040fde8479786d95710b6a127e510f0749cdfbe70728014f63fef3"
+    },
+    {
+     "key": "koyfin-delay",
+     "url": "https://www.koyfin.com/help/faq/is-your-data-live-or-delayed/",
+     "purpose": "data delay",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "0b602a7b60b6e7945b655ed9666e596a7153862528184a905f315a94f7683ab3"
+    }
+   ]
+  },
+  {
+   "entity_slug": "stockanalysis",
+   "entity_name": "StockAnalysis",
+   "homepage": "https://stockanalysis.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "stockanalysis-pro",
+     "url": "https://stockanalysis.com/pro/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "cea96d35a1fe8bc9b4de04ecb1a22113b5fbb635817192a7a984ed011bf466ae"
+    },
+    {
+     "key": "stockanalysis-terms",
+     "url": "https://stockanalysis.com/terms-of-use/",
+     "purpose": "terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "0f270a595ffb021567db1475aab3adc499f82b4176bd25a18a9aedcae4132ca0"
+    },
+    {
+     "key": "stockanalysis-data",
+     "url": "https://stockanalysis.com/data-sources/",
+     "purpose": "data sources",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "81702e00bbf795c18d8e541e22e3ef3639d8da1275bf456327e827583f49d015"
+    },
+    {
+     "key": "stockanalysis-export",
+     "url": "https://stockanalysis.com/help/",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "fbf55a0e049a12df737e3bd8f425ece7040ef7ec3ecd83b653f9bffd51e0aed8"
+    },
+    {
+     "key": "stockanalysis-tiers",
+     "url": "https://stockanalysis.com/help/faq/subscription-tiers/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "cb5d42f97efae513bfef2d57a3e7d9cd07be51f59d4da787c76301dd073012ed"
+    },
+    {
+     "key": "stockanalysis-provs",
+     "url": "https://stockanalysis.com/help/faq/pro-vs-unlimited/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "0e06a1f06220c859f9d22e2c07e219f9983de1fdbcdb0d5d200fc62a97b3a080"
+    },
+    {
+     "key": "stockanalysis-api",
+     "url": "https://stockanalysis.com/help/faq/api-access/",
+     "purpose": "api access",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "18005f9c1fe5018c99654957d4854e1562dba055aa47f72721736a6c4d154540"
+    },
+    {
+     "key": "stockanalysis-phone",
+     "url": "https://stockanalysis.com/help/faq/phone-number/",
+     "purpose": "support",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "f057c1afa62e232005e35f5acc564267eddd89a0ed60f0054726bf1ad62a2a27"
+    }
+   ]
+  },
+  {
+   "entity_slug": "eodhd",
+   "entity_name": "EODHD APIs",
+   "homepage": "https://eodhd.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "eodhd-pricing",
+     "url": "https://eodhd.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "1f61d12d5f87b93ae21c808226c66ae9eba59e21e81583e9d41e122e3dcc2028"
+    },
+    {
+     "key": "eodhd-pricing-text",
+     "url": "https://eodhd.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "f018e863c2e8c392af350444903cbffb01ac7a94e2d1a92a5ddcaf952df2c15f"
+    },
+    {
+     "key": "eodhd-limits",
+     "url": "https://eodhd.com/financial-apis/api-limits",
+     "purpose": "limits",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "b51371b6f247e655b10b23547325c236f37e2ba146815db1bdaf7fd9b6d4a5b3"
+    },
+    {
+     "key": "eodhd-terms",
+     "url": "https://eodhd.com/financial-apis/terms-conditions",
+     "purpose": "terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "e8bc3ea91a88af7a15b4df58c872c9b4dff3fd323c152ec553fed2316f4c5786"
+    },
+    {
+     "key": "eodhd-live",
+     "url": "https://eodhd.com/financial-apis/live-ohlcv-stocks-api",
+     "purpose": "data delay",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "0e7e260a9c11a2e7da03a64be341eed7219f1ae10d1b65e58ef0de15288f7c3b"
+    },
+    {
+     "key": "eodhd-websocket",
+     "url": "https://eodhd.com/financial-apis/new-real-time-data-api-websockets",
+     "purpose": "data delay",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "b602a9a8ebc9cfcb3d59a67f5dad8fce7cca951417cd4fecf5c4256e2417a59f"
+    }
+   ]
+  },
+  {
+   "entity_slug": "massive",
+   "entity_name": "Massive (formerly Polygon.io)",
+   "homepage": "https://massive.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "massive-pricing",
+     "url": "https://massive.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "2b765bf6dcfb751912b6f9c2c37cf0ea9f1627c80cff067e1f8b9dc1cf3a0415"
+    },
+    {
+     "key": "massive-pricing-text",
+     "url": "https://massive.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "1646445b9377c5c32add5204bba7bbff4fe5f440128597fc9df3ff0fe4cf4c34"
+    },
+    {
+     "key": "massive-terms",
+     "url": "https://massive.com/legal/terms",
+     "purpose": "terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "72ad9637cbc6588f51b32915db2d248336bd58d8e11c5c0a0802db957072a4dd"
+    },
+    {
+     "key": "massive-individual-terms",
+     "url": "https://massive.com/legal/individuals-terms-of-service",
+     "purpose": "terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "2df9bab329be115fd864bd6b1bf88b2d9cfa96f6c35a2ae900616d245f7e9cba"
+    },
+    {
+     "key": "massive-account-faq",
+     "url": "https://massive.com/knowledge-base/categories/account",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "2e2ddae9fee707fc0ba87d0b4407a7307bb53c9054bf3c357f2808d2f9233c10"
+    },
+    {
+     "key": "massive-realtime",
+     "url": "https://massive.com/knowledge-base/article/how-quickly-can-i-access-massives-market-date",
+     "purpose": "data delay",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "dc405f5e2d101b762d5850fd6239c41b8b9b5150014d2a3a3d435d14f91452c3"
+    },
+    {
+     "key": "massive-stocks",
+     "url": "https://massive.com/stocks",
+     "purpose": "plans",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "97a3409b34018d27849c34d7eca744bc4748def10d4ef371e5d2ba51d21b2fcd"
+    },
+    {
+     "key": "massive-options",
+     "url": "https://massive.com/options",
+     "purpose": "plans",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "c4dff0b1f8617febd1a07e189bdabada89db880122ff5e201446cff07e5510b9"
+    },
+    {
+     "key": "massive-currencies",
+     "url": "https://massive.com/currencies",
+     "purpose": "plans",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "7a23f20abe7111ef47357aba5aaaf656aabddec85882514a61052cdd2588e391"
+    },
+    {
+     "key": "massive-futures",
+     "url": "https://massive.com/futures",
+     "purpose": "plans",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "7aa3de0e602fdd1db3601262960e634c12e5f781b8e61a10489a8d5879c13695"
+    },
+    {
+     "key": "massive-indices",
+     "url": "https://massive.com/indices",
+     "purpose": "plans",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "fef13270e656dc3a4be0137ada646767851683e09b3dbb351dcb4de1cf185bb5"
+    }
+   ]
+  },
+  {
+   "entity_slug": "alpha-vantage",
+   "entity_name": "Alpha Vantage",
+   "homepage": "https://www.alphavantage.co/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "alphavantage-premium",
+     "url": "https://www.alphavantage.co/premium/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "db67de1a5ebea44c249056dc453f6b6d889452ac4a09ce5362ab1176cf07e197"
+    },
+    {
+     "key": "alphavantage-support",
+     "url": "https://www.alphavantage.co/support/",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "c92234cef702344ede4e12e79f30fd2a1b22cb5950f82e55a3d445e562b9801a"
+    },
+    {
+     "key": "alphavantage-premium-text",
+     "url": "https://www.alphavantage.co/premium/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "3758e037904f9bd4847968a4187dc4057696403a597519697aeb6db6de5e9215"
+    },
+    {
+     "key": "alphavantage-docs",
+     "url": "https://www.alphavantage.co/documentation/",
+     "purpose": "documentation",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "f19984fbbb560374d452c370d9b19cd14278eee07db0611e82a500cc53ee458d"
+    },
+    {
+     "key": "alphavantage-terms",
+     "url": "https://www.alphavantage.co/terms_of_service/",
+     "purpose": "terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 88ed3d22fe0f3624…",
+     "checked_at": "2026-12-24",
+     "sha256": "2e39e2277cf8d373603c3d245e7a4972cfebdb64588babb45c70f52476396ae6"
+    }
+   ]
+  },
+  {
+   "entity_slug": "twelve-data",
+   "entity_name": "Twelve Data",
+   "homepage": "https://twelvedata.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "twelvedata-pricing",
+     "url": "https://twelvedata.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "0d9179cc70b802d713abf3e3f6cf7d1ba462bb2ac692aadf70d6a03bcee8d8f5"
+    },
+    {
+     "key": "twelvedata-pricing-text",
+     "url": "https://twelvedata.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "59ebd118c47938d1aec334523e13b429ded496bfab83cac6be9e6b7963033e50"
+    },
+    {
+     "key": "twelvedata-trial",
+     "url": "https://support.twelvedata.com/en/articles/5335783-trial",
+     "purpose": "trial",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "b443825849ca494f74f49fc248b0fa75fffba97057b111e54a3e749c507d16f2"
+    },
+    {
+     "key": "twelvedata-credits",
+     "url": "https://support.twelvedata.com/en/articles/5615854-credits",
+     "purpose": "limits",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "8bb98f5bf8aa8cf474406c307aa84a0ef29d1f7b4f4ef3285187b5b88c279723"
+    },
+    {
+     "key": "twelvedata-pricing-md",
+     "url": "https://twelvedata.com/pricing.md",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "f8dfd9e71e577de464d59b8c206b26bee4df538fab3d3f60176c2c312bce54e4"
+    },
+    {
+     "key": "twelvedata-refunds",
+     "url": "https://twelvedata.com/refunds",
+     "purpose": "refund terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "cb1d2742e8e8b3e0207faf0d7ef5fb27deeb40fc1d7dac12f7afc637e577efd2"
+    }
+   ]
+  },
+  {
+   "entity_slug": "puravida-edge",
+   "entity_name": "Puravida Edge",
+   "homepage": "https://puravidaedge.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "puravida-home",
+     "url": "https://puravidaedge.com/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "38034b18a3a2fea0d58527367b256817cd87bd2ecf342fd8b8d0ebd0b9c5190e"
+    },
+    {
+     "key": "puravida-pricing",
+     "url": "https://puravidaedge.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "bde2a1d05ddd7f6e62d666d21dbbf73cd1cef09702649221a14dd1724b5d46a1"
+    },
+    {
+     "key": "puravida-faq",
+     "url": "https://puravidaedge.com/faq",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "de87efe31c19630048a0f4892edaee8ca0a189af75a975b49b214bb995b7cd06"
+    },
+    {
+     "key": "puravida-terms",
+     "url": "https://puravidaedge.com/terms",
+     "purpose": "terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "436e503fe266764d753de3db4e3d852f2bb0804f44fd584359911d536d68df2c"
+    },
+    {
+     "key": "puravida-risk",
+     "url": "https://puravidaedge.com/risk-disclosure",
+     "purpose": "risk",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "f10a7a5e1dfeeeb7f604fc810bbb0685d29c18cdb87247e1e0842c42ba1ccd57"
+    },
+    {
+     "key": "puravida-trial",
+     "url": "https://puravidaedge.com/trial",
+     "purpose": "trial",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "6fdb2b48ace62b4d466d93d4b20c27b66b233b6a3e324a7f52324a8c17361844"
+    },
+    {
+     "key": "puravida-pricing-text",
+     "url": "https://puravidaedge.com/pricing",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "d7c7ffed7928b1fdd8d2f4336cc7abcd84aedff1443ff76434031a829491647d"
+    },
+    {
+     "key": "puravida-how",
+     "url": "https://puravidaedge.com/how-it-works",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "516f5afcc8a0bd599a4ae04dafa21f137bdc3469498de5c3233cf0d9fefc1e63"
+    }
+   ]
+  },
+  {
+   "entity_slug": "cypherock",
+   "entity_name": "Cypherock",
+   "homepage": "https://www.cypherock.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "cypherock-home",
+     "url": "https://www.cypherock.com/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "f9da47bb5e98135fd0147a3df501c214f7b7da759bc096cf8f347d4c29c6c2fb"
+    },
+    {
+     "key": "cypherock-store",
+     "url": "https://www.cypherock.com/store",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "d2222926868da1d4b27f59688197c136851dc8ae2c53ce63d0bef49437a50c39"
+    },
+    {
+     "key": "cypherock-shipping",
+     "url": "https://www.cypherock.com/shipping",
+     "purpose": "shipping",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "d374d8bec2345bebc9a4dea449b8b30fb57112de3f21794d9e487b0ad78dbb3e"
+    },
+    {
+     "key": "cypherock-faq",
+     "url": "https://www.cypherock.com/faq",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "b636b1a0ec06bc32ec959d154bd36c10cef44173c4923d3450501b0e67de7f8c"
+    },
+    {
+     "key": "cypherock-coins",
+     "url": "https://www.cypherock.com/coin-support",
+     "purpose": "coins",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "346f07e2e8f4c9b06d56920143844c89a95f416c91a86d30847c30cb0b3a2cef"
+    },
+    {
+     "key": "cypherock-replacement",
+     "url": "https://www.cypherock.com/cancellation-and-replacement-policy",
+     "purpose": "refund terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "27fd33586b008d9f29ff173de142c3e6448d049ea7ffbb99828e6c9653c3393c"
+    },
+    {
+     "key": "cypherock-compare",
+     "url": "https://www.cypherock.com/blogs/cypherock-x1-models-comparison",
+     "purpose": "plan comparison",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "eb7ca595daf8de2856e10fec982f231bc2d5052a525eba8bb17580179d261cca"
+    },
+    {
+     "key": "cypherock-x1",
+     "url": "https://www.cypherock.com/cypherock-x1",
+     "purpose": "product",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "953309f6bdedfc7f7493c7fad288a85ecc033d0b31028f35522e590d0950cadd"
+    }
+   ]
+  },
+  {
+   "entity_slug": "bitbox02",
+   "entity_name": "BitBox02",
+   "homepage": "https://bitbox.swiss/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "bitbox-home",
+     "url": "https://bitbox.swiss/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "6e2d2a437f181b84329525e6e48ed2e92979e844a763806afc45d3683f19ba94"
+    },
+    {
+     "key": "bitbox-shop-02",
+     "url": "https://shop.bitbox.swiss/en/products/bitbox02-80/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "d14cb0d26f2c761bd348b170aeabe2a893354282b2ba4980154a09858c9ca847"
+    },
+    {
+     "key": "bitbox-shop-nova",
+     "url": "https://shop.bitbox.swiss/en/products/bitbox02-nova-79/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "dc502c07b9e22be5d838ca9c2ee58b986d4dfb6e0decb64142df4311fa570b65"
+    },
+    {
+     "key": "bitbox-coins",
+     "url": "https://bitbox.swiss/coins/",
+     "purpose": "coins",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "769a4de330bde142e88850a9406840593e467fcd520ca59836041bdd1d9f995f"
+    },
+    {
+     "key": "bitbox-refund",
+     "url": "https://bitbox.swiss/policies/refund-policy/",
+     "purpose": "refund terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "4be929b3a07e2ecc9ca3ec5c9bd992a36a91aee9a427aece4416435febb3f102"
+    },
+    {
+     "key": "bitbox-shipping",
+     "url": "https://bitbox.swiss/policies/shipping/",
+     "purpose": "shipping",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "747ba790a9c2f7a77f58e615c44469fa80dc8bbdc8da0651ee37af5432471666"
+    },
+    {
+     "key": "bitbox-warranty",
+     "url": "https://bitbox.swiss/policies/limited-warranty/",
+     "purpose": "warranty",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "1f39535eb6d8d772f4354e7ec937f813af5b01909ed84c26388770d6b3aaa0d7"
+    },
+    {
+     "key": "bitbox-shop-02-js",
+     "url": "https://shop.bitbox.swiss/en/products/bitbox02-80/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "358e0d48a38ceb3bf81ca37acf95dca6f61846339f42c701ad3a0dbb0c1aa5c9"
+    },
+    {
+     "key": "bitbox-shop-nova-js",
+     "url": "https://shop.bitbox.swiss/en/products/bitbox02-nova-79/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "2756f469132c7d91ce2254bb1f0e739329115fb4b433eaa8c6feb710c69c54a0"
+    },
+    {
+     "key": "bitbox-support",
+     "url": "https://support.bitbox.swiss/en_US/",
+     "purpose": "support",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "6dea63bc92d6e5b3a517fcb1bb15a1ff50fa90fcb1e3e460494d2f6833065d32"
+    }
+   ]
+  },
+  {
+   "entity_slug": "coolwallet",
+   "entity_name": "CoolWallet",
+   "homepage": "https://www.coolwallet.io/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "coolwallet-pro",
+     "url": "https://www.coolwallet.io/products/coolwallet-pro",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "4d8d8f6b9436c31aacc746d392eb321985c17eb94c82d6c5ac5e039a12ea50de"
+    },
+    {
+     "key": "coolwallet-home",
+     "url": "https://www.coolwallet.io/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "38126bd8dc8fdbc2257fbc633ea61d1ff48a1acaa0e6617f02641b9649748329"
+    },
+    {
+     "key": "coolwallet-go",
+     "url": "https://www.coolwallet.io/products/coolwallet-go",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "b505455d3a762791bb7277c2a43624d28666d9969344dd80e66700bc8e3fc9f6"
+    },
+    {
+     "key": "coolwallet-s",
+     "url": "https://www.coolwallet.io/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "38126bd8dc8fdbc2257fbc633ea61d1ff48a1acaa0e6617f02641b9649748329"
+    },
+    {
+     "key": "coolwallet-refund",
+     "url": "https://www.coolwallet.io/policies/refund-policy",
+     "purpose": "refund terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "cb94c35eadff4ad6bf22c41ad6d20b61421ce7d074cbc4526772af31e86bd91d"
+    },
+    {
+     "key": "coolwallet-shipping",
+     "url": "https://www.coolwallet.io/policies/shipping-policy",
+     "purpose": "shipping",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "010547bd6d500b731434c7734bfa96e3d3f4d07e03d4d0179a73076fc2f7422a"
+    },
+    {
+     "key": "coolwallet-returns",
+     "url": "https://www.coolwallet.io/pages/global-purchase-return-policy",
+     "purpose": "refund terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "41fc9a902a268a6b87f25e88152d52bb076c895dd053e85a848ecad15234a8b2"
+    },
+    {
+     "key": "coolwallet-payship",
+     "url": "https://www.coolwallet.io/pages/payment-and-shipment-policy",
+     "purpose": "shipping",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "6c8748195c18ccdc1daede216dcc6a5e919f7d88e3e903494b1d0aa6ef338bce"
+    },
+    {
+     "key": "coolwallet-s-end",
+     "url": "https://www.coolwallet.io/blogs/blog/coolwallet-s-discontinuation",
+     "purpose": "model status",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "e31812b91f35b09cd860f629264edb790f41458cf0496880d2a5b93a4d8b5889"
+    },
+    {
+     "key": "coolwallet-compare",
+     "url": "https://www.coolwallet.io/blogs/blog/coolwallet-comparison",
+     "purpose": "plan comparison",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "7770804dd946b60646d3d5e8a3b2d00dcf4c13bf57735bcd652d016f7763eaec"
+    }
+   ]
+  },
+  {
+   "entity_slug": "ledger",
+   "entity_name": "Ledger",
+   "homepage": "https://www.ledger.com/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "ledger-shop",
+     "url": "https://shop.ledger.com/",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "374b7c4c61140de6789d4ef9b8f7758c47ec335875a1412fe742243d9372d657"
+    },
+    {
+     "key": "ledger-compare",
+     "url": "https://shop.ledger.com/pages/hardware-wallets-comparison",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "9b87c213b965d716dcb8a30c5d95cfbdf52ac6277a714facd619de3e25faaf89"
+    },
+    {
+     "key": "ledger-terms",
+     "url": "https://shop.ledger.com/pages/terms-and-conditions",
+     "purpose": "refund and shipping terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "b9c075d22e6cf846b1d84f48d0d09802cdd8240909a8a5e9c83e4eab660269b1"
+    },
+    {
+     "key": "ledger-refund",
+     "url": "https://support.ledger.com/article/13412432346525-zd",
+     "purpose": "refund terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "2a7ed7cc596163602131e8cfa1af7a5fd7d65bcc45f961e7469513d8f014515f"
+    },
+    {
+     "key": "ledger-contact",
+     "url": "https://support.ledger.com/contact-us",
+     "purpose": "support",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "32cb58061c4a51e3d9ee4056faf725818819dee79ba92acf81c05f1d4ac36687"
+    },
+    {
+     "key": "ledger-opensource",
+     "url": "https://www.ledger.com/academy/topics/ledgersolutions/is-ledger-open-source",
+     "purpose": "open source",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "7241bfeb559aa5cf7e89560fd38c5f6518915d4c7cdd39d7a85a5746a88e8b62"
+    },
+    {
+     "key": "ledger-warranty",
+     "url": "https://shop.ledger.com/pages/one-year-limited-warranty",
+     "purpose": "warranty",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "f1acff4292dcd0fccd4c534e58b656a4399a9d1799c12c5726ad36b5ec83144f"
+    },
+    {
+     "key": "ledger-recoverykey",
+     "url": "https://support.ledger.com/article/Ledger-Recovery-Key-FAQ",
+     "purpose": "recovery",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "62efab18c6c8fae11b5c95c8b5e780ed1e696c4f579c4bd55f8b1655aeb99eca"
+    }
+   ]
+  },
+  {
+   "entity_slug": "trezor",
+   "entity_name": "Trezor",
+   "homepage": "https://trezor.io/",
+   "affiliate_programme": "",
+   "affiliate_source": "",
+   "sources": [
+    {
+     "key": "trezor-home",
+     "url": "https://trezor.io/",
+     "purpose": "home",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "b1558fa19c672f1b0aa8caf69e02b26d8311255619cf39eb59afac7c3720dccf"
+    },
+    {
+     "key": "trezor-compare",
+     "url": "https://trezor.io/compare",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "d35107b0a1975bf3768135b7efabe5a39d56ba452c7f347d0d8dfbf507303b6d"
+    },
+    {
+     "key": "trezor-returns",
+     "url": "https://trezor.io/returns",
+     "purpose": "refund terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "a31f8df1a13de36d2cb80471a5b6111d9f8f7cd9c2b5edf94e5e96b66286f27c"
+    },
+    {
+     "key": "trezor-faqs",
+     "url": "https://trezor.io/faqs",
+     "purpose": "help",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "b67114803c5147face07e6d597e3b56de9a748d63c289a691116ae7dcd097f18"
+    },
+    {
+     "key": "trezor-coins",
+     "url": "https://trezor.io/coins",
+     "purpose": "coins",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "35eb5cde3eda888e5993131da7baa921041df0c46783fc3e147ef0cd0849a3e9"
+    },
+    {
+     "key": "trezor-security",
+     "url": "https://trezor.io/security",
+     "purpose": "security",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "c2a5f2423ad839dcab4c59e69ef51035e1f5763941231ba910b1de98d84faa9e"
+    },
+    {
+     "key": "trezor-safe7",
+     "url": "https://trezor.io/trezor-safe-7",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "f9611f2e59bfbdf92544bab95fe17a3a28ffb65e2f0083ca058e03d0d9556e54"
+    },
+    {
+     "key": "trezor-safe5",
+     "url": "https://trezor.io/trezor-safe-5",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "546c14f892d6f252e66614dbba6357f02475631be3934f20983f8ce9fcfc675e"
+    },
+    {
+     "key": "trezor-safe3",
+     "url": "https://trezor.io/trezor-safe-3",
+     "purpose": "pricing",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "4c75819b8443453a3b1e17100d3911f6fb5c2aa993fc20de580953243f62b8e0"
+    },
+    {
+     "key": "trezor-terms",
+     "url": "https://trezor.io/terms-of-use",
+     "purpose": "refund terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "d9091269d5cb49586d47ca74153c536eedd0fd163624f00926c3a1e42d261d2d"
+    },
+    {
+     "key": "trezor-support",
+     "url": "https://trezor.io/support",
+     "purpose": "support",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-24",
+     "sha256": "78d43b289e7c656f8d602870ba2bf8d5985529a0faa89977b37281131d82fb1d"
+    }
+   ]
+  }
+ ],
+ "fetcher": {
+  "user_agent": "TradingLookupBot/0.1 (honest UA, robots.txt respected, no bot-wall bypass)",
+  "network_note": "Fetched from a cloud network outside the UK; vendors' own pages only"
+ },
+ "counts": {
+  "claims": 270,
+  "measured": 268,
+  "unverified": 2,
+  "pages_ok": 107,
+  "pages_total": 109
+ }
+}

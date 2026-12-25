@@ -432,6 +432,6 @@ month,scope,last_date,last_value,last_band,mean,low,high,readings,method_version
 2026-11,bitcoin,2026-11-27,3.04,extreme_fear,6.77,3.04,10.1,4,1.0
 2026-11,crypto,2026-11-27,14.74,extreme_fear,13.42,6.33,19.23,4,1.0
 2026-11,stock-market,2026-11-27,63.14,greed,68.38,63.14,75.96,4,1.0
-2026-12,bitcoin,2026-12-11,23.24,extreme_fear,18.91,14.58,23.24,2,1.0
-2026-12,crypto,2026-12-11,22.68,extreme_fear,23.2,22.68,23.72,2,1.0
-2026-12,stock-market,2026-12-11,65.6,greed,58.12,50.64,65.6,2,1.0
+2026-12,bitcoin,2026-12-18,19.23,extreme_fear,19.02,14.58,23.24,3,1.1
+2026-12,crypto,2026-12-18,24.36,extreme_fear,23.59,22.68,24.36,3,1.1
+2026-12,stock-market,2026-12-18,48.72,neutral,54.99,48.72,65.6,3,1.1

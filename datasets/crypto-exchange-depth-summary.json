@@ -1,0 +1,26 @@
+{
+  "title": "Crypto Exchange Depth Data",
+  "as_of": "2026-12-24",
+  "rows": {
+    "tiers": 265,
+    "withdrawals": 143,
+    "facts": 429,
+    "incidents": 75,
+    "licences": 90
+  },
+  "exchanges": {
+    "tiers": 28,
+    "withdrawals": 12,
+    "facts": 38,
+    "incidents": 24,
+    "licences": 40
+  },
+  "sources_ok": 323,
+  "incident_kinds": {
+    "hack": 12,
+    "withdrawals_paused": 6,
+    "enforcement": 54,
+    "outage": 3
+  },
+  "licence": "CC BY 4.0"
+}
