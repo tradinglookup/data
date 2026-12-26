@@ -119,50 +119,43 @@
   },
   "simulated": {
     "included": true,
-    "study_version": "1.2.2",
-    "rows": 592,
-    "firms": 148,
-    "plans_no_longer_sold": [
-      "Carrot Funding 2-Phase 100K",
-      "Elites Funding Standard 2-Step 100K",
-      "EverFunded 2-Step 100K",
-      "Rev One Trading Flex 50K",
-      "Top One Trader 2-Step Pro V2 100K",
-      "Wall Street Funded Classic 100K"
-    ],
-    "firms_with_an_assumed_rule": 78,
-    "firms_without_a_test": 6,
-    "firms_in_medians": 66,
-    "firms_in_cost_medians": 26,
+    "study_version": "1.3.0",
+    "rows": 624,
+    "firms": 156,
+    "plans_no_longer_sold": [],
+    "firms_with_an_assumed_rule": 81,
+    "firms_without_a_test": 3,
+    "firms_in_medians": 74,
+    "firms_in_cost_medians": 27,
     "every_simulated_trader_wins": false,
     "traders": {
       "conservative_45": {
         "win_rate_pct": 45.0,
         "reward_to_risk": 1.5,
         "edge_per_trade_r": 0.125,
-        "median_sim_pass_rate_pct": 82.56,
-        "median_sim_cost_as_multiple_of_price": 1.54
+        "median_sim_pass_rate_pct": 82.14,
+        "median_sim_cost_as_multiple_of_price": 2.07
       },
       "balanced_50": {
         "win_rate_pct": 50.0,
         "reward_to_risk": 1.3,
         "edge_per_trade_r": 0.15,
         "median_sim_pass_rate_pct": 80.97,
-        "median_sim_cost_as_multiple_of_price": 1.62
+        "median_sim_cost_as_multiple_of_price": 2.18
       },
       "aggressive_55": {
         "win_rate_pct": 55.00000000000001,
         "reward_to_risk": 1.2,
         "edge_per_trade_r": 0.21,
-        "median_sim_pass_rate_pct": 87.99,
-        "median_sim_cost_as_multiple_of_price": 1.4
+        "median_sim_pass_rate_pct": 87.18,
+        "median_sim_cost_as_multiple_of_price": 1.74
       },
       "no_edge_40": {
         "win_rate_pct": 40.0,
         "reward_to_risk": 1.5,
         "edge_per_trade_r": 0.0,
-        "median_sim_pass_rate_pct": 30.3,
-        "median_sim_cost_as_multiple_of_price": 9.04
+        "median_sim_pass_rate_pct": 29.52,
+        "median_sim_cost_as_multiple_of_price": 12.97
       }
     }
   },
