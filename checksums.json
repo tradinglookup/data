@@ -5,8 +5,8 @@
     "Alexander Burnett",
     "Sydney Stones"
   ],
-  "release_version": "2026.12.8",
-  "release_date": "2026-12-25",
+  "release_version": "2026.12.9",
+  "release_date": "2026-12-26",
   "license": "CC-BY-4.0",
   "canonical_url": "https://tradinglookup.com/data/",
   "mcp_endpoint": "https://tradinglookup.com/mcp",
@@ -14,7 +14,7 @@
   "csv_file_count": 84,
   "json_file_count": 62,
   "total_csv_rows": 159407,
-  "total_bytes": 74785689,
+  "total_bytes": 75142593,
   "teaching_lab_file_count": 37,
   "disclaimer": "Data only, not financial advice. Verified by TradingLookup.",
   "files": [
@@ -615,9 +615,9 @@
       "file": "datasets/monte-carlo-pass-rates.json",
       "name": "monte-carlo-pass-rates.json",
       "format": "json",
-      "bytes": 621878,
-      "sha256": "f2db888775095018a7f318bd6cf7c82ad67aa60c18364c268459cf905df6f6ab",
-      "as_of": "2026-12-22"
+      "bytes": 629336,
+      "sha256": "d758ca8981cf06aba82a53080efa84d56cf8aae45a6524b98c00d3c1f14cf789",
+      "as_of": "2026-12-24"
     },
     {
       "file": "datasets/onchain-loss-rate-summary.json",
@@ -719,8 +719,8 @@
       "file": "datasets/prop-calculator-presets.json",
       "name": "prop-calculator-presets.json",
       "format": "json",
-      "bytes": 1340100,
-      "sha256": "844606b4ba4277a8b7a9bc33b70cd9f8b13fd869c8929e7df4a55509990612bb",
+      "bytes": 1689546,
+      "sha256": "a512331beb4e3065fd7a1caf59db0ec746c481d6dcb252d19d715a0e41ef4b3c",
       "as_of": "2026-12-24"
     },
     {

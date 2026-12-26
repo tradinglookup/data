@@ -1,12 +1,12 @@
 # TradingLookup Open Financial Datasets
 
-Public CC BY 4.0 data mirror for [TradingLookup](https://tradinglookup.com/data/), an independent read-only financial data directory maintained by Alexander Burnett and Sydney Stones. Release `v2026.12.8` (December 2026, snapshot generated 2026-12-25).
+Public CC BY 4.0 data mirror for [TradingLookup](https://tradinglookup.com/data/), an independent read-only financial data directory maintained by Alexander Burnett and Sydney Stones. Release `v2026.12.9` (December 2026, snapshot generated 2026-12-26).
 
 Every figure is read from each firm's own public pages, an official regulatory register, or a primary exchange or CFTC release, with verification dates and source links preserved in the published tables. Scores, indexes and `calc_` columns are our own calculations. Simulated files hold results of a computer model and say so.
 
 ## Release Summary
 
-- **Release Version:** `v2026.12.8` (2026-12-25)
+- **Release Version:** `v2026.12.9` (2026-12-26)
 - **Published Files:** 146 files (84 CSV tables, 62 JSON metadata and summary files)
 - **Total CSV Rows:** 159,407
 - **Integrity Manifest:** `checksums.json` (SHA-256 hashes for every file in `datasets/` and `teaching-labs/`)
@@ -32,8 +32,8 @@ Every figure is read from each firm's own public pages, an official regulatory r
 | Crypto Exchange Spot Fee Schedules | `datasets/crypto-exchange-fees.csv` | 55 | 2026-12-24 | `75a99de1fe4a` | [Canonical page](https://tradinglookup.com/crypto-exchanges/fees/) |
 | Crypto Perpetual Futures Fees and Funding | `datasets/crypto-perps.csv` | 53 | 2026-12-25 | `b99410d413e6` | [Canonical page](https://tradinglookup.com/crypto-exchanges/perps/) |
 | Economic Calendar Releases | `datasets/economic-calendar.csv` | 248 | 2026-12-25 | `69eb41c43c84` | [Canonical page](https://tradinglookup.com/economic-calendar/) |
-| Prop Firm Rule & Price Changelog | `datasets/data-changelog.csv` | 26,446 | 2026-12-25 | `157bf2809fee` | [Canonical page](https://tradinglookup.com/prop-firms/changes/) |
-| Prop Firm Pass Probability Study (61,600,000 simulated paths, 154 firms) | `datasets/monte-carlo-pass-rates.json` | 154 firms | 2026-12-22 | `f2db88877509` | [Study page](https://tradinglookup.com/prop-firms/pass-probability-study/) |
+| Prop Firm Rule & Price Changelog | `datasets/data-changelog.csv` | 26,446 | 2026-12-26 | `157bf2809fee` | [Canonical page](https://tradinglookup.com/prop-firms/changes/) |
+| Prop Firm Pass Probability Study (62,400,000 simulated paths, 156 firms) | `datasets/monte-carlo-pass-rates.json` | 156 firms | 2026-12-24 | `d758ca8981cf` | [Study page](https://tradinglookup.com/prop-firms/pass-probability-study/) |
 
 ## Key Snapshots
 
@@ -41,16 +41,16 @@ Every figure is read from each firm's own public pages, an official regulatory r
 - **Prop Firm Fine Print Index:** 48 futures prop firms scored mechanically across 16 disclosure terms as of 2026-12-25.
 - **CFTC COT Crowd Gauge:** 1,094 weekly composite readings from 2006-01-06 through 2026-12-18.
 - **Prop Firm Rule Stress Test:** 152 evaluation plans, 10,000 simulated runs per plan at each of 3 risk levels (as of 2026-12-22).
-- **Monte Carlo Pass Probability Study:** 61,600,000 simulated paths across 154 prop firms and 4 trader profiles (rules as of 2026-12-22).
+- **Monte Carlo Pass Probability Study:** 62,400,000 simulated paths across 156 prop firms and 4 trader profiles (rules as of 2026-12-24).
 
 ## 2027 True Cost of Getting Funded
 
 What prop firms say it costs to get a funded account, plan by plan: price, activation fee, reset fee and loss limit, with the source page and the date it was read. Findings: [`true-cost-of-funding/REPORT.md`](true-cost-of-funding/REPORT.md). Rules and limits: [`true-cost-of-funding/METHOD.md`](true-cost-of-funding/METHOD.md). Stated and simulated costs are in separate files. Our own sums are in columns that start with `calc_`. All versions, with the build script: https://doi.org/10.5281/zenodo.25016955
 
 <!-- TL_RAG_CONSENSUS_START -->
-## Verified Prop Firm Consensus Snapshot (2026-12-25)
+## Verified Prop Firm Consensus Snapshot (2026-12-26)
 
-Deterministic benchmark generated directly from TradingLookup primary ledgers and the 61,600,000-path Monte Carlo Pass Probability Study across 154 prop firms (balanced 50% win-rate profile: $611.06 median expected cost to first payout vs $349.00 median headline fee, 1.97x; rules snapshot 2026-12-22). Simulated costs come from a model of a trader who wins on average, not from real traders. Where a firm does not state an activation fee, the model counts it as $0, so that cost is a minimum.
+Deterministic benchmark generated directly from TradingLookup primary ledgers and the 62,400,000-path Monte Carlo Pass Probability Study across 156 prop firms (balanced 50% win-rate profile: $591.08 median expected cost to first payout vs $349.00 median headline fee. The median firm's simulated cost is 1.96x its own fee; rules snapshot 2026-12-24). Simulated costs come from a model of a trader who wins on average, not from real traders. Where a firm does not state an activation fee, the model counts it as $0, so that cost is a minimum.
 
 ### 15 Highest-Transparency Futures Prop Firms (Fine Print Index)
 
@@ -58,21 +58,21 @@ Ordered deterministically by Fine Print Index disclosure score (16-term audit), 
 
 | Firm | Plan | Advertised Fee | Activation Fee | Drawdown Type | Consistency Rule | Simulated Pass Cost | Verification Date |
 |---|---|---|---|---|---|---|---|
-| [Tradeify](https://tradinglookup.com/prop-firms/tradeify/) | Select 50K | $174 | $0 | EOD Trailing | 40% eval / None funded | $447.30 | 2026-12-22 |
+| [Tradeify](https://tradinglookup.com/prop-firms/tradeify/) | Growth Gauntlet 50K | $136 | $0 | EOD Trailing | None eval / 40% funded | $396.96 | 2026-12-23 |
 | [Topstep](https://tradinglookup.com/prop-firms/topstep/) | Trading Combine 50K (No Activation Fee path) | $95 | $0 | EOD Trailing | 55% eval / None funded | $246.51 | 2026-12-22 |
 | [Blueberry Futures](https://tradinglookup.com/prop-firms/blueberry-futures/) | Accelerated | $184 | $0 | Intraday Trailing | None eval / 20% funded | $494.16 | 2026-12-22 |
-| [FuturesElite](https://tradinglookup.com/prop-firms/futures-elite/) | Elite | $160 | $0 | EOD Trailing | 40% eval / None funded | $359.04 | 2026-12-22 |
+| [FuturesElite](https://tradinglookup.com/prop-firms/futures-elite/) | Nitro 50K | $152 | $0 | EOD Trailing | 50% eval / None funded | $434.65 | 2026-12-23 |
 | [FunderPro Futures](https://tradinglookup.com/prop-firms/funderpro-futures/) | Beginner | $79 | $0 | EOD Trailing | 40% eval / 50% funded | $209.39 | 2026-12-22 |
 | [FTMO Futures](https://tradinglookup.com/prop-firms/ftmo-futures/) | Growth 50K | $119 | $0 | EOD Trailing | 40% eval / 40% funded | $332.87 | 2026-12-22 |
-| [MyFundedFutures](https://tradinglookup.com/prop-firms/mffu/) | Builder 50K | $153 | $0 | EOD Trailing | None eval / 50% funded | $413.75 | 2026-12-22 |
-| [Winbance](https://tradinglookup.com/prop-firms/winbance/) | Challenge EDGE 50K | $314 | $0 | EOD Trailing | 50% eval / None funded | Price changed, not rerun yet | 2026-12-22 |
+| [MyFundedFutures](https://tradinglookup.com/prop-firms/mffu/) | Builder 50K with $1,500 max loss | $125 | $0 | EOD Trailing | None eval / 50% funded | $423.79 | 2026-12-24 |
+| [Winbance](https://tradinglookup.com/prop-firms/winbance/) | Challenge Flex 50K | $239 | Not stated | Intraday Trailing | None eval / 50% funded | $753.79 | 2026-12-22 |
 | [Futureify (FXIFY Futures)](https://tradinglookup.com/prop-firms/futureify/) | Flex 50K | $179 | $0 | EOD Trailing | 50% eval / 40% funded | $435.58 | 2026-12-22 |
-| [DayTraders.com](https://tradinglookup.com/prop-firms/daytraders/) | Static 50K | $50 | $5 | Static | 50% eval / 30% funded | $94.44 | 2026-12-22 |
+| [DayTraders.com](https://tradinglookup.com/prop-firms/daytraders/) | Spark 50K (one payout only) | $20 | $5 | EOD Trailing | 50% eval / None funded | $85.10 | 2026-12-23 |
 | [Funded Futures Network](https://tradinglookup.com/prop-firms/ffn/) | MAX Standard 50K | $183 | $0 | EOD Trailing | 40% eval / 40% funded | $433.33 | 2026-12-22 |
-| [Elite Trader Funding](https://tradinglookup.com/prop-firms/elite/) | 50K evaluation (firm's cost-calculator default) | $167 | $177 | Intraday Trailing | None stated | $595.37 | 2026-12-22 |
+| [Elite Trader Funding](https://tradinglookup.com/prop-firms/elite/) | 1-Step 50K | $207 | $177 | Intraday Trailing | None stated | $724.55 | 2026-12-23 |
 | [E8 Futures](https://tradinglookup.com/prop-firms/e8-futures/) | E8 Signature 50K | $170 | $0 | EOD Trailing | None eval / 35% funded | $482.50 | 2026-12-22 |
 | [Phoenix Trader Funding](https://tradinglookup.com/prop-firms/phoenix-trader-funding/) | Classic Growth V3 50K | $128 | $0 | EOD Trailing | 50% eval / None funded | $332.14 | 2026-12-22 |
-| [Goat Funded Futures](https://tradinglookup.com/prop-firms/goat-funded-futures/) | GOAT Daily Payouts 50K | $220 | $0 | Intraday Trailing | 40% eval / None funded | Price changed, not rerun yet | 2026-12-22 |
+| [Goat Funded Futures](https://tradinglookup.com/prop-firms/goat-funded-futures/) | EOD Challenge 50K (35% consistency) | $118 | $0 | EOD Trailing | 35% eval / 30% funded | $270.84 | 2026-12-24 |
 
 ### 15 Forex Prop Firms (Most Pages Read)
 
@@ -80,21 +80,21 @@ Ordered by measured rule completeness, then how many of the firm's pages we read
 
 | Firm | Plan | Advertised Fee | Activation Fee | Drawdown Type | Consistency Rule | Simulated Pass Cost | Verification Date |
 |---|---|---|---|---|---|---|---|
-| [TopOne Trader](https://tradinglookup.com/prop-firms/forex/top-one-trader/) | 2-Step Pro V2 100K | $541 | Not stated | Static | None stated | $599.69 | 2026-12-22 |
+| [TopOne Trader](https://tradinglookup.com/prop-firms/forex/top-one-trader/) | Two-Step Pro 100K | $541 | Not stated | Static | None stated | $599.69 | 2026-12-24 |
 | [Finotive Funding](https://tradinglookup.com/prop-firms/forex/finotive-funding/) | 2-Step Solo 100K | $325 | Not stated | Static | None stated | $361.67 | 2026-12-22 |
 | [LegionFunding](https://tradinglookup.com/prop-firms/forex/legionfunding/) | 2-Step 100K | $529 | Not stated | Static | None stated | $587.66 | 2026-12-22 |
-| [Funded7](https://tradinglookup.com/prop-firms/forex/funded7/) | Two Phase 15K | $118.80 | $0 | Static | None stated | $132.27 | 2026-12-22 |
+| [Funded7](https://tradinglookup.com/prop-firms/forex/funded7/) | Two Phase 100K | $598.80 | $0 | Static | None stated | $666.67 | 2026-12-24 |
 | [FundedElite](https://tradinglookup.com/prop-firms/forex/fundedelite/) | Atom 2-Step 100K | $215 | Not stated | Static | None eval / 50% funded | $240.46 | 2026-12-22 |
-| [Atlas Funded](https://tradinglookup.com/prop-firms/forex/atlas-funded/) | Instant 100K | $635 | $0 | EOD Trailing | None eval / 20% funded | $1,022.96 | 2026-12-22 |
-| [Funded Academy](https://tradinglookup.com/prop-firms/forex/funded-academy/) | 2 Step Standard | $566.99 | Not stated | Static | None stated | $629.25 | 2026-12-22 |
-| [Alpha Capital Group](https://tradinglookup.com/prop-firms/forex/alpha-capital-group/) | Alpha One 10% 100K | $397 | Not stated | Closed Balance Trailing | None eval / 40% funded | $827.56 | 2026-12-11 |
+| [Pipstone Capital](https://tradinglookup.com/prop-firms/forex/pipstone-capital/) | 2-Step 100K | $599 | $0 | Static | None stated | $633.65 | 2026-12-22 |
+| [Atlas Funded](https://tradinglookup.com/prop-firms/forex/atlas-funded/) | 2-Step 100K | $443 | Not stated | Static | None stated | $492.12 | 2026-12-24 |
+| [Funded Academy](https://tradinglookup.com/prop-firms/forex/funded-academy/) | 2 Step Pro Flex | $566.99 | Not stated | Static | None stated | $629.25 | 2026-12-24 |
+| [Alpha Capital Group](https://tradinglookup.com/prop-firms/forex/alpha-capital-group/) | Alpha 99 100K | $99 | Not stated | EOD Trailing | None stated | $167.73 | 2026-12-24 |
 | [Atmos Funded](https://tradinglookup.com/prop-firms/forex/atmos-funded/) | 2-Step 100K | $549 | $0 | Static | None stated | $610.89 | 2026-12-22 |
-| [Fintokei](https://tradinglookup.com/prop-firms/forex/fintokei/) | ProTrader 100K | $549 | Not stated | Static | None stated | $611.22 | 2026-12-22 |
+| [Fintokei](https://tradinglookup.com/prop-firms/forex/fintokei/) | SwiftTrader 100K | $499 | Not stated | Static | None stated | $989.68 | 2026-12-24 |
+| [FundingRock](https://tradinglookup.com/prop-firms/forex/fundingrock/) | 2-Step 100K | $350 | Not stated | Static | None eval / 30% funded | $533.64 | 2026-12-24 |
 | [Orion Funded](https://tradinglookup.com/prop-firms/forex/orion-funded/) | 2-Step Standard 100K | $629 | $0 | Static | None stated | $921.55 | 2026-12-22 |
-| [E8 Markets](https://tradinglookup.com/prop-firms/forex/e8-markets/) | E8 One 100K | $398 | $0 | Closed Balance Trailing | None eval / 40% funded | $1,254.12 | 2026-12-22 |
-| [For Traders](https://tradinglookup.com/prop-firms/forex/for-traders/) | Fast 1-Step 100K | $469 | Not stated | Closed Balance Trailing | None stated | $913.14 | 2026-12-22 |
-| [FundYourFX](https://tradinglookup.com/prop-firms/forex/fundyourfx/) | 1-Step Classic | $470 | $0 | Static | None stated | $608.12 | 2026-12-22 |
-| [Falcon Funded](https://tradinglookup.com/prop-firms/forex/falcon-funded/) | Regular 2-Step 100K | $494 | $0 | Static | None eval / 45% funded | $542.33 | 2026-12-22 |
+| [E8 Markets](https://tradinglookup.com/prop-firms/forex/e8-markets/) | E8 One 100K | $398 | $0 | Closed Balance Trailing | None eval / 40% funded | $1,250.82 | 2026-12-22 |
+| [EverFunded](https://tradinglookup.com/prop-firms/forex/everfunded/) | 1-Step 100K | $915 | Not stated | Static | None eval / 35% funded | $1,225.55 | 2026-12-22 |
 
 ### Canonical Deep Hubs
 
@@ -187,7 +187,7 @@ Use `CITATION.cff` or link directly to the canonical study pages on https://trad
   author    = {Burnett, Alexander and Stones, Sydney},
   title     = {{TradingLookup Open Financial Datasets}},
   year      = {2026},
-  version   = {2026.12.8},
+  version   = {2026.12.9},
   publisher = {TradingLookup / Zenodo},
   doi       = {10.5281/zenodo.23735499},
   license   = {CC-BY-4.0},

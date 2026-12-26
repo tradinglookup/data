@@ -52,14 +52,14 @@ Firms are in A to Z order. The rates cover different periods and count different
 
 ## Simulated costs
 
-Every number here comes from a computer model (study 1.2.2, `simulated-costs.csv`), not from real traders. The table covers the 66 plans that have a test and where the firm states the profit target, loss limits and payout minimum. Left out because the firm no longer sells it: Carrot Funding 2-Phase 100K, Elites Funding Standard 2-Step 100K, EverFunded 2-Step 100K, Rev One Trading Flex 50K, Top One Trader 2-Step Pro V2 100K, Wall Street Funded Classic 100K. Of the 148 plans used from the study, 78 have at least one rule we assumed, listed in `assumed_rules`, and 6 are instant accounts with no test. For every plan the study also assumes the number of profitable days before a payout: 5 on futures, 4 on the rest. On most plans it also assumes the profit needed for one. These two are not listed row by row. The cost column uses only the 26 plans where our stated-costs file also has the activation fee. For the others the model counts it as $0.
+Every number here comes from a computer model (study 1.3.0, `simulated-costs.csv`), not from real traders. The table covers the 74 plans that have a test and where the firm states the profit target, loss limits and payout minimum. Of the 156 plans used from the study, 81 have at least one rule we assumed, listed in `assumed_rules`, and 3 are instant accounts with no test. For every plan the study also assumes the number of profitable days before a payout: 5 on futures, 4 on the rest. On most plans it also assumes the profit needed for one. These two are not listed row by row. The cost column uses only the 27 plans where our stated-costs file also has the activation fee. For the others the model counts it as $0.
 
 | Simulated trader | Simulated pass rate (median) | Simulated cost to first payout, as a multiple of the price (median) |
 |---|---:|---:|
-| Wins 45% of trades at 1.5 to 1, makes money | 82.56% | 1.54x |
-| Wins 50% of trades at 1.3 to 1, makes money | 80.97% | 1.62x |
-| Wins 55% of trades at 1.2 to 1, makes money | 87.99% | 1.4x |
-| Wins 40% of trades at 1.5 to 1, no edge | 30.3% | 9.04x |
+| Wins 45% of trades at 1.5 to 1, makes money | 82.14% | 2.07x |
+| Wins 50% of trades at 1.3 to 1, makes money | 80.97% | 2.18x |
+| Wins 55% of trades at 1.2 to 1, makes money | 87.18% | 1.74x |
+| Wins 40% of trades at 1.5 to 1, no edge | 29.52% | 12.97x |
 
 The traders who make money are not typical buyers. Compare any of these with the firms' own pass rates above.
 
