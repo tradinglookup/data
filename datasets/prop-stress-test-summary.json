@@ -1,6 +1,6 @@
 {
   "dataset": "Prop Firm Rule Stress Test",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-29",
   "runs_per_plan": 10000,
   "account_size_usd": 100000,
   "seed": 20261013,
@@ -10,8 +10,8 @@
     "risk": 500,
     "tradesPerDay": 3
   },
-  "plans": 152,
-  "firms": 58,
+  "plans": 165,
+  "firms": 59,
   "median_pass_pct": 33.9,
   "pass_pct_range": [
     4.6,
@@ -19,20 +19,20 @@
   ],
   "groups": {
     "static": {
-      "plans": 114,
-      "median_pass_pct": 35.7
+      "plans": 127,
+      "median_pass_pct": 36
     },
     "trailing": {
       "plans": 38,
       "median_pass_pct": 24.8
     },
     "one_phase": {
-      "plans": 82,
+      "plans": 88,
       "median_pass_pct": 37
     },
     "two_phase": {
-      "plans": 68,
-      "median_pass_pct": 32.2
+      "plans": 75,
+      "median_pass_pct": 32.1
     },
     "three_phase": {
       "plans": 2,
@@ -352,18 +352,8 @@
     },
     {
       "firm_slug": "pipfarm",
-      "plan": "One-Stage 100K",
-      "why": "targets do not match the stated steps"
-    },
-    {
-      "firm_slug": "pipfarm",
-      "plan": "Pay With Profits 100K",
-      "why": "sold with a choice of steps, each with its own target"
-    },
-    {
-      "firm_slug": "pipfarm",
-      "plan": "Two-Stage 100K",
-      "why": "targets do not match the stated steps"
+      "plan": "One-Stage Light 100K",
+      "why": "no stated drawdown type"
     },
     {
       "firm_slug": "think-capital",

@@ -241,6 +241,12 @@
    "since": "2026-12-01",
    "published": "2026-10-26"
   },
+  "/data/market-data-api/": {
+   "h": "e91af8c10e4089ab",
+   "f": "cd35f07e4c373ab8",
+   "since": "2026-12-26",
+   "published": "2026-12-26"
+  },
   "/data/prop-firm-price-index/2026-11/": {
    "h": "99e0a08ad6e2e6ab",
    "f": "fb8c696bb2148814",
@@ -564,6 +570,12 @@
    "f": "a2acef456c3f1bce",
    "since": "2026-12-24",
    "published": "2026-10-14"
+  },
+  "/prop-firms/ai-challenge/": {
+   "h": "361509b8f509ac03",
+   "f": "9e53a643563fa14e",
+   "since": "2026-12-28",
+   "published": "2026-12-28"
   },
   "/prop-firms/alpha-futures/": {
    "h": "bfff23eb58d8a506",
@@ -1794,6 +1806,18 @@
    "f": "63f4412225632f5f",
    "since": "2026-12-24",
    "published": "2026-10-22"
+  },
+  "/pt/calendario-b3-feriados-e-copom/": {
+   "h": "6d56820d7b516821",
+   "f": "cbe582a57e6cad61",
+   "since": "2026-12-30",
+   "published": "2026-12-30"
+  },
+  "/pt/horario-mercado-americano-brasil/": {
+   "h": "bae340837939505d",
+   "f": "41ea634d5cad735c",
+   "since": "2026-12-30",
+   "published": "2026-12-30"
   },
   "/risk-warnings/": {
    "h": "4fe71d455592c702",

@@ -1,0 +1,1817 @@
+{
+  "schema_version": "1.0.0",
+  "exam_name": "House Money Open-Book Prop Rules Exam (2027)",
+  "as_of": "2026-12-29",
+  "recommended_session_seconds": 60,
+  "recommended_questions_per_run": 5,
+  "affiliate_blind": true,
+  "source_ledgers": [
+    "data/published/futures-prop-us.csv",
+    "data/published/prop-forex.csv",
+    "data/published/prop-crypto.csv",
+    "data/published/prop-stocks.csv",
+    "data/published/prop-firm-published-rates.csv",
+    "data/processed/futures-prop-limits*.csv"
+  ],
+  "summary": {
+    "total_questions": 47,
+    "unique_firms_covered": 13,
+    "by_category": {
+      "activation_fees": 8,
+      "true_cost_to_funded": 7,
+      "drawdown_type": 7,
+      "daily_loss_limit": 8,
+      "consistency_rule": 7,
+      "payout_rules": 6,
+      "published_rates": 4
+    }
+  },
+  "questions": [
+    {
+      "id": "ex-act-topstep-50k",
+      "category": "activation_fees",
+      "difficulty": "core",
+      "firm_slug": "topstep",
+      "firm_name": "Topstep",
+      "market": "futures",
+      "plan": "Trading Combine 50K (Standard path)",
+      "account_size_usd": 50000,
+      "prompt": "What activation fee does Topstep charge after you pass the Trading Combine 50K (Standard path)?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$149"
+        },
+        {
+          "key": "B",
+          "label": "$137"
+        },
+        {
+          "key": "C",
+          "label": "$119"
+        },
+        {
+          "key": "D",
+          "label": "$129"
+        }
+      ],
+      "correct_key": "A",
+      "correct_answer": "$149",
+      "explanation": "Topstep charges a $149 activation fee after you pass the Trading Combine 50K (Standard path), on top of the evaluation price.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "activation_fee_used_usd",
+      "source_url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions",
+      "verified_date": "2026-12-29",
+      "verify_on_site_path": "/prop-firms/topstep/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/topstep/"
+    },
+    {
+      "id": "ex-act-topstep-noact-50k",
+      "category": "activation_fees",
+      "difficulty": "core",
+      "firm_slug": "topstep",
+      "firm_name": "Topstep",
+      "market": "futures",
+      "plan": "Trading Combine 50K (No Activation Fee path)",
+      "account_size_usd": 50000,
+      "prompt": "What activation fee does Topstep charge after you pass the Trading Combine 50K (No Activation Fee path)?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$5"
+        },
+        {
+          "key": "B",
+          "label": "$0 (no activation fee)"
+        },
+        {
+          "key": "C",
+          "label": "$79"
+        },
+        {
+          "key": "D",
+          "label": "$117"
+        }
+      ],
+      "correct_key": "B",
+      "correct_answer": "$0 (no activation fee)",
+      "explanation": "Topstep charges no activation fee after you pass on the Trading Combine 50K (No Activation Fee path) plan.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "activation_fee_used_usd",
+      "source_url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions",
+      "verified_date": "2026-12-29",
+      "verify_on_site_path": "/prop-firms/topstep/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/topstep/"
+    },
+    {
+      "id": "ex-act-tpt-classic-50k",
+      "category": "activation_fees",
+      "difficulty": "core",
+      "firm_slug": "tpt",
+      "firm_name": "Take Profit Trader",
+      "market": "futures",
+      "plan": "Classic 50K",
+      "account_size_usd": 50000,
+      "prompt": "What activation fee does Take Profit Trader charge after you pass the Classic 50K?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$149"
+        },
+        {
+          "key": "B",
+          "label": "$117"
+        },
+        {
+          "key": "C",
+          "label": "$139"
+        },
+        {
+          "key": "D",
+          "label": "$130"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "$130",
+      "explanation": "Take Profit Trader charges a $130 activation fee after you pass the Classic 50K, on top of the evaluation price.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "activation_fee_used_usd",
+      "source_url": "https://takeprofittrader.com/",
+      "verified_date": "2026-12-29",
+      "verify_on_site_path": "/prop-firms/tpt/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/tpt/"
+    },
+    {
+      "id": "ex-act-apex-eod-50k",
+      "category": "activation_fees",
+      "difficulty": "tricky",
+      "firm_slug": "apex",
+      "firm_name": "Apex Trader Funding",
+      "market": "futures",
+      "plan": "EOD Trail 50K",
+      "account_size_usd": 50000,
+      "prompt": "What activation fee does Apex Trader Funding charge after you pass the EOD Trail 50K?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$129"
+        },
+        {
+          "key": "B",
+          "label": "$99"
+        },
+        {
+          "key": "C",
+          "label": "$117"
+        },
+        {
+          "key": "D",
+          "label": "$137"
+        }
+      ],
+      "correct_key": "B",
+      "correct_answer": "$99",
+      "explanation": "Apex Trader Funding charges a $99 activation fee after you pass the EOD Trail 50K, on top of the evaluation price.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "activation_fee_used_usd",
+      "source_url": "https://apextraderfunding.com/",
+      "verified_date": "2026-12-26",
+      "verify_on_site_path": "/prop-firms/apex/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/apex/"
+    },
+    {
+      "id": "ex-act-elite-1step-50k",
+      "category": "activation_fees",
+      "difficulty": "tricky",
+      "firm_slug": "elite",
+      "firm_name": "Elite Trader Funding",
+      "market": "futures",
+      "plan": "1-Step 50K",
+      "account_size_usd": 50000,
+      "prompt": "What one-time activation fee does Elite Trader Funding charge after you pass the 1-Step 50K?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$148"
+        },
+        {
+          "key": "B",
+          "label": "$189"
+        },
+        {
+          "key": "C",
+          "label": "$137"
+        },
+        {
+          "key": "D",
+          "label": "$177"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "$177",
+      "explanation": "Elite Trader Funding charges a $177 activation fee after you pass the 1-Step 50K, on top of the evaluation price. You can pay $87 a month instead of the one-time fee.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "activation_fee_used_usd",
+      "source_url": "https://elitetraderfunding.app/evaluations",
+      "verified_date": "2026-12-29",
+      "verify_on_site_path": "/prop-firms/elite/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/elite/"
+    },
+    {
+      "id": "ex-act-alpha-standard-50k",
+      "category": "activation_fees",
+      "difficulty": "core",
+      "firm_slug": "alpha-futures",
+      "firm_name": "Alpha Futures",
+      "market": "futures",
+      "plan": "Standard 50K Evaluation",
+      "account_size_usd": 50000,
+      "prompt": "What activation fee does Alpha Futures charge after you pass the Standard 50K Evaluation?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$79"
+        },
+        {
+          "key": "B",
+          "label": "$0 (no activation fee)"
+        },
+        {
+          "key": "C",
+          "label": "$5"
+        },
+        {
+          "key": "D",
+          "label": "$117"
+        }
+      ],
+      "correct_key": "B",
+      "correct_answer": "$0 (no activation fee)",
+      "explanation": "Alpha Futures charges no activation fee after you pass on the Standard 50K Evaluation plan.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "activation_fee_used_usd",
+      "source_url": "https://alpha-futures.com/product/standard",
+      "verified_date": "2026-12-29",
+      "verify_on_site_path": "/prop-firms/alpha-futures/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/alpha-futures/"
+    },
+    {
+      "id": "ex-act-lucidflex-50k",
+      "category": "activation_fees",
+      "difficulty": "core",
+      "firm_slug": "lucid",
+      "firm_name": "Lucid Trading",
+      "market": "futures",
+      "plan": "LucidFlex 50K",
+      "account_size_usd": 50000,
+      "prompt": "What activation fee does Lucid Trading charge after you pass the LucidFlex 50K?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$117"
+        },
+        {
+          "key": "B",
+          "label": "$79"
+        },
+        {
+          "key": "C",
+          "label": "$0 (no activation fee)"
+        },
+        {
+          "key": "D",
+          "label": "$5"
+        }
+      ],
+      "correct_key": "C",
+      "correct_answer": "$0 (no activation fee)",
+      "explanation": "Lucid Trading charges no activation fee after you pass on the LucidFlex 50K plan.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "activation_fee_used_usd",
+      "source_url": "https://lucidtrading.com/",
+      "verified_date": "2026-12-29",
+      "verify_on_site_path": "/prop-firms/lucid/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/lucid/"
+    },
+    {
+      "id": "ex-act-tradeify-select-50k",
+      "category": "activation_fees",
+      "difficulty": "core",
+      "firm_slug": "tradeify",
+      "firm_name": "Tradeify",
+      "market": "futures",
+      "plan": "Select 50K",
+      "account_size_usd": 50000,
+      "prompt": "What activation fee does Tradeify charge after you pass the Select 50K?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$79"
+        },
+        {
+          "key": "B",
+          "label": "$5"
+        },
+        {
+          "key": "C",
+          "label": "$117"
+        },
+        {
+          "key": "D",
+          "label": "$0 (no activation fee)"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "$0 (no activation fee)",
+      "explanation": "Tradeify charges no activation fee after you pass on the Select 50K plan.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "activation_fee_used_usd",
+      "source_url": "https://tradeify.co/select-plan",
+      "verified_date": "2026-12-22",
+      "verify_on_site_path": "/prop-firms/tradeify/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/tradeify/"
+    },
+    {
+      "id": "ex-cost-topstep-std-50k",
+      "category": "true_cost_to_funded",
+      "difficulty": "core",
+      "firm_slug": "topstep",
+      "firm_name": "Topstep",
+      "market": "futures",
+      "plan": "Trading Combine 50K (Standard path)",
+      "account_size_usd": 50000,
+      "prompt": "Without a code, what do the evaluation and the activation fee add up to on Topstep Trading Combine 50K (Standard path), if you pass in the first month?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$107"
+        },
+        {
+          "key": "B",
+          "label": "$231.67"
+        },
+        {
+          "key": "C",
+          "label": "$141.99"
+        },
+        {
+          "key": "D",
+          "label": "$198"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "$198",
+      "explanation": "The evaluation is $49 without a code and the activation fee is $149, so Topstep Trading Combine 50K (Standard path) comes to $198.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "eval_price_usd + activation_fee_used_usd",
+      "source_url": "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions",
+      "verified_date": "2026-12-29",
+      "verify_on_site_path": "/prop-firms/topstep/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/topstep/"
+    },
+    {
+      "id": "ex-cost-tpt-eod-50k",
+      "category": "true_cost_to_funded",
+      "difficulty": "tricky",
+      "firm_slug": "tpt",
+      "firm_name": "Take Profit Trader",
+      "market": "futures",
+      "plan": "EOD 50K",
+      "account_size_usd": 50000,
+      "prompt": "Without a code, what do the evaluation and the activation fee add up to on Take Profit Trader EOD 50K, if you pass in the first month?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$515"
+        },
+        {
+          "key": "B",
+          "label": "$265"
+        },
+        {
+          "key": "C",
+          "label": "$199"
+        },
+        {
+          "key": "D",
+          "label": "$339"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "$339",
+      "explanation": "The evaluation is $209 without a code and the activation fee is $130, so Take Profit Trader EOD 50K comes to $339.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "eval_price_usd + activation_fee_used_usd",
+      "source_url": "https://takeprofittrader.com/",
+      "verified_date": "2026-12-29",
+      "verify_on_site_path": "/prop-firms/tpt/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/tpt/"
+    },
+    {
+      "id": "ex-cost-apex-intraday-50k",
+      "category": "true_cost_to_funded",
+      "difficulty": "pro",
+      "firm_slug": "apex",
+      "firm_name": "Apex Trader Funding",
+      "market": "futures",
+      "plan": "Intraday Trail 50K",
+      "account_size_usd": 50000,
+      "prompt": "Without a code, what do the evaluation and the activation fee add up to on Apex Trader Funding Intraday Trail 50K, if you pass in the first month?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$170"
+        },
+        {
+          "key": "B",
+          "label": "$209"
+        },
+        {
+          "key": "C",
+          "label": "$426"
+        },
+        {
+          "key": "D",
+          "label": "$348"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "$348",
+      "explanation": "The evaluation is $269 without a code and the activation fee is $79, so Apex Trader Funding Intraday Trail 50K comes to $348.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "eval_price_no_code_usd + activation_fee_used_usd",
+      "source_url": "https://apextraderfunding.com/",
+      "verified_date": "2026-12-26",
+      "verify_on_site_path": "/prop-firms/apex/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/apex/"
+    },
+    {
+      "id": "ex-cost-elite-1step-50k",
+      "category": "true_cost_to_funded",
+      "difficulty": "tricky",
+      "firm_slug": "elite",
+      "firm_name": "Elite Trader Funding",
+      "market": "futures",
+      "plan": "1-Step 50K",
+      "account_size_usd": 50000,
+      "prompt": "Without a code, what do the evaluation and the one-time activation fee add up to on Elite Trader Funding 1-Step 50K, if you pass in the first month?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$295"
+        },
+        {
+          "key": "B",
+          "label": "$384"
+        },
+        {
+          "key": "C",
+          "label": "$183"
+        },
+        {
+          "key": "D",
+          "label": "$231.67"
+        }
+      ],
+      "correct_key": "B",
+      "correct_answer": "$384",
+      "explanation": "The evaluation is $207 without a code and the activation fee is $177, so Elite Trader Funding 1-Step 50K comes to $384. You can pay $87 a month instead of the one-time fee.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "eval_price_usd + activation_fee_used_usd",
+      "source_url": "https://elitetraderfunding.app/evaluations",
+      "verified_date": "2026-12-29",
+      "verify_on_site_path": "/prop-firms/elite/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/elite/"
+    },
+    {
+      "id": "ex-cost-daytraders-static-50k",
+      "category": "true_cost_to_funded",
+      "difficulty": "tricky",
+      "firm_slug": "daytraders",
+      "firm_name": "DayTraders.com",
+      "market": "futures",
+      "plan": "Static 50K (ArcTrader)",
+      "account_size_usd": 50000,
+      "prompt": "Without a code, what do the evaluation and the activation fee add up to on DayTraders.com Static 50K (ArcTrader), if you pass in the first month?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$128.43"
+        },
+        {
+          "key": "B",
+          "label": "$50"
+        },
+        {
+          "key": "C",
+          "label": "$45"
+        },
+        {
+          "key": "D",
+          "label": "$169"
+        }
+      ],
+      "correct_key": "B",
+      "correct_answer": "$50",
+      "explanation": "The evaluation is $45 without a code and the activation fee is $5, so DayTraders.com Static 50K (ArcTrader) comes to $50.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "eval_price_usd + activation_fee_used_usd",
+      "source_url": "https://daytraders.com/",
+      "verified_date": "2026-12-24",
+      "verify_on_site_path": "/prop-firms/daytraders/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/daytraders/"
+    },
+    {
+      "id": "ex-cost-ftmo-futures-growth-50k",
+      "category": "true_cost_to_funded",
+      "difficulty": "core",
+      "firm_slug": "ftmo-futures",
+      "firm_name": "FTMO Futures",
+      "market": "futures",
+      "plan": "Growth 50K",
+      "account_size_usd": 50000,
+      "prompt": "Without a code, what do the evaluation and the activation fee add up to on FTMO Futures Growth 50K, if you pass in the first month?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$234"
+        },
+        {
+          "key": "B",
+          "label": "$119"
+        },
+        {
+          "key": "C",
+          "label": "$148"
+        },
+        {
+          "key": "D",
+          "label": "$179"
+        }
+      ],
+      "correct_key": "B",
+      "correct_answer": "$119",
+      "explanation": "The evaluation is $119 without a code and the activation fee is $0, so FTMO Futures Growth 50K comes to $119.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "eval_price_usd + activation_fee_used_usd",
+      "source_url": "https://ftmo.com/en/futures/comparison-table/",
+      "verified_date": "2026-12-24",
+      "verify_on_site_path": "/prop-firms/ftmo-futures/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/ftmo-futures/"
+    },
+    {
+      "id": "ex-cost-mffu-rapid-50k",
+      "category": "true_cost_to_funded",
+      "difficulty": "pro",
+      "firm_slug": "mffu",
+      "firm_name": "MyFundedFutures",
+      "market": "futures",
+      "plan": "Rapid 50K",
+      "account_size_usd": 50000,
+      "prompt": "Without a code, what do the evaluation and the activation fee add up to on MyFundedFutures Rapid 50K, if you pass in the first month?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$209"
+        },
+        {
+          "key": "B",
+          "label": "$147"
+        },
+        {
+          "key": "C",
+          "label": "$300"
+        },
+        {
+          "key": "D",
+          "label": "$245"
+        }
+      ],
+      "correct_key": "A",
+      "correct_answer": "$209",
+      "explanation": "The evaluation is $209 without a code and the activation fee is $0, so MyFundedFutures Rapid 50K comes to $209.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "eval_price_no_code_usd + activation_fee_used_usd",
+      "source_url": "https://myfundedfutures.com/plans/rapid",
+      "verified_date": "2026-12-29",
+      "verify_on_site_path": "/prop-firms/mffu/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/mffu/"
+    },
+    {
+      "id": "ex-dd-topstep-50k",
+      "category": "drawdown_type",
+      "difficulty": "core",
+      "firm_slug": "topstep",
+      "firm_name": "Topstep",
+      "market": "futures",
+      "plan": "Trading Combine 50K (Standard path)",
+      "account_size_usd": 50000,
+      "prompt": "Which type of drawdown does Topstep Trading Combine 50K (Standard path) use?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Split by stage (EOD trailing in the evaluation, intraday trailing once funded)"
+        },
+        {
+          "key": "B",
+          "label": "Intraday trailing (tracks unrealized peak equity during open trades)"
+        },
+        {
+          "key": "C",
+          "label": "Static (fixed floor that does not trail)"
+        },
+        {
+          "key": "D",
+          "label": "End-of-day (EOD) trailing (updates only after daily close)"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "End-of-day (EOD) trailing (updates only after daily close)",
+      "explanation": "The rule on Topstep Trading Combine 50K (Standard path): End-of-day trailing: Max Loss Limit $2,000 (based on highest end-of-day balance).",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "plan_drawdown_type",
+      "source_url": "https://www.topstep.com/express-funded-account-rules",
+      "verified_date": "2026-12-29",
+      "verify_on_site_path": "/prop-firms/topstep/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/topstep/"
+    },
+    {
+      "id": "ex-dd-tpt-classic-50k",
+      "category": "drawdown_type",
+      "difficulty": "pro",
+      "firm_slug": "tpt",
+      "firm_name": "Take Profit Trader",
+      "market": "futures",
+      "plan": "Classic 50K",
+      "account_size_usd": 50000,
+      "prompt": "Which type of drawdown does Take Profit Trader Classic 50K use?",
+      "options": [
+        {
+          "key": "A",
+          "label": "End-of-day (EOD) trailing (updates only after daily close)"
+        },
+        {
+          "key": "B",
+          "label": "Intraday trailing (tracks unrealized peak equity during open trades)"
+        },
+        {
+          "key": "C",
+          "label": "Static (fixed floor that does not trail)"
+        },
+        {
+          "key": "D",
+          "label": "Split by stage (EOD trailing in the evaluation, intraday trailing once funded)"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "Split by stage (EOD trailing in the evaluation, intraday trailing once funded)",
+      "explanation": "The rule on Take Profit Trader Classic 50K: EOD trailing (Test and PRO+); Intraday trailing (PRO).",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "plan_drawdown_type",
+      "source_url": "https://takeprofittrader.com/",
+      "verified_date": "2026-12-26",
+      "verify_on_site_path": "/prop-firms/tpt/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/tpt/"
+    },
+    {
+      "id": "ex-dd-apex-intraday-50k",
+      "category": "drawdown_type",
+      "difficulty": "core",
+      "firm_slug": "apex",
+      "firm_name": "Apex Trader Funding",
+      "market": "futures",
+      "plan": "Intraday Trail 50K",
+      "account_size_usd": 50000,
+      "prompt": "Which type of drawdown does Apex Trader Funding Intraday Trail 50K use?",
+      "options": [
+        {
+          "key": "A",
+          "label": "End-of-day (EOD) trailing (updates only after daily close)"
+        },
+        {
+          "key": "B",
+          "label": "Static (fixed floor that does not trail)"
+        },
+        {
+          "key": "C",
+          "label": "Intraday trailing (tracks unrealized peak equity during open trades)"
+        },
+        {
+          "key": "D",
+          "label": "Split by stage (EOD trailing in the evaluation, intraday trailing once funded)"
+        }
+      ],
+      "correct_key": "C",
+      "correct_answer": "Intraday trailing (tracks unrealized peak equity during open trades)",
+      "explanation": "The rule on Apex Trader Funding Intraday Trail 50K: intraday trailing; evaluation max drawdown $2,000; funded (PA) max drawdown $2,000 with a daily loss limit.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "plan_drawdown_type",
+      "source_url": "https://apextraderfunding.com/",
+      "verified_date": "2026-10-15",
+      "verify_on_site_path": "/prop-firms/apex/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/apex/"
+    },
+    {
+      "id": "ex-dd-daytraders-static-50k",
+      "category": "drawdown_type",
+      "difficulty": "core",
+      "firm_slug": "daytraders",
+      "firm_name": "DayTraders.com",
+      "market": "futures",
+      "plan": "Static 50K (ArcTrader)",
+      "account_size_usd": 50000,
+      "prompt": "Which type of drawdown does DayTraders.com Static 50K (ArcTrader) use?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Intraday trailing (tracks unrealized peak equity during open trades)"
+        },
+        {
+          "key": "B",
+          "label": "Split by stage (EOD trailing in the evaluation, intraday trailing once funded)"
+        },
+        {
+          "key": "C",
+          "label": "End-of-day (EOD) trailing (updates only after daily close)"
+        },
+        {
+          "key": "D",
+          "label": "Static (fixed floor that does not trail)"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "Static (fixed floor that does not trail)",
+      "explanation": "The rule on DayTraders.com Static 50K (ArcTrader): Static.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "plan_drawdown_type",
+      "source_url": "https://daytraders.com/",
+      "verified_date": "2026-12-24",
+      "verify_on_site_path": "/prop-firms/daytraders/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/daytraders/"
+    },
+    {
+      "id": "ex-dd-mffu-rapid-50k",
+      "category": "drawdown_type",
+      "difficulty": "pro",
+      "firm_slug": "mffu",
+      "firm_name": "MyFundedFutures",
+      "market": "futures",
+      "plan": "Rapid 50K",
+      "account_size_usd": 50000,
+      "prompt": "Which type of drawdown does MyFundedFutures Rapid 50K use?",
+      "options": [
+        {
+          "key": "A",
+          "label": "End-of-day (EOD) trailing (updates only after daily close)"
+        },
+        {
+          "key": "B",
+          "label": "Split by stage (EOD trailing in the evaluation, intraday trailing once funded)"
+        },
+        {
+          "key": "C",
+          "label": "Static (fixed floor that does not trail)"
+        },
+        {
+          "key": "D",
+          "label": "Intraday trailing (tracks unrealized peak equity during open trades)"
+        }
+      ],
+      "correct_key": "B",
+      "correct_answer": "Split by stage (EOD trailing in the evaluation, intraday trailing once funded)",
+      "explanation": "The rule on MyFundedFutures Rapid 50K: evaluation: end-of-day trailing; funded: intraday trailing until the buffer is built, then stops at start + $100.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "plan_drawdown_type",
+      "source_url": "https://myfundedfutures.com/plans/rapid",
+      "verified_date": "2026-12-22",
+      "verify_on_site_path": "/prop-firms/mffu/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/mffu/"
+    },
+    {
+      "id": "ex-dd-tradeify-miami-50k",
+      "category": "drawdown_type",
+      "difficulty": "tricky",
+      "firm_slug": "tradeify",
+      "firm_name": "Tradeify",
+      "market": "futures",
+      "plan": "Miami 50K",
+      "account_size_usd": 50000,
+      "prompt": "Which type of drawdown does Tradeify Miami 50K use?",
+      "options": [
+        {
+          "key": "A",
+          "label": "End-of-day (EOD) trailing (updates only after daily close)"
+        },
+        {
+          "key": "B",
+          "label": "Intraday trailing (tracks unrealized peak equity during open trades)"
+        },
+        {
+          "key": "C",
+          "label": "Static (fixed floor that does not trail)"
+        },
+        {
+          "key": "D",
+          "label": "Split by stage (EOD trailing in the evaluation, intraday trailing once funded)"
+        }
+      ],
+      "correct_key": "C",
+      "correct_answer": "Static (fixed floor that does not trail)",
+      "explanation": "The rule on Tradeify Miami 50K: Static.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "plan_drawdown_type",
+      "source_url": "https://tradeify.co/",
+      "verified_date": "2026-11-25",
+      "verify_on_site_path": "/prop-firms/tradeify/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/tradeify/"
+    },
+    {
+      "id": "ex-dd-ftmo-futures-pro-50k",
+      "category": "drawdown_type",
+      "difficulty": "core",
+      "firm_slug": "ftmo-futures",
+      "firm_name": "FTMO Futures",
+      "market": "futures",
+      "plan": "Pro 50K",
+      "account_size_usd": 50000,
+      "prompt": "Which type of drawdown does FTMO Futures Pro 50K use?",
+      "options": [
+        {
+          "key": "A",
+          "label": "End-of-day (EOD) trailing (updates only after daily close)"
+        },
+        {
+          "key": "B",
+          "label": "Static (fixed floor that does not trail)"
+        },
+        {
+          "key": "C",
+          "label": "Intraday trailing (tracks unrealized peak equity during open trades)"
+        },
+        {
+          "key": "D",
+          "label": "Split by stage (EOD trailing in the evaluation, intraday trailing once funded)"
+        }
+      ],
+      "correct_key": "A",
+      "correct_answer": "End-of-day (EOD) trailing (updates only after daily close)",
+      "explanation": "The rule on FTMO Futures Pro 50K: EOD trailing, $3,000.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "plan_drawdown_type",
+      "source_url": "https://ftmo.com/en/futures/trading-objectives-and-rules/",
+      "verified_date": "2026-12-22",
+      "verify_on_site_path": "/prop-firms/ftmo-futures/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/ftmo-futures/"
+    },
+    {
+      "id": "ex-lim-daytraders-static-50k",
+      "category": "daily_loss_limit",
+      "difficulty": "tricky",
+      "firm_slug": "daytraders",
+      "firm_name": "DayTraders.com",
+      "market": "futures",
+      "plan": "Static 50K (ArcTrader)",
+      "account_size_usd": 50000,
+      "prompt": "What is the maximum loss limit on DayTraders.com Static 50K (ArcTrader)?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$800"
+        },
+        {
+          "key": "B",
+          "label": "$650"
+        },
+        {
+          "key": "C",
+          "label": "$1,600"
+        },
+        {
+          "key": "D",
+          "label": "$1,000"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "$1,000",
+      "explanation": "DayTraders.com Static 50K (ArcTrader) has a $1,000 maximum loss limit.",
+      "source_ledger": "data/processed/futures-prop-limits-zplans1223.csv",
+      "source_field": "max_loss_usd",
+      "source_url": "https://daytraders.com/",
+      "verified_date": "2026-12-24",
+      "verify_on_site_path": "/prop-firms/daytraders/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/daytraders/"
+    },
+    {
+      "id": "ex-lim-ftmo-futures-pro-50k-max",
+      "category": "daily_loss_limit",
+      "difficulty": "core",
+      "firm_slug": "ftmo-futures",
+      "firm_name": "FTMO Futures",
+      "market": "futures",
+      "plan": "Pro 50K",
+      "account_size_usd": 50000,
+      "prompt": "What is the maximum loss limit on FTMO Futures Pro 50K?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$2,250"
+        },
+        {
+          "key": "B",
+          "label": "$2,500"
+        },
+        {
+          "key": "C",
+          "label": "$1,750"
+        },
+        {
+          "key": "D",
+          "label": "$3,000"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "$3,000",
+      "explanation": "FTMO Futures Pro 50K has a $3,000 maximum loss limit.",
+      "source_ledger": "data/processed/futures-prop-limits-zgap1223.csv",
+      "source_field": "max_loss_usd",
+      "source_url": "https://ftmo.com/en/futures/comparison-table/",
+      "verified_date": "2026-12-22",
+      "verify_on_site_path": "/prop-firms/ftmo-futures/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/ftmo-futures/"
+    },
+    {
+      "id": "ex-lim-ftmo-futures-pro-50k-dll",
+      "category": "daily_loss_limit",
+      "difficulty": "tricky",
+      "firm_slug": "ftmo-futures",
+      "firm_name": "FTMO Futures",
+      "market": "futures",
+      "plan": "Pro 50K",
+      "account_size_usd": 50000,
+      "prompt": "What is the daily loss limit on FTMO Futures Pro 50K?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$800"
+        },
+        {
+          "key": "B",
+          "label": "$1,200"
+        },
+        {
+          "key": "C",
+          "label": "$1,100"
+        },
+        {
+          "key": "D",
+          "label": "$1,000"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "$1,000",
+      "explanation": "FTMO Futures Pro 50K has a $1,000 daily loss limit.",
+      "source_ledger": "data/processed/futures-prop-limits-zgap1223.csv",
+      "source_field": "daily_loss_usd",
+      "source_url": "https://ftmo.com/en/futures/comparison-table/",
+      "verified_date": "2026-12-22",
+      "verify_on_site_path": "/prop-firms/ftmo-futures/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/ftmo-futures/"
+    },
+    {
+      "id": "ex-lim-mffu-rapideod-dll-50k",
+      "category": "daily_loss_limit",
+      "difficulty": "tricky",
+      "firm_slug": "mffu",
+      "firm_name": "MyFundedFutures",
+      "market": "futures",
+      "plan": "Rapid EOD 50K with daily loss limit",
+      "account_size_usd": 50000,
+      "prompt": "What is the daily loss limit on MyFundedFutures Rapid EOD 50K with daily loss limit?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$1,000"
+        },
+        {
+          "key": "B",
+          "label": "$1,200"
+        },
+        {
+          "key": "C",
+          "label": "$800"
+        },
+        {
+          "key": "D",
+          "label": "$1,100"
+        }
+      ],
+      "correct_key": "A",
+      "correct_answer": "$1,000",
+      "explanation": "MyFundedFutures Rapid EOD 50K with daily loss limit has a $1,000 daily loss limit.",
+      "source_ledger": "data/processed/futures-prop-limits-zplans1223.csv",
+      "source_field": "daily_loss_usd",
+      "source_url": "https://help.myfundedfutures.com/en/articles/18337038-rapid-eod-with-dll-a-detailed-look",
+      "verified_date": "2026-12-24",
+      "verify_on_site_path": "/prop-firms/mffu/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/mffu/"
+    },
+    {
+      "id": "ex-dll-ftmo-forex",
+      "category": "daily_loss_limit",
+      "difficulty": "core",
+      "firm_slug": "ftmo",
+      "firm_name": "FTMO",
+      "market": "forex",
+      "plan": "1-Step 100K",
+      "account_size_usd": 100000,
+      "prompt": "What is the daily loss limit on FTMO 1-Step 100K, as a percentage?",
+      "options": [
+        {
+          "key": "A",
+          "label": "4%"
+        },
+        {
+          "key": "B",
+          "label": "2%"
+        },
+        {
+          "key": "C",
+          "label": "3%"
+        },
+        {
+          "key": "D",
+          "label": "5%"
+        }
+      ],
+      "correct_key": "C",
+      "correct_answer": "3%",
+      "explanation": "FTMO 1-Step 100K has a 3% daily loss limit.",
+      "source_ledger": "data/published/prop-forex.csv",
+      "source_field": "plan_daily_loss",
+      "source_url": "https://ftmo.com/en/#pricing-instant",
+      "verified_date": "2026-12-22",
+      "verify_on_site_path": "/prop-firms/forex/ftmo/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/forex/ftmo/"
+    },
+    {
+      "id": "ex-dll-ftmo-2step-forex",
+      "category": "daily_loss_limit",
+      "difficulty": "core",
+      "firm_slug": "ftmo",
+      "firm_name": "FTMO",
+      "market": "forex",
+      "plan": "2-Step 100K",
+      "account_size_usd": 100000,
+      "prompt": "What is the maximum loss limit on FTMO 2-Step 100K, as a percentage?",
+      "options": [
+        {
+          "key": "A",
+          "label": "8%"
+        },
+        {
+          "key": "B",
+          "label": "6%"
+        },
+        {
+          "key": "C",
+          "label": "10%"
+        },
+        {
+          "key": "D",
+          "label": "12%"
+        }
+      ],
+      "correct_key": "C",
+      "correct_answer": "10%",
+      "explanation": "FTMO 2-Step 100K has a 10% maximum loss limit.",
+      "source_ledger": "data/published/prop-forex.csv",
+      "source_field": "plan_max_loss",
+      "source_url": "https://ftmo.com/en/",
+      "verified_date": "2026-12-22",
+      "verify_on_site_path": "/prop-firms/forex/ftmo/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/forex/ftmo/"
+    },
+    {
+      "id": "ex-dll-breakout-crypto",
+      "category": "daily_loss_limit",
+      "difficulty": "core",
+      "firm_slug": "breakout",
+      "firm_name": "Breakout",
+      "market": "crypto",
+      "plan": "1-Step Classic 50K",
+      "account_size_usd": 50000,
+      "prompt": "What is the daily loss limit on Breakout 1-Step Classic 50K, as a percentage?",
+      "options": [
+        {
+          "key": "A",
+          "label": "2%"
+        },
+        {
+          "key": "B",
+          "label": "4%"
+        },
+        {
+          "key": "C",
+          "label": "5%"
+        },
+        {
+          "key": "D",
+          "label": "3%"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "3%",
+      "explanation": "Breakout 1-Step Classic 50K has a 3% daily loss limit.",
+      "source_ledger": "data/published/prop-crypto.csv",
+      "source_field": "plan_daily_loss",
+      "source_url": "https://www.breakoutprop.com/",
+      "verified_date": "2026-10-19",
+      "verify_on_site_path": "/prop-firms/crypto/breakout/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/crypto/breakout/"
+    },
+    {
+      "id": "ex-max-vanquish-stocks",
+      "category": "daily_loss_limit",
+      "difficulty": "tricky",
+      "firm_slug": "vanquish-trader",
+      "firm_name": "Vanquish Trader",
+      "market": "stocks",
+      "plan": "Advanced Options 50K",
+      "account_size_usd": 50000,
+      "prompt": "What is the maximum loss limit on Vanquish Trader Advanced Options 50K, as a percentage?",
+      "options": [
+        {
+          "key": "A",
+          "label": "3%"
+        },
+        {
+          "key": "B",
+          "label": "6%"
+        },
+        {
+          "key": "C",
+          "label": "5%"
+        },
+        {
+          "key": "D",
+          "label": "4%"
+        }
+      ],
+      "correct_key": "C",
+      "correct_answer": "5%",
+      "explanation": "Vanquish Trader Advanced Options 50K has a 5% maximum loss limit.",
+      "source_ledger": "data/published/prop-stocks.csv",
+      "source_field": "plan_max_loss",
+      "source_url": "https://support.vanquishtrader.com/en/articles/11585998-advanced-options-plan-evaluation-rules-overview",
+      "verified_date": "2026-12-22",
+      "verify_on_site_path": "/prop-firms/stocks/vanquish-trader/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/stocks/vanquish-trader/"
+    },
+    {
+      "id": "ex-cons-topstep-combine",
+      "category": "consistency_rule",
+      "difficulty": "tricky",
+      "firm_slug": "topstep",
+      "firm_name": "Topstep",
+      "market": "futures",
+      "plan": "Trading Combine 50K (Standard path)",
+      "account_size_usd": 50000,
+      "prompt": "Consistency rule at Topstep: in the Trading Combine, what share of the profit target is the cap on your best day?",
+      "options": [
+        {
+          "key": "A",
+          "label": "55%"
+        },
+        {
+          "key": "B",
+          "label": "40%"
+        },
+        {
+          "key": "C",
+          "label": "45%"
+        },
+        {
+          "key": "D",
+          "label": "50%"
+        }
+      ],
+      "correct_key": "A",
+      "correct_answer": "55%",
+      "explanation": "Topstep caps your best day at 55% of the profit target in the Trading Combine.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "consistency_rule",
+      "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy",
+      "verified_date": "2026-12-29",
+      "verify_on_site_path": "/prop-firms/topstep/payout-rules/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/topstep/payout-rules/"
+    },
+    {
+      "id": "ex-cons-topstep-xfa",
+      "category": "consistency_rule",
+      "difficulty": "pro",
+      "firm_slug": "topstep",
+      "firm_name": "Topstep",
+      "market": "futures",
+      "plan": "Trading Combine 50K (Standard path)",
+      "account_size_usd": 50000,
+      "prompt": "Consistency rule at Topstep: on the Consistency payout path of its Express Funded Account, what share of total profit is the cap on your best day?",
+      "options": [
+        {
+          "key": "A",
+          "label": "30%"
+        },
+        {
+          "key": "B",
+          "label": "35%"
+        },
+        {
+          "key": "C",
+          "label": "45%"
+        },
+        {
+          "key": "D",
+          "label": "40%"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "40%",
+      "explanation": "Topstep caps your best day at 40% of total profit on the Consistency payout path of its Express Funded Account.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "consistency_rule",
+      "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy",
+      "verified_date": "2026-12-29",
+      "verify_on_site_path": "/prop-firms/topstep/payout-rules/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/topstep/payout-rules/"
+    },
+    {
+      "id": "ex-cons-tpt-test",
+      "category": "consistency_rule",
+      "difficulty": "core",
+      "firm_slug": "tpt",
+      "firm_name": "Take Profit Trader",
+      "market": "futures",
+      "plan": "Classic 50K",
+      "account_size_usd": 50000,
+      "prompt": "Consistency rule at Take Profit Trader: in its Test (the evaluation), what share of total net profit is the cap on your best day?",
+      "options": [
+        {
+          "key": "A",
+          "label": "50%"
+        },
+        {
+          "key": "B",
+          "label": "40%"
+        },
+        {
+          "key": "C",
+          "label": "45%"
+        },
+        {
+          "key": "D",
+          "label": "55%"
+        }
+      ],
+      "correct_key": "A",
+      "correct_answer": "50%",
+      "explanation": "Take Profit Trader caps your best day at 50% of total net profit in its Test (the evaluation).",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "consistency_rule",
+      "source_url": "https://takeprofittraderhelp.zendesk.com/hc/en-us/articles/15170316538013-Rule-5-Be-Consistent",
+      "verified_date": "2026-12-26",
+      "verify_on_site_path": "/prop-firms/tpt/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/tpt/"
+    },
+    {
+      "id": "ex-cons-mffu-rapideod",
+      "category": "consistency_rule",
+      "difficulty": "pro",
+      "firm_slug": "mffu",
+      "firm_name": "MyFundedFutures",
+      "market": "futures",
+      "plan": "Rapid EOD 50K",
+      "account_size_usd": 50000,
+      "prompt": "Consistency rule at MyFundedFutures: in the Rapid EOD evaluation, what share of total profit is the cap on your best day?",
+      "options": [
+        {
+          "key": "A",
+          "label": "30%"
+        },
+        {
+          "key": "B",
+          "label": "35%"
+        },
+        {
+          "key": "C",
+          "label": "25%"
+        },
+        {
+          "key": "D",
+          "label": "20%"
+        }
+      ],
+      "correct_key": "A",
+      "correct_answer": "30%",
+      "explanation": "MyFundedFutures caps your best day at 30% of total profit in the Rapid EOD evaluation.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "consistency_rule",
+      "source_url": "https://myfundedfutures.com/plans/pro",
+      "verified_date": "2026-12-22",
+      "verify_on_site_path": "/prop-firms/mffu/payout-rules/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/mffu/payout-rules/"
+    },
+    {
+      "id": "ex-cons-lucidflex-eval",
+      "category": "consistency_rule",
+      "difficulty": "tricky",
+      "firm_slug": "lucid",
+      "firm_name": "Lucid Trading",
+      "market": "futures",
+      "plan": "LucidFlex 50K",
+      "account_size_usd": 50000,
+      "prompt": "Consistency rule at Lucid Trading: in the LucidFlex evaluation, without the paid add-on, what share of total profit is the cap on your best day?",
+      "options": [
+        {
+          "key": "A",
+          "label": "40%"
+        },
+        {
+          "key": "B",
+          "label": "30%"
+        },
+        {
+          "key": "C",
+          "label": "35%"
+        },
+        {
+          "key": "D",
+          "label": "45%"
+        }
+      ],
+      "correct_key": "A",
+      "correct_answer": "40%",
+      "explanation": "Lucid Trading caps your best day at 40% of total profit in the LucidFlex evaluation, without the paid add-on.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "consistency_rule",
+      "source_url": "https://support.lucidtrading.com/en/articles/12890109-lucidpro-consistency-percentage",
+      "verified_date": "2026-12-19",
+      "verify_on_site_path": "/prop-firms/lucid/payout-rules/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/lucid/payout-rules/"
+    },
+    {
+      "id": "ex-cons-alpha-advanced",
+      "category": "consistency_rule",
+      "difficulty": "tricky",
+      "firm_slug": "alpha-futures",
+      "firm_name": "Alpha Futures",
+      "market": "futures",
+      "plan": "Advanced 50K Evaluation",
+      "account_size_usd": 50000,
+      "prompt": "Consistency rule at Alpha Futures: in the Advanced evaluation, what share of total profit is the cap on your best day?",
+      "options": [
+        {
+          "key": "A",
+          "label": "40%"
+        },
+        {
+          "key": "B",
+          "label": "35%"
+        },
+        {
+          "key": "C",
+          "label": "30%"
+        },
+        {
+          "key": "D",
+          "label": "45%"
+        }
+      ],
+      "correct_key": "A",
+      "correct_answer": "40%",
+      "explanation": "Alpha Futures caps your best day at 40% of total profit in the Advanced evaluation.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "consistency_rule",
+      "source_url": "https://alpha-futures.com/",
+      "verified_date": "2026-12-24",
+      "verify_on_site_path": "/prop-firms/alpha-futures/payout-rules/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/alpha-futures/payout-rules/"
+    },
+    {
+      "id": "ex-cons-apex-funded",
+      "category": "consistency_rule",
+      "difficulty": "pro",
+      "firm_slug": "apex",
+      "firm_name": "Apex Trader Funding",
+      "market": "futures",
+      "plan": "EOD Trail 50K",
+      "account_size_usd": 50000,
+      "prompt": "Consistency rule at Apex Trader Funding: when you ask for a payout from a funded Performance Account (PA), what share of profit since your last payout is the cap on your best day?",
+      "options": [
+        {
+          "key": "A",
+          "label": "55%"
+        },
+        {
+          "key": "B",
+          "label": "40%"
+        },
+        {
+          "key": "C",
+          "label": "45%"
+        },
+        {
+          "key": "D",
+          "label": "50%"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "50%",
+      "explanation": "Apex Trader Funding caps your best day at 50% of profit since your last payout when you ask for a payout from a funded Performance Account (PA).",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "consistency_rule",
+      "source_url": "https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/",
+      "verified_date": "2026-10-15",
+      "verify_on_site_path": "/prop-firms/apex/payout-rules/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/apex/payout-rules/"
+    },
+    {
+      "id": "ex-pay-topstep-min",
+      "category": "payout_rules",
+      "difficulty": "core",
+      "firm_slug": "topstep",
+      "firm_name": "Topstep",
+      "market": "futures",
+      "plan": "Trading Combine 50K (Standard path)",
+      "account_size_usd": 50000,
+      "prompt": "What is the smallest payout you can ask for from a Topstep Express Funded Account?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$125"
+        },
+        {
+          "key": "B",
+          "label": "$100"
+        },
+        {
+          "key": "C",
+          "label": "$50"
+        },
+        {
+          "key": "D",
+          "label": "$150"
+        }
+      ],
+      "correct_key": "A",
+      "correct_answer": "$125",
+      "explanation": "The smallest payout you can ask for from a Topstep Express Funded Account is $125.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "payout_minimum",
+      "source_url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy",
+      "verified_date": "2026-12-29",
+      "verify_on_site_path": "/prop-firms/topstep/payout-rules/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/topstep/payout-rules/"
+    },
+    {
+      "id": "ex-pay-apex-min",
+      "category": "payout_rules",
+      "difficulty": "core",
+      "firm_slug": "apex",
+      "firm_name": "Apex Trader Funding",
+      "market": "futures",
+      "plan": "EOD Trail 50K",
+      "account_size_usd": 50000,
+      "prompt": "What is the smallest payout you can ask for from an Apex Trader Funding Performance Account (PA)?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$150"
+        },
+        {
+          "key": "B",
+          "label": "$200"
+        },
+        {
+          "key": "C",
+          "label": "$250"
+        },
+        {
+          "key": "D",
+          "label": "$500"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "$500",
+      "explanation": "The smallest payout you can ask for from an Apex Trader Funding Performance Account (PA) is $500.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "payout_minimum",
+      "source_url": "https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/",
+      "verified_date": "2026-10-15",
+      "verify_on_site_path": "/prop-firms/apex/payout-rules/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/apex/payout-rules/"
+    },
+    {
+      "id": "ex-pay-lucid-min",
+      "category": "payout_rules",
+      "difficulty": "core",
+      "firm_slug": "lucid",
+      "firm_name": "Lucid Trading",
+      "market": "futures",
+      "plan": "LucidFlex 50K",
+      "account_size_usd": 50000,
+      "prompt": "What is the smallest payout you can ask for from a Lucid Trading LucidFlex account?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$150"
+        },
+        {
+          "key": "B",
+          "label": "$250"
+        },
+        {
+          "key": "C",
+          "label": "$200"
+        },
+        {
+          "key": "D",
+          "label": "$500"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "$500",
+      "explanation": "The smallest payout you can ask for from a Lucid Trading LucidFlex account is $500.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "payout_minimum",
+      "source_url": "https://support.lucidtrading.com/en/articles/15997266-luciddaily-payouts",
+      "verified_date": "2026-12-19",
+      "verify_on_site_path": "/prop-firms/lucid/payout-rules/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/lucid/payout-rules/"
+    },
+    {
+      "id": "ex-pay-ftmo-futures-min",
+      "category": "payout_rules",
+      "difficulty": "tricky",
+      "firm_slug": "ftmo-futures",
+      "firm_name": "FTMO Futures",
+      "market": "futures",
+      "plan": "Growth 50K",
+      "account_size_usd": 50000,
+      "prompt": "What is the smallest payout you can ask for from a funded FTMO Futures account?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$100"
+        },
+        {
+          "key": "B",
+          "label": "$125"
+        },
+        {
+          "key": "C",
+          "label": "$20"
+        },
+        {
+          "key": "D",
+          "label": "$50"
+        }
+      ],
+      "correct_key": "C",
+      "correct_answer": "$20",
+      "explanation": "The smallest payout you can ask for from a funded FTMO Futures account is $20.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "payout_minimum",
+      "source_url": "https://ftmo.com/en/futures/faq/how-do-i-withdraw-my-payout-from-a-sim-funded-account/",
+      "verified_date": "2026-12-22",
+      "verify_on_site_path": "/prop-firms/ftmo-futures/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/ftmo-futures/"
+    },
+    {
+      "id": "ex-pay-alpha-zero-min",
+      "category": "payout_rules",
+      "difficulty": "tricky",
+      "firm_slug": "alpha-futures",
+      "firm_name": "Alpha Futures",
+      "market": "futures",
+      "plan": "Zero 50K Evaluation",
+      "account_size_usd": 50000,
+      "prompt": "What is the smallest payout you can ask for from an Alpha Futures Zero qualified account?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$250"
+        },
+        {
+          "key": "B",
+          "label": "$150"
+        },
+        {
+          "key": "C",
+          "label": "$200"
+        },
+        {
+          "key": "D",
+          "label": "$125"
+        }
+      ],
+      "correct_key": "C",
+      "correct_answer": "$200",
+      "explanation": "The smallest payout you can ask for from an Alpha Futures Zero qualified account is $200.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "payout_minimum",
+      "source_url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+      "verified_date": "2026-12-24",
+      "verify_on_site_path": "/prop-firms/alpha-futures/payout-rules/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/alpha-futures/payout-rules/"
+    },
+    {
+      "id": "ex-pay-tradeify-growth-50k-min",
+      "category": "payout_rules",
+      "difficulty": "pro",
+      "firm_slug": "tradeify",
+      "firm_name": "Tradeify",
+      "market": "futures",
+      "plan": "Growth Gauntlet 50K",
+      "account_size_usd": 50000,
+      "prompt": "What is the smallest payout you can ask for from a funded Tradeify Growth Gauntlet 50K account?",
+      "options": [
+        {
+          "key": "A",
+          "label": "$250"
+        },
+        {
+          "key": "B",
+          "label": "$200"
+        },
+        {
+          "key": "C",
+          "label": "$500"
+        },
+        {
+          "key": "D",
+          "label": "$150"
+        }
+      ],
+      "correct_key": "C",
+      "correct_answer": "$500",
+      "explanation": "The smallest payout you can ask for from a funded Tradeify Growth Gauntlet 50K account is $500.",
+      "source_ledger": "data/published/futures-prop-us.csv",
+      "source_field": "payout_minimum",
+      "source_url": "https://tradeify.co/post/best-futures-prop-firms-for-indian-traders-in-2026",
+      "verified_date": "2026-11-25",
+      "verify_on_site_path": "/prop-firms/tradeify/payout-rules/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/tradeify/payout-rules/"
+    },
+    {
+      "id": "ex-rate-topstep-pass",
+      "category": "published_rates",
+      "difficulty": "tricky",
+      "firm_slug": "topstep",
+      "firm_name": "Topstep",
+      "market": "futures",
+      "plan": null,
+      "account_size_usd": null,
+      "prompt": "By Topstep's own figure for 2025, what share of Trading Combines were passed?",
+      "options": [
+        {
+          "key": "A",
+          "label": "25.07%"
+        },
+        {
+          "key": "B",
+          "label": "19.95%"
+        },
+        {
+          "key": "C",
+          "label": "21.1%"
+        },
+        {
+          "key": "D",
+          "label": "16.8%"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "16.8%",
+      "explanation": "Topstep's own figure for 2025: 16.8% of Trading Combines were passed.",
+      "source_ledger": "data/published/prop-firm-published-rates.csv",
+      "source_field": "value_pct",
+      "source_url": "https://www.topstep.com/topstep-prop",
+      "verified_date": "2026-12-29",
+      "verify_on_site_path": "/prop-firms/pass-and-payout-rates/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/pass-and-payout-rates/"
+    },
+    {
+      "id": "ex-rate-topstep-payout",
+      "category": "published_rates",
+      "difficulty": "pro",
+      "firm_slug": "topstep",
+      "firm_name": "Topstep",
+      "market": "futures",
+      "plan": null,
+      "account_size_usd": null,
+      "prompt": "By Topstep's own figure for 2025, what share of funded-level traders received a payout?",
+      "options": [
+        {
+          "key": "A",
+          "label": "20.4%"
+        },
+        {
+          "key": "B",
+          "label": "33.3%"
+        },
+        {
+          "key": "C",
+          "label": "28.43%"
+        },
+        {
+          "key": "D",
+          "label": "25.07%"
+        }
+      ],
+      "correct_key": "B",
+      "correct_answer": "33.3%",
+      "explanation": "Topstep's own figure for 2025: 33.3% of funded-level traders received a payout.",
+      "source_ledger": "data/published/prop-firm-published-rates.csv",
+      "source_field": "value_pct",
+      "source_url": "https://www.topstep.com/topstep-prop",
+      "verified_date": "2026-12-29",
+      "verify_on_site_path": "/prop-firms/pass-and-payout-rates/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/pass-and-payout-rates/"
+    },
+    {
+      "id": "ex-rate-tradeify-payout",
+      "category": "published_rates",
+      "difficulty": "pro",
+      "firm_slug": "tradeify",
+      "firm_name": "Tradeify",
+      "market": "futures",
+      "plan": null,
+      "account_size_usd": null,
+      "prompt": "By Tradeify's own figure for Aug 2025 to Jul 2026, what share of funded-level traders received a payout?",
+      "options": [
+        {
+          "key": "A",
+          "label": "36%"
+        },
+        {
+          "key": "B",
+          "label": "28.5%"
+        },
+        {
+          "key": "C",
+          "label": "19.97%"
+        },
+        {
+          "key": "D",
+          "label": "32.17%"
+        }
+      ],
+      "correct_key": "B",
+      "correct_answer": "28.5%",
+      "explanation": "Tradeify's own figure for Aug 2025 to Jul 2026: 28.5% of funded-level traders received a payout.",
+      "source_ledger": "data/published/prop-firm-published-rates.csv",
+      "source_field": "value_pct",
+      "source_url": "https://tradeify.co/select-plan",
+      "verified_date": "2026-12-29",
+      "verify_on_site_path": "/prop-firms/pass-and-payout-rates/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/pass-and-payout-rates/"
+    },
+    {
+      "id": "ex-rate-tpt-pass",
+      "category": "published_rates",
+      "difficulty": "tricky",
+      "firm_slug": "tpt",
+      "firm_name": "Take Profit Trader",
+      "market": "futures",
+      "plan": null,
+      "account_size_usd": null,
+      "prompt": "By Take Profit Trader's own figure for 2025, what share of Trading Tests were passed?",
+      "options": [
+        {
+          "key": "A",
+          "label": "25.07%"
+        },
+        {
+          "key": "B",
+          "label": "51.8%"
+        },
+        {
+          "key": "C",
+          "label": "40.3%"
+        },
+        {
+          "key": "D",
+          "label": "36.22%"
+        }
+      ],
+      "correct_key": "D",
+      "correct_answer": "36.22%",
+      "explanation": "Take Profit Trader's own figure for 2025: 36.22% of Trading Tests were passed.",
+      "source_ledger": "data/published/prop-firm-published-rates.csv",
+      "source_field": "value_pct",
+      "source_url": "https://takeprofittrader.com/",
+      "verified_date": "2026-12-29",
+      "verify_on_site_path": "/prop-firms/pass-and-payout-rates/",
+      "verify_on_site_url": "https://tradinglookup.com/prop-firms/pass-and-payout-rates/"
+    }
+  ]
+}

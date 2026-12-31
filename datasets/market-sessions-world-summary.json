@@ -1,0 +1,384 @@
+{
+ "dataset": "market-sessions-world",
+ "title": "Trading hours and holidays of large exchanges, from the exchanges' own pages (data API)",
+ "as_of": "2026-12-26",
+ "version": "0.1.0",
+ "entities": [
+  {
+   "entity_slug": "lse",
+   "entity_name": "London Stock Exchange",
+   "short": "LSE",
+   "country": "GB",
+   "tz": "Europe/London",
+   "mic": "XLON",
+   "homepage": "https://www.londonstockexchange.com/",
+   "listed_from": "",
+   "listed_to": "",
+   "sources": [
+    {
+     "key": "lse-faq",
+     "url": "https://www.londonstockexchange.com/en/resources/faqs/personal-investing",
+     "purpose": "LSE trading hours",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-26",
+     "sha256": "02940936829194eb209a18467944f9d67f7fbc652744189f2a95b869219f93bc"
+    }
+   ]
+  },
+  {
+   "entity_slug": "jpx",
+   "entity_name": "Tokyo Stock Exchange",
+   "short": "TSE",
+   "country": "JP",
+   "tz": "Asia/Tokyo",
+   "mic": "XTKS",
+   "homepage": "https://www.jpx.co.jp/english/",
+   "listed_from": "2026-01-01",
+   "listed_to": "2027-12-31",
+   "sources": [
+    {
+     "key": "jpx-hours",
+     "url": "https://www.jpx.co.jp/english/equities/trading/domestic/01.html",
+     "purpose": "Tokyo Stock Exchange trading hours",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-26",
+     "sha256": "ca2122205bfa27c2a53b592ca6b56af353043228ebf3087dc791f0fdc3631282"
+    },
+    {
+     "key": "jpx-holidays",
+     "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html",
+     "purpose": "JPX market holidays 2026 and 2027",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-26",
+     "sha256": "d66a69301c454ae1c45541e587da4db964cae42ba843f146162c1feb2da47e85"
+    }
+   ]
+  },
+  {
+   "entity_slug": "hkex",
+   "entity_name": "Hong Kong Stock Exchange",
+   "short": "HKEX",
+   "country": "HK",
+   "tz": "Asia/Hong_Kong",
+   "mic": "XHKG",
+   "homepage": "https://www.hkex.com.hk/",
+   "listed_from": "2026-01-01",
+   "listed_to": "2027-12-31",
+   "sources": [
+    {
+     "key": "hkex-hours",
+     "url": "https://www.hkex.com.hk/Services/Trading-hours-and-Severe-Weather-Arrangements/Trading-Hours/Securities-Market?sc_lang=en",
+     "purpose": "Hong Kong securities market trading hours",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-26",
+     "sha256": "7d066e664388fed0db1b3b3d138750f0db7e07a71235ac361c1d0261fc3925ce"
+    },
+    {
+     "key": "hkex-circular-2026",
+     "url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2025/ce_SEHK_CT_075_2025.pdf",
+     "purpose": "Hong Kong securities market holiday schedule 2026",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 783afe4db4e8e410…",
+     "checked_at": "2026-12-26",
+     "sha256": "b61ed330b1d743958673ad62d3d9b972a42e114d5ecedbac2aff2128e7d26aad"
+    },
+    {
+     "key": "hkex-circular-2027",
+     "url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_077_2026.pdf",
+     "purpose": "Hong Kong securities market holiday schedule 2027",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 dce85f7ecb6b1303…",
+     "checked_at": "2026-12-26",
+     "sha256": "92073530828a242d328aa05d79b46466890d3a348dc21271dce9db9e96dacf54"
+    }
+   ]
+  },
+  {
+   "entity_slug": "asx",
+   "entity_name": "Australian Securities Exchange",
+   "short": "ASX",
+   "country": "AU",
+   "tz": "Australia/Sydney",
+   "mic": "XASX",
+   "homepage": "https://www.asx.com.au/",
+   "listed_from": "2026-01-01",
+   "listed_to": "2027-12-31",
+   "sources": [
+    {
+     "key": "asx-hours",
+     "url": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours",
+     "purpose": "ASX cash market trading hours",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-26",
+     "sha256": "8ea47d83bf03374f90a2722042afc8ad90d2f312e0d368380d29a7b373085737"
+    },
+    {
+     "key": "asx-calendar",
+     "url": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar",
+     "purpose": "ASX trading calendars 2026 and 2027",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-26",
+     "sha256": "973773dc60d867e6e2b0411b5b24fafc44b22bbf53d55294618ac9641aa68ff9"
+    }
+   ]
+  },
+  {
+   "entity_slug": "tsx",
+   "entity_name": "Toronto Stock Exchange",
+   "short": "TSX",
+   "country": "CA",
+   "tz": "America/Toronto",
+   "mic": "XTSE",
+   "homepage": "https://www.tsx.com/",
+   "listed_from": "2026-01-01",
+   "listed_to": "2027-12-31",
+   "sources": [
+    {
+     "key": "tsx-hours",
+     "url": "https://www.tsx.com/en/trading/calendars-and-trading-hours/trading-hours",
+     "purpose": "TSX trading hours",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-26",
+     "sha256": "38f23c2dc79b5d8c33ad27078857b11bb06c7016c64bd23d07a863f4779cee22"
+    },
+    {
+     "key": "tsx-holidays",
+     "url": "https://www.tsx.com/en/trading/calendars-and-trading-hours/calendar",
+     "purpose": "TSX market holidays 2026 and 2027",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-26",
+     "sha256": "e2cea853f75e18e616fefb80d3ff49e542b2934b9c34f8ffe079523abf4f3fbd"
+    }
+   ]
+  },
+  {
+   "entity_slug": "xetra",
+   "entity_name": "Deutsche Börse Xetra",
+   "short": "Xetra",
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "mic": "XETR",
+   "homepage": "https://www.cashmarket.deutsche-boerse.com/",
+   "listed_from": "2026-01-01",
+   "listed_to": "2027-12-29",
+   "sources": [
+    {
+     "key": "xetra-calendar",
+     "url": "https://www.cashmarket.deutsche-boerse.com/cash-en/trading/trading-calendar-and-trading-hours",
+     "purpose": "Xetra trading hours and non-trading days 2027",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-26",
+     "sha256": "608f17992b4855cc1e42f0145014a3a4bdcbc400a58f2a6dd57ef0978351facb"
+    },
+    {
+     "key": "xetra-calendar-2026",
+     "url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/4481276/1b643791fcb4d60bdd7f25efad3f4626/data/deutsche-boerse-trading-calendar-2026.pdf",
+     "purpose": "Xetra trading calendar 2026",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 1edfc7b737ae1f5f…",
+     "checked_at": "2026-12-26",
+     "sha256": "af0c86fea458dedcdef9dad3e47413237ff2b213d400076dd6630d82a2deafc6"
+    },
+    {
+     "key": "xetra-final-2026",
+     "url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/5673886/22764993c4b1617c5f465186066344e6/data/Final%20trading%20session%202026.pdf",
+     "purpose": "Xetra final trading session 2026",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "pdf sha256 d3618ef9738a3cae…",
+     "checked_at": "2026-12-26",
+     "sha256": "ce21c8bf04c2de4b1d64b5002d95284f96c46e1309bdc3a273ad71c3842f1546"
+    }
+   ]
+  },
+  {
+   "entity_slug": "euronext-paris",
+   "entity_name": "Euronext Paris",
+   "short": "Euronext Paris",
+   "country": "FR",
+   "tz": "Europe/Paris",
+   "mic": "XPAR",
+   "homepage": "https://www.euronext.com/",
+   "listed_from": "2026-01-01",
+   "listed_to": "2027-12-23",
+   "sources": [
+    {
+     "key": "euronext-calendar",
+     "url": "https://www.euronext.com/en/trading/trading-hours-holidays",
+     "purpose": "Euronext holiday calendar 2026 and 2027",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-26",
+     "sha256": "fafd39518022a0dd6e390f94b3a9aae8ebd81e917c892bb5aee964e51d2ae2b8"
+    },
+    {
+     "key": "euronext-hours",
+     "url": "https://www.euronext.com/en/media/1927/download",
+     "purpose": "Euronext cash markets trading hours",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "xlsx sha256 59f796aea1a6b018…",
+     "checked_at": "2026-12-26",
+     "sha256": "d1e30e06c357d52ad64a89d7c155b77b0f6f9729b3285e5d28c7f911a84bfd71"
+    },
+    {
+     "key": "euronext-year-end-2026",
+     "url": "https://www.euronext.com/en/media/16687/download",
+     "purpose": "Euronext year-end trading hours 2026",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "xlsx sha256 7a30e02d54915a79…",
+     "checked_at": "2026-12-26",
+     "sha256": "efe2638bb3bcb84f58f60106ced999aea8f786b9ff628ff600398443113c2f1f"
+    }
+   ]
+  },
+  {
+   "entity_slug": "euronext-amsterdam",
+   "entity_name": "Euronext Amsterdam",
+   "short": "Euronext Amsterdam",
+   "country": "NL",
+   "tz": "Europe/Amsterdam",
+   "mic": "XAMS",
+   "homepage": "https://www.euronext.com/",
+   "listed_from": "2026-01-01",
+   "listed_to": "2027-12-23",
+   "sources": []
+  },
+  {
+   "entity_slug": "euronext-brussels",
+   "entity_name": "Euronext Brussels",
+   "short": "Euronext Brussels",
+   "country": "BE",
+   "tz": "Europe/Brussels",
+   "mic": "XBRU",
+   "homepage": "https://www.euronext.com/",
+   "listed_from": "2026-01-01",
+   "listed_to": "2027-12-23",
+   "sources": []
+  },
+  {
+   "entity_slug": "euronext-lisbon",
+   "entity_name": "Euronext Lisbon",
+   "short": "Euronext Lisbon",
+   "country": "PT",
+   "tz": "Europe/Lisbon",
+   "mic": "XLIS",
+   "homepage": "https://www.euronext.com/",
+   "listed_from": "2026-01-01",
+   "listed_to": "2027-12-23",
+   "sources": []
+  },
+  {
+   "entity_slug": "bme",
+   "entity_name": "Spanish Stock Exchange (BME)",
+   "short": "BME",
+   "country": "ES",
+   "tz": "Europe/Madrid",
+   "mic": "XMAD",
+   "homepage": "https://www.bolsasymercados.es/",
+   "listed_from": "2026-01-01",
+   "listed_to": "2027-12-31",
+   "sources": [
+    {
+     "key": "bme-hours",
+     "url": "https://www.bolsasymercados.es/en/bme-exchange/trading-hours.html",
+     "purpose": "Spanish equity market trading hours",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-26",
+     "sha256": "8f1a4e97a504f66160567530f035ec16dbfc66e606022472996b2358fdbdd287"
+    },
+    {
+     "key": "bme-calendar-2026",
+     "url": "https://www.bolsasymercados.es/en/media/press-releases/2025/spanish-financial-markets-2026-trading-calendar.html",
+     "purpose": "Spanish markets trading calendar 2026",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-26",
+     "sha256": "ec21f8bac2541b6fe62cec8752f0675af8a73068ab0ec684cd8ba8269789a8f9"
+    },
+    {
+     "key": "bme-calendar-2027",
+     "url": "https://www.bolsasymercados.es/en/media/press-releases/2026/spanish-financial-markets-2027-trading-calendar.html",
+     "purpose": "Spanish markets trading calendar 2027",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-26",
+     "sha256": "ed9f86541ac77a5d3381a02ba75cf9986dde7ab5678f56e23bb7f63abeaa7159"
+    }
+   ]
+  },
+  {
+   "entity_slug": "twse",
+   "entity_name": "Taiwan Stock Exchange",
+   "short": "TWSE",
+   "country": "TW",
+   "tz": "Asia/Taipei",
+   "mic": "XTAI",
+   "homepage": "https://www.twse.com.tw/",
+   "listed_from": "2027-01-01",
+   "listed_to": "2027-12-31",
+   "sources": [
+    {
+     "key": "twse-hours",
+     "url": "https://www.twse.com.tw/en/products/system/trading.html",
+     "purpose": "TWSE trading hours",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-26",
+     "sha256": "27a8bdbe1401c6f334f2921a7d79c12c808765cf813667c6297e181d87c0984f"
+    },
+    {
+     "key": "twse-holidays",
+     "url": "https://www.twse.com.tw/rwd/en/holidaySchedule/holidaySchedule?response=json",
+     "purpose": "TWSE holiday schedule 2027",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-26",
+     "sha256": "dc21333d2c48655f1ba49d40b56de281ebbcfc8440367377a648734194ee9313"
+    }
+   ]
+  }
+ ],
+ "fetcher": {
+  "user_agent": "TradingLookupBot/0.1 (honest UA, robots.txt respected, no bot-wall bypass)",
+  "network_note": "Exchanges' own pages only; robots.txt respected"
+ },
+ "counts": {
+  "claims": 229,
+  "measured": 229,
+  "unverified": 0,
+  "pages_ok": 21,
+  "pages_total": 21
+ },
+ "exchanges_with_hours": 12,
+ "holidays": 168
+}

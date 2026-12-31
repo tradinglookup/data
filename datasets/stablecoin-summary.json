@@ -1,8 +1,8 @@
 {
  "method_version": "0.1",
- "read_at": "2026-12-25T11:24Z",
- "date": "2026-12-25",
- "total_usd_tokens": 256473352088.13,
+ "read_at": "2026-12-29T16:29Z",
+ "date": "2026-12-29",
+ "total_usd_tokens": 256752682303.12,
  "pairs_read": 18,
  "pairs_listed": 18,
  "missing": [],
@@ -10,56 +10,56 @@
   {
    "token": "USDT",
    "issuer": "Tether",
-   "supply": 176144594019.98,
+   "supply": 176143036430.16,
    "chains": 4,
-   "share_pct": 68.68
+   "share_pct": 68.6
   },
   {
    "token": "USDC",
    "issuer": "Circle",
-   "supply": 61581392103.48,
+   "supply": 61566968490.35,
    "chains": 6,
-   "share_pct": 24.01
+   "share_pct": 23.98
   },
   {
    "token": "USDe",
    "issuer": "Ethena",
-   "supply": 5060285446.3,
+   "supply": 5083109423.54,
    "chains": 1,
-   "share_pct": 1.97
+   "share_pct": 1.98
   },
   {
    "token": "USDS",
    "issuer": "Sky",
-   "supply": 4536343463.5,
+   "supply": 4769372788.98,
    "chains": 1,
-   "share_pct": 1.77
+   "share_pct": 1.86
   },
   {
    "token": "DAI",
    "issuer": "Sky",
-   "supply": 4256070243.65,
+   "supply": 4275372807.76,
    "chains": 1,
-   "share_pct": 1.66
+   "share_pct": 1.67
   },
   {
    "token": "RLUSD",
    "issuer": "Ripple",
-   "supply": 2441417286.75,
+   "supply": 2432801118.69,
    "chains": 1,
    "share_pct": 0.95
   },
   {
    "token": "PYUSD",
    "issuer": "Paxos (for PayPal)",
-   "supply": 2211873531.14,
+   "supply": 2242145260.2,
    "chains": 2,
-   "share_pct": 0.86
+   "share_pct": 0.87
   },
   {
    "token": "FDUSD",
    "issuer": "First Digital",
-   "supply": 241375993.33,
+   "supply": 239875983.44,
    "chains": 2,
    "share_pct": 0.09
   }
@@ -67,47 +67,47 @@
  "chains": [
   {
    "chain": "Ethereum",
-   "supply": 145089206073.49,
-   "share_pct": 56.57
+   "supply": 145106510724.55,
+   "share_pct": 56.52
   },
   {
    "chain": "Tron",
    "supply": 91178109622.66,
-   "share_pct": 35.55
+   "share_pct": 35.51
   },
   {
    "chain": "Solana",
-   "supply": 12327281550.1,
-   "share_pct": 4.81
+   "supply": 12662904808.75,
+   "share_pct": 4.93
   },
   {
    "chain": "Base",
-   "supply": 4226382753.8,
-   "share_pct": 1.65
+   "supply": 4204648399.52,
+   "share_pct": 1.64
   },
   {
    "chain": "Arbitrum",
-   "supply": 1946311422.85,
-   "share_pct": 0.76
+   "supply": 1932348188.64,
+   "share_pct": 0.75
   },
   {
    "chain": "Avalanche",
-   "supply": 1067815475.44,
-   "share_pct": 0.42
+   "supply": 1061473360.46,
+   "share_pct": 0.41
   },
   {
    "chain": "Polygon",
-   "supply": 584311795.65,
-   "share_pct": 0.23
+   "supply": 554253814.29,
+   "share_pct": 0.22
   },
   {
    "chain": "BNB Chain",
-   "supply": 53933394.15,
+   "supply": 52433384.26,
    "share_pct": 0.02
   }
  ],
  "first_snapshot": "2026-10-26",
- "snapshots": 9,
- "raw_sha256": "dbfd73ac3d129f7f43ef0bb01ced614823edec2f0bab520b330142dad2abae9c",
+ "snapshots": 10,
+ "raw_sha256": "0fd57c02854385525909696937ae232e27820fb9deaa02f06beaa85913a0ae03",
  "note": "On-chain total supply of natively issued tokens, read from each contract; includes tokens held in issuers' own treasury wallets. Bridged copies excluded."
 }

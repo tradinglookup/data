@@ -3,7 +3,7 @@
  "version": "0.1.0",
  "release_status": "provisional (built from the provisional US Futures Prop Access Ledger)",
  "read_from": "2026-10-15",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-31",
  "headline": "Of 48 futures prop firms whose pages we could read, the median states 15 of 16 key terms on those pages; 11 of 48 publish their own pass or payout rates.",
  "firms_scored": 48,
  "terms_checked": 16,
@@ -114,6 +114,7 @@
   "Apex Trader Funding",
   "BluSky Trading",
   "Earn2Trade",
+  "Lucid Trading",
   "PropShopTrader",
   "Shark Futures",
   "TradeDay"

@@ -4,41 +4,41 @@
  "release_status": "final",
  "method": "decisions/2026-10-14-crowd-gauge-method-v1.md",
  "licence": "CC BY 4.0",
- "as_of": "2026-12-18",
- "built_at": "2026-12-25T15:19:13Z",
+ "as_of": "2026-12-23",
+ "built_at": "2026-12-30T16:13:41Z",
  "composite": {
-  "date": "2026-12-18",
-  "value": 30.96,
+  "date": "2026-12-23",
+  "value": 26.28,
   "band": "leaning_short",
   "week_ago": 26.52,
-  "year_ago": 53.26,
+  "year_ago": 48.66,
   "high_3y": 79.76,
   "low_3y": 25.43,
   "first_date": "2006-01-06",
-  "readings": 1094
+  "readings": 1095
  },
  "classes": {
   "futures": {
-   "date": "2026-12-18",
-   "value": 49.57,
+   "date": "2026-12-23",
+   "value": 41.03,
    "band": "balanced",
    "week_ago": 43.91,
-   "year_ago": 73.5,
+   "year_ago": 62.07,
    "high_3y": 87.5,
-   "low_3y": 43.91,
+   "low_3y": 41.03,
    "first_date": "2006-01-06",
-   "readings": 1094
+   "readings": 1095
   },
   "crypto": {
-   "date": "2026-12-18",
-   "value": 12.34,
+   "date": "2026-12-23",
+   "value": 11.54,
    "band": "crowded_short",
    "week_ago": 9.13,
-   "year_ago": 33.01,
+   "year_ago": 35.26,
    "high_3y": 88.33,
    "low_3y": 6.09,
    "first_date": "2019-04-05",
-   "readings": 403
+   "readings": 404
   }
  },
  "class_weights": {
@@ -53,15 +53,15 @@
    "contract": "CME E-mini S&P 500 futures",
    "composite_class": "futures",
    "gauge": {
-    "date": "2026-12-18",
-    "value": 96.47,
-    "band": "crowded_long",
+    "date": "2026-12-23",
+    "value": 77.88,
+    "band": "leaning_long",
     "week_ago": 99.68,
-    "year_ago": 89.42,
+    "year_ago": 85.58,
     "high_3y": 99.68,
     "low_3y": 30.45,
     "first_date": "2006-01-06",
-    "readings": 1094
+    "readings": 1095
    },
    "legs": [
     {
@@ -69,15 +69,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 287143.0,
-     "short": 142068.0,
-     "long_share_pct": 66.9,
-     "percentile": 96.47,
-     "flow_percentile": 58.65,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 237659.0,
+     "short": 127346.0,
+     "long_share_pct": 65.11,
+     "percentile": 77.88,
+     "flow_percentile": 38.14,
      "first_as_of": "1997-09-16",
-     "readings": 1522,
+     "readings": 1523,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     }
    ],
@@ -90,15 +90,15 @@
    "contract": "CME E-mini Nasdaq-100 futures",
    "composite_class": "futures",
    "gauge": {
-    "date": "2026-12-18",
-    "value": 90.71,
-    "band": "crowded_long",
+    "date": "2026-12-23",
+    "value": 45.83,
+    "band": "balanced",
     "week_ago": 89.42,
-    "year_ago": 87.5,
+    "year_ago": 91.99,
     "high_3y": 99.68,
     "low_3y": 11.22,
     "first_date": "2006-01-06",
-    "readings": 1094
+    "readings": 1095
    },
    "legs": [
     {
@@ -106,15 +106,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 50841.0,
-     "short": 29518.0,
-     "long_share_pct": 63.27,
-     "percentile": 90.71,
-     "flow_percentile": 16.35,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 37451.0,
+     "short": 28791.0,
+     "long_share_pct": 56.54,
+     "percentile": 45.83,
+     "flow_percentile": 4.17,
      "first_as_of": "1999-06-22",
-     "readings": 1435,
+     "readings": 1436,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     }
    ],
@@ -127,15 +127,15 @@
    "contract": "CME/ICE E-mini Russell 2000 futures",
    "composite_class": null,
    "gauge": {
-    "date": "2026-12-18",
-    "value": 9.94,
+    "date": "2026-12-23",
+    "value": 4.17,
     "band": "crowded_short",
     "week_ago": 39.42,
-    "year_ago": 81.09,
+    "year_ago": 94.55,
     "high_3y": 99.68,
-    "low_3y": 9.94,
+    "low_3y": 4.17,
     "first_date": "2006-01-06",
-    "readings": 631
+    "readings": 632
    },
    "legs": [
     {
@@ -143,15 +143,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 27963.0,
-     "short": 25171.0,
-     "long_share_pct": 52.63,
-     "percentile": 9.94,
-     "flow_percentile": 20.19,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 20618.0,
+     "short": 20821.0,
+     "long_share_pct": 49.76,
+     "percentile": 4.17,
+     "flow_percentile": 6.73,
      "first_as_of": "2002-08-13",
-     "readings": 800,
+     "readings": 801,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     }
    ],
@@ -164,15 +164,15 @@
    "contract": "COMEX gold futures",
    "composite_class": "futures",
    "gauge": {
-    "date": "2026-12-18",
-    "value": 37.5,
+    "date": "2026-12-23",
+    "value": 38.78,
     "band": "leaning_short",
     "week_ago": 26.6,
-    "year_ago": 99.68,
+    "year_ago": 99.04,
     "high_3y": 99.68,
     "low_3y": 0.32,
     "first_date": "2006-01-06",
-    "readings": 1094
+    "readings": 1095
    },
    "legs": [
     {
@@ -180,15 +180,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 41371.0,
-     "short": 19553.0,
-     "long_share_pct": 67.91,
-     "percentile": 37.5,
-     "flow_percentile": 20.19,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 42156.0,
+     "short": 19772.0,
+     "long_share_pct": 68.07,
+     "percentile": 38.78,
+     "flow_percentile": 40.71,
      "first_as_of": "1986-01-15",
-     "readings": 1947,
+     "readings": 1948,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     }
    ],
@@ -201,15 +201,15 @@
    "contract": "COMEX silver futures",
    "composite_class": null,
    "gauge": {
-    "date": "2026-12-18",
-    "value": 0.96,
+    "date": "2026-12-23",
+    "value": 2.24,
     "band": "crowded_short",
     "week_ago": 8.01,
-    "year_ago": 25.32,
+    "year_ago": 56.09,
     "high_3y": 99.68,
     "low_3y": 0.96,
     "first_date": "2006-01-06",
-    "readings": 1094
+    "readings": 1095
    },
    "legs": [
     {
@@ -217,15 +217,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 23006.0,
-     "short": 12583.0,
-     "long_share_pct": 64.64,
-     "percentile": 0.96,
-     "flow_percentile": 26.6,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 23574.0,
+     "short": 12163.0,
+     "long_share_pct": 65.97,
+     "percentile": 2.24,
+     "flow_percentile": 54.81,
      "first_as_of": "1986-01-15",
-     "readings": 1947,
+     "readings": 1948,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     }
    ],
@@ -238,15 +238,15 @@
    "contract": "COMEX copper futures",
    "composite_class": null,
    "gauge": {
-    "date": "2026-12-18",
-    "value": 0.96,
+    "date": "2026-12-23",
+    "value": 2.88,
     "band": "crowded_short",
     "week_ago": 1.6,
-    "year_ago": 99.68,
+    "year_ago": 98.4,
     "high_3y": 99.68,
     "low_3y": 0.96,
     "first_date": "2006-01-06",
-    "readings": 1094
+    "readings": 1095
    },
    "legs": [
     {
@@ -254,15 +254,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 13360.0,
-     "short": 14661.0,
-     "long_share_pct": 47.68,
-     "percentile": 0.96,
-     "flow_percentile": 22.76,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 13183.0,
+     "short": 13625.0,
+     "long_share_pct": 49.18,
+     "percentile": 2.88,
+     "flow_percentile": 34.94,
      "first_as_of": "1989-07-31",
-     "readings": 1862,
+     "readings": 1863,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     }
    ],
@@ -275,15 +275,15 @@
    "contract": "NYMEX WTI light sweet crude futures",
    "composite_class": "futures",
    "gauge": {
-    "date": "2026-12-18",
-    "value": 12.5,
+    "date": "2026-12-23",
+    "value": 16.35,
     "band": "crowded_short",
     "week_ago": 27.24,
-    "year_ago": 41.35,
+    "year_ago": 27.88,
     "high_3y": 99.68,
     "low_3y": 0.32,
     "first_date": "2006-01-06",
-    "readings": 1094
+    "readings": 1095
    },
    "legs": [
     {
@@ -291,15 +291,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 65217.0,
-     "short": 56166.0,
-     "long_share_pct": 53.73,
-     "percentile": 12.5,
-     "flow_percentile": 16.35,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 67275.0,
+     "short": 56476.0,
+     "long_share_pct": 54.36,
+     "percentile": 16.35,
+     "flow_percentile": 5.45,
      "first_as_of": "1986-01-15",
-     "readings": 1945,
+     "readings": 1946,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     }
    ],
@@ -312,15 +312,15 @@
    "contract": "NYMEX Henry Hub natural gas futures",
    "composite_class": null,
    "gauge": {
-    "date": "2026-12-18",
-    "value": 20.19,
-    "band": "leaning_short",
+    "date": "2026-12-23",
+    "value": 2.88,
+    "band": "crowded_short",
     "week_ago": 6.73,
-    "year_ago": 54.81,
+    "year_ago": 16.35,
     "high_3y": 81.73,
     "low_3y": 0.32,
     "first_date": "2006-01-06",
-    "readings": 1094
+    "readings": 1095
    },
    "legs": [
     {
@@ -328,15 +328,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 54010.0,
-     "short": 43915.0,
-     "long_share_pct": 55.15,
-     "percentile": 20.19,
-     "flow_percentile": 90.71,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 55621.0,
+     "short": 52912.0,
+     "long_share_pct": 51.25,
+     "percentile": 2.88,
+     "flow_percentile": 43.27,
      "first_as_of": "1990-04-12",
-     "readings": 1844,
+     "readings": 1845,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     }
    ],
@@ -349,15 +349,15 @@
    "contract": "CME euro FX futures",
    "composite_class": "futures",
    "gauge": {
-    "date": "2026-12-18",
-    "value": 58.65,
-    "band": "balanced",
+    "date": "2026-12-23",
+    "value": 65.06,
+    "band": "leaning_long",
     "week_ago": 11.86,
-    "year_ago": 66.35,
+    "year_ago": 2.24,
     "high_3y": 99.68,
     "low_3y": 0.32,
     "first_date": "2006-01-06",
-    "readings": 1094
+    "readings": 1095
    },
    "legs": [
     {
@@ -365,15 +365,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 89467.0,
-     "short": 51635.0,
-     "long_share_pct": 63.41,
-     "percentile": 58.65,
-     "flow_percentile": 72.12,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 90094.0,
+     "short": 49361.0,
+     "long_share_pct": 64.6,
+     "percentile": 65.06,
+     "flow_percentile": 90.06,
      "first_as_of": "1986-01-15",
-     "readings": 1469,
+     "readings": 1470,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     }
    ],
@@ -386,15 +386,15 @@
    "contract": "CME Japanese yen futures",
    "composite_class": "futures",
    "gauge": {
-    "date": "2026-12-18",
-    "value": 1.6,
+    "date": "2026-12-23",
+    "value": 2.24,
     "band": "crowded_short",
     "week_ago": 8.65,
-    "year_ago": 56.73,
+    "year_ago": 65.71,
     "high_3y": 99.68,
     "low_3y": 0.96,
     "first_date": "2006-01-06",
-    "readings": 1094
+    "readings": 1095
    },
    "legs": [
     {
@@ -402,15 +402,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 32308.0,
-     "short": 41499.0,
-     "long_share_pct": 43.77,
-     "percentile": 1.6,
-     "flow_percentile": 24.68,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 32663.0,
+     "short": 41483.0,
+     "long_share_pct": 44.05,
+     "percentile": 2.24,
+     "flow_percentile": 26.6,
      "first_as_of": "1986-01-15",
-     "readings": 1947,
+     "readings": 1948,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     }
    ],
@@ -423,15 +423,15 @@
    "contract": "CME British pound futures",
    "composite_class": null,
    "gauge": {
-    "date": "2026-12-18",
-    "value": 3.53,
+    "date": "2026-12-23",
+    "value": 6.09,
     "band": "crowded_short",
     "week_ago": 3.53,
-    "year_ago": 20.83,
+    "year_ago": 39.42,
     "high_3y": 99.04,
     "low_3y": 0.32,
     "first_date": "2006-01-06",
-    "readings": 1094
+    "readings": 1095
    },
    "legs": [
     {
@@ -439,15 +439,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 22225.0,
-     "short": 39280.0,
-     "long_share_pct": 36.14,
-     "percentile": 3.53,
-     "flow_percentile": 35.58,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 21371.0,
+     "short": 36196.0,
+     "long_share_pct": 37.12,
+     "percentile": 6.09,
+     "flow_percentile": 52.24,
      "first_as_of": "1988-04-29",
-     "readings": 1893,
+     "readings": 1894,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     }
    ],
@@ -460,15 +460,15 @@
    "contract": "CME Swiss franc futures",
    "composite_class": null,
    "gauge": {
-    "date": "2026-12-18",
-    "value": 47.76,
+    "date": "2026-12-23",
+    "value": 43.91,
     "band": "balanced",
     "week_ago": 34.29,
-    "year_ago": 61.86,
+    "year_ago": 81.73,
     "high_3y": 97.76,
     "low_3y": 0.32,
     "first_date": "2006-01-06",
-    "readings": 1094
+    "readings": 1095
    },
    "legs": [
     {
@@ -476,15 +476,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 13162.0,
-     "short": 22821.0,
-     "long_share_pct": 36.58,
-     "percentile": 47.76,
-     "flow_percentile": 73.4,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 12631.0,
+     "short": 23576.0,
+     "long_share_pct": 34.89,
+     "percentile": 43.91,
+     "flow_percentile": 72.12,
      "first_as_of": "1986-01-15",
-     "readings": 1946,
+     "readings": 1947,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     }
    ],
@@ -497,15 +497,15 @@
    "contract": "CME Canadian dollar futures",
    "composite_class": null,
    "gauge": {
-    "date": "2026-12-18",
-    "value": 38.78,
+    "date": "2026-12-23",
+    "value": 39.42,
     "band": "leaning_short",
     "week_ago": 35.58,
-    "year_ago": 23.4,
+    "year_ago": 37.5,
     "high_3y": 91.99,
     "low_3y": 0.32,
     "first_date": "2006-01-06",
-    "readings": 1094
+    "readings": 1095
    },
    "legs": [
     {
@@ -513,15 +513,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 28535.0,
-     "short": 36504.0,
-     "long_share_pct": 43.87,
-     "percentile": 38.78,
-     "flow_percentile": 68.91,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 28064.0,
+     "short": 35884.0,
+     "long_share_pct": 43.89,
+     "percentile": 39.42,
+     "flow_percentile": 80.45,
      "first_as_of": "1986-01-15",
-     "readings": 1948,
+     "readings": 1949,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     }
    ],
@@ -534,15 +534,15 @@
    "contract": "CME Australian dollar futures",
    "composite_class": null,
    "gauge": {
-    "date": "2026-12-18",
-    "value": 27.88,
-    "band": "leaning_short",
+    "date": "2026-12-23",
+    "value": 13.14,
+    "band": "crowded_short",
     "week_ago": 30.45,
-    "year_ago": 97.12,
+    "year_ago": 74.68,
     "high_3y": 99.68,
     "low_3y": 4.17,
     "first_date": "2006-01-06",
-    "readings": 1094
+    "readings": 1095
    },
    "legs": [
     {
@@ -550,15 +550,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 24550.0,
-     "short": 25020.0,
-     "long_share_pct": 49.53,
-     "percentile": 27.88,
-     "flow_percentile": 12.5,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 21283.0,
+     "short": 28373.0,
+     "long_share_pct": 42.86,
+     "percentile": 13.14,
+     "flow_percentile": 11.22,
      "first_as_of": "1987-01-30",
-     "readings": 1811,
+     "readings": 1812,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     }
    ],
@@ -571,15 +571,15 @@
    "contract": "CME New Zealand dollar futures",
    "composite_class": null,
    "gauge": {
-    "date": "2026-12-18",
-    "value": 15.71,
+    "date": "2026-12-23",
+    "value": 8.65,
     "band": "crowded_short",
     "week_ago": 3.53,
-    "year_ago": 33.65,
+    "year_ago": 59.94,
     "high_3y": 99.68,
     "low_3y": 0.32,
     "first_date": "2006-01-06",
-    "readings": 1092
+    "readings": 1093
    },
    "legs": [
     {
@@ -587,15 +587,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 4248.0,
-     "short": 7587.0,
-     "long_share_pct": 35.89,
-     "percentile": 15.71,
-     "flow_percentile": 35.58,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 3721.0,
+     "short": 7338.0,
+     "long_share_pct": 33.65,
+     "percentile": 8.65,
+     "flow_percentile": 15.06,
      "first_as_of": "1999-01-05",
-     "readings": 1167,
+     "readings": 1168,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     }
    ],
@@ -608,15 +608,15 @@
    "contract": "CME Mexican peso futures",
    "composite_class": null,
    "gauge": {
-    "date": "2026-12-18",
-    "value": 7.37,
+    "date": "2026-12-23",
+    "value": 2.24,
     "band": "crowded_short",
     "week_ago": 11.86,
-    "year_ago": 41.99,
+    "year_ago": 23.4,
     "high_3y": 99.68,
     "low_3y": 0.32,
     "first_date": "2006-01-06",
-    "readings": 1094
+    "readings": 1095
    },
    "legs": [
     {
@@ -624,15 +624,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 3645.0,
-     "short": 6387.0,
-     "long_share_pct": 36.33,
-     "percentile": 7.37,
-     "flow_percentile": 8.01,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 3390.0,
+     "short": 6935.0,
+     "long_share_pct": 32.83,
+     "percentile": 2.24,
+     "flow_percentile": 6.73,
      "first_as_of": "1995-05-23",
-     "readings": 1649,
+     "readings": 1650,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     }
    ],
@@ -645,15 +645,15 @@
    "contract": "ICE US dollar index futures",
    "composite_class": null,
    "gauge": {
-    "date": "2026-12-18",
-    "value": 84.29,
+    "date": "2026-12-23",
+    "value": 80.45,
     "band": "crowded_long",
     "week_ago": 84.29,
-    "year_ago": 33.01,
+    "year_ago": 16.35,
     "high_3y": 99.68,
     "low_3y": 0.32,
     "first_date": "2006-01-06",
-    "readings": 1094
+    "readings": 1095
    },
    "legs": [
     {
@@ -661,15 +661,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 3652.0,
-     "short": 1743.0,
-     "long_share_pct": 67.69,
-     "percentile": 84.29,
-     "flow_percentile": 25.96,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 3750.0,
+     "short": 1878.0,
+     "long_share_pct": 66.63,
+     "percentile": 80.45,
+     "flow_percentile": 30.45,
      "first_as_of": "1992-05-29",
-     "readings": 1729,
+     "readings": 1730,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     }
    ],
@@ -682,15 +682,15 @@
    "contract": "CME bitcoin and micro bitcoin futures (Bybit/Binance BTCUSDT once eligible)",
    "composite_class": "crypto",
    "gauge": {
-    "date": "2026-12-18",
-    "value": 9.94,
+    "date": "2026-12-23",
+    "value": 16.67,
     "band": "crowded_short",
     "week_ago": 8.33,
-    "year_ago": 23.4,
+    "year_ago": 24.36,
     "high_3y": 84.8,
     "low_3y": 1.28,
     "first_date": "2019-04-05",
-    "readings": 403
+    "readings": 404
    },
    "legs": [
     {
@@ -698,15 +698,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 991.0,
-     "short": 1226.0,
-     "long_share_pct": 44.7,
-     "percentile": 9.94,
-     "flow_percentile": 31.73,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 1013.0,
+     "short": 1111.0,
+     "long_share_pct": 47.69,
+     "percentile": 18.91,
+     "flow_percentile": 85.58,
      "first_as_of": "2018-04-10",
-     "readings": 454,
+     "readings": 455,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     },
     {
@@ -714,15 +714,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 6331.0,
-     "short": 3239.0,
-     "long_share_pct": 66.15,
-     "percentile": 9.94,
-     "flow_percentile": 25.32,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 6662.0,
+     "short": 2997.0,
+     "long_share_pct": 68.97,
+     "percentile": 14.42,
+     "flow_percentile": 90.06,
      "first_as_of": "2021-05-04",
-     "readings": 294,
+     "readings": 295,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     },
     {
@@ -743,15 +743,15 @@
    "contract": "CME ether and micro ether futures (Bybit/Binance ETHUSDT once eligible)",
    "composite_class": "crypto",
    "gauge": {
-    "date": "2026-12-18",
-    "value": 14.74,
+    "date": "2026-12-23",
+    "value": 6.41,
     "band": "crowded_short",
     "week_ago": 9.94,
-    "year_ago": 42.63,
+    "year_ago": 46.15,
     "high_3y": 93.81,
     "low_3y": 3.85,
     "first_date": "2022-04-01",
-    "readings": 247
+    "readings": 248
    },
    "legs": [
     {
@@ -759,15 +759,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 622.0,
-     "short": 494.0,
-     "long_share_pct": 55.73,
-     "percentile": 25.96,
-     "flow_percentile": 72.12,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 628.0,
+     "short": 669.0,
+     "long_share_pct": 48.42,
+     "percentile": 4.17,
+     "flow_percentile": 45.83,
      "first_as_of": "2021-04-06",
-     "readings": 298,
+     "readings": 299,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     },
     {
@@ -775,15 +775,15 @@
      "source": "cftc",
      "cadence": "weekly",
      "status": "in",
-     "as_of": "2026-12-16",
-     "released": "2026-12-18",
-     "long": 1330.0,
-     "short": 542.0,
-     "long_share_pct": 71.05,
-     "percentile": 3.53,
-     "flow_percentile": 16.35,
+     "as_of": "2026-12-21",
+     "released": "2026-12-23",
+     "long": 1370.0,
+     "short": 491.0,
+     "long_share_pct": 73.62,
+     "percentile": 8.65,
+     "flow_percentile": 20.83,
      "first_as_of": "2021-12-14",
-     "readings": 262,
+     "readings": 263,
      "raw_body_sha256": "f60c80dd459de88830b4837e1c361b54e01bdbcb1ae90ba46e71ae6c2287f0bd"
     },
     {
@@ -825,30 +825,30 @@
     "ether",
     "solana"
    ],
-   "date": "2026-12-18",
-   "value": 24.36,
-   "band": "extreme_fear",
+   "date": "2026-12-23",
+   "value": 36.06,
+   "band": "fear",
    "week_ago": 22.68,
-   "year_ago": 37.18,
+   "year_ago": 41.99,
    "high_3y": 90.11,
    "low_3y": 6.33,
    "first_date": "2019-05-03",
-   "readings": 399
+   "readings": 400
   },
   "bitcoin": {
    "name": "Bitcoin",
    "markets": [
     "bitcoin"
    ],
-   "date": "2026-12-18",
-   "value": 19.23,
-   "band": "extreme_fear",
+   "date": "2026-12-23",
+   "value": 52.24,
+   "band": "neutral",
    "week_ago": 23.24,
-   "year_ago": 35.1,
+   "year_ago": 29.17,
    "high_3y": 88.78,
    "low_3y": 3.04,
    "first_date": "2019-05-03",
-   "readings": 399
+   "readings": 400
   },
   "stock-market": {
    "name": "Stock market",
@@ -857,15 +857,15 @@
     "nasdaq-100",
     "russell-2000"
    ],
-   "date": "2026-12-18",
-   "value": 48.72,
-   "band": "neutral",
+   "date": "2026-12-23",
+   "value": 29.49,
+   "band": "fear",
    "week_ago": 65.6,
-   "year_ago": 76.92,
+   "year_ago": 83.44,
    "high_3y": 93.8,
    "low_3y": 17.31,
    "first_date": "2006-01-06",
-   "readings": 1094
+   "readings": 1095
   }
  },
  "fear_greed_months": [

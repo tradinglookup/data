@@ -1,7 +1,7 @@
 {
   "title": "CFD loss-rate series",
   "version": "1.0.0",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-29",
   "first_read": "2026-10-06",
   "oldest_read": "2026-10-06",
   "read_earlier": 9,
@@ -35,19 +35,19 @@
     "min_pct": 55.0,
     "max_pct": 78.0
   },
-  "headline": "On 25 December 2026 (9 figures last read earlier, from 6 October 2026), the median CFD provider in our set said 70% of its retail accounts lose money, across 29 CFD providers whose sites we read from the UK (range 55% to 84%; the 55% figure is eToro's, whose legal entity we haven't confirmed). Provisional: a second automated read on another day matched 21 of 29 figures.",
+  "headline": "On 29 December 2026 (9 figures last read earlier, from 6 October 2026), the median CFD provider in our set said 70% of its retail accounts lose money, across 29 CFD providers whose sites we read from the UK (range 55% to 84%). Provisional: a second automated read on another day matched 22 of 29 figures.",
   "release_status": "provisional",
   "second_read": {
-    "date": "2026-12-25",
+    "date": "2026-12-29",
     "what": "Another automated read of each source page on a different day (not a person). Honest user agent, robots.txt respected, no bot-wall bypass. Each row carries its own date.",
     "fetched_from": "UK (our own computer, automated read); the read of 2026-10-13 ran from the build environment in the US (Ohio), not the UK",
     "evidence": "data/raw/evidence-archive/cfd-reread",
     "counts": {
-      "match": 21,
+      "match": 22,
       "changed": 0,
       "not_found": 0,
       "blocked": 7,
-      "none": 1
+      "none": 0
     },
     "changed": []
   },

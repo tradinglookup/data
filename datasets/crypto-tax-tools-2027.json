@@ -1,0 +1,1015 @@
+{
+ "schema_version": "1.0.0",
+ "dataset": "crypto-tax-tools-2027",
+ "title": "Crypto tax software: plans, limits and tax forms for 2026 and 2027 filing",
+ "as_of": "2026-12-28",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "credit": "TradingLookup",
+ "how_to_read": "Every value carries the words found on the tool's own page that day. \"not_stated\" means we found no clear statement; it does not mean no. Prices are what the page showed our reader and can differ by country.",
+ "tools": [
+  {
+   "slug": "koinly",
+   "name": "Koinly",
+   "plans": [
+    {
+     "plan": "Free",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 0,
+       "currency": "USD",
+       "period": "per_tax_year",
+       "note": "USD price shown to our fetcher (US network)",
+       "quote": "$ 0 free forever",
+       "source_url": "https://koinly.io/pricing/",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 10000,
+      "quote": "Transactions 10,000 100 1000 3000 10,000+",
+      "source_url": "https://koinly.io/pricing/",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Newbie",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 49,
+       "currency": "USD",
+       "period": "per_tax_year",
+       "note": "USD price shown to our fetcher (US network)",
+       "quote": "$ 49 per tax year",
+       "source_url": "https://koinly.io/pricing/",
+       "checked_at": "2026-12-28"
+      },
+      {
+       "kind": "uk_starting_price",
+       "amount": 39,
+       "currency": "GBP",
+       "period": "per_tax_year",
+       "note": "Koinly's UK guide says plans start 'from £39'; the GBP price of each tier was not shown to our fetcher",
+       "quote": "upgrade to a paid plan from £39 to download a report",
+       "source_url": "https://koinly.io/guides/hmrc-cryptocurrency-tax-guide/",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 100,
+      "quote": "Transactions 10,000 100 1000 3000 10,000+",
+      "source_url": "https://koinly.io/pricing/",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Hodler",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 99,
+       "currency": "USD",
+       "period": "per_tax_year",
+       "note": "USD price shown to our fetcher (US network)",
+       "quote": "$ 99 per tax year",
+       "source_url": "https://koinly.io/pricing/",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 1000,
+      "quote": "Transactions 10,000 100 1000 3000 10,000+",
+      "source_url": "https://koinly.io/pricing/",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Trader",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 199,
+       "currency": "USD",
+       "period": "per_tax_year",
+       "note": "USD price shown to our fetcher (US network); 'from': more than 3,000 transactions cost more",
+       "quote": "$ 199 per tax year",
+       "source_url": "https://koinly.io/pricing/",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 3000,
+      "quote": "Transactions 10,000 100 1000 3000 10,000+",
+      "source_url": "https://koinly.io/pricing/",
+      "checked_at": "2026-12-28"
+     }
+    }
+   ],
+   "billing": {
+    "value": "One-time payment per tax year; Koinly says it never charges automatically",
+    "quote": "all of our plans are one-time payments || won't automatically charge you",
+    "source_url": "https://koinly.io/pricing/",
+    "checked_at": "2026-12-28"
+   },
+   "free_tier": {
+    "value": "Free imports and gains preview, up to 10,000 transactions; pay to download the report",
+    "quote": "You only pay when you have over 10,000 transactions and for the tax report itself || See your full gains and income summary across every year",
+    "source_url": "https://koinly.io/pricing/",
+    "checked_at": "2026-12-28",
+    "transaction_cap": 10000
+   },
+   "transactions_counted": {
+    "value": "tax_year",
+    "quote": "The plan you purchase for the year has to cover the number of transactions in this year",
+    "source_url": "https://support.koinly.io/en/articles/9489958-how-pricing-works-in-koinly",
+    "checked_at": "2026-12-28"
+   },
+   "integrations": {
+    "value": 1000,
+    "quote": "1000+ direct integrations",
+    "source_url": "https://koinly.io/integrations/",
+    "checked_at": "2026-12-28"
+   },
+   "us_form_8949": {
+    "supported": "yes",
+    "value": "Form 8949, Schedule D and Schedule 1",
+    "quote": "Koinly can generate Form 8949, Schedule D, Schedule 1",
+    "source_url": "https://koinly.io/guides/crypto-taxes/",
+    "checked_at": "2026-12-28"
+   },
+   "us_1099_da": {
+    "value": "Upload your 1099-DA; it fills in the Form 8949 boxes",
+    "quote": "upload your 1099-DA forms to Koinly || autofill the relevant sections of your reports, like the relevant checkboxes on Form 8949",
+    "source_url": "https://koinly.io/blog/form-1099-da/",
+    "checked_at": "2026-12-28"
+   },
+   "uk_hmrc_capital_gains": {
+    "supported": "yes",
+    "value": "HMRC Capital Gains Summary and income report",
+    "quote": "Koinly can generate the HMRC Capital Gains Summary, Income Report",
+    "source_url": "https://koinly.io/guides/hmrc-cryptocurrency-tax-guide/",
+    "checked_at": "2026-12-28",
+    "pooling_rules": {
+     "value": "Share pooling with same-day and bed-and-breakfast (30-day) rules",
+     "quote": "Koinly supports the Share Pooling accounting method for compliant calculations, including same-day and bed-and-breakfasting rules",
+     "source_url": "https://koinly.io/gb/",
+     "checked_at": "2026-12-28"
+    }
+   },
+   "defi": {
+    "value": "supported",
+    "note": "Pricing page lists margin trades and DeFi",
+    "quote": "Margin trades & DeFi",
+    "source_url": "https://koinly.io/pricing/",
+    "checked_at": "2026-12-28"
+   },
+   "futures": {
+    "value": "supported",
+    "note": "Futures and perpetuals profit and loss is tagged as \"other gains\"",
+    "quote": "Futures and Perpetuals PnL (Other Gains)",
+    "source_url": "https://support.koinly.io/en/articles/9490027-futures-and-perpetuals-pnl-other-gains",
+    "checked_at": "2026-12-28"
+   },
+   "refund": {
+    "value": "7 days, if no tax report has been generated",
+    "quote": "request a full refund within 7 days of purchase",
+    "source_url": "https://koinly.io/pricing/",
+    "checked_at": "2026-12-28"
+   },
+   "not_offered_in": {
+    "value": "not_stated"
+   },
+   "not_confirmed_today": []
+  },
+  {
+   "slug": "coinledger",
+   "name": "CoinLedger",
+   "plans": [
+    {
+     "plan": "Portfolio Tracking",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 0,
+       "currency": "USD",
+       "period": "one_time_per_report",
+       "quote": "$0 Get Started",
+       "source_url": "https://coinledger.io/pricing",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": "unlimited (no report)",
+      "quote": "Transactions Unlimited 100 1,000 3,000+",
+      "source_url": "https://coinledger.io/pricing",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Hobbyist",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 49,
+       "currency": "USD",
+       "period": "one_time_per_report",
+       "quote": "up to 100 transactions! $49",
+       "source_url": "https://coinledger.io/pricing",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 100,
+      "quote": "Transactions Unlimited 100 1,000 3,000+",
+      "source_url": "https://coinledger.io/pricing",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Investor",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 99,
+       "currency": "USD",
+       "period": "one_time_per_report",
+       "quote": "up to 1,000 transactions! $99",
+       "source_url": "https://coinledger.io/pricing",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 1000,
+      "quote": "Transactions Unlimited 100 1,000 3,000+",
+      "source_url": "https://coinledger.io/pricing",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Pro",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 199,
+       "currency": "USD",
+       "period": "one_time_per_report",
+       "note": "'$199+': price rises above 3,000 transactions",
+       "quote": "up to 3,000+ transactions! $199+",
+       "source_url": "https://coinledger.io/pricing",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 3000,
+      "quote": "Transactions Unlimited 100 1,000 3,000+",
+      "source_url": "https://coinledger.io/pricing",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Unlimited",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 499,
+       "currency": "USD",
+       "period": "one_time_per_report",
+       "note": "Help page of 14 October 2026. The price between 3,000 and 10,000 transactions is not stated in text",
+       "quote": "All accounts with 10,000 transactions or more fall into the Unlimited tier priced at $499",
+       "source_url": "https://help.coinledger.io/en/articles/5915548-pricing-your-questions-answered",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": "unlimited",
+      "quote": "All accounts with 10,000 transactions or more fall into the Unlimited tier",
+      "source_url": "https://help.coinledger.io/en/articles/5915548-pricing-your-questions-answered",
+      "checked_at": "2026-12-28"
+     }
+    }
+   ],
+   "billing": {
+    "value": "One-time purchase per tax report; reports for any year from 2010 to 2026",
+    "quote": "Each tax report is a one-time purchase || Reports available for any year — 2010-2026",
+    "source_url": "https://coinledger.io/pricing",
+    "checked_at": "2026-12-28"
+   },
+   "free_tier": {
+    "value": "Free imports and gains overview; a tax report download needs a paid plan",
+    "quote": "View your total capital gains/losses across all platforms for free || Download a tax report - up to 100 transactions",
+    "source_url": "https://coinledger.io/pricing",
+    "checked_at": "2026-12-28",
+    "transaction_cap": "unlimited (no report)"
+   },
+   "transactions_counted": {
+    "value": "tax_year",
+    "quote": "based on the number of billable transactions per year",
+    "source_url": "https://help.coinledger.io/en/articles/5915548-pricing-your-questions-answered",
+    "checked_at": "2026-12-28"
+   },
+   "integrations": {
+    "value": 1000,
+    "quote": "1,000+ exchanges, wallets, and blockchains",
+    "source_url": "https://coinledger.io/uk",
+    "checked_at": "2026-12-28"
+   },
+   "us_form_8949": {
+    "supported": "yes",
+    "value": "Form 8949",
+    "quote": "IRS Form 8949",
+    "source_url": "https://coinledger.io/pricing",
+    "checked_at": "2026-12-28"
+   },
+   "us_1099_da": {
+    "value": "Its 1099-DA guide says which Form 8949 box to tick",
+    "quote": "Download Form 8949. This form will contain the gain/loss information from your CoinLedger account",
+    "source_url": "https://coinledger.io/blog/form-1099-da",
+    "checked_at": "2026-12-28"
+   },
+   "uk_hmrc_capital_gains": {
+    "supported": "yes",
+    "value": "Built for UK tax rules; no form named",
+    "quote": "Built for United Kingdom tax rules",
+    "source_url": "https://coinledger.io/uk",
+    "checked_at": "2026-12-28",
+    "pooling_rules": {
+     "value": "CoinLedger's UK guide explains same-day, bed-and-breakfast (30-day) and pooling rules; the product page does not say how its calculator applies them",
+     "quote": "Same Day Rule: Coins acquired on the same day as the disposal || Bed and Breakfasting Rule: Coins acquired in the 30 days following the day of disposal",
+     "source_url": "https://coinledger.io/guides/crypto-tax-uk",
+     "checked_at": "2026-12-28"
+    }
+   },
+   "defi": {
+    "value": "supported",
+    "quote": "import and track transactions from blockchains and DeFi protocols",
+    "source_url": "https://coinledger.io/pricing",
+    "checked_at": "2026-12-28"
+   },
+   "futures": {
+    "value": "partial",
+    "note": "Varies by exchange: margin trades are handled, KuCoin futures are not",
+    "quote": "aren't currently supported by CoinLedger, and will cause your import to fail: Contract (futures) trades",
+    "source_url": "https://help.coinledger.io/en/articles/6270051-common-api-import-limitations",
+    "checked_at": "2026-12-28"
+   },
+   "refund": {
+    "value": "14 days, only if a confirmed fault stops an accurate report and no report was downloaded",
+    "quote": "Your refund request is within 14 days of purchase || You have not downloaded any tax reports || we do not provide refunds for change of mind",
+    "source_url": "https://help.coinledger.io/en/articles/7039157-what-is-the-refund-policy",
+    "checked_at": "2026-12-28"
+   },
+   "not_offered_in": {
+    "value": "not_stated"
+   },
+   "not_confirmed_today": []
+  },
+  {
+   "slug": "cointracking",
+   "name": "CoinTracking",
+   "plans": [
+    {
+     "plan": "Free",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 0,
+       "currency": "USD",
+       "period": "per_year",
+       "quote": "Free $0 €0 + 7-day free trial · unlimited imports · no credit card",
+       "source_url": "https://cointracking.info/pricing",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 200,
+      "quote": "Up to 200 total transactions (lifetime, not annual) || No tax report access",
+      "source_url": "https://cointracking.freshdesk.com/en/support/solutions/articles/29000047436-cointracking-membership-plans",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Starter",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 49,
+       "currency": "USD",
+       "period": "per_year",
+       "quote": "Starter $49 €39 /year || 200 transactions",
+       "source_url": "https://cointracking.info/pricing",
+       "checked_at": "2026-12-28"
+      },
+      {
+       "kind": "standard",
+       "amount": 39,
+       "currency": "EUR",
+       "period": "per_year",
+       "note": "The page prints both; which one a UK buyer pays was not confirmed",
+       "quote": "Starter $49 €39 /year || 200 transactions",
+       "source_url": "https://cointracking.info/pricing",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 200,
+      "quote": "Starter: 200 transactions",
+      "source_url": "https://cointracking.freshdesk.com/en/support/solutions/articles/29000018154-transaction-limits-in-cointracking",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Pro",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 169,
+       "currency": "USD",
+       "period": "per_year",
+       "quote": "Pro $169 €129 /year || 3,500 transactions",
+       "source_url": "https://cointracking.info/pricing",
+       "checked_at": "2026-12-28"
+      },
+      {
+       "kind": "standard",
+       "amount": 129,
+       "currency": "EUR",
+       "period": "per_year",
+       "note": "The page prints both; which one a UK buyer pays was not confirmed",
+       "quote": "Pro $169 €129 /year || 3,500 transactions",
+       "source_url": "https://cointracking.info/pricing",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 3500,
+      "quote": "PRO: 3,500 transactions",
+      "source_url": "https://cointracking.freshdesk.com/en/support/solutions/articles/29000018154-transaction-limits-in-cointracking",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Expert S",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 259,
+       "currency": "USD",
+       "period": "per_year",
+       "quote": "Expert $259 €219 /year || 20K transactions",
+       "source_url": "https://cointracking.info/pricing",
+       "checked_at": "2026-12-28"
+      },
+      {
+       "kind": "standard",
+       "amount": 219,
+       "currency": "EUR",
+       "period": "per_year",
+       "note": "The page prints both; which one a UK buyer pays was not confirmed",
+       "quote": "Expert $259 €219 /year || 20K transactions",
+       "source_url": "https://cointracking.info/pricing",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 20000,
+      "quote": "Expert S: 20,000 transactions",
+      "source_url": "https://cointracking.freshdesk.com/en/support/solutions/articles/29000018154-transaction-limits-in-cointracking",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Expert M",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 349,
+       "currency": "USD",
+       "period": "per_year",
+       "quote": "Expert Medium 1 Year 289€ 349$",
+       "source_url": "https://cointracking.freshdesk.com/en/support/solutions/articles/29000047436-cointracking-membership-plans",
+       "checked_at": "2026-12-28"
+      },
+      {
+       "kind": "standard",
+       "amount": 289,
+       "currency": "EUR",
+       "period": "per_year",
+       "note": "The page prints both; which one a UK buyer pays was not confirmed",
+       "quote": "Expert Medium 1 Year 289€ 349$",
+       "source_url": "https://cointracking.freshdesk.com/en/support/solutions/articles/29000047436-cointracking-membership-plans",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 50000,
+      "quote": "Expert M: 50,000 transactions",
+      "source_url": "https://cointracking.freshdesk.com/en/support/solutions/articles/29000018154-transaction-limits-in-cointracking",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Expert L",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 459,
+       "currency": "USD",
+       "period": "per_year",
+       "quote": "Expert Large 1 Year 389€ 459$",
+       "source_url": "https://cointracking.freshdesk.com/en/support/solutions/articles/29000047436-cointracking-membership-plans",
+       "checked_at": "2026-12-28"
+      },
+      {
+       "kind": "standard",
+       "amount": 389,
+       "currency": "EUR",
+       "period": "per_year",
+       "note": "The page prints both; which one a UK buyer pays was not confirmed",
+       "quote": "Expert Large 1 Year 389€ 459$",
+       "source_url": "https://cointracking.freshdesk.com/en/support/solutions/articles/29000047436-cointracking-membership-plans",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 100000,
+      "quote": "Expert L: 100,000 transactions",
+      "source_url": "https://cointracking.freshdesk.com/en/support/solutions/articles/29000018154-transaction-limits-in-cointracking",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Unlimited",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 899,
+       "currency": "USD",
+       "period": "per_year",
+       "quote": "Unlimited $899 €769 /year || Unlimited transactions",
+       "source_url": "https://cointracking.info/pricing",
+       "checked_at": "2026-12-28"
+      },
+      {
+       "kind": "standard",
+       "amount": 769,
+       "currency": "EUR",
+       "period": "per_year",
+       "note": "The page prints both; which one a UK buyer pays was not confirmed",
+       "quote": "Unlimited $899 €769 /year || Unlimited transactions",
+       "source_url": "https://cointracking.info/pricing",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": "unlimited",
+      "quote": "Unlimited: No transaction limit",
+      "source_url": "https://cointracking.freshdesk.com/en/support/solutions/articles/29000018154-transaction-limits-in-cointracking",
+      "checked_at": "2026-12-28"
+     }
+    }
+   ],
+   "billing": {
+    "value": "1-year, 2-year, or Lifetime plans; tax reports for every tax year included",
+    "quote": "all CoinTracking plans allow you to generate tax reports for every tax year at no additional cost.",
+    "source_url": "https://cointracking.info/pricing",
+    "checked_at": "2026-12-28"
+   },
+   "free_tier": {
+    "value": "Free portfolio view up to 200 transactions; no tax report",
+    "quote": "Up to 200 total transactions (lifetime, not annual) || No tax report access",
+    "source_url": "https://cointracking.freshdesk.com/en/support/solutions/articles/29000047436-cointracking-membership-plans",
+    "checked_at": "2026-12-28",
+    "transaction_cap": 200
+   },
+   "transactions_counted": {
+    "value": "all_time",
+    "quote": "Transaction limits are lifetime totals , not annual",
+    "source_url": "https://cointracking.freshdesk.com/en/support/solutions/articles/29000047436-cointracking-membership-plans",
+    "checked_at": "2026-12-28"
+   },
+   "integrations": {
+    "value": 400,
+    "quote": "400+ Exchanges & Wallets",
+    "source_url": "https://cointracking.info/pricing",
+    "checked_at": "2026-12-28"
+   },
+   "us_form_8949": {
+    "supported": "yes",
+    "value": "Form 8949",
+    "note": "CoinTracking's US guide",
+    "quote": "You file crypto tax forms such as Form 8949, and a crypto tax calculator can generate them from your trades || and generate crypto tax forms",
+    "source_url": "https://cointracking.info/tax-guides/united-states/guide/",
+    "checked_at": "2026-12-28"
+   },
+   "us_1099_da": {
+    "value": "not_stated"
+   },
+   "uk_hmrc_capital_gains": {
+    "supported": "yes",
+    "value": "Reports made for HMRC; no form named",
+    "quote": "automatically generate reports optimized for the HMRC",
+    "source_url": "https://cointracking.info/tax-guides/united-kingdom/guide/",
+    "checked_at": "2026-12-28",
+    "pooling_rules": {
+     "value": "not_stated"
+    }
+   },
+   "defi": {
+    "value": "supported",
+    "quote": "400+ Exchanges & Wallets DeFi & NFT",
+    "source_url": "https://cointracking.info/pricing",
+    "checked_at": "2026-12-28"
+   },
+   "futures": {
+    "value": "partial",
+    "note": "Tracked, but most exchanges give no profit data, so results are typed in by hand",
+    "quote": "cannot be imported automatically and must be entered manually",
+    "source_url": "https://cointracking.freshdesk.com/en/support/solutions/articles/29000051068-fees-from-margin-derivatives-and-futures-trading-in-cointracking",
+    "checked_at": "2026-12-28"
+   },
+   "refund": {
+    "value": "14 days, full refund",
+    "quote": "14-day right of withdrawal from the date of purchase || you can cancel your purchase and receive a full refund",
+    "source_url": "https://cointracking.freshdesk.com/en/support/solutions/articles/29000018154-transaction-limits-in-cointracking",
+    "checked_at": "2026-12-28"
+   },
+   "not_offered_in": {
+    "value": "not_stated"
+   },
+   "not_confirmed_today": []
+  },
+  {
+   "slug": "divly",
+   "name": "Divly",
+   "plans": [
+    {
+     "plan": "Free",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 0,
+       "currency": "EUR",
+       "period": "one_time_per_report",
+       "quote": "Free || 0 EUR || Portfolio tracking up to 25,000 transactions",
+       "source_url": "https://divly.com/en/pricing",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 25000,
+      "quote": "Free || 0 EUR || Portfolio tracking up to 25,000 transactions",
+      "source_url": "https://divly.com/en/pricing",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Essential, up to 100",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 39,
+       "currency": "EUR",
+       "period": "per_tax_year",
+       "note": "Same price on the pricing page",
+       "quote": "€39 up to 100, €99 up to 1,000, €199 up to 10,000, €399 up to 100,000",
+       "source_url": "https://divly.com/en/guides/divly-comparison-finland",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 100,
+      "quote": "€39 up to 100, €99 up to 1,000, €199 up to 10,000, €399 up to 100,000",
+      "source_url": "https://divly.com/en/guides/divly-comparison-finland",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Essential, up to 1,000",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 99,
+       "currency": "EUR",
+       "period": "per_tax_year",
+       "quote": "€39 up to 100, €99 up to 1,000, €199 up to 10,000, €399 up to 100,000",
+       "source_url": "https://divly.com/en/guides/divly-comparison-finland",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 1000,
+      "quote": "€39 up to 100, €99 up to 1,000, €199 up to 10,000, €399 up to 100,000",
+      "source_url": "https://divly.com/en/guides/divly-comparison-finland",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Peace of Mind",
+     "prices": [
+      {
+       "kind": "expert_review",
+       "amount": 99,
+       "currency": "EUR",
+       "period": "one_time_per_report",
+       "note": "Includes a check by a Divly expert; up to 100 transactions",
+       "quote": "Peace of Mind || 99 EUR || Transactions manually reviewed by a Divly Expert.",
+       "source_url": "https://divly.com/en/pricing",
+       "checked_at": "2026-12-28"
+      }
+     ]
+    },
+    {
+     "plan": "Essential, up to 10,000",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 199,
+       "currency": "EUR",
+       "period": "per_tax_year",
+       "quote": "€39 up to 100, €99 up to 1,000, €199 up to 10,000, €399 up to 100,000",
+       "source_url": "https://divly.com/en/guides/divly-comparison-finland",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 10000,
+      "quote": "€39 up to 100, €99 up to 1,000, €199 up to 10,000, €399 up to 100,000",
+      "source_url": "https://divly.com/en/guides/divly-comparison-finland",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Essential, up to 100,000",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 399,
+       "currency": "EUR",
+       "period": "per_tax_year",
+       "quote": "€39 up to 100, €99 up to 1,000, €199 up to 10,000, €399 up to 100,000",
+       "source_url": "https://divly.com/en/guides/divly-comparison-finland",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 100000,
+      "quote": "€39 up to 100, €99 up to 1,000, €199 up to 10,000, €399 up to 100,000",
+      "source_url": "https://divly.com/en/guides/divly-comparison-finland",
+      "checked_at": "2026-12-28"
+     }
+    }
+   ],
+   "billing": {
+    "value": "One-off payment per tax year; no recurring subscription",
+    "quote": "by purchasing a Divly tax report you are not signing up to a recurring subscription. The payment is one-off.",
+    "source_url": "https://divly.com/en/pricing",
+    "checked_at": "2026-12-28"
+   },
+   "free_tier": {
+    "value": "Free imports and gains preview; pay to get the tax report",
+    "quote": "allowing you to import all your transactions and preview capital gains before choosing to purchase",
+    "source_url": "https://divly.com/en/faq/Account-Related/can-i-get-a-refund",
+    "checked_at": "2026-12-28",
+    "transaction_cap": 25000
+   },
+   "transactions_counted": {
+    "value": "tax_year",
+    "quote": "Only transactions for the latest tax year are included in the calculation",
+    "source_url": "https://divly.com/en/pricing",
+    "checked_at": "2026-12-28"
+   },
+   "integrations": {
+    "value": 200,
+    "quote": "200+ wallets and exchanges",
+    "source_url": "https://divly.com/en/",
+    "checked_at": "2026-12-28"
+   },
+   "us_form_8949": {
+    "supported": "not_stated",
+    "value": "not_stated"
+   },
+   "us_1099_da": {
+    "value": "not_stated"
+   },
+   "uk_hmrc_capital_gains": {
+    "supported": "yes",
+    "value": "Figures for SA100 and SA108",
+    "quote": "Divly provides everything needed for your declarations in forms SA100 and SA108",
+    "source_url": "https://divly.com/en/guides/UK-crypto-tax-guide",
+    "checked_at": "2026-12-28",
+    "pooling_rules": {
+     "value": "Same-day, 30-day and Section 104 pool",
+     "quote": "Capital gains (same-day, 30-day and Section 104 pool), other income",
+     "source_url": "https://help.divly.com/en/articles/8247023-which-tax-reports-can-divly-generate",
+     "checked_at": "2026-12-28"
+    }
+   },
+   "defi": {
+    "value": "not_stated"
+   },
+   "futures": {
+    "value": "supported",
+    "note": "Imported as realised profit and realised loss",
+    "quote": "Divly imports margin trades, futures, and derivatives using the labels Realized Profit and Realized Loss",
+    "source_url": "https://help.divly.com/en/articles/8239310-how-are-margin-trades-futures-trades-and-derivatives-handled",
+    "checked_at": "2026-12-28"
+   },
+   "refund": {
+    "value": "14 days, only for a fault it could not fix and no report was downloaded",
+    "quote": "You make the request within 14 days of purchasing the service. || related to a bug or issue that Divly is unable to resolve || You have not downloaded any tax reports.",
+    "source_url": "https://divly.com/en/faq/Account-Related/can-i-get-a-refund",
+    "checked_at": "2026-12-28"
+   },
+   "not_offered_in": {
+    "value": "US",
+    "note": "Divly's list of 17 countries has no United States. An older US guide on its site says it makes Form 8949",
+    "quote": "Belgium Czechia Denmark Estonia Finland France Germany Greece Hungary Italy Netherlands Norway Poland Romania Spain Sweden United Kingdom",
+    "source_url": "https://divly.com/en/",
+    "checked_at": "2026-12-28"
+   },
+   "not_confirmed_today": []
+  },
+  {
+   "slug": "coinpanda",
+   "name": "Coinpanda",
+   "plans": [
+    {
+     "plan": "Free",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 0,
+       "currency": "USD",
+       "period": "per_year",
+       "quote": "Free 25 $0",
+       "source_url": "https://help.coinpanda.io/en/articles/5011400-coinpanda-pricing",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 25,
+      "quote": "If you have less than that, you can download all tax reports and forms for free",
+      "source_url": "https://help.coinpanda.io/en/articles/3795404-getting-started-with-coinpanda",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Hodler",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 79,
+       "currency": "USD",
+       "period": "per_year",
+       "note": "Same price on the pricing page, last read 22 December 2026",
+       "quote": "Hodler 100 $79",
+       "source_url": "https://help.coinpanda.io/en/articles/5011400-coinpanda-pricing",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 100,
+      "quote": "Hodler 100 $79",
+      "source_url": "https://help.coinpanda.io/en/articles/5011400-coinpanda-pricing",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Trader",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 149,
+       "currency": "USD",
+       "period": "per_year",
+       "note": "Same price on the pricing page, last read 22 December 2026",
+       "quote": "Trader 1,000 $149",
+       "source_url": "https://help.coinpanda.io/en/articles/5011400-coinpanda-pricing",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 1000,
+      "quote": "Trader 1,000 $149",
+      "source_url": "https://help.coinpanda.io/en/articles/5011400-coinpanda-pricing",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Pro",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 249,
+       "currency": "USD",
+       "period": "per_year",
+       "note": "Same price on the pricing page, last read 22 December 2026",
+       "quote": "Pro 3,000 $249",
+       "source_url": "https://help.coinpanda.io/en/articles/5011400-coinpanda-pricing",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 3000,
+      "quote": "Pro 3,000 $249",
+      "source_url": "https://help.coinpanda.io/en/articles/5011400-coinpanda-pricing",
+      "checked_at": "2026-12-28"
+     }
+    },
+    {
+     "plan": "Satoshi",
+     "prices": [
+      {
+       "kind": "standard",
+       "amount": 389,
+       "currency": "USD",
+       "period": "per_year",
+       "note": "Same price on the pricing page, last read 22 December 2026",
+       "quote": "Satoshi 20,000 $389",
+       "source_url": "https://help.coinpanda.io/en/articles/5011400-coinpanda-pricing",
+       "checked_at": "2026-12-28"
+      }
+     ],
+     "transaction_limit": {
+      "value": 20000,
+      "quote": "Satoshi 20,000 $389",
+      "source_url": "https://help.coinpanda.io/en/articles/5011400-coinpanda-pricing",
+      "checked_at": "2026-12-28"
+     }
+    }
+   ],
+   "billing": {
+    "value": "Yearly price. The pricing page lists tax reports for all years; the help page says each tax year is a separate plan",
+    "quote": "Each tax year is a separate plan.",
+    "source_url": "https://help.coinpanda.io/en/articles/5011400-coinpanda-pricing",
+    "checked_at": "2026-12-28"
+   },
+   "free_tier": {
+    "value": "Free tax report up to 25 transactions; above that, free imports and a paid report",
+    "quote": "you need to upgrade to a paid tax plan if you have more than 25 transactions. If you have less than that, you can download all tax reports and forms for free",
+    "source_url": "https://help.coinpanda.io/en/articles/3795404-getting-started-with-coinpanda",
+    "checked_at": "2026-12-28",
+    "transaction_cap": 25
+   },
+   "transactions_counted": {
+    "value": "last_calendar_year",
+    "quote": "Only transactions from the previous calendar year are considered",
+    "source_url": "https://coinpanda.io/pricing/",
+    "checked_at": "2026-12-28"
+   },
+   "integrations": {
+    "value": 2478,
+    "quote": "Support for 2478 integrations",
+    "source_url": "https://coinpanda.io/integrations",
+    "checked_at": "2026-12-28"
+   },
+   "us_form_8949": {
+    "supported": "yes",
+    "value": "Form 8949, Schedule D and Schedule 1",
+    "quote": "IRS Form 8949 - Download sample || Schedule D - Download sample || Schedule 1 - Download sample",
+    "source_url": "https://help.coinpanda.io/en/articles/3841393-which-tax-reports-can-i-download",
+    "checked_at": "2026-12-28"
+   },
+   "us_1099_da": {
+    "value": "Upload your 1099-DA PDF and match it to your transactions",
+    "quote": "Upload the Form 1099-DA PDF you received from your exchange or broker",
+    "source_url": "https://help.coinpanda.io/en/articles/16880226-how-to-reconcile-your-form-1099-da",
+    "checked_at": "2026-12-28"
+   },
+   "uk_hmrc_capital_gains": {
+    "supported": "yes",
+    "value": "UK rules supported; no form named",
+    "quote": "specific support for the US, Canada, Australia, the UK",
+    "source_url": "https://coinpanda.io/pricing/",
+    "checked_at": "2026-12-28",
+    "pooling_rules": {
+     "value": "not_stated"
+    }
+   },
+   "defi": {
+    "value": "supported",
+    "quote": "Coinpanda supports futures, staking, DeFi, and NFTs",
+    "source_url": "https://coinpanda.io/portfolio/",
+    "checked_at": "2026-12-28"
+   },
+   "futures": {
+    "value": "supported",
+    "quote": "Coinpanda supports futures, staking, DeFi, and NFTs",
+    "source_url": "https://coinpanda.io/portfolio/",
+    "checked_at": "2026-12-28"
+   },
+   "refund": {
+    "value": "7 days, only for a fault it could not fix and no report was downloaded",
+    "quote": "The refund request must be sent within 7 days of purchase || You have not downloaded any tax reports or tax forms || We do not offer refunds if you change your mind",
+    "source_url": "https://help.coinpanda.io/en/articles/3841380-can-i-get-a-refund",
+    "checked_at": "2026-12-28"
+   },
+   "not_offered_in": {
+    "value": "not_stated"
+   },
+   "not_confirmed_today": []
+  }
+ ]
+}

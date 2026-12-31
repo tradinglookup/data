@@ -1,33 +1,33 @@
 {
  "title": "Prop firm payout board",
  "version": "0.1.0",
- "as_of": "2026-12-25T15:05:26Z",
+ "as_of": "2026-12-30T14:14:06Z",
  "firms_tracked_onchain": 3,
  "firms_with_precise_counter": 7,
  "windows": {
   "24h": {
-   "paid_usd": 76489.13,
-   "payouts": 84,
+   "paid_usd": 31780.71,
+   "payouts": 62,
    "top_firm": "hypernova"
   },
   "7d": {
-   "paid_usd": 510906.93,
-   "payouts": 607,
+   "paid_usd": 355069.19,
+   "payouts": 448,
    "top_firm": "hypernova"
   },
   "30d": {
-   "paid_usd": 3171268.62,
-   "payouts": 3372,
+   "paid_usd": 2970419.98,
+   "payouts": 3122,
    "top_firm": "hypernova"
   },
   "1y": {
-   "paid_usd": 11936875.63,
-   "payouts": 13732,
+   "paid_usd": 12132960.2,
+   "payouts": 13983,
    "top_firm": "hypernova"
   },
   "all": {
-   "paid_usd": 11990155.92,
-   "payouts": 13797,
+   "paid_usd": 12155869.6,
+   "payouts": 14027,
    "top_firm": "hypernova"
   }
  },
@@ -43,7 +43,7 @@
    "role": "payout",
    "source_url": "https://hypernova.xyz/docs/smart-contract.md",
    "quote": "The USDC that pays out profit is held on-chain - in the Vault contract that settles payouts, topped up from a public reserve wallet.",
-   "verified_at": "2026-12-25T15:20:34Z",
+   "verified_at": "2026-12-30T14:30:41Z",
    "feed_url": ""
   },
   {
@@ -56,7 +56,7 @@
    "role": "internal",
    "source_url": "https://hypernova.xyz/docs/smart-contract.md",
    "quote": "Payout reserve (Hypernova-controlled)",
-   "verified_at": "2026-12-25T15:20:34Z",
+   "verified_at": "2026-12-30T14:30:41Z",
    "feed_url": ""
   },
   {
@@ -69,7 +69,7 @@
    "role": "internal",
    "source_url": "https://hypernova.xyz/docs/smart-contract.md",
    "quote": "TradingAccounts",
-   "verified_at": "2026-12-25T15:20:34Z",
+   "verified_at": "2026-12-30T14:30:41Z",
    "feed_url": ""
   },
   {
@@ -82,7 +82,7 @@
    "role": "payout",
    "source_url": "https://www.vantatrading.io/verify",
    "quote": "Rewards in this ledger were sent from Base \u00b7 0xdfbe85153cefe647fd3dfcc1273d2c6c062c1ab3",
-   "verified_at": "2026-12-25T15:20:35Z",
+   "verified_at": "2026-12-30T14:30:41Z",
    "feed_url": "https://www.vantatrading.io/verify/payouts.csv"
   },
   {
@@ -95,7 +95,7 @@
    "role": "payout",
    "source_url": "https://www.propr.xyz/transparency",
    "quote": "Payout Distributor: Smart contract for payout distribution",
-   "verified_at": "2026-12-25T15:20:39Z",
+   "verified_at": "2026-12-27T16:09:22Z",
    "feed_url": "",
    "via_contract": "0x6e810d5c33a4355ce1b4107f5722787bfd7acf24"
   },
@@ -109,7 +109,7 @@
    "role": "internal",
    "source_url": "https://www.propr.xyz/transparency",
    "quote": "Cold reserve for long-term storage",
-   "verified_at": "2026-12-25T15:20:39Z",
+   "verified_at": "2026-12-27T16:09:22Z",
    "feed_url": ""
   },
   {
@@ -122,7 +122,7 @@
    "role": "internal",
    "source_url": "https://www.propr.xyz/transparency",
    "quote": "Additional cold reserve for long-term storage",
-   "verified_at": "2026-12-25T15:20:39Z",
+   "verified_at": "2026-12-27T16:09:22Z",
    "feed_url": ""
   },
   {
@@ -135,7 +135,7 @@
    "role": "internal",
    "source_url": "https://www.propr.xyz/transparency",
    "quote": "Referral & affiliate commission payouts",
-   "verified_at": "2026-12-25T15:20:39Z",
+   "verified_at": "2026-12-27T16:09:22Z",
    "feed_url": ""
   }
  ],
@@ -145,11 +145,11 @@
    "firm_slug": "aquafunded",
    "firm_name": "AquaFunded",
    "claim_id": "aquafunded-total",
-   "latest_value": "$10,665,018",
-   "latest_checked_at": "2026-12-25",
-   "previous_value": "$10,603,217",
-   "previous_checked_at": "2026-12-18",
-   "change_usd": "61801.00",
+   "latest_value": "$10,733,069",
+   "latest_checked_at": "2026-12-30",
+   "previous_value": "$10,661,093",
+   "previous_checked_at": "2026-12-23",
+   "change_usd": "71976.00",
    "days_between": 7,
    "source_url": "https://www.aquafunded.com/rewards"
   },
@@ -158,11 +158,11 @@
    "firm_name": "",
    "claim_id": "bb-1",
    "latest_value": "$9,830,553",
-   "latest_checked_at": "2026-12-19",
-   "previous_value": "$9,770,605",
-   "previous_checked_at": "2026-12-08",
-   "change_usd": "59948.00",
-   "days_between": 11,
+   "latest_checked_at": "2026-12-29",
+   "previous_value": "$9,830,553",
+   "previous_checked_at": "2026-12-19",
+   "change_usd": "0.00",
+   "days_between": 10,
    "source_url": "https://blueberryfunded.com/"
   },
   {
@@ -170,9 +170,9 @@
    "firm_name": "Crypto Fund Trader",
    "claim_id": "crypto-fund-trader-1",
    "latest_value": "$22,612,185",
-   "latest_checked_at": "2026-12-25",
+   "latest_checked_at": "2026-12-30",
    "previous_value": "$22,612,185",
-   "previous_checked_at": "2026-12-18",
+   "previous_checked_at": "2026-12-23",
    "change_usd": "0.00",
    "days_between": 7,
    "source_url": "https://cryptofundtrader.com/"
@@ -181,11 +181,11 @@
    "firm_slug": "hyrotrader",
    "firm_name": "HyroTrader",
    "claim_id": "hyrotrader-total",
-   "latest_value": "$10,237,648",
-   "latest_checked_at": "2026-12-25",
-   "previous_value": "$10,137,400",
-   "previous_checked_at": "2026-12-18",
-   "change_usd": "100248.00",
+   "latest_value": "$10,308,006",
+   "latest_checked_at": "2026-12-30",
+   "previous_value": "$10,228,073",
+   "previous_checked_at": "2026-12-23",
+   "change_usd": "79933.00",
    "days_between": 7,
    "source_url": "https://www.hyrotrader.com/transparency/"
   },
@@ -205,28 +205,28 @@
    "firm_slug": "upscale",
    "firm_name": "Upscale",
    "claim_id": "upscale-total",
-   "latest_value": "$4,759,649",
-   "latest_checked_at": "2026-12-25",
+   "latest_value": "$4,859,056",
+   "latest_checked_at": "2026-12-30",
    "previous_value": "$4,752,160",
    "previous_checked_at": "2026-12-24",
-   "change_usd": "7489.00",
-   "days_between": 1,
+   "change_usd": "106896.00",
+   "days_between": 6,
    "source_url": "https://upscale.trade/transparency"
   },
   {
    "firm_slug": "vanta-trading",
    "firm_name": "Vanta Trading",
    "claim_id": "vanta-trading-1",
-   "latest_value": "$1,450,727.11",
-   "latest_checked_at": "2026-12-19",
-   "previous_value": "$1,307,325.19",
-   "previous_checked_at": "2026-12-08",
-   "change_usd": "143402.00",
-   "days_between": 11,
+   "latest_value": "$1,648,840.02",
+   "latest_checked_at": "2026-12-29",
+   "previous_value": "$1,450,727.11",
+   "previous_checked_at": "2026-12-19",
+   "change_usd": "198113.00",
+   "days_between": 10,
    "source_url": "https://www.vantatrading.io/"
   }
  ],
- "method": "Stablecoin transfers out of payout addresses that each firm publishes on its own site, read from finalized blocks on public chains and counted at $1 per coin. Where a firm publishes a payout list, each listed payout counts only if the chain shows it sent from the firm's published address. Where a firm's wallet also pays affiliates, only payments its published payout contract logs as trader payouts count. Transfers between the firm's own listed addresses are left out. Firm running totals come from each firm's own page, read daily or weekly.",
+ "method": "Stablecoin transfers out of payout addresses that each firm publishes on its own site, read from finalized blocks on public chains and counted at $1 per coin. Where a firm publishes a payout list, each listed payout counts only if the chain shows it sent from the firm's published address. Where a firm's wallet also pays affiliates, only payments its published payout contract logs as trader payouts count. Transfers between the firm's own listed addresses are left out. Firm running totals come from each firm's own page, read daily or weekly. Where a firm's terms ask for no automated reading, we keep the last read and its date, and only the public chain is still read.",
  "cant_see": "Bank, card, PayPal, Wise and Rise payouts, and any wallet a firm does not publish. A firm's figure here is what is visible from the addresses it names, not everything it paid.",
  "licence": "CC BY 4.0"
 }
