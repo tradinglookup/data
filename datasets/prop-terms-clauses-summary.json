@@ -1,13 +1,13 @@
 {
   "dataset": "Prop Firm Terms Tracker",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-29",
   "firms": 131,
   "pages_read": 210,
   "clauses": [
     {
       "clause": "payout_denial",
       "label": "Payouts can be denied or profits voided",
-      "firms_found": 77
+      "firms_found": 78
     },
     {
       "clause": "refunds",
@@ -17,7 +17,7 @@
     {
       "clause": "inactivity",
       "label": "Inactivity",
-      "firms_found": 46
+      "firms_found": 47
     },
     {
       "clause": "kyc",
@@ -27,7 +27,7 @@
     {
       "clause": "vpn_ip",
       "label": "VPN, VPS and IP address",
-      "firms_found": 48
+      "firms_found": 49
     },
     {
       "clause": "account_termination",
@@ -37,7 +37,7 @@
     {
       "clause": "prohibited_strategies",
       "label": "Prohibited trading practices",
-      "firms_found": 85
+      "firms_found": 86
     },
     {
       "clause": "rule_changes",
@@ -55,6 +55,6 @@
       "firms_found": 54
     }
   ],
-  "changed_since_previous_read": 47,
+  "changed_since_previous_read": 29,
   "method": "Newest saved copy of each firm's own terms pages; first sentence matching each clause pattern, quoted verbatim. not_found = the pages we read did not match, never 'the firm has no such rule'."
 }

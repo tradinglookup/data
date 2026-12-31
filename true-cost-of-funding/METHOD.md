@@ -8,7 +8,7 @@
 | `firm-rate-costs.csv` | Firms that publish a pass rate, priced at that rate | The firm's rate is measured. `calc_` columns are judged |
 | `simulated-costs.csv` | Results of the pass probability study | Simulated (`sim_` columns). Not real traders. `input_` columns are the fees fed into the model, and `assumed_rules` lists rules the firm did not state |
 
-No file mixes stated and simulated costs. The build refuses pass probability study 1.1.0 and older, because that run used wrong loss limits for several firms and out-of-date fees. This build uses 1.2.1.
+No file mixes stated and simulated costs. The build refuses pass probability study 1.1.0 and older, because that run used wrong loss limits for several firms and out-of-date fees. This build uses 1.3.1. The copy of version 2027.3 on Zenodo used study 1.3.0. That study left out the $75 OneUp Trader charges after you pass, so OneUp's simulated cost there is too low. It also ran PipFarm's older plan and TX3 Funding's older price.
 
 ## Sources
 

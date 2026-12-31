@@ -40,6 +40,16 @@
      "note": "",
      "checked_at": "2026-12-24",
      "sha256": "4c09a1b0bf582c0f36bd75a5b2366798717fd7183784d306e63259dcb71b0534"
+    },
+    {
+     "key": "tradingview-policies",
+     "url": "https://www.tradingview.com/policies/",
+     "purpose": "trial-terms",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-26",
+     "sha256": "63fd35985252bbce194e472125168ad52647bb78a1ed302b8a8d2eb0e9b09fd5"
     }
    ]
   }
@@ -49,10 +59,10 @@
   "network_note": "Fetched from a UK home network; TradingView showed GBP prices to it"
  },
  "counts": {
-  "claims": 61,
-  "measured": 61,
+  "claims": 64,
+  "measured": 64,
   "unverified": 0,
-  "pages_ok": 5,
-  "pages_total": 5
+  "pages_ok": 6,
+  "pages_total": 6
  }
 }

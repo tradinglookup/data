@@ -1,6 +1,6 @@
 {
- "built": "2026-12-25T11:24Z",
- "read": "2026-12-25",
+ "built": "2026-12-29T16:29Z",
+ "read": "2026-12-29",
  "source": "FRED fredgraph.csv, public-domain series from the BLS, the Census Bureau and the BEA. Changes computed by TradingLookup. Figures are the agencies' current ones and may have been revised since first release.",
  "releases": {
   "us-nfp": {

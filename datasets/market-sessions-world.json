@@ -1,0 +1,1343 @@
+{
+ "as_of": "2026-12-26",
+ "exchanges": [
+  {
+   "slug": "lse",
+   "name": "London Stock Exchange",
+   "short": "LSE",
+   "country": "GB",
+   "tz": "Europe/London",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [
+    {
+     "name": "Regular trading",
+     "open": "08:00",
+     "claims": [
+      "c001",
+      "c002"
+     ],
+     "close": "16:30"
+    }
+   ],
+   "holidays": [],
+   "early_closes": [],
+   "special_sessions": [],
+   "mic": "XLON"
+  },
+  {
+   "slug": "jpx",
+   "name": "Tokyo Stock Exchange",
+   "short": "TSE",
+   "country": "JP",
+   "tz": "Asia/Tokyo",
+   "hours_note": "",
+   "weekdays": "Mon-Fri",
+   "sessions": [
+    {
+     "name": "Morning session",
+     "open": "09:00",
+     "claims": [
+      "c003",
+      "c004"
+     ],
+     "close": "11:30"
+    },
+    {
+     "name": "Afternoon session",
+     "open": "12:30",
+     "claims": [
+      "c005",
+      "c006"
+     ],
+     "close": "15:30"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-01-01",
+     "name": "New Year's Day",
+     "claim": "c008"
+    },
+    {
+     "date": "2026-01-02",
+     "name": "Market Holiday",
+     "claim": "c009"
+    },
+    {
+     "date": "2026-01-12",
+     "name": "Coming of Age Day",
+     "claim": "c010"
+    },
+    {
+     "date": "2026-02-11",
+     "name": "National Foundation Day",
+     "claim": "c011"
+    },
+    {
+     "date": "2026-02-23",
+     "name": "Emperor's Birthday",
+     "claim": "c012"
+    },
+    {
+     "date": "2026-03-20",
+     "name": "Vernal Equinox",
+     "claim": "c013"
+    },
+    {
+     "date": "2026-04-29",
+     "name": "Showa Day",
+     "claim": "c014"
+    },
+    {
+     "date": "2026-05-04",
+     "name": "Greenery Day",
+     "claim": "c015"
+    },
+    {
+     "date": "2026-05-05",
+     "name": "Children's Day",
+     "claim": "c016"
+    },
+    {
+     "date": "2026-05-06",
+     "name": "Constitution Memorial Day (May 3) observed",
+     "claim": "c017"
+    },
+    {
+     "date": "2026-07-20",
+     "name": "Marine Day",
+     "claim": "c018"
+    },
+    {
+     "date": "2026-08-11",
+     "name": "Mountain Day",
+     "claim": "c019"
+    },
+    {
+     "date": "2026-09-21",
+     "name": "Respect for the Aged Day",
+     "claim": "c020"
+    },
+    {
+     "date": "2026-09-22",
+     "name": "Holiday",
+     "claim": "c021"
+    },
+    {
+     "date": "2026-09-23",
+     "name": "Autumnal Equinox",
+     "claim": "c022"
+    },
+    {
+     "date": "2026-10-12",
+     "name": "Sports Day",
+     "claim": "c023"
+    },
+    {
+     "date": "2026-11-03",
+     "name": "Culture Day",
+     "claim": "c024"
+    },
+    {
+     "date": "2026-11-23",
+     "name": "Labor Thanksgiving Day",
+     "claim": "c025"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Market Holiday",
+     "claim": "c026"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "claim": "c027"
+    },
+    {
+     "date": "2027-01-11",
+     "name": "Coming of Age Day",
+     "claim": "c028"
+    },
+    {
+     "date": "2027-02-11",
+     "name": "National Foundation Day",
+     "claim": "c029"
+    },
+    {
+     "date": "2027-02-23",
+     "name": "Emperor's Birthday",
+     "claim": "c030"
+    },
+    {
+     "date": "2027-03-22",
+     "name": "Vernal Equinox (Mar. 21) observed",
+     "claim": "c031"
+    },
+    {
+     "date": "2027-04-29",
+     "name": "Showa Day",
+     "claim": "c032"
+    },
+    {
+     "date": "2027-05-03",
+     "name": "Constitution Memorial Day",
+     "claim": "c033"
+    },
+    {
+     "date": "2027-05-04",
+     "name": "Greenery Day",
+     "claim": "c034"
+    },
+    {
+     "date": "2027-05-05",
+     "name": "Children's Day",
+     "claim": "c035"
+    },
+    {
+     "date": "2027-07-19",
+     "name": "Marine Day",
+     "claim": "c036"
+    },
+    {
+     "date": "2027-08-11",
+     "name": "Mountain Day",
+     "claim": "c037"
+    },
+    {
+     "date": "2027-09-20",
+     "name": "Respect for the Aged Day",
+     "claim": "c038"
+    },
+    {
+     "date": "2027-09-23",
+     "name": "Autumnal Equinox",
+     "claim": "c039"
+    },
+    {
+     "date": "2027-10-11",
+     "name": "Sports Day",
+     "claim": "c040"
+    },
+    {
+     "date": "2027-11-03",
+     "name": "Culture Day",
+     "claim": "c041"
+    },
+    {
+     "date": "2027-11-23",
+     "name": "Labor Thanksgiving Day",
+     "claim": "c042"
+    },
+    {
+     "date": "2027-12-31",
+     "name": "Market Holiday",
+     "claim": "c043"
+    }
+   ],
+   "early_closes": [],
+   "special_sessions": [],
+   "listed_to": "2027-12-31",
+   "mic": "XTKS",
+   "listed_from": "2026-01-01"
+  },
+  {
+   "slug": "hkex",
+   "name": "Hong Kong Stock Exchange",
+   "short": "HKEX",
+   "country": "HK",
+   "tz": "Asia/Hong_Kong",
+   "hours_note": "",
+   "weekdays": "Mon-Fri",
+   "sessions": [
+    {
+     "name": "Morning session",
+     "open": "09:30",
+     "claims": [
+      "c044",
+      "c045"
+     ],
+     "close": "12:00"
+    },
+    {
+     "name": "Afternoon session",
+     "open": "13:00",
+     "claims": [
+      "c046",
+      "c047"
+     ],
+     "close": "16:00"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-01-01",
+     "name": "The first day of January",
+     "claim": "c049"
+    },
+    {
+     "date": "2026-02-17",
+     "name": "Lunar New Year’s Day",
+     "claim": "c050"
+    },
+    {
+     "date": "2026-02-18",
+     "name": "The second day of Lunar New Year",
+     "claim": "c051"
+    },
+    {
+     "date": "2026-02-19",
+     "name": "The third day of Lunar New Year",
+     "claim": "c052"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "claim": "c053"
+    },
+    {
+     "date": "2026-04-06",
+     "name": "The day following Ching Ming Festival",
+     "claim": "c054"
+    },
+    {
+     "date": "2026-04-07",
+     "name": "The day following Easter Monday",
+     "claim": "c055"
+    },
+    {
+     "date": "2026-05-01",
+     "name": "Labour Day",
+     "claim": "c056"
+    },
+    {
+     "date": "2026-05-25",
+     "name": "The day following the Birthday of the Buddha",
+     "claim": "c057"
+    },
+    {
+     "date": "2026-06-19",
+     "name": "Tuen Ng Festival",
+     "claim": "c058"
+    },
+    {
+     "date": "2026-07-01",
+     "name": "Hong Kong Special Administrative Region Establishment Day",
+     "claim": "c059"
+    },
+    {
+     "date": "2026-10-01",
+     "name": "National Day",
+     "claim": "c060"
+    },
+    {
+     "date": "2026-10-19",
+     "name": "The day following Chung Yeung Festival",
+     "claim": "c061"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "claim": "c062"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "The first day of January",
+     "claim": "c066"
+    },
+    {
+     "date": "2027-02-08",
+     "name": "The third day of Lunar New Year",
+     "claim": "c067"
+    },
+    {
+     "date": "2027-02-09",
+     "name": "The fourth day of Lunar New Year",
+     "claim": "c068"
+    },
+    {
+     "date": "2027-03-26",
+     "name": "Good Friday",
+     "claim": "c069"
+    },
+    {
+     "date": "2027-03-29",
+     "name": "Easter Monday",
+     "claim": "c070"
+    },
+    {
+     "date": "2027-04-05",
+     "name": "Ching Ming Festival",
+     "claim": "c071"
+    },
+    {
+     "date": "2027-05-13",
+     "name": "The Birthday of the Buddha",
+     "claim": "c072"
+    },
+    {
+     "date": "2027-06-09",
+     "name": "Tuen Ng Festival",
+     "claim": "c073"
+    },
+    {
+     "date": "2027-07-01",
+     "name": "Hong Kong Special Administrative Region Establishment Day",
+     "claim": "c074"
+    },
+    {
+     "date": "2027-09-16",
+     "name": "The day following the Chinese Mid-Autumn Festival",
+     "claim": "c075"
+    },
+    {
+     "date": "2027-10-01",
+     "name": "National Day",
+     "claim": "c076"
+    },
+    {
+     "date": "2027-10-08",
+     "name": "Chung Yeung Festival",
+     "claim": "c077"
+    },
+    {
+     "date": "2027-12-27",
+     "name": "The first weekday after Christmas Day",
+     "claim": "c078"
+    }
+   ],
+   "early_closes": [
+    {
+     "date": "2026-02-16",
+     "close": "12:00",
+     "name": "Eve of Lunar New Year",
+     "claim": "c063"
+    },
+    {
+     "date": "2026-12-24",
+     "close": "12:00",
+     "name": "Eve of Christmas Day",
+     "claim": "c064"
+    },
+    {
+     "date": "2026-12-31",
+     "close": "12:00",
+     "name": "Eve of New Year",
+     "claim": "c065"
+    },
+    {
+     "date": "2027-02-05",
+     "close": "12:00",
+     "name": "Eve of Lunar New Year",
+     "claim": "c079"
+    },
+    {
+     "date": "2027-12-24",
+     "close": "12:00",
+     "name": "Eve of Christmas Day",
+     "claim": "c080"
+    },
+    {
+     "date": "2027-12-31",
+     "close": "12:00",
+     "name": "Eve of New Year",
+     "claim": "c081"
+    }
+   ],
+   "special_sessions": [],
+   "listed_to": "2027-12-31",
+   "mic": "XHKG",
+   "listed_from": "2026-01-01"
+  },
+  {
+   "slug": "asx",
+   "name": "Australian Securities Exchange",
+   "short": "ASX",
+   "country": "AU",
+   "tz": "Australia/Sydney",
+   "hours_note": "",
+   "weekdays": "Mon-Fri",
+   "sessions": [
+    {
+     "name": "Normal trading",
+     "open": "10:00",
+     "claims": [
+      "c082",
+      "c083"
+     ],
+     "close": "16:00"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-01-01",
+     "name": "New Year’s Day",
+     "claim": "c085"
+    },
+    {
+     "date": "2026-01-26",
+     "name": "Australia Day",
+     "claim": "c086"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "claim": "c087"
+    },
+    {
+     "date": "2026-04-06",
+     "name": "Easter Monday",
+     "claim": "c088"
+    },
+    {
+     "date": "2026-06-08",
+     "name": "King’s Birthday",
+     "claim": "c089"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "claim": "c091"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "Boxing Day",
+     "claim": "c092"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "New Year’s Day",
+     "claim": "c094"
+    },
+    {
+     "date": "2027-01-26",
+     "name": "Australia Day",
+     "claim": "c095"
+    },
+    {
+     "date": "2027-03-26",
+     "name": "Good Friday",
+     "claim": "c096"
+    },
+    {
+     "date": "2027-03-29",
+     "name": "Easter Monday",
+     "claim": "c097"
+    },
+    {
+     "date": "2027-06-14",
+     "name": "King’s Birthday",
+     "claim": "c098"
+    },
+    {
+     "date": "2027-12-27",
+     "name": "Christmas Day",
+     "claim": "c100"
+    },
+    {
+     "date": "2027-12-28",
+     "name": "Boxing Day",
+     "claim": "c101"
+    }
+   ],
+   "early_closes": [
+    {
+     "date": "2026-12-24",
+     "close": "14:10",
+     "name": "Last Business day before Christmas Day",
+     "claim": "c090"
+    },
+    {
+     "date": "2026-12-31",
+     "close": "14:10",
+     "name": "Last Business day of the Year",
+     "claim": "c093"
+    },
+    {
+     "date": "2027-12-24",
+     "close": "14:10",
+     "name": "Last Business day before Christmas Day",
+     "claim": "c099"
+    },
+    {
+     "date": "2027-12-31",
+     "close": "14:10",
+     "name": "Last Business day of the Year",
+     "claim": "c102"
+    }
+   ],
+   "special_sessions": [],
+   "listed_to": "2027-12-31",
+   "mic": "XASX",
+   "listed_from": "2026-01-01"
+  },
+  {
+   "slug": "tsx",
+   "name": "Toronto Stock Exchange",
+   "short": "TSX",
+   "country": "CA",
+   "tz": "America/Toronto",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [
+    {
+     "name": "Continuous trading",
+     "open": "09:30",
+     "claims": [
+      "c103",
+      "c104"
+     ],
+     "close": "16:00"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-01-01",
+     "name": "New Year's Day",
+     "claim": "c116"
+    },
+    {
+     "date": "2026-02-16",
+     "name": "Family Day",
+     "claim": "c117"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "claim": "c118"
+    },
+    {
+     "date": "2026-05-18",
+     "name": "Victoria Day",
+     "claim": "c119"
+    },
+    {
+     "date": "2026-07-01",
+     "name": "Canada Day",
+     "claim": "c120"
+    },
+    {
+     "date": "2026-08-03",
+     "name": "Civic Holiday",
+     "claim": "c121"
+    },
+    {
+     "date": "2026-09-07",
+     "name": "Labour Day",
+     "claim": "c122"
+    },
+    {
+     "date": "2026-10-12",
+     "name": "Thanksgiving Day",
+     "claim": "c123"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "claim": "c125"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "In Lieu of Boxing Day",
+     "claim": "c126"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "claim": "c105"
+    },
+    {
+     "date": "2027-02-15",
+     "name": "Family Day",
+     "claim": "c106"
+    },
+    {
+     "date": "2027-03-26",
+     "name": "Good Friday",
+     "claim": "c107"
+    },
+    {
+     "date": "2027-05-24",
+     "name": "Victoria Day",
+     "claim": "c108"
+    },
+    {
+     "date": "2027-07-01",
+     "name": "Canada Day",
+     "claim": "c109"
+    },
+    {
+     "date": "2027-08-02",
+     "name": "Civic Holiday",
+     "claim": "c110"
+    },
+    {
+     "date": "2027-09-06",
+     "name": "Labour Day",
+     "claim": "c111"
+    },
+    {
+     "date": "2027-10-11",
+     "name": "Thanksgiving Day",
+     "claim": "c112"
+    },
+    {
+     "date": "2027-12-27",
+     "name": "In Lieu of Christmas Day",
+     "claim": "c114"
+    },
+    {
+     "date": "2027-12-28",
+     "name": "In Lieu of Boxing Day",
+     "claim": "c115"
+    }
+   ],
+   "early_closes": [
+    {
+     "date": "2026-12-24",
+     "close": "13:00",
+     "name": "Christmas Eve",
+     "claim": "c124"
+    },
+    {
+     "date": "2027-12-24",
+     "close": "13:00",
+     "name": "Christmas Eve",
+     "claim": "c113"
+    }
+   ],
+   "special_sessions": [],
+   "listed_to": "2027-12-31",
+   "mic": "XTSE",
+   "listed_from": "2026-01-01"
+  },
+  {
+   "slug": "xetra",
+   "name": "Deutsche Börse Xetra",
+   "short": "Xetra",
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "hours_note": "",
+   "weekdays": "Mon-Fri",
+   "sessions": [
+    {
+     "name": "Xetra trading",
+     "open": "09:00",
+     "claims": [
+      "c127",
+      "c128"
+     ],
+     "close": "17:30"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-01-01",
+     "name": "New Year's Day",
+     "claim": "c135"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "claim": "c136"
+    },
+    {
+     "date": "2026-04-06",
+     "name": "Easter Monday",
+     "claim": "c137"
+    },
+    {
+     "date": "2026-05-01",
+     "name": "Labour Day",
+     "claim": "c138"
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Christmas Eve",
+     "claim": "c139"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "claim": "c140"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "New Year's Eve",
+     "claim": "c141"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "claim": "c130"
+    },
+    {
+     "date": "2027-03-26",
+     "name": "Good Friday",
+     "claim": "c131"
+    },
+    {
+     "date": "2027-03-29",
+     "name": "Easter Monday",
+     "claim": "c132"
+    },
+    {
+     "date": "2027-12-24",
+     "name": "Christmas Eve",
+     "claim": "c133"
+    },
+    {
+     "date": "2027-12-31",
+     "name": "New Year's Eve",
+     "claim": "c134"
+    }
+   ],
+   "early_closes": [
+    {
+     "date": "2026-12-30",
+     "close": "14:00",
+     "name": "Final trading session",
+     "claim": "c142"
+    }
+   ],
+   "special_sessions": [],
+   "listed_to": "2027-12-29",
+   "mic": "XETR",
+   "listed_from": "2026-01-01"
+  },
+  {
+   "slug": "euronext-paris",
+   "name": "Euronext Paris",
+   "short": "Euronext Paris",
+   "country": "FR",
+   "tz": "Europe/Paris",
+   "hours_note": "",
+   "weekdays": "Mon-Fri",
+   "sessions": [
+    {
+     "name": "Continuous trading",
+     "open": "09:00",
+     "claims": [
+      "c157",
+      "c158"
+     ],
+     "close": "17:30"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-01-01",
+     "name": "New Year's Day",
+     "claim": "c160"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "claim": "c161"
+    },
+    {
+     "date": "2026-04-06",
+     "name": "Easter Monday",
+     "claim": "c162"
+    },
+    {
+     "date": "2026-05-01",
+     "name": "Labour Day",
+     "claim": "c163"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "claim": "c164"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "claim": "c165"
+    },
+    {
+     "date": "2027-03-26",
+     "name": "Good Friday",
+     "claim": "c166"
+    },
+    {
+     "date": "2027-03-29",
+     "name": "Easter Monday",
+     "claim": "c167"
+    }
+   ],
+   "early_closes": [
+    {
+     "date": "2026-12-24",
+     "close": "13:55",
+     "name": "Christmas Eve",
+     "claim": "c168"
+    },
+    {
+     "date": "2026-12-31",
+     "close": "13:55",
+     "name": "New Year's Eve",
+     "claim": "c169"
+    }
+   ],
+   "special_sessions": [],
+   "listed_to": "2027-12-23",
+   "mic": "XPAR",
+   "listed_from": "2026-01-01"
+  },
+  {
+   "slug": "euronext-amsterdam",
+   "name": "Euronext Amsterdam",
+   "short": "Euronext Amsterdam",
+   "country": "NL",
+   "tz": "Europe/Amsterdam",
+   "hours_note": "",
+   "weekdays": "Mon-Fri",
+   "sessions": [
+    {
+     "name": "Continuous trading",
+     "open": "09:00",
+     "claims": [
+      "c170",
+      "c171"
+     ],
+     "close": "17:30"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-01-01",
+     "name": "New Year's Day",
+     "claim": "c173"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "claim": "c174"
+    },
+    {
+     "date": "2026-04-06",
+     "name": "Easter Monday",
+     "claim": "c175"
+    },
+    {
+     "date": "2026-05-01",
+     "name": "Labour Day",
+     "claim": "c176"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "claim": "c177"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "claim": "c178"
+    },
+    {
+     "date": "2027-03-26",
+     "name": "Good Friday",
+     "claim": "c179"
+    },
+    {
+     "date": "2027-03-29",
+     "name": "Easter Monday",
+     "claim": "c180"
+    }
+   ],
+   "early_closes": [
+    {
+     "date": "2026-12-24",
+     "close": "13:55",
+     "name": "Christmas Eve",
+     "claim": "c181"
+    },
+    {
+     "date": "2026-12-31",
+     "close": "13:55",
+     "name": "New Year's Eve",
+     "claim": "c182"
+    }
+   ],
+   "special_sessions": [],
+   "listed_to": "2027-12-23",
+   "mic": "XAMS",
+   "listed_from": "2026-01-01"
+  },
+  {
+   "slug": "euronext-brussels",
+   "name": "Euronext Brussels",
+   "short": "Euronext Brussels",
+   "country": "BE",
+   "tz": "Europe/Brussels",
+   "hours_note": "",
+   "weekdays": "Mon-Fri",
+   "sessions": [
+    {
+     "name": "Continuous trading",
+     "open": "09:00",
+     "claims": [
+      "c183",
+      "c184"
+     ],
+     "close": "17:30"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-01-01",
+     "name": "New Year's Day",
+     "claim": "c186"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "claim": "c187"
+    },
+    {
+     "date": "2026-04-06",
+     "name": "Easter Monday",
+     "claim": "c188"
+    },
+    {
+     "date": "2026-05-01",
+     "name": "Labour Day",
+     "claim": "c189"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "claim": "c190"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "claim": "c191"
+    },
+    {
+     "date": "2027-03-26",
+     "name": "Good Friday",
+     "claim": "c192"
+    },
+    {
+     "date": "2027-03-29",
+     "name": "Easter Monday",
+     "claim": "c193"
+    }
+   ],
+   "early_closes": [
+    {
+     "date": "2026-12-24",
+     "close": "13:55",
+     "name": "Christmas Eve",
+     "claim": "c194"
+    },
+    {
+     "date": "2026-12-31",
+     "close": "13:55",
+     "name": "New Year's Eve",
+     "claim": "c195"
+    }
+   ],
+   "special_sessions": [],
+   "listed_to": "2027-12-23",
+   "mic": "XBRU",
+   "listed_from": "2026-01-01"
+  },
+  {
+   "slug": "euronext-lisbon",
+   "name": "Euronext Lisbon",
+   "short": "Euronext Lisbon",
+   "country": "PT",
+   "tz": "Europe/Lisbon",
+   "hours_note": "",
+   "weekdays": "Mon-Fri",
+   "sessions": [
+    {
+     "name": "Continuous trading",
+     "open": "08:00",
+     "claims": [
+      "c196",
+      "c197"
+     ],
+     "close": "16:30"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-01-01",
+     "name": "New Year's Day",
+     "claim": "c199"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "claim": "c200"
+    },
+    {
+     "date": "2026-04-06",
+     "name": "Easter Monday",
+     "claim": "c201"
+    },
+    {
+     "date": "2026-05-01",
+     "name": "Labour Day",
+     "claim": "c202"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "claim": "c203"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "claim": "c204"
+    },
+    {
+     "date": "2027-03-26",
+     "name": "Good Friday",
+     "claim": "c205"
+    },
+    {
+     "date": "2027-03-29",
+     "name": "Easter Monday",
+     "claim": "c206"
+    }
+   ],
+   "early_closes": [
+    {
+     "date": "2026-12-24",
+     "close": "12:55",
+     "name": "Christmas Eve",
+     "claim": "c207"
+    },
+    {
+     "date": "2026-12-31",
+     "close": "12:55",
+     "name": "New Year's Eve",
+     "claim": "c208"
+    }
+   ],
+   "special_sessions": [],
+   "listed_to": "2027-12-23",
+   "mic": "XLIS",
+   "listed_from": "2026-01-01"
+  },
+  {
+   "slug": "bme",
+   "name": "Spanish Stock Exchange (BME)",
+   "short": "BME",
+   "country": "ES",
+   "tz": "Europe/Madrid",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [
+    {
+     "name": "Market open",
+     "open": "09:00",
+     "claims": [
+      "c143",
+      "c144"
+     ],
+     "close": "17:30"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2026-01-01",
+     "name": "New Year's Day",
+     "claim": "c145"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "claim": "c146"
+    },
+    {
+     "date": "2026-04-06",
+     "name": "Easter Monday",
+     "claim": "c147"
+    },
+    {
+     "date": "2026-05-01",
+     "name": "Labour Day",
+     "claim": "c148"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "claim": "c149"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "claim": "c152"
+    },
+    {
+     "date": "2027-03-26",
+     "name": "Good Friday",
+     "claim": "c153"
+    },
+    {
+     "date": "2027-03-29",
+     "name": "Easter Monday",
+     "claim": "c154"
+    }
+   ],
+   "early_closes": [
+    {
+     "date": "2026-12-24",
+     "close": "14:00",
+     "name": "Christmas Eve",
+     "claim": "c150"
+    },
+    {
+     "date": "2026-12-31",
+     "close": "14:00",
+     "name": "New Year's Eve",
+     "claim": "c151"
+    },
+    {
+     "date": "2027-12-24",
+     "close": "14:00",
+     "name": "Christmas Eve",
+     "claim": "c155"
+    },
+    {
+     "date": "2027-12-31",
+     "close": "14:00",
+     "name": "New Year's Eve",
+     "claim": "c156"
+    }
+   ],
+   "special_sessions": [],
+   "listed_to": "2027-12-31",
+   "mic": "XMAD",
+   "listed_from": "2026-01-01"
+  },
+  {
+   "slug": "twse",
+   "name": "Taiwan Stock Exchange",
+   "short": "TWSE",
+   "country": "TW",
+   "tz": "Asia/Taipei",
+   "hours_note": "",
+   "weekdays": "",
+   "sessions": [
+    {
+     "name": "Regular trading",
+     "open": "09:00",
+     "claims": [
+      "c209",
+      "c210"
+     ],
+     "close": "13:30"
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "name": "New Year",
+     "claim": "c211"
+    },
+    {
+     "date": "2027-02-02",
+     "name": "No Trading",
+     "claim": "c212"
+    },
+    {
+     "date": "2027-02-03",
+     "name": "No Trading",
+     "claim": "c213"
+    },
+    {
+     "date": "2027-02-04",
+     "name": "Chinese New Year",
+     "claim": "c214"
+    },
+    {
+     "date": "2027-02-05",
+     "name": "Chinese New Year",
+     "claim": "c215"
+    },
+    {
+     "date": "2027-02-08",
+     "name": "Chinese New Year",
+     "claim": "c216"
+    },
+    {
+     "date": "2027-02-09",
+     "name": "Adjusted Holiday",
+     "claim": "c217"
+    },
+    {
+     "date": "2027-02-10",
+     "name": "Adjusted Holiday",
+     "claim": "c218"
+    },
+    {
+     "date": "2027-03-01",
+     "name": "Adjusted Holiday",
+     "claim": "c219"
+    },
+    {
+     "date": "2027-04-05",
+     "name": "Tomb Sweeping Day",
+     "claim": "c220"
+    },
+    {
+     "date": "2027-04-06",
+     "name": "Adjusted Holiday",
+     "claim": "c221"
+    },
+    {
+     "date": "2027-04-30",
+     "name": "Adjusted Holiday",
+     "claim": "c222"
+    },
+    {
+     "date": "2027-06-09",
+     "name": "Dragon Boat Festival",
+     "claim": "c223"
+    },
+    {
+     "date": "2027-09-15",
+     "name": "Mid-Autumn Festival",
+     "claim": "c224"
+    },
+    {
+     "date": "2027-09-28",
+     "name": "Confucius' Birthday / Teachers’ Day",
+     "claim": "c225"
+    },
+    {
+     "date": "2027-10-11",
+     "name": "Adjusted Holiday",
+     "claim": "c226"
+    },
+    {
+     "date": "2027-10-25",
+     "name": "Taiwan Restoration Day",
+     "claim": "c227"
+    },
+    {
+     "date": "2027-12-24",
+     "name": "Adjusted Holiday",
+     "claim": "c228"
+    },
+    {
+     "date": "2027-12-31",
+     "name": "Adjusted Holiday",
+     "claim": "c229"
+    }
+   ],
+   "early_closes": [],
+   "special_sessions": [],
+   "listed_to": "2027-12-31",
+   "mic": "XTAI",
+   "listed_from": "2027-01-01"
+  }
+ ]
+}

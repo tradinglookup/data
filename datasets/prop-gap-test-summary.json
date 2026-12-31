@@ -1,15 +1,15 @@
 {
  "dataset": "prop-gap-test",
  "title": "Prop firm gap test: largest single stock position a one-day jump can take",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-29",
  "account_size_usd": 100000,
  "moves_pct": [
   10,
   20,
   30
  ],
- "plans": 84,
- "firms": 22,
+ "plans": 85,
+ "firms": 23,
  "median_budget_pct": 3,
  "median_largest_position_usd": {
   "10": 30000,
@@ -24,7 +24,7 @@
   "yes": 64,
   "with limits": 5,
   "no": 5,
-  "not stated": 10
+  "not stated": 11
  },
  "hook": {
   "what": "Nvidia (NVDA) shares rose more than 30% in one session after Jensen Huang was reinstated as CEO",
@@ -370,12 +370,67 @@
   },
   {
    "firm_slug": "pipfarm",
+   "plan": "One-Stage Classic 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "pipfarm",
+   "plan": "One-Stage Endurance 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "pipfarm",
+   "plan": "One-Stage Light 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "pipfarm",
    "plan": "Pay With Profits 100K",
    "why": "no single stocks listed"
   },
   {
    "firm_slug": "pipfarm",
+   "plan": "Pay With Profits One-Stage Classic 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "pipfarm",
+   "plan": "Pay With Profits One-Stage Consistency 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "pipfarm",
+   "plan": "Pay With Profits One-Stage Endurance 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "pipfarm",
+   "plan": "Pay With Profits Two-Stage Classic 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "pipfarm",
+   "plan": "Pay With Profits Two-Stage Endurance 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "pipfarm",
    "plan": "Two-Stage 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "pipfarm",
+   "plan": "Two-Stage Classic 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "pipfarm",
+   "plan": "Two-Stage Endurance 100K",
+   "why": "no single stocks listed"
+  },
+  {
+   "firm_slug": "pipfarm",
+   "plan": "Two-Stage Swing 100K",
    "why": "no single stocks listed"
   },
   {
@@ -766,11 +821,6 @@
   {
    "firm_slug": "pipstone-capital",
    "plan": "Instant 100K",
-   "why": "no single stocks listed"
-  },
-  {
-   "firm_slug": "sabiotrade",
-   "plan": "Advanced 100K",
    "why": "no single stocks listed"
   },
   {

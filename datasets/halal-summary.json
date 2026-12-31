@@ -1,7 +1,7 @@
 {
  "dataset": "halal",
  "title": "Halal Check: scholars' and firms' own words, re-checked weekly",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-29",
  "version": "0.1.0",
  "entities": [
   {
@@ -16,7 +16,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "d5e551ae89c2898c1d923f2e0d17dbc21ba482ce551d23d3dfa8f39d513732a3"
     }
    ]
@@ -33,7 +33,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 72d054b2a97341d6…",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "9568621173dabc8238ee2f954e50385123d229ccb9871657281efba4450140ac"
     }
    ]
@@ -50,7 +50,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "6e1210359f023bffa582379399e37998b0357fd609d616fa9b25ae367d71577b"
     }
    ]
@@ -67,7 +67,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "e6fd9eb461f9d99d49972d1cfa17f3ab3d55a702c098a9fb93a4fc57214e0c5a"
     }
    ]
@@ -84,7 +84,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "341bb558bfc65c2bc9ecedf93306be3e4713218d0f9091ffb9aa5b04b003848c"
     }
    ]
@@ -101,7 +101,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "cf55f9a676834cfc7392671b87d3e74c27e514dc43d67737a456a750b93ddef3"
     }
    ]
@@ -118,8 +118,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "df6ec8ac3a800f254477f7ba6bbdbd7d28979620904289e2643542ad7a85cfe5"
+     "checked_at": "2026-12-29",
+     "sha256": "764bd8f652ac7e918f05748c32657f5d774779c189f9298eae6367c3a1158e8a"
     }
    ]
   },
@@ -135,8 +135,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "dcafde39c84e56e602eee49ab49046017e9de7b6b70405953db927237c39b1ed"
+     "checked_at": "2026-12-29",
+     "sha256": "9910364537804c8f05059158f2f9dc5151f84adfb23a54ef9c8b4332d7a95265"
     }
    ]
   },
@@ -149,10 +149,10 @@
      "key": "dsn_mui_28_ma",
      "url": "https://putusan3.mahkamahagung.go.id/peraturan/detail/11eaecf1749c422088c9313435333537.html",
      "purpose": "Dewan Syariah Nasional - Majelis Ulama Indonesia (DSN-MUI): 28/DSN-MUI/III/2002",
-     "outcome": "blocked",
-     "http_status": "403",
-     "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-25",
+     "outcome": "robots",
+     "http_status": "0",
+     "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
+     "checked_at": "2026-12-29",
      "sha256": ""
     }
    ]
@@ -169,8 +169,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "4f1778f3c94e232decc992ddd4e976d462e7c1086f0e73ac9361a8d2ae9771e8"
+     "checked_at": "2026-12-29",
+     "sha256": "08fb548589c5d4ff99402e9ea4c83a468c3f8434ff14adcf949824501f6cff27"
     }
    ]
   },
@@ -186,8 +186,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "b6780ca847efc47ce7bbd141ce59f71d4e5f4a604d516aadcbf9ab208f774ca9"
+     "checked_at": "2026-12-29",
+     "sha256": "4abf79762290ae9814aadc9351fb0b4303aab9fd61d2e1864e47be9233ad50bd"
     }
    ]
   },
@@ -203,8 +203,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "e2aa964d9f087cb92fdfe566b0f18df4a3a1e7e5f81b71fb4d1763051468d4a8"
+     "checked_at": "2026-12-29",
+     "sha256": "a60093ef096085345c9cee849fc1b4fa880f8a82c015a6cb741a10c85c77488d"
     }
    ]
   },
@@ -220,8 +220,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "9292f8b74c3bc2ad1de658666a2be3608eb7d9b8c0b97855f119987b4b5135e5"
+     "checked_at": "2026-12-29",
+     "sha256": "8197dec1b679fb78dbab1aaa5ebb8a72a3996937c47c3fe8868d7db10f0bf0c0"
     }
    ]
   },
@@ -237,7 +237,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "4fe0c953525937129dde7eb6c12590ddf318b39e41ea9c53792ca331c542776b"
     }
    ]
@@ -254,7 +254,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "0e3e244365cd349c8b757342a83e6a29f9a680b70cc6c2110432d829ec8e0563"
     }
    ]
@@ -271,7 +271,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "1d6b0b404448a77438e8cd6f98987f334320db8a830e1800419a340405d7011e"
     }
    ]
@@ -288,8 +288,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "f39fa982fbfbe2500c0b1af88ad3586a20aa7642cf8f3efbb23f933a96ee5e12"
+     "checked_at": "2026-12-29",
+     "sha256": "d79899c7e265c2fa908675c62475950d884875ba33eb864d26d399d76ec4e0fc"
     }
    ]
   },
@@ -305,8 +305,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "5d61bf24955cdf43e603655470e436be8f10247d83ba1ddb55e3cd04eaaa5db4"
+     "checked_at": "2026-12-29",
+     "sha256": "370b415dd4efadbb1ade8ca8f376efec895dc12b276e83dd003280e9726179cd"
     }
    ]
   },
@@ -322,8 +322,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "8f710fcfa74f353c1bfb46d0c5b62c5fab1586365fbdf9ba89233664ad20ec88"
+     "checked_at": "2026-12-29",
+     "sha256": "0617c6a3140bac9c0bd17087bf0ac500e64128b70c204df67ed6d4280a2aad2e"
     }
    ]
   },
@@ -339,8 +339,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "4a071ace43e71682aecbb05b9613292ce15a1a2ea404398a6970f27975d15eb6"
+     "checked_at": "2026-12-29",
+     "sha256": "d20598f7b9c729b1c131935197da3fb85844b5665150d3a471028d28d13f07ad"
     }
    ]
   },
@@ -356,8 +356,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "0014030a58a71a7c349d068cc519498043b22e702976a4b4420fc552b5127d66"
+     "checked_at": "2026-12-29",
+     "sha256": "775cc702f16b2f1887bdc4796497ac1f13e92405b71327d45c0f2cd1c301798f"
     }
    ]
   },
@@ -373,8 +373,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "6b7fc44a5e1033f4cbd7e0124faa1bce1e9cfda927d4c83f1d327bb688ae569a"
+     "checked_at": "2026-12-29",
+     "sha256": "bff32e5b9c6769e455d809161a74300967b09ab58023ce4cf2f7729244c9685f"
     }
    ]
   },
@@ -390,7 +390,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": ""
     }
    ]
@@ -407,7 +407,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "a49c897ff94fc697d687a57432acdf8ceedd4e3ec1e869f9377c79349fc17c55"
     }
    ]
@@ -424,7 +424,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": ""
     }
    ]
@@ -441,8 +441,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "91a869a16bfeea375b8d2b562a5c22e5eef5622392a3978ff10fc0bc591568a4"
+     "checked_at": "2026-12-29",
+     "sha256": "5f8c358ee6b761b74311e1a34b401f947992c9c30df2643e86bcb57fe897e571"
     }
    ]
   },
@@ -458,8 +458,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "49e44d86071db7b5170090fdca2aee0c8283d829c2b1ea25b2f342b418cfafc6"
+     "checked_at": "2026-12-29",
+     "sha256": "cd0334afbd0dcbe832d9d7d089bee2519b356173f0fe3b4dde44e2cd0f245789"
     }
    ]
   },
@@ -475,8 +475,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "f9ff8939b37fe0b3ae488b71e99de12cf820ea2654d46da3e198705d368b308f"
+     "checked_at": "2026-12-29",
+     "sha256": "36892f9befb9e8c6c6d0027acc84c18bc45d499d2d1006c52d5742caefb260ec"
     }
    ]
   },
@@ -492,8 +492,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "6db9e58904b909d29b51c24e89c9d5c64c8dc3a45482fb2aa7c0355ff0583982"
+     "checked_at": "2026-12-29",
+     "sha256": "d48045b895463ec4ee9c5b5084ece5aff3286976983a8cdb6a59f2a5630f3790"
     }
    ]
   },
@@ -509,7 +509,7 @@
      "outcome": "robots",
      "http_status": "0",
      "note": "robots.txt could not be read (server error or no connection); treated as disallowed",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": ""
     }
    ]
@@ -526,8 +526,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "e150eacafa74ceee0002b2148bc71e71963b5ed111fbc425d378f5cec65acbcb"
+     "checked_at": "2026-12-29",
+     "sha256": "902a7b060271218f6684588a9b6420f2b64279d7f3b3e3d9abf78ccffbd79c77"
     }
    ]
   },
@@ -543,8 +543,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "57a1503781c2cf7b7f0b2e2804dd6e4f1c9168422837f6be5334f6d902295f76"
+     "checked_at": "2026-12-29",
+     "sha256": "0f4738457a53b19ade7e7d56667a63ec0050ff8e4062fc7fa3ad2011a85133a9"
     }
    ]
   },
@@ -560,7 +560,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "03f5f554a87e6eed86c1b82af2b67ca83eb9ba600e02cb5329bef11359c901cd"
     }
    ]
@@ -577,7 +577,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "aa2b6a75d46834ae38aaf0d15fe81aa68ac601ded5b7cf59405c9fb2089b5937"
     }
    ]
@@ -594,7 +594,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "620f90dd0fc065dbe1f076cbb8e98725aa1102a9f8ab69f9096b35a06f5886c2"
     }
    ]
@@ -611,7 +611,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "620f90dd0fc065dbe1f076cbb8e98725aa1102a9f8ab69f9096b35a06f5886c2"
     }
    ]
@@ -628,7 +628,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "34c058cd21ae223a138b284f6bcd04c19f1c0388479a9ef23989aead776e980a"
     }
    ]
@@ -679,7 +679,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "a4a8730ac74ef746e1e0cdcd418827296dd3f2cd26a0cd6d7f9dd6baf152aeac"
     }
    ]
@@ -696,8 +696,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "2640da2c21ec20bad700b30d59f039cbd15d6c0c7622d1187e012d8536505e06"
+     "checked_at": "2026-12-29",
+     "sha256": "5992fe90ca3355d7bcabb21a5058dec2b5c03bc61f3df0e01030192fa3365aff"
     }
    ]
   },
@@ -713,7 +713,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "5706801c4dff4bbb9fd30f69377cb4fca2f6fc65c88bd0eac158e16fd2837ad4"
     }
    ]
@@ -730,7 +730,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "1cc3fc32ef2823178f69f2a8923c187526c3083bc78baae1297be89c509e7987"
     }
    ]
@@ -747,8 +747,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "8de178e2e6260f14e4c4968d853287fba2d5ea0e613b70863d33974fe7a3b6be"
+     "checked_at": "2026-12-29",
+     "sha256": "8cf4c310fd02f930c35faa66d1a5df08a5f206baf36805d84e261564a55e08fc"
     }
    ]
   },
@@ -764,7 +764,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "75b7865d64ef2e11a041520a1a7868272f7429a7b1ea82fc65c659cfb019c4e3"
     }
    ]
@@ -781,7 +781,7 @@
      "outcome": "robots",
      "http_status": "0",
      "note": "robots.txt disallows this path for our user-agent",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": ""
     }
    ]
@@ -798,7 +798,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "08accddba02712d41882e6ce8ddcf2b3bb7f11e5c25510f7850145329b19c40a"
     }
    ]
@@ -815,7 +815,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "2aa76404d7dbb76c54cb130716e38dce2e197d05804f1a54fb918d5649b65427"
     }
    ]
@@ -832,7 +832,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "03874e1ca047489752683804b8494e517873d3ca35bd0bb0656a60c9a722267a"
     }
    ]
@@ -849,8 +849,42 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "92b5d8853637ce96e4c1d156434c8689b263223288b909f29e3da65e4a978a4b"
+    }
+   ]
+  },
+  {
+   "entity_slug": "darulifta_birmingham_9409",
+   "entity_name": "Darul Ifta Birmingham",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "darulifta_birmingham_9409",
+     "url": "https://daruliftabirmingham.co.uk/is-prop-firm-trading-permissible-in-islam/",
+     "purpose": "Darul Ifta Birmingham: Fatwa ID 09409",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-29",
+     "sha256": "f0d90d63a18eb5a6b04e8a8777aa3f106a74a696ef56fe1914207c43bb332683"
+    }
+   ]
+  },
+  {
+   "entity_slug": "daruliftaa_chicago_1204",
+   "entity_name": "Darul Iftaa Chicago (daruliftaa.us)",
+   "kind": "scholar",
+   "sources": [
+    {
+     "key": "daruliftaa_chicago_1204",
+     "url": "https://daruliftaa.us/fatwa/1204/",
+     "purpose": "Darul Iftaa Chicago (daruliftaa.us): Fatwa 1204",
+     "outcome": "ok",
+     "http_status": "200",
+     "note": "",
+     "checked_at": "2026-12-29",
+     "sha256": "4c877ed7ea853f2c2ba001286253d91da59be9817cfb66d68b52a96938561155"
     }
    ]
   },
@@ -866,8 +900,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "2f258233c2e31a556ee07fc4ada6d6718647d4046048be83b8e686a6942b4c43"
+     "checked_at": "2026-12-29",
+     "sha256": "d0b552f2a1fd70a5b27dd886b361031b421b4d9da98bf7e38fbf3193286c2ee8"
     }
    ]
   },
@@ -883,8 +917,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "059e2145716ca7a6694a4bb5b13ac4a9f52014312b342294a04da72a07315ceb"
+     "checked_at": "2026-12-29",
+     "sha256": "1782c2218b26e77c9f6b3c26dfe34891b461dd4d3167f8fb9d94021074317d0a"
     }
    ]
   },
@@ -900,7 +934,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "5b5410c21dfa120b8f344c01bf651e1ee6e79283da824c30e5062d2d87502ee5"
     }
    ]
@@ -934,8 +968,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "dae25eacabe8d417f108ca1e2030477b34a7dfcc378e74e96dde3d884970d215"
+     "checked_at": "2026-12-29",
+     "sha256": "c50e455fcf6b003c7a9d0d2322f246100b5ce7697b142f0133c7d6b1d339d4db"
     }
    ]
   },
@@ -951,8 +985,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "632c340b1936c0e89effa969112a042c3a972f08a8c4b3eeddd87e6fa19c776d"
+     "checked_at": "2026-12-29",
+     "sha256": "78fe1b7788debe6361445153226f61f87100baedd92a4052263755c6e0977895"
     }
    ]
   },
@@ -968,7 +1002,7 @@
      "outcome": "http_error",
      "http_status": "404",
      "note": "HTTP 404; not retried",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": ""
     }
    ]
@@ -985,7 +1019,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "240f7c687c16950c547757248ad1d83a1b5fad8bcaf75fe6f074338417880dc8"
     }
    ]
@@ -1002,7 +1036,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "9b09750dd6b739e12d3d238cf325d21fbaf9ef224f6731ffad4c39a83c3b8eed"
     }
    ]
@@ -1036,7 +1070,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "184ec75037a2879fd4c732b4a12905b127c670206d1c8ea7641a9cc004b7232f"
     }
    ]
@@ -1052,7 +1086,7 @@
      "purpose": "Think Capital: swap-free terms",
      "outcome": "ok",
      "http_status": "200",
-     "note": "",
+     "note": "blocked this week (robots: we don't read this site: Its terms ban using automated means to view, display or collect information (decisions/2026-12-28-propr-no-automated-reading.md)); kept read of 2026-12-25",
      "checked_at": "2026-12-25",
      "sha256": "ecea890581ac634dd72db52b55113e4f21a2406e426e08a3b85af11fbd432858"
     }
@@ -1070,7 +1104,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "21ff8602a8c92ddb00a88689b0d4864c09895f3ba6f4a8e0a20a6e5935df379a"
     }
    ]
@@ -1087,7 +1121,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "f666bf9bcc11813c53087392e6df11e41330f2a2d6ea335db585878f8d7b7212"
     }
    ]
@@ -1104,7 +1138,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "23c2b878277486e0f286c21164194f2a3054b57ea7a1fa8c688cfb22fdcc9130"
     }
    ]
@@ -1121,7 +1155,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "a095944ad27658dded1b133f9caa84565f93d51e9acc1dfd3ab8da4864d7bce0"
     }
    ]
@@ -1138,7 +1172,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "9b746262b78e22f8895b202e639b16a5a8326a1e32589831918917c86d1bf082"
     }
    ]
@@ -1155,7 +1189,7 @@
      "outcome": "blocked",
      "http_status": "403",
      "note": "HTTP 403; not retried",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": ""
     }
    ]
@@ -1178,8 +1212,8 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
-     "sha256": "d88fdf384c13a9fa1d68c7c6a2426e6b698c0746afad9087c9a97664834d167b"
+     "checked_at": "2026-12-29",
+     "sha256": "efe02ea10b398d20101e7606b8450f1ea25b632b8d5f131f569b46a66b4e8074"
     }
    ]
   },
@@ -1195,7 +1229,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "82ba966358ad3f9ff4a286200fc10a3e48e4f28877f6ce8adb683795133ce52c"
     }
    ]
@@ -1212,7 +1246,7 @@
      "outcome": "http_error",
      "http_status": "404",
      "note": "HTTP 404; not retried",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": ""
     }
    ]
@@ -1229,7 +1263,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "a4c1e85c07147adb2579eefaaa23b65f6e857df4bb16d725bbe1e2f8c85f79b3"
     }
    ]
@@ -1246,7 +1280,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "5d5c3f3ef0945bff0f240e025d370c89435a51c3d16b8f08c0c21142d06b6986"
     }
    ]
@@ -1263,7 +1297,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "0e3ef4561e3a42b41a06f31a38a933259bfd4360c54a96c666edd9110ca35ed1"
     }
    ]
@@ -1280,7 +1314,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "6feb624d00186187e119d23f605871327ada20b688de3041d8cfcad03f9d6737"
     }
    ]
@@ -1297,7 +1331,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "pdf sha256 f4c01c6152f8ce4e…",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "62fedfa93b9d9b3c86d07e6eaf1809c81d1546d52fc735db24945d750d4b8cb2"
     }
    ]
@@ -1314,7 +1348,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "f7c48d954de543238c154e1bc8a404eb03691acaeacf3ac37e4c6f19e868a27b"
     }
    ]
@@ -1331,7 +1365,7 @@
      "outcome": "ok",
      "http_status": "200",
      "note": "",
-     "checked_at": "2026-12-25",
+     "checked_at": "2026-12-29",
      "sha256": "b8a625c38ad7bf7d973f44672685fe79e2d21afcf664ce1c7b21c9029d753f7c"
     }
    ]
@@ -1342,10 +1376,10 @@
   "network_note": "Fetched from the refresh runner; scholars', fatwa bodies' and firms' own pages"
  },
  "counts": {
-  "claims": 79,
-  "measured": 54,
+  "claims": 81,
+  "measured": 56,
   "unverified": 25,
-  "pages_ok": 70,
-  "pages_total": 78
+  "pages_ok": 72,
+  "pages_total": 80
  }
 }

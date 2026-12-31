@@ -1,0 +1,8 @@
+{
+ "dataset": "record-lows",
+ "as_of": "2026-12-30",
+ "license": "CC-BY-4.0",
+ "means": "The lowest price in our own record, which starts on record_from. Not the lowest price ever charged.",
+ "confirmed": "Read on 2 different days",
+ "events": []
+}

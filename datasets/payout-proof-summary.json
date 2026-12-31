@@ -2,11 +2,11 @@
   "title": "Payout Proof: what public evidence shows a prop firm pays its traders",
   "version": "0.1.0",
   "release_status": "provisional (v0, read by our script, not yet re-read by a person; no page live)",
-  "as_of": "2026-12-18",
-  "headline": "Of 50 prop firms we checked on 18 December 2026, 29 print a total paid to traders on their own site, 5 print what share of their funded traders got paid, 33 have payouts an independent tracker counts on public blockchains, and 0 have a payout figure published by an auditor, payment firm or official body.",
+  "as_of": "2026-12-29",
+  "headline": "Of 50 prop firms we checked on 29 December 2026, 29 print a total paid to traders on their own site, 5 print what share of their funded traders got paid, 33 have payouts an independent tracker counts on public blockchains, and 0 have a payout figure published by an auditor, payment firm or official body.",
   "headline_basis": "measured: each count is the number of firms with at least one verified claim of that kind. A claim is verified when its quote is found in the page text we saved and hashed that day.",
   "firms_checked": 50,
-  "firms_read": 49,
+  "firms_read": 50,
   "firms_with_payout_total": [
     "Alpha Futures",
     "AquaFunded",
@@ -220,6 +220,7 @@
     ],
     "0": [
       "Apex Trader Funding",
+      "Bitfunded",
       "Bulenox",
       "City Traders Imperium",
       "Funded Trading Plus",
@@ -237,16 +238,9 @@
     "0": "nothing found on the pages read"
   },
   "firms_needing_a_hand_save": [
-    "Bitfunded",
     "FundingPips"
   ],
   "pages_needing_a_hand_save": [
-    {
-      "firm_slug": "bitfunded",
-      "publisher": "Bitfunded",
-      "url": "https://bitfunded.com/",
-      "why": "bot wall / HTTP block; stopped, not retried"
-    },
     {
       "firm_slug": "fundingpips",
       "publisher": "FundingPips",
@@ -260,26 +254,26 @@
       "why": "bot wall / HTTP block; stopped, not retried"
     }
   ],
-  "claims": 119,
+  "claims": 227,
   "claims_by_class": {
     "official_record": 0,
     "third_party_verified": 0,
     "third_party_tracked": 33,
     "firm_statement": 47,
     "press_report": 14,
-    "own_observation": 25
+    "own_observation": 133
   },
   "claims_by_bearing": {
     "adverse": 8,
-    "context": 29,
+    "context": 137,
     "follow_up": 6,
     "pays": 76
   },
   "sources": 107,
-  "sources_read": 104,
-  "sources_with_public_archive_copy": 103,
-  "evidence_dir": "data/raw/evidence-archive/payout-proof/2026-12-18",
-  "read_from": "United States network address (cloud), 2026-12-18",
+  "sources_read": 105,
+  "sources_with_public_archive_copy": 104,
+  "evidence_dir": "data/raw/evidence-archive/payout-proof/2026-12-29",
+  "read_from": "United States network address (cloud), 2026-12-29",
   "inputs": [
     "scripts/payout_proof_universe.csv",
     "scripts/payout_proof_sources.csv",
@@ -304,8 +298,8 @@
     "A tracker's count covers only payouts made on public blockchains from wallets the tracker links to the firm. It can be lower or higher than the firm's own total and is not an audit."
   ],
   "moving_inputs_sha256": {
-    "data/published/prop-firm-published-rates.csv": "0117f30977336c8592fa870cb92ce2f5c99dca19c2a7be60753f06d586885b44",
-    "data/published/data-changelog.csv": "040923a4a62497d3b55d788898517a3607e967a493090035489ca42f21234ce5",
-    "data/published/wayback-archive.csv": "7e64a73aa2f4f475f99b282ab89d328c80997a52be302765f185e7cc743456a7"
+    "data/published/prop-firm-published-rates.csv": "3980b948345c4abfb9c676f71f43bf70a771200964e6426383694ee0976bfe77",
+    "data/published/data-changelog.csv": "05c8e4e83c0e816590bc5159980989c0a043459c42a4f90c5601865076095d2a",
+    "data/published/wayback-archive.csv": "443d9e1af9a557f0f192a5b5a870a1807d2e481869dbfa6658caa3e45ddcaf88"
   }
 }
